@@ -1,0 +1,24 @@
+import Ranges
+#print axioms EdenRanges.exp_certificate
+#print axioms EdenRanges.early326
+#print axioms EdenRanges.early327
+#print axioms EdenRanges.line712
+#print axioms EdenRanges.line810
+#print axioms EdenRanges.line800
+#print axioms EdenRanges.point102
+#print axioms EdenRanges.point165
+#print axioms EdenRanges.point_old
+#print axioms EdenRanges.side_time
+#print axioms EdenRanges.side_height
+#print axioms EdenRanges.early_numerical
+#print axioms EdenRanges.old_early
+#print axioms EdenRanges.late_numerical
+#print axioms EdenRanges.late_joint
+#print axioms EdenRanges.late_old
+#print axioms EdenRanges.point_control
+#print axioms EdenRanges.point_102
+#print axioms EdenRanges.point_165
+#print axioms EdenRanges.point_previous
+#print axioms EdenRanges.million
+#print axioms EdenRanges.point
+#print axioms EdenRanges.simultaneous

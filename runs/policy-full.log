@@ -1,0 +1,58 @@
+::orx:: {"phase": "prepare"}
+Original input 72c3e2e5ccb5eebd857c408bc4c994dbed306b047447659ca45ae2775a6bd088 auditor c002ff34543f5441f9bf250a2f663ed1522b2454ce1978e91498c055d866a3df
+::orx:: {"phase": "export", "step": 0, "of": 8}
+phase 3 cumulative states 7209846
+::orx:: {"phase": "export", "step": 1, "of": 8}
+phase 2 cumulative states 10322058
+::orx:: {"phase": "export", "step": 2, "of": 8}
+phase 1 cumulative states 12698558
+::orx:: {"phase": "export", "step": 3, "of": 8}
+phase 0 cumulative states 13448351
+::orx:: {"phase": "export", "step": 4, "of": 8}
+phase 3 cumulative targets 135991575
+::orx:: {"phase": "export", "step": 5, "of": 8}
+phase 2 cumulative targets 191581988
+::orx:: {"phase": "export", "step": 6, "of": 8}
+phase 1 cumulative targets 233497431
+::orx:: {"phase": "export", "step": 7, "of": 8}
+phase 0 cumulative targets 247562138
+::orx:: {"phase": "export", "step": 8, "of": 8}
+Export 13 13448351 247562138 4f741c5187a4a6753266ba22a9d2694dd1a31d5a147773ff10fa33793b8d30e8 59e6dd07a64c58e25c75487651bac45a6f63cbd55a359847b5ce60d2f9ddff76 e3f6d64a7e3ad9515717a353c775a0dea05abc2854e928857bdaf4a38b8aa947 218.929
+::orx:: {"phase": "geometry", "step": 0, "of": 4}
+N=13 limit=6 states=13448351 MTOG=7209846,3112212,2376500,749793 edges=247562138 seed=13448350 max_d=38
+verified phase=M through_states=7209846 through_edges=135991575
+::orx:: {"phase": "geometry", "step": 1, "of": 4}
+verified phase=T through_states=10322058 through_edges=191581988
+::orx:: {"phase": "geometry", "step": 2, "of": 4}
+verified phase=O through_states=12698558 through_edges=233497431
+::orx:: {"phase": "geometry", "step": 3, "of": 4}
+verified phase=G through_states=13448351 through_edges=247562138
+::orx:: {"phase": "geometry", "step": 4, "of": 4}
+quotient full=107586808 canonical=104797456 actions_in=1667285194 actions_adv=391389440 retained_in=1629556152 retained_adv=383637092 rates_in=2513213572 rates_adv=391389440 compact_in=2451672766 compact_adv=383637092
+inexact word=1 masks=0,1 target_word=0 flag=internal rates=3,4 degrees=16,17
+reachable states=96983500 words=13441858 starts=21464730 actions=1857509178 rates_in=2259471039 rates_adv=363919052
+lifts=247562138 flags_checked=1980497104 all_given=4539726 extra_only=7118646 deep_tags=2591515 three_tags=12837270 cross_01_02_12=905845,656897,1498756 max_total=41 max_charge=6 suppressed_targets=5063633 effective_masks=1954016084 forced_lifts=0 rim_tags=18697931
+::orx:: {"phase": "prices", "step": 0, "of": 9}
+sweep=1 relax=1 B=553265412 arg=13448350,0 W_min=76923077 W_max=553265412 min_O=289953538 min_G=442362061 min_OG=289953538 V_min_OG=0 V_max_OG=0 V_seed=0 W_seed=553265412 shift=76923077 V_min=0 V_max=0 W_min_OG=289953538 W_max_OG=553265412 residual_maxabs=476342335 q_scale=1 q_shift1=213030461 q_shift2=81455040
+::orx:: {"phase": "prices", "step": 1, "of": 9}
+sweep=2 relax=1 B=443881181 arg=12698557,0 W_min=434745115 W_max=1331625872 min_O=789996067 min_G=1046983845 min_OG=789996067 V_min_OG=357822038 V_max_OG=889584619 V_seed=889584619 W_seed=1331625872 shift=434745115 V_min=0 V_max=889584619 W_min_OG=789996067 W_max_OG=1331625872 residual_maxabs=9136066 q_scale=1 q_shift1=-2571086 q_shift2=-633591
+::orx:: {"phase": "prices", "step": 2, "of": 9}
+sweep=3 relax=1 B=436806800 arg=12681661,0 W_min=433866548 W_max=1362136537 min_O=791652092 min_G=1054287709 min_OG=791652092 V_min_OG=356943471 V_max_OG=925893014 V_seed=925893014 W_seed=1362136537 shift=433866548 V_min=0 V_max=925893014 W_min_OG=791652092 W_max_OG=1362136537 residual_maxabs=2940252 q_scale=1 q_shift1=842073 q_shift2=-214067
+::orx:: {"phase": "prices", "step": 3, "of": 9}
+sweep=4 relax=1 B=435240815 arg=12681661,0 W_min=434943245 W_max=1367474526 min_O=793008683 min_G=1056444188 min_OG=793008683 V_min_OG=358020168 V_max_OG=932373391 V_seed=932373391 W_seed=1367474526 shift=434943245 V_min=0 V_max=932373391 W_min_OG=793008683 W_max_OG=1367474526 residual_maxabs=297570 q_scale=1024 q_shift1=46356480 q_shift2=-67336752
+::orx:: {"phase": "prices", "step": 4, "of": 9}
+sweep=5 relax=1 B=434994163 arg=12219093,0 W_min=434969545 W_max=1367875203 min_O=793013372 min_G=1056507704 min_OG=793013372 V_min_OG=358046468 V_max_OG=932908007 V_seed=932908007 W_seed=1367875203 shift=434969545 V_min=0 V_max=932908007 W_min_OG=793013372 W_max_OG=1367875203 residual_maxabs=48412 q_scale=1024 q_shift1=-2704384 q_shift2=-13595319
+::orx:: {"phase": "prices", "step": 5, "of": 9}
+sweep=6 relax=1 B=434958577 arg=11147478,0 W_min=434957975 W_max=1367879089 min_O=792990858 min_G=1056485950 min_OG=792990858 V_min_OG=358034898 V_max_OG=932925140 V_seed=932925140 W_seed=1367879089 shift=434957975 V_min=0 V_max=932925140 W_min_OG=792990858 W_max_OG=1367879089 residual_maxabs=10061 q_scale=1024 q_shift1=-2063360 q_shift2=-2090706
+::orx:: {"phase": "prices", "step": 6, "of": 9}
+sweep=7 relax=1 B=434953874 arg=11147478,0 W_min=434954132 W_max=1367872281 min_O=792984745 min_G=1056478960 min_OG=792984745 V_min_OG=358031055 V_max_OG=932919080 V_seed=932919080 W_seed=1367872281 shift=434954132 V_min=0 V_max=932919080 W_min_OG=792984745 W_max_OG=1367872281 residual_maxabs=1604 q_scale=1024 q_shift1=-452608 q_shift2=-261854
+::orx:: {"phase": "prices", "step": 7, "of": 9}
+sweep=8 relax=0 B=434953345 arg=10428830,7 W_min=434953407 W_max=1367870568 min_O=792983668 min_G=1056477658 min_OG=792983668 V_min_OG=358030330 V_max_OG=932917312 V_seed=932917312 W_seed=1367870568 shift=434953407 V_min=0 V_max=932917312 W_min_OG=792983668 W_max_OG=1367870568
+::orx:: {"phase": "prices", "step": 8, "of": 9}
+policy starts=25010344 checked=107586808 min_delta=434953262 max_delta=434953314 argmin=12637171,1 argmax=10322107,6 K=33 lo=434953229 hi=434953314 universal_lo=434953155 max_e=38 max_d=41 scale=1000000000
+tight_K state=12120689,0 d=34 a=1 W=1022841228 C=34776601719 e=33
+sweep=9 relax=0 B=434953314 arg=10322107,6 W_min=434953338 W_max=1367870430 min_O=792983574 min_G=1056477551 min_OG=792983574 V_min_OG=358030261 V_max_OG=932917161 V_seed=932917161 W_seed=1367870430 shift=434953338 V_min=0 V_max=932917161 W_min_OG=792983574 W_max_OG=1367870430
+::orx:: {"phase": "prices", "step": 9, "of": 9}
+OK scale=1000000000 conditions=107586808 starts=25010344 prices=968281272 scalar_sweeps=14
+summary 13 13448351 247562138 434953314 73.757
+::orx:: {"phase": "validation", "step": 1, "of": 1, "m": {"mu_upper": 0.434953314, "edges": 247562138, "seconds": 73.757}}

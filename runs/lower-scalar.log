@@ -1,0 +1,433 @@
+::orx:: {"phase": "prepare"}
+Original a72e1b4541c78cc3bde53c35f1aa073b62c8837ab5a7ebc995b28b321b9c499d auditor 8ccb6d24dc04fca2c646823adcd8219c06c2fea683d89dd82d696063ae73f770
+::orx:: {"phase": "search", "step": 0, "of": 4}
+search 11 0 0.5 s -7.502734661102295e-05 0.3361999988555908 1.0
+search 11 50 8.4 s -9.223596862284467e-05 0.3285481179102117 0.9996617513462938
+search 11 100 16.6 s -7.273719529621303e-05 0.32380963476866487 0.9992876774827704
+search 11 111 18.5 s -6.840467540314421e-05 0.3233102149654765 0.9992099087985261
+search 12 0 0.8 s -0.0002811551094055176 0.32328924536705017 0.9992030262947083
+search 12 29 8.8 s -6.284564733505249e-05 0.3203885929662487 0.9987795341881395
+search 13 0 1.3 s -9.612739086151123e-05 0.32027944922447205 0.9987745881080627
+search 13 25 12.1 s -5.5514938139822334e-05 0.3174755896014104 0.9986217286025504
+six-row proposal 39.868747559999974 1224016
+::orx:: {"phase": "search", "step": 1, "of": 4}
+equal maxima 33011369 worst 85809426
+unequal maxima 35135451 worst 56730846 scaled tail 531706913
+SHA256 g,f 0ed986c3db6110229bda120c446c3983c4615b619ce4eed20a32d919c437c33c d1215da72a4e9cdb0219954f5d3fd8b36554a42b440cdd0c5c0a69ff0b7b5d79
+minimum 3174609244 valid 2685817 positive 917298 max 85809426
+search 8 0 1.0 s 0.004261407535523176 0.0 0.0
+search 8 50 16.6 s 0.0077742296271026134 -0.03339681774377823 -0.002183560747653246
+search 8 100 30.9 s 0.004685887135565281 -0.06379499286413193 -0.005998373497277498
+search 8 150 45.1 s 0.0035406004171818495 -0.09629405289888382 -0.008883575908839703
+search 8 200 59.5 s -0.00025750818895176053 -0.10000000149011612 -0.01123864110559225
+search 8 203 60.4 s -0.00026056915521621704 -0.10000000149011612 -0.011308018118143082
+seven-row proposal 103.67148942199992 1224016
+::orx:: {"phase": "search", "step": 2, "of": 4}
+equal maxima 33011369 worst 111701885
+unequal maxima 35135451 worst 74264924 scaled tail 946396616
+SHA256 g,f 0ed986c3db6110229bda120c446c3983c4615b619ce4eed20a32d919c437c33c d1215da72a4e9cdb0219954f5d3fd8b36554a42b440cdd0c5c0a69ff0b7b5d79
+minimum 3174609244 valid 2685817 positive 968248 max 111701885
+equal maxima 22075201 worst 16032657
+unequal maxima 21486536 worst 7371745 scaled tail -1630831598
+SHA256 g,f e5493d0d008f453c20eb8d0fdfd6146996aff195fc8167a65d022770893319ef ada54c04146620a7a04e1c4669e3ccdaee77f880ce92824f90eec685b0ebce1d
+minimum -1000000015 valid 1288991 positive 442868 max 16032657
+search 5 0 0.4 s 0.0006683474057354033 0.0 0.0
+search 5 50 5.7 s 0.000901698658708483 -0.009027042426168919 -0.004683501087129116
+search 5 100 11.2 s 0.0011927150189876556 -0.009999999776482582 -0.0067234523594379425
+search 5 150 17.3 s 0.0004952105227857828 -0.009999999776482582 -0.00704024126753211
+search 5 179 20.5 s -2.1074898540973663e-05 -0.009999999776482582 -0.007151917554438114
+eight-row proposal 129.60105668300002
+::orx:: {"phase": "search", "step": 3, "of": 4}
+equal maxima 33011369 worst 114526516
+unequal maxima 35135451 worst 76181748 scaled tail 991635524
+SHA256 g,f 0ed986c3db6110229bda120c446c3983c4615b619ce4eed20a32d919c437c33c d1215da72a4e9cdb0219954f5d3fd8b36554a42b440cdd0c5c0a69ff0b7b5d79
+minimum 3174609244 valid 2685817 positive 973189 max 114526516
+equal maxima 22075201 worst 18652559
+unequal maxima 21486536 worst 9075294 scaled tail -1606247342
+SHA256 g,f e5493d0d008f453c20eb8d0fdfd6146996aff195fc8167a65d022770893319ef ada54c04146620a7a04e1c4669e3ccdaee77f880ce92824f90eec685b0ebce1d
+minimum -1000000015 valid 1288991 positive 485514 max 18652559
+equal maxima 7343321 worst 1443283
+unequal maxima 19334865 worst 823804 scaled tail -844982799
+SHA256 g,f d670897dd12029193ad5b025c17cb8e3ffd428bc480f33fbd7f9e44fea75ee1a 26e86628a532870d09bf42c26e6d000977d6bbc3d07a7d426ab3eaf68c61500a
+minimum -99999998 valid 1690981 positive 286981 max 1443283
+search 4 0 0.5 s 7.216414815047756e-05 0.0 0.0
+search 4 50 6.1 s 9.730670717544854e-05 -0.0016846911748871207 -0.0012828655308112502
+search 4 100 11.7 s 9.073694673134014e-05 -0.003434167243540287 -0.002318983431905508
+search 4 150 17.3 s 6.195707101142034e-05 -0.004800000227987766 -0.0032223162706941366
+search 4 200 23.4 s -5.061388947069645e-06 -0.004800000227987766 -0.0036581819877028465
+search 4 214 25.1 s -7.48049933463335e-06 -0.004800000227987766 -0.0036891233175992966
+nine-row proposal 161.36016536399984
+::orx:: {"phase": "search", "step": 4, "of": 4}
+::orx:: {"phase": "tables", "step": 0, "of": 10}
+equal maxima 33011369 worst 115114982
+unequal maxima 35135451 worst 76581086 scaled tail 1001060276
+SHA256 g,f 0ed986c3db6110229bda120c446c3983c4615b619ce4eed20a32d919c437c33c d1215da72a4e9cdb0219954f5d3fd8b36554a42b440cdd0c5c0a69ff0b7b5d79
+minimum 3174609244 valid 2685817 positive 974149 max 115114982
+equal maxima 22075201 worst 19198373
+unequal maxima 21486536 worst 9430201 scaled tail -1601125581
+SHA256 g,f e5493d0d008f453c20eb8d0fdfd6146996aff195fc8167a65d022770893319ef ada54c04146620a7a04e1c4669e3ccdaee77f880ce92824f90eec685b0ebce1d
+minimum -1000000015 valid 1288991 positive 493185 max 19198373
+equal maxima 7343321 worst 1950271
+unequal maxima 19334865 worst 1150007 scaled tail -842364006
+SHA256 g,f d670897dd12029193ad5b025c17cb8e3ffd428bc480f33fbd7f9e44fea75ee1a 26e86628a532870d09bf42c26e6d000977d6bbc3d07a7d426ab3eaf68c61500a
+minimum -99999998 valid 1690981 positive 397262 max 1950271
+equal maxima 8192761 worst 184900
+unequal maxima 23673734 worst -30985 scaled tail -687285494
+SHA256 g,f 36204a47a4cafc401a2d50834e1a7d19e1c65df0c6d1db401e004925b5347395 574138095ba8145c28775306b4188b983cd058aa638d3e068c67c7eace991af3
+minimum -48000002 valid 989527 positive 451 max 184900
+search 3 0 0.4 s 8.863924449542537e-06 0.0 0.0
+search 3 33 2.8 s -1.0168878361582756e-06 -1.761051498760935e-05 -1.761051498760935e-05
+ten-row precursor 172.69357391099993
+ARRAY 1 60236288 0ed986c3db6110229bda120c446c3983c4615b619ce4eed20a32d919c437c33c
+::orx:: {"phase": "tables", "step": 1, "of": 10}
+ARRAY 2 60236288 d1215da72a4e9cdb0219954f5d3fd8b36554a42b440cdd0c5c0a69ff0b7b5d79
+::orx:: {"phase": "tables", "step": 2, "of": 10}
+equal maxima 33011369 worst 115232675
+unequal maxima 35135451 worst 76660954 scaled tail 1002945210
+SHA256 g,f 0ed986c3db6110229bda120c446c3983c4615b619ce4eed20a32d919c437c33c d1215da72a4e9cdb0219954f5d3fd8b36554a42b440cdd0c5c0a69ff0b7b5d79
+minimum 3174609244 valid 2685817 positive 974309 max 115232675
+ARRAY 3 38263752 e5493d0d008f453c20eb8d0fdfd6146996aff195fc8167a65d022770893319ef
+::orx:: {"phase": "tables", "step": 3, "of": 10}
+ARRAY 4 38263752 ada54c04146620a7a04e1c4669e3ccdaee77f880ce92824f90eec685b0ebce1d
+::orx:: {"phase": "tables", "step": 4, "of": 10}
+equal maxima 22075201 worst 19307536
+unequal maxima 21486536 worst 9501183 scaled tail -1600101237
+SHA256 g,f e5493d0d008f453c20eb8d0fdfd6146996aff195fc8167a65d022770893319ef ada54c04146620a7a04e1c4669e3ccdaee77f880ce92824f90eec685b0ebce1d
+minimum -1000000015 valid 1288991 positive 494781 max 19307536
+ARRAY 5 13436928 d670897dd12029193ad5b025c17cb8e3ffd428bc480f33fbd7f9e44fea75ee1a
+::orx:: {"phase": "tables", "step": 5, "of": 10}
+ARRAY 6 13436928 26e86628a532870d09bf42c26e6d000977d6bbc3d07a7d426ab3eaf68c61500a
+::orx:: {"phase": "tables", "step": 6, "of": 10}
+equal maxima 7343321 worst 2051670
+unequal maxima 19334865 worst 1216806 scaled tail -841840231
+SHA256 g,f d670897dd12029193ad5b025c17cb8e3ffd428bc480f33fbd7f9e44fea75ee1a 26e86628a532870d09bf42c26e6d000977d6bbc3d07a7d426ab3eaf68c61500a
+minimum -99999998 valid 1690981 positive 413918 max 2051670
+ARRAY 7 15625000 36204a47a4cafc401a2d50834e1a7d19e1c65df0c6d1db401e004925b5347395
+::orx:: {"phase": "tables", "step": 7, "of": 10}
+ARRAY 8 15625000 574138095ba8145c28775306b4188b983cd058aa638d3e068c67c7eace991af3
+::orx:: {"phase": "tables", "step": 8, "of": 10}
+equal maxima 8192761 worst 270446
+unequal maxima 23673734 worst 16934 scaled tail -686848762
+SHA256 g,f 36204a47a4cafc401a2d50834e1a7d19e1c65df0c6d1db401e004925b5347395 574138095ba8145c28775306b4188b983cd058aa638d3e068c67c7eace991af3
+minimum -48000002 valid 989527 positive 1049 max 270446
+search 3 0 0.3 s 1.56190617417451e-06 -1.7890599337988533e-05 -1.7890599337988533e-05
+search 3 50 3.8 s -1.2080090527888387e-07 -2.08534074772615e-05 -2.08534074772615e-05
+search 3 55 4.2 s -1.381895344820805e-07 -2.109390879923012e-05 -2.109390879923012e-05
+minima 3174609244 -1000000015 -99999998 -48000002 -211336
+positivity margins 387227830 10813541997
+ARRAY 9 8388608 c3ff212ac22682d5c1bccffca8d869ca4eaa4e1cbe9decadedee6b4682deb16d
+::orx:: {"phase": "tables", "step": 9, "of": 10}
+ARRAY 10 8388608 546cd044f18291b3fd48d4df4dbc1d6bf56675522c0dcabd907bbf89d39632b4
+::orx:: {"phase": "tables", "step": 10, "of": 10}
+independent positivity [3174609244, -1000000015, -99999998, -48000002, -211336] 387227830 10813541997
+replay 13728500
+rate 13728500/10000000 D6 13 D7 8 D8 5 D9 4 D10 3 bytes 271901152
+width 6 depth 13 words 2702727 minimum 3174609244 maximum 74954557419 vertical 70830760
+equal maxima count 33011369 worst 115232675 word 994 step 0
+unequal maxima count 35135451 worst 76660954 word 6702024 step 1
+scaled tail 1002945210 limit 13 negative allowance 0 corrected ceiling 24462079
+R7 valid 2685817 positive 974309 min -2248884210270 max 115232675
+width 7 depth 8 words 2685817 minimum -1000000015 maximum 521104075 vertical 52000416
+equal maxima count 22075201 worst 19307536 word 4258088 step 8
+unequal maxima count 21486536 worst 9501183 word 4583628 step 1
+scaled tail -1600101237 limit 8 negative allowance 1000000015 corrected ceiling 3231658
+R8 valid 1288991 positive 494781 min -815565249061 max 19307536
+width 8 depth 5 words 1288991 minimum -99999998 maximum 56553371 vertical 18486440
+equal maxima count 7343321 worst 2051670 word 252 step 0
+unequal maxima count 19334865 worst 1216806 word 18326 step 1
+scaled tail -841840231 limit 15 negative allowance 99999998 corrected ceiling -20427521
+R9 valid 1690981 positive 413918 min -249289038366 max 2051670
+width 9 depth 4 words 1690981 minimum -48000002 maximum 11369479 vertical 22378560
+equal maxima count 8192761 worst 270446 word 1799999 step 4
+unequal maxima count 23673734 worst 16934 word 1949900 step 1
+scaled tail -686848762 limit 14 negative allowance 48000002 corrected ceiling -16666849
+R10 valid 989527 positive 1049 min -13051731677 max 270446
+width 10 depth 3 words 989527 minimum -211336 maximum 1281 vertical 11324088
+equal maxima count 3899059 worst -5778 word 835583 step 3
+unequal maxima count 12863851 worst -4940 word 1048208 step 2
+scaled tail -5179454 limit 13 negative allowance 211336 corrected ceiling -125689
+signed tail test -515327629062624591451894339882608
+finite pairs 187016148
+positivity margin times 16 387227830
+theta/c floors 3843338617 3843338617
+PASS mu >= 3843338617/10000000000
+
+accepted 13728500 3843338617
+::orx:: {"phase": "scalar", "step": 1, "of": 12, "m": {"mu_lower": 0.3843338617}}
+replay 13680000
+rate 13680000/10000000 D6 13 D7 8 D8 5 D9 4 D10 3 bytes 271901152
+width 6 depth 13 words 2702727 minimum 3174609244 maximum 74954557419 vertical 70830760
+equal maxima count 33011369 worst 229394880 word 994 step 0
+unequal maxima count 35135451 worst 155205703 word 4116 step 1
+scaled tail 2831349845 limit 13 negative allowance 0 corrected ceiling 69057314
+R7 valid 2685817 positive 1111077 min -2248295464518 max 229394880
+width 7 depth 8 words 2685817 minimum -1000000015 maximum 521104075 vertical 52000416
+equal maxima count 22075201 worst 126381543 word 6560 step 8
+unequal maxima count 21486536 worst 80837011 word 4185675 step 1
+scaled tail -606485917 limit 8 negative allowance 1000000015 corrected ceiling 27466178
+R8 valid 1288991 positive 801273 min -815276753696 max 126381543
+width 8 depth 5 words 1288991 minimum -99999998 maximum 56553371 vertical 18486440
+equal maxima count 7343321 worst 115364048 word 109958 step 0
+unequal maxima count 19334865 worst 67651366 word 18326 step 1
+scaled tail -333786927 limit 15 negative allowance 99999998 corrected ceiling -8035977
+R9 valid 1690981 positive 1017757 min -249144953582 max 115364048
+width 9 depth 4 words 1690981 minimum -48000002 maximum 11369479 vertical 22378560
+equal maxima count 8192761 worst 99058128 word 1750 step 0
+unequal maxima count 23673734 worst 59314145 word 2250 step 1
+scaled tail -251484440 limit 14 negative allowance 48000002 corrected ceiling -6048207
+R10 valid 989527 positive 576569 min -12978237832 max 99058128
+width 10 depth 3 words 989527 minimum -211336 maximum 1281 vertical 11324088
+equal maxima count 3899059 worst 96373670 word 512 step 0
+unequal maxima count 12863851 worst 57594245 word 512 step 1
+scaled tail 455956443 limit 13 negative allowance 211336 corrected ceiling 11121528
+signed tail test 45598262070937375408548105660117392
+
+rejected 13680000
+::orx:: {"phase": "scalar", "step": 2, "of": 12}
+replay 13728400
+rate 13728400/10000000 D6 13 D7 8 D8 5 D9 4 D10 3 bytes 271901152
+width 6 depth 13 words 2702727 minimum 3174609244 maximum 74954557419 vertical 70830760
+equal maxima count 33011369 worst 115468061 word 994 step 0
+unequal maxima count 35135451 worst 76820689 word 6702024 step 1
+scaled tail 1006715119 limit 13 negative allowance 0 corrected ceiling 24554028
+R7 valid 2685817 positive 974709 min -2248882996362 max 115468061
+width 7 depth 8 words 2685817 minimum -1000000015 maximum 521104075 vertical 52000416
+equal maxima count 22075201 worst 19525861 word 4258088 step 8
+unequal maxima count 21486536 worst 9643146 word 4583628 step 1
+scaled tail -1598052590 limit 8 negative allowance 1000000015 corrected ceiling 3281625
+R8 valid 1288991 positive 497689 min -815564654225 max 19525861
+width 8 depth 5 words 1288991 minimum -99999998 maximum 56553371 vertical 18486440
+equal maxima count 7343321 worst 2254465 word 252 step 0
+unequal maxima count 19334865 worst 1350399 word 18326 step 1
+scaled tail -840792681 limit 15 negative allowance 99999998 corrected ceiling -20401971
+R9 valid 1690981 positive 442426 min -249288741284 max 2254465
+width 9 depth 4 words 1690981 minimum -48000002 maximum 11369479 vertical 22378560
+equal maxima count 8192761 worst 456465 word 1799999 step 4
+unequal maxima count 23673734 worst 122866 word 1933375 step 1
+scaled tail -685975339 limit 14 negative allowance 48000002 corrected ceiling -16645546
+R10 valid 989527 positive 3463 min -13051580146 max 456465
+width 10 depth 3 words 989527 minimum -211336 maximum 1281 vertical 11324088
+equal maxima count 3899059 worst 180727 word 1023 step 3
+unequal maxima count 12863851 worst 105660 word 1048320 step 1
+scaled tail -4247237 limit 13 negative allowance 211336 corrected ceiling -102952
+signed tail test -422105929062624591451894339882608
+
+rejected 13728400
+::orx:: {"phase": "scalar", "step": 3, "of": 12}
+replay 13728450
+rate 13728450/10000000 D6 13 D7 8 D8 5 D9 4 D10 3 bytes 271901152
+width 6 depth 13 words 2702727 minimum 3174609244 maximum 74954557419 vertical 70830760
+equal maxima count 33011369 worst 115350368 word 994 step 0
+unequal maxima count 35135451 worst 76740822 word 6702024 step 1
+scaled tail 1004830185 limit 13 negative allowance 0 corrected ceiling 24508054
+R7 valid 2685817 positive 974515 min -2248883603316 max 115350368
+width 7 depth 8 words 2685817 minimum -1000000015 maximum 521104075 vertical 52000416
+equal maxima count 22075201 worst 19416697 word 4258088 step 8
+unequal maxima count 21486536 worst 9572163 word 4583628 step 1
+scaled tail -1599076893 limit 8 negative allowance 1000000015 corrected ceiling 3256642
+R8 valid 1288991 positive 496211 min -815564951642 max 19416697
+width 8 depth 5 words 1288991 minimum -99999998 maximum 56553371 vertical 18486440
+equal maxima count 7343321 worst 2153067 word 252 step 0
+unequal maxima count 19334865 worst 1283602 word 18326 step 1
+scaled tail -841316456 limit 15 negative allowance 99999998 corrected ceiling -20414746
+R9 valid 1690981 positive 428734 min -249288889826 max 2153067
+width 9 depth 4 words 1690981 minimum -48000002 maximum 11369479 vertical 22378560
+equal maxima count 8192761 worst 363454 word 1799999 step 4
+unequal maxima count 23673734 worst 69800 word 1933375 step 1
+scaled tail -686412071 limit 14 negative allowance 48000002 corrected ceiling -16656198
+R10 valid 989527 positive 2128 min -13051655912 max 363454
+width 10 depth 3 words 989527 minimum -211336 maximum 1281 vertical 11324088
+equal maxima count 3899059 worst 84580 word 1023 step 3
+unequal maxima count 12863851 worst 49084 word 1048320 step 1
+scaled tail -4713366 limit 13 negative allowance 211336 corrected ceiling -114321
+signed tail test -468718829062624591451894339882608
+
+rejected 13728450
+::orx:: {"phase": "scalar", "step": 4, "of": 12}
+replay 13728475
+rate 13728475/10000000 D6 13 D7 8 D8 5 D9 4 D10 3 bytes 271901152
+width 6 depth 13 words 2702727 minimum 3174609244 maximum 74954557419 vertical 70830760
+equal maxima count 33011369 worst 115291521 word 994 step 0
+unequal maxima count 35135451 worst 76700888 word 6702024 step 1
+scaled tail 1003887718 limit 13 negative allowance 0 corrected ceiling 24485067
+R7 valid 2685817 positive 974409 min -2248883906794 max 115291521
+width 7 depth 8 words 2685817 minimum -1000000015 maximum 521104075 vertical 52000416
+equal maxima count 22075201 worst 19362116 word 4258088 step 8
+unequal maxima count 21486536 worst 9536673 word 4583628 step 1
+scaled tail -1599589065 limit 8 negative allowance 1000000015 corrected ceiling 3244150
+R8 valid 1288991 positive 495541 min -815565100353 max 19362116
+width 8 depth 5 words 1288991 minimum -99999998 maximum 56553371 vertical 18486440
+equal maxima count 7343321 worst 2102367 word 252 step 0
+unequal maxima count 19334865 worst 1250202 word 18326 step 1
+scaled tail -841578323 limit 15 negative allowance 99999998 corrected ceiling -20421133
+R9 valid 1690981 positive 421607 min -249288964096 max 2102367
+width 9 depth 4 words 1690981 minimum -48000002 maximum 11369479 vertical 22378560
+equal maxima count 8192761 worst 316951 word 1799999 step 4
+unequal maxima count 23673734 worst 43268 word 1933375 step 1
+scaled tail -686630396 limit 14 negative allowance 48000002 corrected ceiling -16661523
+R10 valid 989527 positive 1548 min -13051693795 max 316951
+width 10 depth 3 words 989527 minimum -211336 maximum 1281 vertical 11324088
+equal maxima count 3899059 worst 36508 word 263167 step 3
+unequal maxima count 12863851 worst 20798 word 1048320 step 1
+scaled tail -4946369 limit 13 negative allowance 211336 corrected ceiling -120004
+signed tail test -492019129062624591451894339882608
+
+rejected 13728475
+::orx:: {"phase": "scalar", "step": 5, "of": 12}
+replay 13728487
+rate 13728487/10000000 D6 13 D7 8 D8 5 D9 4 D10 3 bytes 271901152
+width 6 depth 13 words 2702727 minimum 3174609244 maximum 74954557419 vertical 70830760
+equal maxima count 33011369 worst 115263275 word 994 step 0
+unequal maxima count 35135451 worst 76681719 word 6702024 step 1
+scaled tail 1003435324 limit 13 negative allowance 0 corrected ceiling 24474033
+R7 valid 2685817 positive 974361 min -2248884052462 max 115263275
+width 7 depth 8 words 2685817 minimum -1000000015 maximum 521104075 vertical 52000416
+equal maxima count 22075201 worst 19335917 word 4258088 step 8
+unequal maxima count 21486536 worst 9519637 word 4583628 step 1
+scaled tail -1599834901 limit 8 negative allowance 1000000015 corrected ceiling 3238154
+R8 valid 1288991 positive 495201 min -815565171731 max 19335917
+width 8 depth 5 words 1288991 minimum -99999998 maximum 56553371 vertical 18486440
+equal maxima count 7343321 worst 2078031 word 252 step 0
+unequal maxima count 19334865 worst 1234172 word 18326 step 1
+scaled tail -841704029 limit 15 negative allowance 99999998 corrected ceiling -20424199
+R9 valid 1690981 positive 417954 min -249288999744 max 2078031
+width 9 depth 4 words 1690981 minimum -48000002 maximum 11369479 vertical 22378560
+equal maxima count 8192761 worst 294629 word 1799999 step 4
+unequal maxima count 23673734 worst 30531 word 1933375 step 1
+scaled tail -686735233 limit 14 negative allowance 48000002 corrected ceiling -16664080
+R10 valid 989527 positive 1310 min -13051711978 max 294629
+width 10 depth 3 words 989527 minimum -211336 maximum 1281 vertical 11324088
+equal maxima count 3899059 worst 13994 word 266239 step 3
+unequal maxima count 12863851 worst 7219 word 1048320 step 1
+scaled tail -5058258 limit 13 negative allowance 211336 corrected ceiling -122733
+signed tail test -503208029062624591451894339882608
+
+rejected 13728487
+::orx:: {"phase": "scalar", "step": 6, "of": 12}
+replay 13728493
+rate 13728493/10000000 D6 13 D7 8 D8 5 D9 4 D10 3 bytes 271901152
+width 6 depth 13 words 2702727 minimum 3174609244 maximum 74954557419 vertical 70830760
+equal maxima count 33011369 worst 115249152 word 994 step 0
+unequal maxima count 35135451 worst 76672135 word 6702024 step 1
+scaled tail 1003209127 limit 13 negative allowance 0 corrected ceiling 24468516
+R7 valid 2685817 positive 974345 min -2248884125298 max 115249152
+width 7 depth 8 words 2685817 minimum -1000000015 maximum 521104075 vertical 52000416
+equal maxima count 22075201 worst 19322818 word 4258088 step 8
+unequal maxima count 21486536 worst 9511120 word 4583628 step 1
+scaled tail -1599957819 limit 8 negative allowance 1000000015 corrected ceiling 3235156
+R8 valid 1288991 positive 495007 min -815565207422 max 19322818
+width 8 depth 5 words 1288991 minimum -99999998 maximum 56553371 vertical 18486440
+equal maxima count 7343321 worst 2065863 word 252 step 0
+unequal maxima count 19334865 worst 1226156 word 18326 step 1
+scaled tail -841766882 limit 15 negative allowance 99999998 corrected ceiling -20425732
+R9 valid 1690981 positive 416092 min -249289017570 max 2065863
+width 9 depth 4 words 1690981 minimum -48000002 maximum 11369479 vertical 22378560
+equal maxima count 8192761 worst 283466 word 1799999 step 4
+unequal maxima count 23673734 worst 24164 word 1933375 step 1
+scaled tail -686787590 limit 14 negative allowance 48000002 corrected ceiling -16665357
+R10 valid 989527 positive 1186 min -13051721070 max 283466
+width 10 depth 3 words 989527 minimum -211336 maximum 1281 vertical 11324088
+equal maxima count 3899059 worst 4156 word 1045503 step 3
+unequal maxima count 12863851 worst 738 word 1048448 step 1
+scaled tail -5114223 limit 13 negative allowance 211336 corrected ceiling -124098
+signed tail test -508804529062624591451894339882608
+
+rejected 13728493
+::orx:: {"phase": "scalar", "step": 7, "of": 12}
+replay 13728496
+rate 13728496/10000000 D6 13 D7 8 D8 5 D9 4 D10 3 bytes 271901152
+width 6 depth 13 words 2702727 minimum 3174609244 maximum 74954557419 vertical 70830760
+equal maxima count 33011369 worst 115242090 word 994 step 0
+unequal maxima count 35135451 worst 76667343 word 6702024 step 1
+scaled tail 1003096008 limit 13 negative allowance 0 corrected ceiling 24465757
+R7 valid 2685817 positive 974321 min -2248884161714 max 115242090
+width 7 depth 8 words 2685817 minimum -1000000015 maximum 521104075 vertical 52000416
+equal maxima count 22075201 worst 19316268 word 4258088 step 8
+unequal maxima count 21486536 worst 9506860 word 4583628 step 1
+scaled tail -1600019319 limit 8 negative allowance 1000000015 corrected ceiling 3233656
+R8 valid 1288991 positive 494905 min -815565225267 max 19316268
+width 8 depth 5 words 1288991 minimum -99999998 maximum 56553371 vertical 18486440
+equal maxima count 7343321 worst 2059780 word 252 step 0
+unequal maxima count 19334865 worst 1222148 word 18326 step 1
+scaled tail -841798329 limit 15 negative allowance 99999998 corrected ceiling -20426499
+R9 valid 1690981 positive 415148 min -249289026484 max 2059780
+width 9 depth 4 words 1690981 minimum -48000002 maximum 11369479 vertical 22378560
+equal maxima count 8192761 worst 277888 word 1799999 step 4
+unequal maxima count 23673734 worst 20980 word 1933375 step 1
+scaled tail -686813830 limit 14 negative allowance 48000002 corrected ceiling -16665997
+R10 valid 989527 positive 1122 min -13051725616 max 277888
+width 10 depth 3 words 989527 minimum -211336 maximum 1281 vertical 11324088
+equal maxima count 3899059 worst -529 word 1045503 step 3
+unequal maxima count 12863851 worst -2241 word 1048448 step 1
+scaled tail -5142185 limit 13 negative allowance 211336 corrected ceiling -124780
+signed tail test -511600729062624591451894339882608
+finite pairs 187016148
+positivity margin times 16 387227830
+theta/c floors 3843339737 3843339737
+PASS mu >= 3843339737/10000000000
+
+accepted 13728496 3843339737
+::orx:: {"phase": "scalar", "step": 8, "of": 12, "m": {"mu_lower": 0.3843339737}}
+replay 13728494
+rate 13728494/10000000 D6 13 D7 8 D8 5 D9 4 D10 3 bytes 271901152
+width 6 depth 13 words 2702727 minimum 3174609244 maximum 74954557419 vertical 70830760
+equal maxima count 33011369 worst 115246797 word 994 step 0
+unequal maxima count 35135451 worst 76670538 word 6702024 step 1
+scaled tail 1003171407 limit 13 negative allowance 0 corrected ceiling 24467596
+R7 valid 2685817 positive 974335 min -2248884137436 max 115246797
+width 7 depth 8 words 2685817 minimum -1000000015 maximum 521104075 vertical 52000416
+equal maxima count 22075201 worst 19320635 word 4258088 step 8
+unequal maxima count 21486536 worst 9509699 word 4583628 step 1
+scaled tail -1599978319 limit 8 negative allowance 1000000015 corrected ceiling 3234656
+R8 valid 1288991 positive 494967 min -815565213371 max 19320635
+width 8 depth 5 words 1288991 minimum -99999998 maximum 56553371 vertical 18486440
+equal maxima count 7343321 worst 2063837 word 252 step 0
+unequal maxima count 19334865 worst 1224819 word 18326 step 1
+scaled tail -841777378 limit 15 negative allowance 99999998 corrected ceiling -20425988
+R9 valid 1690981 positive 415764 min -249289020540 max 2063837
+width 9 depth 4 words 1690981 minimum -48000002 maximum 11369479 vertical 22378560
+equal maxima count 8192761 worst 281607 word 1799999 step 4
+unequal maxima count 23673734 worst 23102 word 1933375 step 1
+scaled tail -686796323 limit 14 negative allowance 48000002 corrected ceiling -16665570
+R10 valid 989527 positive 1156 min -13051722586 max 281607
+width 10 depth 3 words 989527 minimum -211336 maximum 1281 vertical 11324088
+equal maxima count 3899059 worst 2594 word 1045503 step 3
+unequal maxima count 12863851 worst -255 word 1048448 step 1
+scaled tail -5123530 limit 13 negative allowance 211336 corrected ceiling -124325
+signed tail test -509735229062624591451894339882608
+
+rejected 13728494
+::orx:: {"phase": "scalar", "step": 9, "of": 12}
+replay 13728495
+rate 13728495/10000000 D6 13 D7 8 D8 5 D9 4 D10 3 bytes 271901152
+width 6 depth 13 words 2702727 minimum 3174609244 maximum 74954557419 vertical 70830760
+equal maxima count 33011369 worst 115244444 word 994 step 0
+unequal maxima count 35135451 worst 76668941 word 6702024 step 1
+scaled tail 1003133728 limit 13 negative allowance 0 corrected ceiling 24466677
+R7 valid 2685817 positive 974327 min -2248884149576 max 115244444
+width 7 depth 8 words 2685817 minimum -1000000015 maximum 521104075 vertical 52000416
+equal maxima count 22075201 worst 19318450 word 4258088 step 8
+unequal maxima count 21486536 worst 9508281 word 4583628 step 1
+scaled tail -1599998819 limit 8 negative allowance 1000000015 corrected ceiling 3234156
+R8 valid 1288991 positive 494929 min -815565219319 max 19318450
+width 8 depth 5 words 1288991 minimum -99999998 maximum 56553371 vertical 18486440
+equal maxima count 7343321 worst 2061809 word 252 step 0
+unequal maxima count 19334865 worst 1223484 word 18326 step 1
+scaled tail -841787874 limit 15 negative allowance 99999998 corrected ceiling -20426244
+R9 valid 1690981 positive 415454 min -249289023512 max 2061809
+width 9 depth 4 words 1690981 minimum -48000002 maximum 11369479 vertical 22378560
+equal maxima count 8192761 worst 279746 word 1799999 step 4
+unequal maxima count 23673734 worst 22041 word 1933375 step 1
+scaled tail -686805097 limit 14 negative allowance 48000002 corrected ceiling -16665784
+R10 valid 989527 positive 1142 min -13051724101 max 279746
+width 10 depth 3 words 989527 minimum -211336 maximum 1281 vertical 11324088
+equal maxima count 3899059 worst 1032 word 1045503 step 3
+unequal maxima count 12863851 worst -1247 word 1048448 step 1
+scaled tail -5132837 limit 13 negative allowance 211336 corrected ceiling -124552
+signed tail test -510665929062624591451894339882608
+
+rejected 13728495
+::orx:: {"phase": "scalar", "step": 10, "of": 12}
+negative control rejected altered f10
+::orx:: {"phase": "scalar", "step": 12, "of": 12, "m": {"mu_lower": 0.3843339737}}
+summary 13728500 4 3843338617 additional 13728496 3843339737 rejected 13728495 rate checks 10 224.085

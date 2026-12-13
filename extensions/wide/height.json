@@ -1,0 +1,34 @@
+{
+  "digests": {
+    "run.py": "72c3e2e5ccb5eebd857c408bc4c994dbed306b047447659ca45ae2775a6bd088",
+    "capture.py": "956085bb1387e6fa6e64abdce9b0caa7dd2de2f0630a522dc93a12052b7b4f9d",
+    "wide_scalar.cpp": "829b547860a9dcd9c5ad9fec7a2030a6bbb0261c14bae864aa178a6d34b34800",
+    "tilt3.hpp": "68bbd0eb68a36d4e8ac573842390e18ceff1f157ec90c76f51e5d734322eaca9"
+  },
+  "width": 13,
+  "states": 13448351,
+  "edges": 247562138,
+  "cap": 6,
+  "modes": [
+    7,
+    8,
+    8,
+    10
+  ],
+  "boost": 4,
+  "cycles": 7,
+  "zeros": 2,
+  "upper": 434953314,
+  "small_upper": 444434594,
+  "checkpoints": [
+    553265412,
+    443881181,
+    436806800,
+    435240815,
+    434994163,
+    434958577,
+    434953874,
+    434953345,
+    434953314
+  ]
+}

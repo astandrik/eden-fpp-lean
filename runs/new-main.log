@@ -1,0 +1,42 @@
+Program 72c3e2e5ccb5eebd857c408bc4c994dbed306b047447659ca45ae2775a6bd088 33560
+::orx:: {"phase": "graph", "step": 0, "of": 8, "m": {}}
+2147483648
+phase 3 cumulative states 7209846
+::orx:: {"phase": "graph", "step": 1, "of": 8, "m": {"states": 7209846}}
+phase 2 cumulative states 10322058
+::orx:: {"phase": "graph", "step": 2, "of": 8, "m": {"states": 10322058}}
+phase 1 cumulative states 12698558
+::orx:: {"phase": "graph", "step": 3, "of": 8, "m": {"states": 12698558}}
+phase 0 cumulative states 13448351
+::orx:: {"phase": "graph", "step": 4, "of": 8, "m": {"states": 13448351}}
+phase 3 cumulative targets 135991575
+::orx:: {"phase": "graph", "step": 5, "of": 8, "m": {"entries": 135991575}}
+phase 2 cumulative targets 191581988
+::orx:: {"phase": "graph", "step": 6, "of": 8, "m": {"entries": 191581988}}
+phase 1 cumulative targets 233497431
+::orx:: {"phase": "graph", "step": 7, "of": 8, "m": {"entries": 233497431}}
+phase 0 cumulative targets 247562138
+::orx:: {"phase": "graph", "step": 8, "of": 8, "m": {"entries": 247562138}}
+states 13448351 total entries 247562138 max rate 38
+sweep 1 553265412 proposal
+::orx:: {"phase": "prices", "step": 1, "of": 9, "m": {"diagnostic": 0.553265412}}
+sweep 2 443881181 proposal
+::orx:: {"phase": "prices", "step": 2, "of": 9, "m": {"diagnostic": 0.443881181}}
+sweep 3 436806800 proposal
+::orx:: {"phase": "prices", "step": 3, "of": 9, "m": {"diagnostic": 0.4368068}}
+sweep 4 435240815 proposal
+::orx:: {"phase": "prices", "step": 4, "of": 9, "m": {"diagnostic": 0.435240815}}
+sweep 5 434994163 proposal
+::orx:: {"phase": "prices", "step": 5, "of": 9, "m": {"diagnostic": 0.434994163}}
+sweep 6 434958577 proposal
+::orx:: {"phase": "prices", "step": 6, "of": 9, "m": {"diagnostic": 0.434958577}}
+sweep 7 434953874 proposal
+::orx:: {"phase": "prices", "step": 7, "of": 9, "m": {"diagnostic": 0.434953874}}
+sweep 8 434953345 range 434953407 1367870568 advance minimum 792983668
+::orx:: {"phase": "prices", "step": 8, "of": 9, "m": {"diagnostic": 0.434953345}}
+sweep 9 434953314 range 434953338 1367870430 advance minimum 792983574
+::orx:: {"phase": "prices", "step": 9, "of": 9, "m": {"diagnostic": 0.434953314}}
+{"interval":["0.30","434953314/1000000000"]}
+1730146304
+summary 3/10 217476657/500000000 1730146304 276.551
+::orx:: {"phase": "audit", "step": 1, "of": 1, "m": {"upper": 0.434953314, "seconds": 276.551, "peak_mib": 1649.99609375}}

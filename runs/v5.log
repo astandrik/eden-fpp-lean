@@ -1,0 +1,14 @@
+Record checks: 187016148 finite cases, signed tail, 9 sweeps, 3 tilts, 13 mutations rejected
+Startup: 2863 masks. Mean and moment truncated to 23 decimals 2.39474525066502414484965 1.03418361682972766396924
+Rate, lower, upper 858031/625000 3843339737/10000000000 217476657/500000000
+Strict log margin exceeds 0.000000000021916397
+Ten tail bounds in trillionths [17615828, 69522288, 4942221280, 1253343628, 4533, 1199, 4959512103, 3660463391, 41727583, 30492937]
+Line [384326,435712] 995040162892
+Point [384326,439102] 995022872069
+Joint [384326,435810] and [384326,439165] 995073164971
+Joint before rounding 995073164971466637122548 / 10^24. Union alone 995068577153 / 10^12
+Old joint thresholds, width 13 with original and refined rates 999888430577 999899983576
+Old marginal thresholds, width 13 with refined rate 999930473179 999940656589
+Mean ceiling using outward constants 437508.3622469888538070
+Mean interval [384333.9737,437508.362247]
+PASS: draft 5, including comparison at the previous thresholds
