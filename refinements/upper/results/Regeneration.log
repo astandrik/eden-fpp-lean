@@ -1,0 +1,4 @@
+'Tight.Regeneration.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.Regeneration.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.Regeneration.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.Regeneration.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'EdenPeak.local_allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPeak.improved_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPeak.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]

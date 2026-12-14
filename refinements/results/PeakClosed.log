@@ -1,0 +1,9 @@
+EdenRevision.sharp_lower :
+  Real.log (100 / 59) / (4321247915177881 / 3147649367500000) ≤
+    OAI.PlanarFPP.actualSourceTimeConstant (OAI.PlanarFPP.latticeEmbed (1, 0))
+EdenRevision.decimal_lower :
+  384334085775197 / 1000000000000000 < OAI.PlanarFPP.actualSourceTimeConstant (OAI.PlanarFPP.latticeEmbed (1, 0))
+'Quinn7463.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quinn7463.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRevision.sharp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRevision.decimal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

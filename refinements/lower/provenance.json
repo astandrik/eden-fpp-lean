@@ -1,0 +1,64 @@
+{
+  "proposal": {
+    "repo": "bjquinn/left-to-solve-biology",
+    "commit": "bb1afe0bc1fe36492f4ab6c970170707a6326e4e",
+    "path": "evidence/eden-fpp-time-constant-z2/bjquinn-2",
+    "files": {
+      "README.md": {
+        "sha": "ab7d4d88aa5d6c01f81fb3a447fc77ad41cb6f86",
+        "characters": 27570,
+        "url": "https://github.com/bjquinn/left-to-solve-biology/blob/bb1afe0bc1fe36492f4ab6c970170707a6326e4e/evidence/eden-fpp-time-constant-z2/bjquinn-2/README.md",
+        "sha256": "ba1f73af3164b52dfcf77c43b9fb3059b0e33b8bda9153e2b0dd9f7aa694f514"
+      },
+      "claim.json": {
+        "sha": "e248e21581b904b40fc62be12fe3ec5c82622a3c",
+        "characters": 48,
+        "url": "https://github.com/bjquinn/left-to-solve-biology/blob/bb1afe0bc1fe36492f4ab6c970170707a6326e4e/evidence/eden-fpp-time-constant-z2/bjquinn-2/claim.json",
+        "sha256": "adf8596d34265402bacdd5ee1e375f26ca61b5eef2425ae2aaa7c86b16f561fc"
+      },
+      "run.py": {
+        "sha": "51bc902cb73f34f5090b39b3a7a51d10a0c57979",
+        "characters": 401152,
+        "url": "https://github.com/bjquinn/left-to-solve-biology/blob/bb1afe0bc1fe36492f4ab6c970170707a6326e4e/evidence/eden-fpp-time-constant-z2/bjquinn-2/run.py",
+        "sha256": "3e5217d3d14c6b35070f6f4fe9f5bcd549b094c8391d23073836dd84ed1cd3a2"
+      }
+    }
+  },
+  "raw_data": "SHA-256 of signed little-endian 64-bit entries before finite padding. The raw arrays are provenance only. Replay uses the packed inputs.",
+  "raw_hashes": {
+    "R1.i64": "4d3f1b8d6e871347c87e0e2699dd2658ee343f0923717fb925c02d954b02b34c",
+    "R2.i64": "dfb908b86532781d26d6d9194c79615f3fa6890b7c5cd66e46d351fd9b1b0ec1",
+    "R3.i64": "22ff5192722e6a75270c93e67bb621998cabc28f3cfc6f4869938aabc533ae5c",
+    "R4.i64": "17f54f11dc5fe7572c4a8da9b0810242dfe54d0598c54425faffbf0ac4f1af56",
+    "R5.i64": "467fa7508a152e0bb4ccc97a8bda75f14593e63a7a820e31c5e5808214af0b0c",
+    "f0.i64": "d1215da72a4e9cdb0219954f5d3fd8b36554a42b440cdd0c5c0a69ff0b7b5d79",
+    "f1.i64": "ada54c04146620a7a04e1c4669e3ccdaee77f880ce92824f90eec685b0ebce1d",
+    "f2.i64": "26e86628a532870d09bf42c26e6d000977d6bbc3d07a7d426ab3eaf68c61500a",
+    "f3.i64": "574138095ba8145c28775306b4188b983cd058aa638d3e068c67c7eace991af3",
+    "f4.i64": "55ce4a337797c399dc766a89d496ccde71dab8caea99304dbc8b28ace1d6f093",
+    "f5.i64": "a6c9c305577d411e646638514d9564c432462b588ff1f3c38324e5934fc3d903",
+    "g0.i64": "0ed986c3db6110229bda120c446c3983c4615b619ce4eed20a32d919c437c33c",
+    "g1.i64": "e5493d0d008f453c20eb8d0fdfd6146996aff195fc8167a65d022770893319ef",
+    "g2.i64": "d670897dd12029193ad5b025c17cb8e3ffd428bc480f33fbd7f9e44fea75ee1a",
+    "g3.i64": "36204a47a4cafc401a2d50834e1a7d19e1c65df0c6d1db401e004925b5347395",
+    "g4.i64": "e36d265ef19087891edef57c47e77c3c7dc0e69783dae7dda7d485bd00114199",
+    "g5.i64": "c27231b6176bf916c31bb8e18b66ca5df567f0595466a24981a50ae18a1509be"
+  },
+  "padding": "For inadmissible addresses use g0=3174609244, gk=0 for k>0, f=R=u=0. Auxiliary c, h, p are rounded from these entries.",
+  "independent_scalar_totals": {
+    "valid_words": 13375200,
+    "ordered_pairs": 255130670
+  },
+  "width_11_extrema": {
+    "equal": {
+      "value": -42,
+      "address": 567295,
+      "t": 3
+    },
+    "positive_gap": {
+      "value": -28,
+      "address": 4179374,
+      "gap": 3
+    }
+  }
+}

@@ -1,0 +1,1 @@
+'EdenPeak.logarithm42' depends on axioms: [propext, Classical.choice, Quot.sound]

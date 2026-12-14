@@ -1,0 +1,6 @@
+EdenPeak.lower (g f R : EdenLower.IntScan.ITables) (ok : Quinn.checkAll6 g f R = true)
+  (strong : EdenPeak.EqualBound g f R) :
+  384334085775197 / 1000000000000000 < OAI.PlanarFPP.actualSourceTimeConstant (OAI.PlanarFPP.latticeEmbed (1, 0))
+'EdenPeak.profiles42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPeak.improved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPeak.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

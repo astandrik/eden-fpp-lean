@@ -1,0 +1,31 @@
+EdenRevision.million_mean :
+  384334085775197 / 1000000000 <
+    ∫ (τ : (ℤ × ℤ) × Bool → ℝ), passageTime τ 0 (1000000, 0) ∂Measure.infinitePi fun x => expMeasure 1
+'EdenRevision.million_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+EdenRevision.sharp_lower :
+  Real.log (100 / 59) / (4321247915177881 / 3147649367500000) ≤ actualSourceTimeConstant (latticeEmbed (1, 0))
+Tight.upper : actualSourceTimeConstant (latticeEmbed (1, 0)) ≤ 1739813255 / 4000000043
+EdenRevision.interval :
+  Real.log (100 / 59) / (4321247915177881 / 3147649367500000) ≤ actualSourceTimeConstant (latticeEmbed (1, 0)) ∧
+    actualSourceTimeConstant (latticeEmbed (1, 0)) ≤ 1739813255 / 4000000043
+EdenRevision.decimal_interval :
+  384334085775197 / 1000000000000000 < actualSourceTimeConstant (latticeEmbed (1, 0)) ∧
+    actualSourceTimeConstant (latticeEmbed (1, 0)) < 434953309074252 / 1000000000000000
+EdenRevision.strong :
+  ∃! μ,
+    Real.log (100 / 59) / (4321247915177881 / 3147649367500000) ≤ μ ∧
+      μ ≤ 1739813255 / 4000000043 ∧
+        384334085775197 / 1000000000000000 < μ ∧
+          μ < 434953309074252 / 1000000000000000 ∧
+            229909734938 / 100000000000 < 1 / μ ∧
+              1 / μ < 260190297195 / 100000000000 ∧
+                ∀ᵐ (τ : Edge → ℝ) ∂Measure.infinitePi fun x => expMeasure 1,
+                  Tendsto (fun n => sInf {t | ∃ ds, 0 + displacement ds = (↑n, 0) ∧ pathCost τ 0 ds = t} / ↑n) atTop
+                    (𝓝 μ)
+'Quinn7463.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quinn7463.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRevision.sharp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRevision.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRevision.decimal_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRevision.strong' depends on axioms: [propext, Classical.choice, Quot.sound]

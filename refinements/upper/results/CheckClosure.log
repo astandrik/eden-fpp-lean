@@ -1,0 +1,2 @@
+Checked local closure of 94373 declarations
+'Tight.upper' depends on axioms: [propext, Classical.choice, Quot.sound]

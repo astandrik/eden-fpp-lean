@@ -1,0 +1,3 @@
+'EdenPeak.drift42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPeak.laplace42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPeak.cutoff42' depends on axioms: [propext, Classical.choice, Quot.sound]

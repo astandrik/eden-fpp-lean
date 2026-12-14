@@ -1,0 +1,29 @@
+Quinn7463.checked : Quinn.checkAll6 Quinn7463.g Quinn7463.f Quinn7463.R = true
+'Quinn7463.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quinn7463.equal (t : ℕ) :
+  t ≤ EdenBaseFast.cut 5 →
+    ∀ n < EdenBaseFast.count 5,
+      EdenBaseFast.valid 5 n = true →
+        EdenBaseFast.digit 5 n 0 ≤ t →
+          EdenBaseFast.valid 5 (EdenLowWire.flip 5 n t) = true →
+            EdenLowWire.rim (LatticeNums.read LatticeNums.G) (LatticeNums.read LatticeNums.U) 5 n t +
+                EdenLowWire.rim (LatticeNums.read LatticeNums.G) (LatticeNums.read LatticeNums.U) 5
+                  (EdenLowWire.flip 5 n t) (EdenBaseFast.digit 5 n 0) ≤
+              -42
+'Quinn7463.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quinn7463.same (x : EdenLower.Word 5) :
+  EdenLower.Good x →
+    ∀ t ≤ EdenLower.cut 5,
+      EdenLower.Good (EdenLower.back x t) →
+        Quinn.same6 (Quinn.pad6 Quinn7463.g) (Quinn.pad6 Quinn7463.f) (Quinn.pad6 Quinn7463.R) x t ≤ -42
+'Quinn7463.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quinn7463.verified :
+  Real.log (100 / 59) / (12963743746408643 / 9442948102500000) ≤
+    OAI.PlanarFPP.actualSourceTimeConstant (OAI.PlanarFPP.latticeEmbed (1, 0))
+'Quinn7463.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quinn7463.lower_fine :
+  38433408574925 / 100000000000000 < OAI.PlanarFPP.actualSourceTimeConstant (OAI.PlanarFPP.latticeEmbed (1, 0))
+'Quinn7463.lower_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Quinn7463.lower :
+  38433408574 / 100000000000 ≤ OAI.PlanarFPP.actualSourceTimeConstant (OAI.PlanarFPP.latticeEmbed (1, 0))
+'Quinn7463.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

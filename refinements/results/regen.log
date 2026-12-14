@@ -1,0 +1,6 @@
+seed id 13448350 mask 0 V=932917161 W=1367870430 gap=45
+stage 0 cases=25010344 advance=25010344 bad=114398016 harmless=503434556 fills=32701644 max_bad=14
+stage 1 cases=5998344 advance=5998344 bad=43086424 harmless=108008236 fills=8675060 max_bad=16
+stage 2 cases=141248 advance=141248 bad=1370904 harmless=1774904 fills=231152 max_bad=18
+stage 3 cases=4224 advance=4224 bad=59136 harmless=27392 fills=6336 max_bad=20
+verified post-set=25010344 rows=107586808 groups=275337114 arrows=2904603012 advances=391389440 rounding=[0,38]

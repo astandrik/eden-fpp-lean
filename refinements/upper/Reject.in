@@ -1,0 +1,5 @@
+import Recover
+import Zone0000
+
+open Tight
+example : Prior 0 Bundle0000.v1 := prior% Zone0.valid0 Bundle0000.v1

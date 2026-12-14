@@ -1,0 +1,4 @@
+'EdenRevision.point_mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRevision.numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRevision.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRevision.uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]

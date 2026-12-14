@@ -1,0 +1,11 @@
+Tight.AllMargins : Tight.Complete 0 6567
+Tight.strengthened (all : Tight.Complete 0 6567) :
+  actualSourceTimeConstant (latticeEmbed (1, 0)) ≤ 1739813255 / 4000000043
+Tight.upper : actualSourceTimeConstant (latticeEmbed (1, 0)) ≤ 1739813255 / 4000000043
+Tight.upper_540 : actualSourceTimeConstant (latticeEmbed (1, 0)) < 983429442953 / 2261000000000
+Tight.strict : actualSourceTimeConstant (latticeEmbed (1, 0)) < 87 / 200
+'Tight.AllMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.strengthened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.upper_540' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.strict' depends on axioms: [propext, Classical.choice, Quot.sound]

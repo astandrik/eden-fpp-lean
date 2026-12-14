@@ -1,0 +1,44 @@
+{
+  "blocks": 6567,
+  "canonical_sha256": "8bd0ea010eb6fed18db24f9968f16cd2560f179ef25cf448fc832ec5b35b6de8",
+  "joint": {
+    "declarations": 100790,
+    "edges": 1416947,
+    "kinds": {
+      "ctor": 33,
+      "def": 20713,
+      "inductive": 29,
+      "nat": 13863,
+      "rec": 5,
+      "thm": 66147
+    },
+    "modules": 2960
+  },
+  "lower": {
+    "declarations": 6652,
+    "edges": 30175,
+    "kinds": {
+      "ctor": 21,
+      "def": 721,
+      "inductive": 17,
+      "nat": 523,
+      "rec": 2,
+      "thm": 5368
+    },
+    "modules": 354
+  },
+  "sha256": "70bf698f7f753065800b17e7c223b9f5deda66d05580773badde7cf2eb5acf4b",
+  "upper": {
+    "declarations": 94370,
+    "edges": 1387699,
+    "kinds": {
+      "ctor": 18,
+      "def": 20062,
+      "inductive": 15,
+      "nat": 13340,
+      "rec": 4,
+      "thm": 60931
+    },
+    "modules": 2617
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "accepted": 821,
+  "cpu_sum": 4959.099,
+  "elapsed_series": 3605.21,
+  "prior_objects": 1803,
+  "rss_peak": 3542532096,
+  "same_smoke": [
+    "SlackOps",
+    "Recover",
+    "Scaled",
+    "ScaledLink",
+    "SlackSound",
+    "SharpUpper",
+    "Negative",
+    "Affine",
+    "Regeneration",
+    "InspectProof",
+    "Margin0000",
+    "Margin0245",
+    "Margin0820"
+  ],
+  "stamps": {
+    "Affine": "178625be81b6c81331530fdc97a29df7507e833911a4d722c1041a3519f06800",
+    "AllMargins": "f6845c6c5e65dab2f1a504ab9b61f9b489c76ef984622e403d6b47a05c4e1732",
+    "CheckClosure": "57f8d6078fec6677f75a13f2809905a6002ade65a13615e656520bd3194dc365",
+    "Improved": "2d57efff087ef0a3a9f137e92d832a3b15859cfd71bfb1447ea4897e94fac293",
+    "ImprovedAudit": "ae3ed3d84bb4bf0c0b148a8067ecb710c799f2cd850163dd337d11e4336560ad",
+    "Negative": "b4cd274562865508a9ee1a4e97bd33106571ae41e16c93520171872794cfa396",
+    "Regeneration": "6172148b4f2b4890795ab29c9aaca1377a1b968621643e1ac45466d56ff0ffd0",
+    "SharpUpper": "3c0449e5e9097e2e8e9b658ecd4b96ccdda59a6a99f5113987f0ac77efb7e70a"
+  },
+  "wall_sum": 5497.236
+}

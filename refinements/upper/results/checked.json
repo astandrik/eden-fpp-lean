@@ -1,0 +1,42 @@
+{
+  "axioms": {
+    "Tight.AllMargins": "propext, Classical.choice, Quot.sound",
+    "Tight.strengthened": "propext, Classical.choice, Quot.sound",
+    "Tight.strict": "propext, Classical.choice, Quot.sound",
+    "Tight.upper": "propext, Classical.choice, Quot.sound",
+    "Tight.upper_540": "propext, Classical.choice, Quot.sound"
+  },
+  "blocks": 6567,
+  "closure": "57f8d6078fec6677f75a13f2809905a6002ade65a13615e656520bd3194dc365",
+  "packets": 821,
+  "path_sha256": "bdf131eb85bcd0eaa12abd4fe8c42c0b52eb07892a9ed5dc49f4cea63c21867a",
+  "rows": 107586808,
+  "supplement": "16d6cb1b561aff12702e2857996c902acf9c281947f8d10a5568705d4599c322",
+  "upper": {
+    "count": 94370,
+    "edges": 1387699,
+    "kinds": {
+      "ctor": 18,
+      "def": 20062,
+      "inductive": 15,
+      "nat": 13340,
+      "rec": 4,
+      "thm": 60931
+    },
+    "modules": 2616
+  },
+  "walked": {
+    "count": 94373,
+    "edges": 1387706,
+    "kinds": {
+      "ctor": 18,
+      "def": 20062,
+      "inductive": 15,
+      "nat": 13340,
+      "rec": 4,
+      "thm": 60934
+    },
+    "modules": 2616
+  },
+  "words": 13448351
+}

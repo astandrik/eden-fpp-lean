@@ -1,0 +1,4 @@
+Tight.strengthened (all : Tight.Complete 0 6567) :
+  OAI.PlanarFPP.actualSourceTimeConstant (OAI.PlanarFPP.latticeEmbed (1, 0)) ≤ 1739813255 / 4000000043
+'Tight.rowOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.strengthened' depends on axioms: [propext, Classical.choice, Quot.sound]
