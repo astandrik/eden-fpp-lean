@@ -1,0 +1,63 @@
+{
+  "audit": {
+    "edges": 1342706,
+    "kinds": {
+      "constructor": 33,
+      "def": 20682,
+      "inductive": 29,
+      "nat": 13829,
+      "recursor": 5,
+      "thm": 46086
+    },
+    "modules": 2093,
+    "names": 80664
+  },
+  "blocks": 6567,
+  "joint": {
+    "edges": 1342585,
+    "kinds": {
+      "constructor": 33,
+      "def": 20682,
+      "inductive": 29,
+      "nat": 13829,
+      "recursor": 5,
+      "thm": 46075
+    },
+    "modules": 2091,
+    "names": 80653
+  },
+  "lower": {
+    "edges": 29180,
+    "kinds": {
+      "constructor": 22,
+      "def": 711,
+      "inductive": 18,
+      "nat": 489,
+      "recursor": 2,
+      "thm": 5201
+    },
+    "modules": 311,
+    "names": 6443
+  },
+  "roots": [
+    "EdenPaper.eden_fpp_time_constant_z2",
+    "EdenPaper.unique_limit",
+    "EdenPaper.strict",
+    "EdenPaper.interval",
+    "EdenPaper.lower_fine"
+  ],
+  "upper": {
+    "edges": 1315452,
+    "kinds": {
+      "constructor": 18,
+      "def": 20061,
+      "inductive": 15,
+      "nat": 13340,
+      "recursor": 4,
+      "thm": 41226
+    },
+    "modules": 1794,
+    "names": 74664
+  },
+  "words": 13448351
+}

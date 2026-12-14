@@ -1,0 +1,35 @@
+EdenBatch.AllBlocks : EdenBatch.Covered 0 6567
+EdenPaper.lower : 3843339737 / 10000000000 ≤ actualSourceTimeConstant (latticeEmbed (1, 0))
+EdenPaper.lower_fine : 384333973715964 / 1000000000000000 < actualSourceTimeConstant (latticeEmbed (1, 0))
+EdenPaper.upper : actualSourceTimeConstant (latticeEmbed (1, 0)) ≤ 434953314 / 1000000000
+EdenPaper.interval :
+  3843339737 / 10000000000 ≤ actualSourceTimeConstant (latticeEmbed (1, 0)) ∧
+    actualSourceTimeConstant (latticeEmbed (1, 0)) ≤ 434953314 / 1000000000
+EdenPaper.strict :
+  1153 / 3000 < actualSourceTimeConstant (latticeEmbed (1, 0)) ∧
+    actualSourceTimeConstant (latticeEmbed (1, 0)) < 87 / 200
+EdenPaper.axis_limit :
+  ∀ᵐ (τ : Edge → ℝ) ∂Measure.infinitePi fun x => expMeasure 1,
+    Tendsto (fun n => sInf {t | ∃ ds, 0 + displacement ds = (↑n, 0) ∧ pathCost τ 0 ds = t} / ↑n) atTop
+      (𝓝 (actualSourceTimeConstant (latticeEmbed (1, 0))))
+EdenPaper.eden_fpp_time_constant_z2 :
+  ∃ μ,
+    3843339737 / 10000000000 ≤ μ ∧
+      μ ≤ 434953314 / 1000000000 ∧
+        ∀ᵐ (τ : Edge → ℝ) ∂Measure.infinitePi fun x => expMeasure 1,
+          Tendsto (fun n => sInf {t | ∃ ds, 0 + displacement ds = (↑n, 0) ∧ pathCost τ 0 ds = t} / ↑n) atTop (𝓝 μ)
+EdenPaper.unique_limit :
+  ∃! μ,
+    3843339737 / 10000000000 ≤ μ ∧
+      μ ≤ 434953314 / 1000000000 ∧
+        ∀ᵐ (τ : Edge → ℝ) ∂Measure.infinitePi fun x => expMeasure 1,
+          Tendsto (fun n => sInf {t | ∃ ds, 0 + displacement ds = (↑n, 0) ∧ pathCost τ 0 ds = t} / ↑n) atTop (𝓝 μ)
+'EdenBatch.AllBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.lower_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.axis_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.eden_fpp_time_constant_z2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.unique_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

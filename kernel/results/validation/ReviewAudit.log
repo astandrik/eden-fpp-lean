@@ -1,0 +1,28 @@
+EdenReview.reviewed_result :
+  ∃! c,
+    384333973715964 / 1000000000000000 < c ∧
+      c ≤ 434953314 / 1000000000 ∧
+        1153 / 3000 < c ∧
+          c < 87 / 200 ∧
+            1000000000 / 434953314 ≤ 1 / c ∧
+              1 / c < 1000000000000000 / 384333973715964 ∧
+                ∀ᵐ (τ : Weights) ∂Measure.infinitePi fun x => expMeasure 1,
+                  (∀ (e : (ℤ × ℤ) × Bool), 0 < τ e) ∧
+                    Tendsto (fun n => time τ n / ↑n) atTop (𝓝 c) ∧ Tendsto (fun n => ↑n / time τ n) atTop (𝓝 (1 / c))
+EdenReview.literal :
+  ∃ c,
+    3843339737 / 10000000000 ≤ c ∧
+      c ≤ 434953314 / 1000000000 ∧
+        ∀ᵐ (τ : Weights) ∂Measure.infinitePi fun x => expMeasure 1,
+          Tendsto (fun n => sInf {t | ∃ ds, 0 + (List.map move ds).sum = (↑n, 0) ∧ cost τ 0 ds = t} / ↑n) atTop (𝓝 c)
+EdenReview.Paper.identifies_witness :
+  ∃! c, ∀ᵐ (τ : Weights) ∂Measure.infinitePi fun x => expMeasure 1, Tendsto (fun n => time τ n / ↑n) atTop (𝓝 c)
+EdenReview.axis_speed :
+  22990973233 / 10000000000 < 1 / actualSourceTimeConstant (latticeEmbed (1, 0)) ∧
+    1 / actualSourceTimeConstant (latticeEmbed (1, 0)) < 26019037306 / 10000000000
+'EdenReview.raw_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenReview.reviewed_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenReview.literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenReview.Paper.identifies_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenReview.axis_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.eden_fpp_time_constant_z2' depends on axioms: [propext, Classical.choice, Quot.sound]
