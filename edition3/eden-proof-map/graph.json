@@ -1,0 +1,17 @@
+{
+  "blocks": 6567,
+  "canonical_sha256": "8b9a3e7e14ab6062708ce6fe7aa6d41c9ba303246d958d5b690679fca26214eb",
+  "edges": 2768822,
+  "kinds": {
+    "ctor": 39,
+    "def": 27532,
+    "inductive": 35,
+    "nat": 20430,
+    "rec": 5,
+    "thm": 96330
+  },
+  "modules": 4814,
+  "nodes": 144371,
+  "root": "EdenWalk.version_three",
+  "segments": 1642
+}

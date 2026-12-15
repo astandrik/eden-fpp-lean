@@ -1,0 +1,13 @@
+EdenWalk.harris (n : ℕ) (b c : ℝ) :
+  EdenWalk.law.real {w | b ≤ EdenWalk.line n w} * EdenWalk.law.real {w | c ≤ EdenWalk.point n w} ≤
+    EdenWalk.law.real {w | b ≤ EdenWalk.line n w ∧ c ≤ EdenWalk.point n w}
+EdenWalk.joint_bound (n : ℕ) (a b c : ℝ) :
+  (1 - EdenWalk.law.real {w | b ≤ EdenWalk.line n w}) * (1 - EdenWalk.law.real {w | c ≤ EdenWalk.point n w}) -
+      EdenWalk.law.real {w | EdenWalk.line n w ≤ a} ≤
+    EdenWalk.law.real
+      {w | (a ≤ EdenWalk.line n w ∧ EdenWalk.line n w ≤ b) ∧ a ≤ EdenWalk.point n w ∧ EdenWalk.point n w ≤ c}
+'EdenWalk.pair_on_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.harris' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.point_covers_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.exact_from_tails' depends on axioms: [propext, Classical.choice, Quot.sound]

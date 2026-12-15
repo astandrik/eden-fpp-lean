@@ -1,0 +1,5 @@
+'EdenWalk.converge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.intervals_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.tails_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.measurable_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]

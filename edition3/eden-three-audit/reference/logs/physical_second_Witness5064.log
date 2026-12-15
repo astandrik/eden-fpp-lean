@@ -1,0 +1,10 @@
+Witness5064.slack :
+  31441037000 * Witness5064.lowTotal =
+    31250000000 * Witness5064.highTotal + 31441037 * (1000000000000 + 14 * Witness5064.priceHere) + 7485683338444
+Witness5064.physical : validAt prices (⟨10371572, ⋯⟩, ⟨1, ⋯⟩)
+'Witness5064.numerical_price' depends on axioms: [propext]
+'Witness5064.packed_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness5064.digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness5064.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness5064.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness5064.physical' depends on axioms: [propext, Classical.choice, Quot.sound]

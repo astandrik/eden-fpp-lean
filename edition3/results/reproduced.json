@@ -1,0 +1,157 @@
+{
+  "audit": {
+    "answers": 129,
+    "records": 26,
+    "rejected": 156,
+    "summary": "2da1abb0c2690510b6db2f3b249605b42421f2972e86a9e4a3d0056463081449"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "bad_transcripts": 9,
+  "combined": {
+    "blocks": 6567,
+    "canonical_sha256": "8b9a3e7e14ab6062708ce6fe7aa6d41c9ba303246d958d5b690679fca26214eb",
+    "edges": 2768822,
+    "kinds": {
+      "ctor": 39,
+      "def": 27532,
+      "inductive": 35,
+      "nat": 20430,
+      "rec": 5,
+      "thm": 96330
+    },
+    "modules": 4814,
+    "nodes": 144371,
+    "root": "EdenWalk.version_three",
+    "segments": 1642
+  },
+  "delivery": {
+    "finite": {
+      "archive": {
+        "manifest": "e09ccbde5cdd35c8b02d24a66dd32207c576a4fe019789a9c2408ba6d751c318",
+        "members": 1808,
+        "sha256": "ddb903f29528fe7d8c6641abc5a604fe8baad18a0ff94632c1822236ccb22c9f"
+      },
+      "attempt_seconds": 12159.168,
+      "cached_modules": 0,
+      "checks": 1943,
+      "empty_before_attempt": true,
+      "exit_code": 0,
+      "finished": "2026-12-15T03:58:00+00:00",
+      "graph": "f3d23a191ff352da8787317ff0cc50ad29351ca55dbd223f27dcf988d1fa8b26",
+      "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "log": "clean-finite-1797294921135520000.log",
+      "log_sha256": "f51ef42a7e1cbc7d190d6720238594c71bd25263d391022f3fca10808cceede8",
+      "max_rss_bytes": 8308867072,
+      "mode": "fresh",
+      "new_modules": 1792,
+      "phase": "finite",
+      "result_hash": "47d95f70a12f254ad9b21eeec8ca97ca4c881006dacef7051060cbb702c6bdcc",
+      "started": "2026-12-15T00:35:21+00:00",
+      "started_with_empty_work": true,
+      "status": "passed"
+    },
+    "paper": {
+      "archive": "ca9375476f56124c6afdd8939e09ddc40c13e37aed4d304ef8da7eb26872c775",
+      "empty": true,
+      "end": "2026-12-15T04:57:37+00:00",
+      "exit_code": 0,
+      "finite": "47d95f70a12f254ad9b21eeec8ca97ca4c881006dacef7051060cbb702c6bdcc",
+      "graph": {
+        "blocks": 6567,
+        "canonical_sha256": "8b9a3e7e14ab6062708ce6fe7aa6d41c9ba303246d958d5b690679fca26214eb",
+        "edges": 2768822,
+        "kinds": {
+          "ctor": 39,
+          "def": 27532,
+          "inductive": 35,
+          "nat": 20430,
+          "rec": 5,
+          "thm": 96330
+        },
+        "modules": 4814,
+        "nodes": 144371,
+        "root": "EdenWalk.version_three",
+        "segments": 1642
+      },
+      "log": "8aa5bb3ff81025100737b283168bca66647df76d686c5de221fce076ba9c45ad",
+      "paper": "daeae373a12ed636fb8a08b2c1a9c36cea19c1622bd66361de48b82b2ca7f6fa",
+      "proof": "b690cfcf44b3e4d7a48cc076e9c54875fb4edd4fac318bccd9b772429a6ba429",
+      "seconds": 737.881,
+      "start": "2026-12-15T04:45:20+00:00",
+      "status": "passed",
+      "suite": "b1d5046710dea8dd5d32e72f5aa556a2f8d9f33b47d891402385ecbcb5f17e44"
+    },
+    "suite": {
+      "archive": {
+        "manifest": "e756d644c807ee9d4cf469f3e73f41e6bc57c826798e7957e6f95ad820d942a1",
+        "members": 69,
+        "sha256": "d9ffb847aa8d03ad2b2ae87526d26ceb768e4f4a508327639b90d003fde99057"
+      },
+      "attempt_seconds": 2779.8,
+      "empty_before_attempt": true,
+      "evidence": "2da1abb0c2690510b6db2f3b249605b42421f2972e86a9e4a3d0056463081449",
+      "exit_code": 0,
+      "finished": "2026-12-15T04:44:31+00:00",
+      "log": "clean-suite-1797307092085822000.log",
+      "log_sha256": "ea1373fd1ca8cdd0dd7689beb300e9e268296205e2795aabe1a99049594e0a15",
+      "mode": "fresh",
+      "phase": "suite",
+      "result_hash": "b1d5046710dea8dd5d32e72f5aa556a2f8d9f33b47d891402385ecbcb5f17e44",
+      "started": "2026-12-15T03:58:12+00:00",
+      "started_with_empty_work": true,
+      "status": "passed"
+    }
+  },
+  "diagnostics": {
+    "counts": {
+      "common": 52,
+      "finite": 1801,
+      "lattice": 34,
+      "paper": 8
+    },
+    "sha256": "f0e48fb0a22ef2e60d8846aa48a99de60281ce0ba2bd01d2a07a7f7b89b98989",
+    "total": 1895
+  },
+  "finite": {
+    "answers": 1943,
+    "graph": "f3d23a191ff352da8787317ff0cc50ad29351ca55dbd223f27dcf988d1fa8b26",
+    "inputs": 2128,
+    "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "modules": 1792,
+    "numerical": 26,
+    "prices": "b2671eff78c01747a4867ecfd4303b1c9432d006d528aa9e0343acbd21ef049b",
+    "terminal": {
+      "declarations": 116487,
+      "kinds": {
+        "ctor": 37,
+        "def": 27431,
+        "inductive": 33,
+        "nat": 20396,
+        "rec": 5,
+        "thm": 68585
+      },
+      "modules": 3891,
+      "refs": 2590525
+    }
+  },
+  "independent": "EdenIndependent.from_manuscript",
+  "paper_rejections": 21,
+  "passed": true,
+  "proof_root": "EdenWalk.version_three",
+  "segments": {
+    "blocks": 6567,
+    "first_missing": null,
+    "latest": "2026-12-15T03:47:15+00:00",
+    "max_rss": 8308867072,
+    "median_last30": 4.9145,
+    "segments": 1642,
+    "states": 107586808,
+    "total_seconds": 10826.221,
+    "words": 13448351
+  },
+  "verified_utc": "2026-12-15T04:58:02+00:00"
+}

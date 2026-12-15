@@ -1,0 +1,14 @@
+EdenReviewThree.third : ∃! μ, Third μ ∧ Limit μ
+EdenReviewThree.exact_bounds :
+  Real.log (100 / 59) / (4321247915177881 / 3147649367500000) ≤ actualSourceTimeConstant (latticeEmbed (1, 0)) ∧
+    actualSourceTimeConstant (latticeEmbed (1, 0)) ≤ 1739813255 / 4000000043
+EdenReviewThree.mean : 384334085775197 / 1000000000 < ∫ (w : EdenCommon.Field), T 1000000 w ∂P
+'EdenReviewThree.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenReviewThree.exact_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenReviewThree.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRevision.sharp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.AllMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quinn7463.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quinn7463.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRevision.strong' depends on axioms: [propext, Classical.choice, Quot.sound]

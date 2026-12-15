@@ -1,0 +1,55 @@
+{
+  "coverage": "second",
+  "main": {
+    "canonical_sha256": "5dd79e0e9dfb7331eff5033b6df65e10a87cb4f7077599d486ad9cbe4b238dbb",
+    "edges": 2590739,
+    "kinds": {
+      "ctor": 37,
+      "def": 27444,
+      "inductive": 33,
+      "nat": 20396,
+      "rec": 5,
+      "thm": 68623
+    },
+    "modules": 3896,
+    "nodes": 116538
+  },
+  "root": "EdenWalk.second",
+  "targets": [
+    "EdenWalk.second",
+    "EdenWalk.five",
+    "EdenWalk.joint",
+    "EdenWalk.stronger",
+    "EdenWalk.via_five",
+    "Witness5064.slack",
+    "Witness5064.physical"
+  ],
+  "whole": {
+    "canonical_sha256": "ca204dca8cc24e71bae2f4b46983dbde30b76e530f2bfad6aa0cd56203976066",
+    "edges": 2591398,
+    "kinds": {
+      "ctor": 37,
+      "def": 27463,
+      "inductive": 33,
+      "nat": 20396,
+      "rec": 5,
+      "thm": 68695
+    },
+    "modules": 3902,
+    "nodes": 116629
+  },
+  "witnesses": [
+    "EdenReviewTwo.second",
+    "EdenFiniteDistance.theorem2",
+    "EdenFiniteDistance.checked",
+    "EdenTails.late_harris",
+    "EdenTails.early326",
+    "EdenMoment.all_checked",
+    "EdenWalk.pair",
+    "EdenWalk.intervals_iff",
+    "EdenWalk.mean",
+    "EdenT2.side_mean",
+    "EdenT2.point_mean_upper",
+    "EdenPaper.lower_data"
+  ]
+}

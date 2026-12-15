@@ -1,0 +1,10 @@
+EdenReviewTwo.second : Second
+EdenReviewTwo.five : Five
+'EdenReviewTwo.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenReviewTwo.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.stronger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.previous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenT2Review.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenTails.late_harris' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenT2.actual_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]

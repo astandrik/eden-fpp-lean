@@ -1,0 +1,78 @@
+{
+  "article": {
+    "joint_derivation": [
+      779,
+      801
+    ],
+    "mean_derivation": [
+      802,
+      832
+    ],
+    "model": [
+      74,
+      77
+    ],
+    "pdf_sha256": "59f93199aae9b51dcfa3cc4865a0ef3b8f2451e977bc5c66fdc514f216af2001",
+    "statement": [
+      84,
+      102
+    ],
+    "tex_sha256": "8d7f4d3385aa0dfa608b559ae11ad82121d8fe86a2d22842d7eb5c5a07d643a1",
+    "thresholds": [
+      752,
+      778
+    ],
+    "title": "Improved Certified Bounds for the Axial Time Constant in Exponential First-Passage Percolation",
+    "version": "2612.eden-fpp-leanv2"
+  },
+  "declarations": {
+    "EdenFiniteDistance.checked": {
+      "binders": [],
+      "lines": [
+        12,
+        13
+      ],
+      "sha256": "13c29003e7825dede162b3725079b2b37b1093c4c1a18b61933db32c08f7cc1d"
+    },
+    "EdenFiniteDistance.joint": {
+      "binders": [],
+      "lines": [
+        31,
+        34
+      ],
+      "sha256": "6cc9114373060755f588cd8200fbdd166de7aae864244f0ee3e1d8887f3913a4"
+    },
+    "EdenFiniteDistance.previous": {
+      "binders": [],
+      "lines": [
+        36,
+        39
+      ],
+      "sha256": "37ec7dda2b0a2a6bd7d47c7b663992812acc341102606a25124fb3376fa7955a"
+    },
+    "EdenFiniteDistance.tails": {
+      "binders": [],
+      "lines": [
+        15,
+        21
+      ],
+      "sha256": "a89c3afa826f110d9d59641e6f794ce4a2a1479cf21dafc06848416af7ecc988"
+    },
+    "EdenFiniteDistance.theorem2": {
+      "binders": [],
+      "lines": [
+        23,
+        29
+      ],
+      "sha256": "179c003dbec3df0acc9f3f55db5498f5084eb080009b637aaf2e5cc5721efe70"
+    }
+  },
+  "files": {
+    "T2Law": "f0534198d3287a8e6993ba867b24e0a49d25369085e81a84d16a00fafe5b8a96",
+    "T2Literal": "526d365ffc6e8b7b78a962cb3f51018bc28b112048e62baa3a241f09bff229cc",
+    "T2Minimum": "5fdc513a874681073517aaf756b315bde205ee9874a6b22179abd256ce97bbc7",
+    "T2Statement": "c30a4b3489e83f423b8b9bf561d18d3a105c873c4fd9ebff21449999887cdb36",
+    "TheoremTwo": "dd8c5cf1b624c5e6b0860d5aa7977b5c6bffd4bc3b99485b2c4ec47e0d7d5ceb",
+    "TheoremTwoAudit": "fbac267d85cee7e0f3cf464978e3a2b3a60a2a76e01a91eddc9c3a66c702996c"
+  }
+}

@@ -1,0 +1,10 @@
+EdenFiniteDistance.stronger :
+  995226630050 / 10 ^ 12 ≤ P.real {w | 384326 ≤ L w ∧ L w ≤ 435712} ∧
+    995142610811 / 10 ^ 12 ≤ P.real {w | 384326 ≤ T w ∧ T w ≤ 439102} ∧
+      995213141310 / 10 ^ 12 ≤ P.real {w | (384326 ≤ L w ∧ L w ≤ 435810) ∧ 384326 ≤ T w ∧ T w ≤ 439165} ∧
+        999910001189 / 10 ^ 12 ≤ P.real {w | (384327 ≤ L w ∧ L w ≤ 436800) ∧ 384327 ≤ T w ∧ T w ≤ 440165}
+EdenFiniteDistance.comparison :
+  999888430577 / 10 ^ 12 ≤ P.real {w | (384327 ≤ L w ∧ L w ≤ 436800) ∧ 384327 ≤ T w ∧ T w ≤ 440165}
+'EdenFiniteDistance.stronger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.earlier_level' depends on axioms: [propext, Classical.choice, Quot.sound]

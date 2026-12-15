@@ -1,0 +1,15 @@
+EdenMoment.all_checked : Complete prices 0 6567
+EdenMoment.rows (i : State) : Row (14 / 1000) (31441037 / 31250000) sites U i
+EdenMoment.rangeU (i : State) :
+  1 + 14 / 1000 * (430000000 / 1000000000) ≤ U i ∧ U i ≤ 1 + 14 / 1000 * (1390000000 / 1000000000)
+EdenMoment.leader (i : State) : ∃ b ∈ sites i, b.1 = 0
+EdenMoment.flat (b : EdenUpper.Label) : b ∈ sites seed → b.2 = 0
+EdenMoment.seedMean : EdenCap.price (EdenWorld.word 13448350) 0 = 1367870430
+EdenMoment.seedMeanLe : EdenCap.price (EdenWorld.word 13448350) 0 ≤ 1500000000
+'EdenMoment.all_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenMoment.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenMoment.rangeU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenMoment.leader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenMoment.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenMoment.seedMean' depends on axioms: [propext]
+'EdenMoment.seedMeanLe' depends on axioms: [propext]

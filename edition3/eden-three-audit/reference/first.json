@@ -1,0 +1,51 @@
+{
+  "coverage": "first",
+  "main": {
+    "canonical_sha256": "4e1b491f4b17675477ff812886bc6b96dabc95f8fd4b81d782ed977ceae4fe50",
+    "edges": 1342900,
+    "kinds": {
+      "ctor": 33,
+      "def": 20695,
+      "inductive": 29,
+      "nat": 13829,
+      "rec": 5,
+      "thm": 46108
+    },
+    "modules": 2097,
+    "nodes": 80699
+  },
+  "root": "EdenWalk.first",
+  "targets": [
+    "EdenWalk.first"
+  ],
+  "whole": {
+    "canonical_sha256": "4e1b491f4b17675477ff812886bc6b96dabc95f8fd4b81d782ed977ceae4fe50",
+    "edges": 1342900,
+    "kinds": {
+      "ctor": 33,
+      "def": 20695,
+      "inductive": 29,
+      "nat": 13829,
+      "rec": 5,
+      "thm": 46108
+    },
+    "modules": 2097,
+    "nodes": 80699
+  },
+  "witnesses": [
+    "EdenShared.L1",
+    "EdenShared.mean_times",
+    "EdenShared.overlap",
+    "EdenWalk.converge_iff",
+    "EdenWalk.limit_iff",
+    "EdenWalk.absolute",
+    "EdenWalk.law_map",
+    "EdenWalk.coordinates",
+    "EdenReviewOne.first",
+    "EdenPaper.eden_fpp_time_constant_z2",
+    "EdenPaper.lower",
+    "EdenPaper.upper",
+    "EdenPaper.lower_data",
+    "EdenBatch.AllBlocks"
+  ]
+}

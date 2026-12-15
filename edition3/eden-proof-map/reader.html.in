@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>Eden FPP · %%HEADING%%</title>
+<style>
+:root{color-scheme:light;--text:#142f34;--muted:#486363;--ink:#08434b;--green:#00675d;--light:#eff7f3;--line:#c5d6d4;--accent:#f6cb80}
+*{box-sizing:border-box}body{font:16px/1.48 -apple-system,system-ui,sans-serif;background:#f6f7f3;color:var(--text);margin:0}
+main,header>div{max-width:1260px;padding:22px 4vw;margin:auto}header{background:#0b373e;color:#eef8f3}
+header>div{padding-top:32px;padding-bottom:24px}
+header .top{font:600 12px/1.3 system-ui;letter-spacing:.16em;color:var(--accent)}
+h1{font-size:clamp(28px,3.8vw,42px);line-height:1.15;letter-spacing:-.03em;margin:12px 0}
+h2{font-size:20px;line-height:1.3;margin:0 0 10px}p{margin:8px 0}header p{max-width:76ch;color:#d4e4e0}
+#totals{display:flex;flex-flow:row wrap;gap:12px 40px;margin-top:18px;border-top:1px solid #416369;padding-top:16px}#totals div{color:#bbd7d1;font-size:13px}
+#totals b{font-size:25px;display:block;font-weight:600;letter-spacing:-.01em;color:white;font-variant-numeric:tabular-nums}
+section{margin-bottom:20px}button,input{font:inherit;line-height:1.28;border:1px solid var(--line);border-radius:8px;color:var(--ink);background:white;padding:8px 11px;max-width:100%;overflow-wrap:anywhere}
+button{cursor:pointer}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ecac41;outline-offset:3px}
+button:hover{background:#e2f1e9;border-color:var(--green)}button[aria-current="true"],button.action{background:var(--green);border-color:var(--green);color:white}
+.panel{padding:18px 20px;background:white;border-radius:12px;border:1px solid var(--line);overflow-wrap:anywhere}
+.muted{font-size:14px;color:var(--muted)}
+nav,#found,#trail,#blocks{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#quick{margin-bottom:18px}#quick button{font-size:14px}
+.toolbar{display:flex;flex-flow:row wrap;gap:10px 24px;align-items:end;justify-content:space-between}
+.toolbar>div{flex:1 1 270px}label{font-weight:600;font-size:14px;display:block;margin-bottom:6px}
+#query{width:100%}#jump{display:flex;gap:8px}#block{flex:1;min-width:88px}#found:not(:empty),#blocks:not(:empty){margin-top:14px}
+#feedback{color:#794600;margin-top:6px;overflow-wrap:anywhere;font-size:14px}
+#decl{background:#f0f7f3;border:1px solid #b2d8ca}#symbol{font-family:ui-monospace,Menlo,monospace;font-size:clamp(18px,2.1vw,25px);letter-spacing:-.03em;color:#013d44}
+#trail button,#found button,#blocks button{font-size:13px;text-align:left}#trail{line-height:1.2;color:#697d7b}
+summary{font-weight:600;cursor:pointer;margin:12px 0 8px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:430px;overflow:auto;background:#102e35;color:#eff8f5;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border-radius:9px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.dep{max-height:400px;overflow-y:auto}
+.dep button{text-align:left;display:block;width:100%;border:0;border-bottom:1px solid #dde5e2;border-radius:0;font:13px/1.45 ui-monospace,Menlo,monospace;padding:9px 5px}
+table{width:100%;border-spacing:0;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+td,th{padding:10px 8px;border-bottom:1px solid #dfe9e6;vertical-align:middle;text-align:right}
+td:first-child,th:first-child{text-align:left}th{font-size:13px;color:var(--muted)}
+td button{font-size:14px;text-align:left}td:last-child{font-weight:600}
+.scroll{overflow:auto}footer{margin:0 0 30px;overflow-wrap:anywhere}#hash{font-family:ui-monospace,Menlo,monospace;font-size:12px}
+[hidden]{display:none!important}@media(max-width:780px){.grid{grid-template-columns:minmax(0,1fr)}.panel{padding:14px}td,th{padding:9px 4px}td button{padding:6px}.toolbar>div{flex-basis:100%}}
+@media print{body{background:white}header,header p,header .top,#totals div,#totals b{background:white;color:black}.grid{display:block}.toolbar,#quick,#found,#blocks{display:none}.dep,pre{max-height:none;overflow:visible}}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:12px}
+.summary>div{background:var(--light);border-left:4px solid var(--green);padding:14px}
+.summary span{display:block;font-size:14px;color:var(--muted);margin-bottom:2px}
+.summary b{color:var(--ink);font-size:clamp(14px,1.6vw,18px);font-variant-numeric:tabular-nums}
+#block{width:10ch}
+@media(max-width:600px){#totals{display:grid;grid-template-columns:1fr 1fr}#query{min-width:0}.panel{min-width:0}nav button{max-width:100%}}
+</style></head>
+<body>
+<header><div>
+<div class="top">EDEN FPP &nbsp; / &nbsp; LEAN 4.33.1 &nbsp; / &nbsp; ℤ²</div>
+<h1>%%HEADING%%</h1>
+<p>One field of independent Exp(1) weights on the undirected square lattice. At distance one million, L is the time to the vertical line and T the time to the point on the axis.</p>
+<div id="totals"></div></div></header>
+<main>
+<section class="panel" id="results" hidden>
+<h2>Three theorems, one field</h2>
+<div class="summary">
+<div><span>Axial time constant μ</span><b>0.384334085775197 &lt; μ &lt; 0.434953309074252</b></div>
+<div><span>Mean time to the point</span><b>384,334.085775197 &lt; 𝔼 T ≤ 437,507.57932</b></div>
+</div>
+<p>For each event the table gives a lower bound. The joint events use different thresholds. Follow a bound to its proof, or choose an ingredient to see its role in the argument.</p>
+<div class="scroll"><table>
+<thead><tr><th>Event</th><th>Probability at least</th><th>Ingredient</th></tr></thead>
+<tbody id="comparisons"></tbody></table></div>
+<p class="muted">The same deterministic μ is the almost sure and L¹ limit of Tₙ/n. The version 3 statement includes both earlier bounds and their refinements for μ. The displayed finite-distance bounds use the seven-column connection.</p>
+</section>
+<nav id="quick" aria-label="Main results"></nav>
+<section class="panel">
+<div class="toolbar">
+<div><label for="query">Find a declaration or module</label><input id="query" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Try EdenWalk.joint_precision"></div>
+<div id="blockForm"><label for="block">Price block, 0 through 6,566</label>
+<div id="jump"><input id="block" type="number" step="1" min="0" max="6566" value="5064">
+<button type="button" class="action" id="go">Trace</button></div></div></div>
+<p id="spot" class="muted">Try block 5,064. Word 10,371,572 at mask 1 has integer slack 7,485,683,338,444. This graph contains the proof of the block and the inputs that it reads. The separate Witness5064 module checks the exact value.</p>
+<div id="feedback" role="status"></div>
+<div id="found"></div><div id="blocks"></div>
+</section>
+<section class="panel" id="decl">
+<h2 id="symbol"></h2><p class="muted" id="owner"></p>
+<details open><summary>Path from the main theorem</summary>
+<div id="trail"></div></details>
+<details id="reader"><summary id="openSource">Open Lean source</summary>
+<pre id="code"></pre></details>
+</section>
+<div class="grid">
+<section class="panel"><h2 id="dependencies"></h2><div class="dep" id="down"></div></section>
+<section class="panel"><h2 id="dependents"></h2><div class="dep" id="up"></div></section>
+</div>
+<footer class="muted"><p>An arrow points from a declaration to a local name used in its type or body. Each path starts at EdenWalk.version_three. The view omits standard and mathlib declarations. The proof uses the earlier releases for base inputs. The reader works offline.</p><p id="hash"></p></footer>
+</main>
+<script>
+"use strict";
+const DB=%%PAYLOAD%%;
+const {rows,modules,quick,stats,src,main}=DB, el=id=>document.getElementById(id);
+const ids=new Map(rows.map((x,i)=>[x[0],i]));
+const parents=rows.map(()=>[]), prev=new Int32Array(rows.length).fill(-1);
+for(let i=0;i<rows.length;i++)for(const child of rows[i][3])parents[child].push(i);
+function traverse(root){
+ if(prev[root]!==-1)return;
+ prev[root]=root;
+ const queue=[root];
+ for(let k=0;k<queue.length;k++)for(const j of rows[queue[k]][3])if(prev[j]===-1){
+   prev[j]=queue[k];queue.push(j);
+ }
+}
+for(const [,node] of quick)traverse(node);
+const origin=quick[0][1];
+function trail(n){
+ let route=[n];
+ while(prev[n]!==n&&prev[n]!==-1){n=prev[n];route.push(n)}
+ return route.reverse()
+}
+const number=v=>v.toLocaleString("en-US");
+const card=(x,unit)=>{let item=document.createElement("div"),val=document.createElement("b");val.textContent=number(x);item.append(val,unit);el("totals").append(item)};
+card(stats.nodes,"local declarations");
+card(stats.edges,"direct references");
+card(stats.blocks,"price blocks");card(107586808,"verified states");
+
+function choose(i){if(location.hash==="#"+i)show(i);else location.hash="#"+i}
+function button(i,text=rows[i][0]){
+ const b=document.createElement("button");
+ b.textContent=text;b.title=rows[i][0]+" · "+modules[rows[i][1]];b.type="button";b.onclick=()=>choose(i);
+ return b
+}
+if(main){
+ const results=[
+ ["384,326 ≤ L ≤ 435,712","0.995226630050","Line tail","EdenT2.Reserve.l435712"],
+ ["384,326 ≤ T ≤ 439,102","0.995142610811","Point tail","EdenT2.Reserve.p439102"],
+ ["384,326 ≤ L ≤ 435,810 and 384,326 ≤ T ≤ 439,165","0.995213141310","Harris inequality","EdenWalk.harris"],
+ ["384,327 ≤ L ≤ 436,800 and 384,327 ≤ T ≤ 440,165","0.999910001189","Earlier thresholds","EdenWalk.article_tails"]];
+ for(const [i,[event,bound,label,ref]] of results.entries()){
+   const tr=document.createElement("tr");
+   for(const [v,proof] of [[event,"EdenWalk.version_three"],[bound,i<2?"EdenFiniteDistance.stronger":"EdenWalk.joint_precision"],[label,ref]]){
+     const t=document.createElement("td");t.append(button(ids.get(proof),v));tr.append(t)
+   }
+   el("comparisons").append(tr)
+ }
+ el("results").hidden=false;
+}
+const desc={thm:"theorem",def:"definition",nat:"integer literal",ctor:"constructor",rec:"recursor",inductive:"inductive type",opaque:"opaque definition"};
+function listBox(box,xs){
+ box.replaceChildren();let j=0;
+ function page(){
+   const end=Math.min(xs.length,j+70);
+   for(;j<end;j++)box.append(button(xs[j]));
+   if(j<xs.length){
+    const more=document.createElement("button");more.textContent="Load more";more.onclick=()=>{more.remove();page()};box.append(more)
+   }
+ }
+ page();box.scrollTop=0
+}
+const topButtons=[];
+for(const [title,r] of quick){const x=button(r,title);el("quick").append(x);topButtons.push([r,x])}
+function show(i){
+ if(!Number.isInteger(i)||i<0||i>=rows.length)i=origin;
+ const [name,m,kind,down]=rows[i],up=parents[i],mod=modules[m];
+ el("symbol").textContent=name;
+ el("owner").textContent=mod+" · "+desc[kind]+(src[m]?" · source included":mod.startsWith("TPrice")?" · integer prices":" · see the base and refinement kits");
+ for(const [n,b] of topButtons)b.setAttribute("aria-current",String(n===i));
+ let box=el("trail");box.replaceChildren();
+ for(const [k,v] of trail(i).entries()){
+   if(k)box.append("→");
+   let b=button(v);
+   if(v===i)b.setAttribute("aria-current","true");
+   box.append(b)
+ }
+ el("reader").hidden=!src[m];
+ el("openSource").textContent="Open "+mod+".lean";
+ el("code").textContent=src[m]||"";el("code").scrollTop=0;
+ el("dependencies").textContent="Uses · "+number(down.length);
+ el("dependents").textContent="Used by · "+number(up.length);
+ listBox(el("down"),down);listBox(el("up"),up)
+}
+el("query").oninput=e=>{
+ const s=e.target.value.trim().toLowerCase(),found=[];
+ if(s)for(let i=0;i<rows.length&&found.length<40;i++){
+   if(rows[i][0].toLowerCase().includes(s)||modules[rows[i][1]].toLowerCase().includes(s))found.push(i)
+ }
+ el("blocks").replaceChildren();
+ el("found").replaceChildren(...found.map(i=>button(i)));
+ el("feedback").textContent=s&&!found.length?"No matches":found.length===40?"First 40 matches":""
+};
+function address(k){
+ const suffix=String(Math.floor(k/4)).padStart(4,"0"),m="TiltSeg"+suffix;
+ const prior="Bundle"+String(Math.floor(k/8)).padStart(4,"0")+".v"+k%8;
+ const price="TPrice"+String(Math.floor(k/256)).padStart(2,"0")+".v"+k%256;
+ return [["Block result",m+".ok"+k],["Arithmetic","_private."+m+".0."+m+".check"+k],
+         ["Common index","_private."+m+".0."+m+".pk"+k],["Input words",prior],["Prices",price]]
+}
+function jump(){
+ const k=el("block").valueAsNumber;
+ if(!main||!Number.isInteger(k)||k<0||k>6566){
+   el("feedback").textContent="Enter a whole number from 0 to 6,566";el("blocks").replaceChildren();return
+ }
+ const targets=address(k),j=ids.get(targets[0][1]);
+ if(!targets.every(x=>ids.has(x[1]))){el("feedback").textContent="Incomplete path set";return}
+ const q=k===6566?1183:2048;
+ el("feedback").textContent="Block "+number(k)+" · words "+number(k*2048)+"–"+number(k*2048+q-1)+" · "+number(q*8)+" states";
+ el("query").value="";el("found").replaceChildren();
+ el("blocks").replaceChildren(...targets.map(([title,n])=>button(ids.get(n),title)));
+ choose(j)
+}
+el("spot").hidden=!main;
+el("go").onclick=jump;
+el("block").onkeydown=e=>{if(e.key==="Enter")jump()};
+el("hash").textContent="Canonical graph SHA‑256 · "+DB.sha;
+function update(){show(location.hash?Number(location.hash.slice(1)):origin)}
+window.addEventListener("hashchange",update);
+update();
+</script></body></html>

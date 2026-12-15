@@ -1,0 +1,139 @@
+{
+  "compiled": {
+    "EditionThree": {
+      "imports": {
+        "WalkAll": "6cb2fc454bd7d371ed35bff0a5673fc58a81b6075994eaab6bd70a2990ad6cfe",
+        "WalkHarris": "d83280ff07bf078bc413953e1ccf15134d1963177178928cd484c5b6118eb1bf",
+        "WalkMean": "7f8823251cc09da0915192d67fba092de45784c417f2909127d4596fa3482ee6"
+      },
+      "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "log": "0bc794ab7b06d4b355fcd72125ebbbe38188bca246feaa960c8acc5066766e32",
+      "module": "EditionThree",
+      "object": "eaadc0bf58145738f851556774be39a5fdf2afb392298e267ed1bb670cba6825",
+      "reports": {
+        "EdenWalk.article_tails": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.joint_precision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.version_three": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "source": "d1489790d747e0bb081718ef5a48572545cd70b51acb8aff1a377af973858ff7"
+    },
+    "Independent": {
+      "imports": {
+        "EditionThree": "eaadc0bf58145738f851556774be39a5fdf2afb392298e267ed1bb670cba6825"
+      },
+      "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "log": "2696c9b8ef6d6979572693f0141eb9304e06b850650350debce4673152b2a2c5",
+      "module": "Independent",
+      "object": "f6179075b9ddae00f97c9dee61ee6baf29ee00c637e19a480d32c4491715e8db",
+      "reports": {
+        "EdenIndependent.from_manuscript": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "source": "a2f89ffdf656dc572b9be3ef5d2043e315f47588b52953df3aa88544231612f2"
+    },
+    "WalkHarris": {
+      "imports": {
+        "T2Raw": "a21ad4801cf60261e8d6686055d042ca9b9069e1eb018e4af89558e2ffce7ee1",
+        "WalkClaims": "b37530df5a9ab664f8a5dea23fa79eb4e10a92999ecc9f10c173d7696a50447f"
+      },
+      "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "log": "e87977bd2d996e787cd525d12708508a9ab14c575b6cd29f158bb5cc51680026",
+      "module": "WalkHarris",
+      "object": "d83280ff07bf078bc413953e1ccf15134d1963177178928cd484c5b6118eb1bf",
+      "reports": {
+        "EdenWalk.exact_from_tails": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.harris": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.joint_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.pair_on_graph": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.point_covers_line": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "source": "6543f9b6df1d9eb18c995eeac506ec8c2595e23144e06d17a408d3585570ebd2"
+    }
+  },
+  "controls": {
+    "negative": [
+      "rate of the limit",
+      "mass of the joint event",
+      "law of expectation",
+      "point versus line",
+      "different vertex",
+      "changed normalization",
+      "absolute value after integration",
+      "unique limit",
+      "lower drift",
+      "upper rescaling",
+      "rounded speed",
+      "strict lower mean",
+      "upper mean",
+      "distance",
+      "line threshold",
+      "point threshold",
+      "joint line threshold",
+      "joint point threshold",
+      "joint probability",
+      "earlier probability",
+      "earlier event"
+    ],
+    "positive": 1,
+    "source": "c09c957971c0ae1bb42ee241eed23f099db92647b4f0942775fc33042b24053b",
+    "transcripts": 9
+  },
+  "graph": {
+    "blocks": 6567,
+    "canonical_sha256": "8b9a3e7e14ab6062708ce6fe7aa6d41c9ba303246d958d5b690679fca26214eb",
+    "edges": 2768822,
+    "kinds": {
+      "ctor": 39,
+      "def": 27532,
+      "inductive": 35,
+      "nat": 20430,
+      "rec": 5,
+      "thm": 96330
+    },
+    "modules": 4814,
+    "nodes": 144371,
+    "root": "EdenWalk.version_three",
+    "segments": 1642
+  },
+  "sources": {
+    "EditionThree.lean": "d1489790d747e0bb081718ef5a48572545cd70b51acb8aff1a377af973858ff7",
+    "Independent.lean": "a2f89ffdf656dc572b9be3ef5d2043e315f47588b52953df3aa88544231612f2",
+    "controls.py": "c8d6b026d8a862db601fae7d3f5d32bc8b9186279db23e48c0dee5a72d7d4fac",
+    "imports.json": "cd95746fc28295f8abb4d6f48148387ce8a14349602a869ab5dfcebc96131987"
+  }
+}

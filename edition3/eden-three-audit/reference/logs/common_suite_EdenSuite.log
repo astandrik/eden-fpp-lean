@@ -1,0 +1,7 @@
+EdenSuite.all_results :
+  (∃! μ, First μ ∧ Third μ ∧ Limit μ) ∧
+    Second ∧ Five ∧ 384334085775197 / 1000000000 < ∫ (w : EdenCommon.Field), T 1000000 w ∂P
+'EdenSuite.all_results' depends on axioms: [propext, Classical.choice, Quot.sound]
+EdenSuite.mean_convergence :
+  ∃! μ, First μ ∧ Third μ ∧ Limit μ ∧ Tendsto (fun n => ∫ (w : EdenCommon.Field), |T n w / ↑n - μ| ∂P) atTop (𝓝 0)
+'EdenSuite.mean_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]

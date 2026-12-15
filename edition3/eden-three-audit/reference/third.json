@@ -1,0 +1,52 @@
+{
+  "coverage": "third",
+  "main": {
+    "canonical_sha256": "2931a637be42897fa54dc059715b658078f60be57a8edc93cf1f4d937b37070f",
+    "edges": 1417261,
+    "kinds": {
+      "ctor": 33,
+      "def": 20726,
+      "inductive": 29,
+      "nat": 13863,
+      "rec": 5,
+      "thm": 66184
+    },
+    "modules": 2966,
+    "nodes": 100840
+  },
+  "root": "EdenWalk.third",
+  "targets": [
+    "EdenWalk.third",
+    "EdenWalk.million"
+  ],
+  "whole": {
+    "canonical_sha256": "db1e9e9b4e7a2d91fd26bbdc9a4d67b8880b8ff8b409e5ceec04f4ef5dcdd183",
+    "edges": 1417321,
+    "kinds": {
+      "ctor": 33,
+      "def": 20726,
+      "inductive": 29,
+      "nat": 13863,
+      "rec": 5,
+      "thm": 66191
+    },
+    "modules": 2966,
+    "nodes": 100847
+  },
+  "witnesses": [
+    "EdenShared.L1",
+    "EdenShared.mean_times",
+    "EdenShared.overlap",
+    "EdenWalk.converge_iff",
+    "EdenWalk.limit_iff",
+    "EdenWalk.absolute",
+    "EdenWalk.law_map",
+    "EdenWalk.coordinates",
+    "EdenReviewThree.third",
+    "EdenRevision.strong",
+    "EdenRevision.sharp_lower",
+    "Tight.upper",
+    "Tight.AllMargins",
+    "Quinn7463.checked"
+  ]
+}

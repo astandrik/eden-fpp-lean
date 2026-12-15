@@ -1,0 +1,3 @@
+'EdenSlack.log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenSlack.exp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenSlack.price' depends on axioms: [propext, Classical.choice, Quot.sound]

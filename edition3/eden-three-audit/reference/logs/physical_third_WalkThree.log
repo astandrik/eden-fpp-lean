@@ -1,0 +1,11 @@
+EdenWalk.third :
+  ∃! μ,
+    (Real.log (100 / 59) / (4321247915177881 / 3147649367500000) ≤ μ ∧
+        μ ≤ 1739813255 / 4000000043 ∧
+          384334085775197 / 1000000000000000 < μ ∧
+            μ < 434953309074252 / 1000000000000000 ∧
+              229909734938 / 100000000000 < 1 / μ ∧ 1 / μ < 260190297195 / 100000000000) ∧
+      EdenWalk.Convergence μ
+'EdenWalk.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+EdenWalk.million : 384334085775197 / 1000000000 < ∫ (w : EdenWalk.Field), EdenWalk.point 1000000 w ∂EdenWalk.law
+'EdenWalk.million' depends on axioms: [propext, Classical.choice, Quot.sound]

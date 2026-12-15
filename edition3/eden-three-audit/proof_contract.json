@@ -1,0 +1,287 @@
+{
+  "common/extra/RepeatedTilt": {
+    "names": [
+      "RepeatedTilt.impossible_estimate",
+      "RepeatedTilt.wrong_duplication"
+    ],
+    "path": "common/RepeatedTilt.lean",
+    "sha": "a2a489242d24019d6126eb6b6a8e03f3b8a9f1aea40668d40ea7b8980e76e3f2"
+  },
+  "common/first/ReviewOne": {
+    "names": [
+      "EdenBatch.AllBlocks",
+      "EdenPaper.eden_fpp_time_constant_z2",
+      "EdenPaper.lower_data",
+      "EdenPaper.unique_limit",
+      "EdenReviewOne.first",
+      "EdenReviewOne.original_bounds",
+      "EdenReviewOne.target"
+    ],
+    "path": "common/ReviewOne.lean",
+    "sha": "1559e104725a62cc43d260da6662ed8e48ef3bcad3c73ce61bb5b32d01539804"
+  },
+  "common/second/ReviewTwo": {
+    "names": [
+      "EdenFiniteDistance.joint",
+      "EdenFiniteDistance.previous",
+      "EdenFiniteDistance.stronger",
+      "EdenReviewTwo.five",
+      "EdenReviewTwo.second",
+      "EdenT2.actual_bridge",
+      "EdenT2Review.minimum",
+      "EdenTails.late_harris"
+    ],
+    "path": "common/ReviewTwo.lean",
+    "sha": "f445c0bcc34ecd0c5a7e3ad815cdf8b77c5ca0e39674beec8989c4d8c1a1df43"
+  },
+  "common/shared/EdenCommon": {
+    "names": [
+      "EdenCommon.inclusion",
+      "EdenCommon.one_law",
+      "EdenCommon.only_limit",
+      "EdenCommon.opposite",
+      "EdenCommon.speeds"
+    ],
+    "path": "common/EdenCommon.lean",
+    "sha": "5b30da371e30d02093c281292d5394db5a42b6ee36a766251fefbdb1e2b3c556"
+  },
+  "common/shared/InMean": {
+    "names": [
+      "EdenShared.L1",
+      "EdenShared.mean_times",
+      "EdenShared.rep"
+    ],
+    "path": "common/InMean.lean",
+    "sha": "292d6e1a6b9e15410e4dca15caa93557292f05ef0b77cfc2c7c6ed21232db40e"
+  },
+  "common/suite/EdenSuite": {
+    "names": [
+      "EdenSuite.all_results",
+      "EdenSuite.mean_convergence"
+    ],
+    "path": "common/EdenSuite.lean",
+    "sha": "561dddf74576fab6a01a1cbd26dfc0def30e4de2affb8ea9b3d0d78cec2cc2ee"
+  },
+  "common/suite/ReviewTwo": {
+    "names": [
+      "EdenFiniteDistance.joint",
+      "EdenFiniteDistance.previous",
+      "EdenFiniteDistance.stronger",
+      "EdenReviewTwo.five",
+      "EdenReviewTwo.second",
+      "EdenT2.actual_bridge",
+      "EdenT2Review.minimum",
+      "EdenTails.late_harris"
+    ],
+    "path": "common/ReviewTwo.lean",
+    "sha": "f445c0bcc34ecd0c5a7e3ad815cdf8b77c5ca0e39674beec8989c4d8c1a1df43"
+  },
+  "common/third/ReviewThree": {
+    "names": [
+      "EdenReviewThree.exact_bounds",
+      "EdenReviewThree.mean",
+      "EdenReviewThree.third",
+      "EdenRevision.sharp_lower",
+      "EdenRevision.strong",
+      "Quinn7463.checked",
+      "Quinn7463.same",
+      "Tight.AllMargins",
+      "Tight.upper"
+    ],
+    "path": "common/ReviewThree.lean",
+    "sha": "5904b37e827c14fee7a0f437a7143a110caa3e4ccf77205fbf8a880961e893f9"
+  },
+  "physical/all/MeanInterval": {
+    "names": [
+      "EdenSlack.finite_mean",
+      "EdenSlack.walk_mean"
+    ],
+    "path": "physical/MeanInterval.lean",
+    "sha": "0c1482148870e7f87afd21fb7afabba9a937d21e013a9b89c821e13d8a384616"
+  },
+  "physical/all/MeanSlack": {
+    "names": [
+      "EdenSlack.exp_upper",
+      "EdenSlack.log_lower",
+      "EdenSlack.price"
+    ],
+    "path": "physical/MeanSlack.lean",
+    "sha": "c5816146589795721dd25bc6b41405c98c04a51baef4898e26a757f4d973c9c8"
+  },
+  "physical/all/WalkAll": {
+    "names": [
+      "EdenWalk.all",
+      "EdenWalk.lattice_results"
+    ],
+    "path": "physical/WalkAll.lean",
+    "sha": "96a55c3abbea0061f6985aca429779aa81617204e81bd2f812c66f957b6f91f0"
+  },
+  "physical/all/WalkMean": {
+    "names": [
+      "EdenWalk.precise_mean",
+      "EdenWalk.precise_steps"
+    ],
+    "path": "physical/WalkMean.lean",
+    "sha": "3fffd163e91545915c9f180afc8e3631685c89cf8eeaf0a460a7cb84b57f9882"
+  },
+  "physical/first/WalkOne": {
+    "names": [
+      "EdenWalk.first"
+    ],
+    "path": "physical/WalkOne.lean",
+    "sha": "805d472139b3435eec3d9d66c9dad682e640b7312f8ba325f143c1de507f6251"
+  },
+  "physical/model/EdenWalk": {
+    "names": [
+      "EdenWalk.absolute",
+      "EdenWalk.adjacent",
+      "EdenWalk.coordinates",
+      "EdenWalk.law_map",
+      "EdenWalk.limit_iff",
+      "EdenWalk.line_eq",
+      "EdenWalk.line_integrable",
+      "EdenWalk.line_measurable",
+      "EdenWalk.line_minima",
+      "EdenWalk.mean",
+      "EdenWalk.minima",
+      "EdenWalk.pair",
+      "EdenWalk.point_eq",
+      "EdenWalk.point_integrable",
+      "EdenWalk.probability",
+      "EdenWalk.time_eq"
+    ],
+    "path": "physical/EdenWalk.lean",
+    "sha": "cd51b2570b85075d5355367ea2f9e8283836cdbd6d77dc369ac1d158c4c65a51"
+  },
+  "physical/model/WalkClaims": {
+    "names": [
+      "EdenWalk.converge_iff",
+      "EdenWalk.intervals_iff",
+      "EdenWalk.measurable_intervals",
+      "EdenWalk.tails_iff",
+      "EdenWalk.unique"
+    ],
+    "path": "physical/WalkClaims.lean",
+    "sha": "af88f1f3f54b589f49652c81d3735797d6dd29152a88fbdc092de8399b9a45c4"
+  },
+  "physical/model/WalkSteps": {
+    "names": [
+      "EdenWalk.closed_crossing",
+      "EdenWalk.step_line_minimum"
+    ],
+    "path": "physical/WalkSteps.lean",
+    "sha": "bbaac67cd66005a19c2ef116839508e739a8ba28694445ece5d4338be93be0b3"
+  },
+  "physical/second/MeanInterval": {
+    "names": [
+      "EdenSlack.finite_mean",
+      "EdenSlack.walk_mean"
+    ],
+    "path": "physical/MeanInterval.lean",
+    "sha": "0c1482148870e7f87afd21fb7afabba9a937d21e013a9b89c821e13d8a384616"
+  },
+  "physical/second/MeanSlack": {
+    "names": [
+      "EdenSlack.exp_upper",
+      "EdenSlack.log_lower",
+      "EdenSlack.price"
+    ],
+    "path": "physical/MeanSlack.lean",
+    "sha": "c5816146589795721dd25bc6b41405c98c04a51baef4898e26a757f4d973c9c8"
+  },
+  "physical/second/WalkHarris": {
+    "names": [
+      "EdenWalk.exact_from_tails",
+      "EdenWalk.harris",
+      "EdenWalk.joint_bound",
+      "EdenWalk.pair_on_graph",
+      "EdenWalk.point_covers_line"
+    ],
+    "path": "physical/WalkHarris.lean",
+    "sha": "6543f9b6df1d9eb18c995eeac506ec8c2595e23144e06d17a408d3585570ebd2"
+  },
+  "physical/second/WalkTwo": {
+    "names": [
+      "EdenWalk.five",
+      "EdenWalk.joint",
+      "EdenWalk.second",
+      "EdenWalk.stronger",
+      "EdenWalk.via_five"
+    ],
+    "path": "physical/WalkTwo.lean",
+    "sha": "82590fd339e7a6d6818d0804fc320e92af45994cbbf7636a2a5ebf82ecd5ec04"
+  },
+  "physical/second/Witness5064": {
+    "names": [
+      "Witness5064.digits",
+      "Witness5064.numerical_price",
+      "Witness5064.packed_entry",
+      "Witness5064.paid",
+      "Witness5064.physical",
+      "Witness5064.slack"
+    ],
+    "path": "physical/Witness5064.lean",
+    "sha": "44f0cb51e94972504ac84f2731792418c2ceb9c3dbefaaa955c56d158d44c620"
+  },
+  "physical/third/WalkThree": {
+    "names": [
+      "EdenWalk.million",
+      "EdenWalk.third"
+    ],
+    "path": "physical/WalkThree.lean",
+    "sha": "5d71ca94264bb9983115d376868cb60e8504e0ba67ccb57da7ad4c12650612c7"
+  },
+  "v3/TheoremTwo": {
+    "names": [
+      "EdenFiniteDistance.checked",
+      "EdenFiniteDistance.joint",
+      "EdenFiniteDistance.previous",
+      "EdenFiniteDistance.tails",
+      "EdenFiniteDistance.theorem2"
+    ],
+    "path": "reference/targets/TheoremTwo.lean",
+    "sha": "dd8c5cf1b624c5e6b0860d5aa7977b5c6bffd4bc3b99485b2c4ec47e0d7d5ceb"
+  },
+  "v3/TheoremTwoAudit": {
+    "names": [
+      "EdenFiniteDistance.checked",
+      "EdenFiniteDistance.early",
+      "EdenFiniteDistance.events",
+      "EdenFiniteDistance.joint",
+      "EdenFiniteDistance.line_integrable",
+      "EdenFiniteDistance.point_integrable",
+      "EdenFiniteDistance.previous",
+      "EdenFiniteDistance.tails",
+      "EdenFiniteDistance.theorem2",
+      "EdenT2.mean",
+      "EdenT2Literal.same_five",
+      "EdenT2Literal.same_intervals",
+      "EdenT2Review.minimum",
+      "EdenT2Review.original_environment"
+    ],
+    "path": "reference/targets/TheoremTwoAudit.lean",
+    "sha": "fbac267d85cee7e0f3cf464978e3a2b3a60a2a76e01a91eddc9c3a66c702996c"
+  },
+  "v3/TheoremTwoMargins": {
+    "names": [
+      "EdenFiniteDistance.comparison",
+      "EdenFiniteDistance.earlier_level",
+      "EdenFiniteDistance.stronger"
+    ],
+    "path": "reference/targets/TheoremTwoMargins.lean",
+    "sha": "9a89a7d7ce2c96e5b3fc9bef8fe441ed2e493ea36514238315f7869cdbb74e03"
+  },
+  "v3/TiltAudit": {
+    "names": [
+      "EdenMoment.all_checked",
+      "EdenMoment.flat",
+      "EdenMoment.leader",
+      "EdenMoment.rangeU",
+      "EdenMoment.rows",
+      "EdenMoment.seedMean",
+      "EdenMoment.seedMeanLe"
+    ],
+    "path": "reference/targets/TiltAudit.lean",
+    "sha": "3bdff7d08d349b0e25272176bbf26a53e25aec42c2b1ae50f9b7300c07e8c62e"
+  }
+}

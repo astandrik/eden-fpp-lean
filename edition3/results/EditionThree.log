@@ -1,0 +1,30 @@
+EdenWalk.version_three :
+  (∃! μ,
+      (3843339737 / 10000000000 ≤ μ ∧
+          μ ≤ 434953314 / 1000000000 ∧ 2299097 / 1000000 ≤ 1 / μ ∧ 1 / μ ≤ 2601904 / 1000000) ∧
+        (Real.log (100 / 59) / (4321247915177881 / 3147649367500000) ≤ μ ∧
+            μ ≤ 1739813255 / 4000000043 ∧
+              384334085775197 / 1000000000000000 < μ ∧
+                μ < 434953309074252 / 1000000000000000 ∧
+                  229909734938 / 100000000000 < 1 / μ ∧ 1 / μ < 260190297195 / 100000000000) ∧
+          (∀ᵐ (w : EdenWalk.Field) ∂EdenWalk.law, Tendsto (fun n => EdenWalk.point n w / ↑n) atTop (𝓝 μ)) ∧
+            Tendsto (fun n => ∫ (w : EdenWalk.Field), |EdenWalk.point n w / ↑n - μ| ∂EdenWalk.law) atTop (𝓝 0)) ∧
+    (384334085775197 / 1000000000 < ∫ (w : EdenWalk.Field), EdenWalk.point 1000000 w ∂EdenWalk.law ∧
+        ∫ (w : EdenWalk.Field), EdenWalk.point 1000000 w ∂EdenWalk.law ≤ 43750757932 / 10 ^ 5) ∧
+      995226630050 / 10 ^ 12 ≤
+          EdenWalk.law.real {w | 384326 ≤ EdenWalk.line 1000000 w ∧ EdenWalk.line 1000000 w ≤ 435712} ∧
+        995142610811 / 10 ^ 12 ≤
+            EdenWalk.law.real {w | 384326 ≤ EdenWalk.point 1000000 w ∧ EdenWalk.point 1000000 w ≤ 439102} ∧
+          995213141310 / 10 ^ 12 ≤
+              EdenWalk.law.real
+                {w |
+                  (384326 ≤ EdenWalk.line 1000000 w ∧ EdenWalk.line 1000000 w ≤ 435810) ∧
+                    384326 ≤ EdenWalk.point 1000000 w ∧ EdenWalk.point 1000000 w ≤ 439165} ∧
+            999910001189 / 10 ^ 12 ≤
+              EdenWalk.law.real
+                {w |
+                  (384327 ≤ EdenWalk.line 1000000 w ∧ EdenWalk.line 1000000 w ≤ 436800) ∧
+                    384327 ≤ EdenWalk.point 1000000 w ∧ EdenWalk.point 1000000 w ≤ 440165}
+'EdenWalk.article_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.joint_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.version_three' depends on axioms: [propext, Classical.choice, Quot.sound]

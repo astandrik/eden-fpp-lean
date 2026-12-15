@@ -1,0 +1,80 @@
+{
+  "coverage": "all",
+  "main": {
+    "canonical_sha256": "1ffbf0a89c8db418697fb13f329cd378b233e75b50bf3f48c2260b09c96cb689",
+    "edges": 2768373,
+    "kinds": {
+      "ctor": 39,
+      "def": 27523,
+      "inductive": 35,
+      "nat": 20430,
+      "rec": 5,
+      "thm": 96284
+    },
+    "modules": 4805,
+    "nodes": 144316
+  },
+  "root": "EdenWalk.lattice_results",
+  "targets": [
+    "EdenWalk.lattice_results",
+    "EdenWalk.precise_mean",
+    "EdenWalk.minima",
+    "EdenWalk.line_minima",
+    "EdenWalk.closed_crossing",
+    "EdenWalk.measurable_intervals",
+    "EdenWalk.adjacent",
+    "EdenWalk.probability",
+    "EdenWalk.line_integrable",
+    "EdenWalk.point_integrable"
+  ],
+  "whole": {
+    "canonical_sha256": "4c466a7a6f5859f62094648ced9e81e0e49ba53856c84c645c99e8335445f721",
+    "edges": 2768560,
+    "kinds": {
+      "ctor": 39,
+      "def": 27523,
+      "inductive": 35,
+      "nat": 20430,
+      "rec": 5,
+      "thm": 96300
+    },
+    "modules": 4809,
+    "nodes": 144332
+  },
+  "witnesses": [
+    "EdenShared.L1",
+    "EdenShared.mean_times",
+    "EdenShared.overlap",
+    "EdenWalk.converge_iff",
+    "EdenWalk.limit_iff",
+    "EdenWalk.absolute",
+    "EdenWalk.law_map",
+    "EdenWalk.coordinates",
+    "EdenReviewThree.third",
+    "EdenRevision.strong",
+    "EdenRevision.sharp_lower",
+    "Tight.upper",
+    "Tight.AllMargins",
+    "Quinn7463.checked",
+    "EdenReviewTwo.second",
+    "EdenFiniteDistance.theorem2",
+    "EdenFiniteDistance.checked",
+    "EdenTails.late_harris",
+    "EdenTails.early326",
+    "EdenMoment.all_checked",
+    "EdenWalk.pair",
+    "EdenWalk.intervals_iff",
+    "EdenWalk.mean",
+    "EdenT2.side_mean",
+    "EdenT2.point_mean_upper",
+    "EdenWalk.all",
+    "EdenSuite.all_results",
+    "EdenSuite.mean_convergence",
+    "EdenCommon.inclusion",
+    "EdenReviewThree.mean",
+    "EdenReviewTwo.five",
+    "EdenWalk.tails_iff",
+    "EdenFiniteDistance.tails",
+    "EdenTails.laplace_peak"
+  ]
+}

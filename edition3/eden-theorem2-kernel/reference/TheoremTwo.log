@@ -1,0 +1,23 @@
+EdenFiniteDistance.theorem2 :
+  (3843339737 / 10000 ≤ ∫ (w : (ℤ × ℤ) × Bool → ℝ), EdenFiniteDistance.T w ∂EdenFiniteDistance.P ∧
+      ∫ (w : (ℤ × ℤ) × Bool → ℝ), EdenFiniteDistance.T w ∂EdenFiniteDistance.P ≤ 437508362247 / 10 ^ 6) ∧
+    995040162892 / 10 ^ 12 ≤
+        EdenFiniteDistance.P.real {w | 384326 ≤ EdenFiniteDistance.L w ∧ EdenFiniteDistance.L w ≤ 435712} ∧
+      995022872069 / 10 ^ 12 ≤
+          EdenFiniteDistance.P.real {w | 384326 ≤ EdenFiniteDistance.T w ∧ EdenFiniteDistance.T w ≤ 439102} ∧
+        995073164971 / 10 ^ 12 ≤
+          EdenFiniteDistance.P.real
+            {w |
+              (384326 ≤ EdenFiniteDistance.L w ∧ EdenFiniteDistance.L w ≤ 435810) ∧
+                384326 ≤ EdenFiniteDistance.T w ∧ EdenFiniteDistance.T w ≤ 439165}
+EdenFiniteDistance.tails :
+  EdenFiniteDistance.P.real {w | EdenFiniteDistance.L w ≤ 384326} ≤ 17615828 / 10 ^ 12 ∧
+    EdenFiniteDistance.P.real {w | 435712 ≤ EdenFiniteDistance.L w} ≤ 4942221280 / 10 ^ 12 ∧
+      EdenFiniteDistance.P.real {w | 439102 ≤ EdenFiniteDistance.T w} ≤ 4959512103 / 10 ^ 12 ∧
+        EdenFiniteDistance.P.real {w | 435810 ≤ EdenFiniteDistance.L w} ≤ 1253343628 / 10 ^ 12 ∧
+          EdenFiniteDistance.P.real {w | 439165 ≤ EdenFiniteDistance.T w} ≤ 3660463391 / 10 ^ 12
+'EdenFiniteDistance.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.previous' depends on axioms: [propext, Classical.choice, Quot.sound]

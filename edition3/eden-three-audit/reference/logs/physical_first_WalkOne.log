@@ -1,0 +1,6 @@
+EdenWalk.first :
+  ∃! μ,
+    (3843339737 / 10000000000 ≤ μ ∧
+        μ ≤ 434953314 / 1000000000 ∧ 2299097 / 1000000 ≤ 1 / μ ∧ 1 / μ ≤ 2601904 / 1000000) ∧
+      EdenWalk.Convergence μ
+'EdenWalk.first' depends on axioms: [propext, Classical.choice, Quot.sound]

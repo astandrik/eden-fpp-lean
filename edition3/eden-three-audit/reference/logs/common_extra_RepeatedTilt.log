@@ -1,0 +1,2 @@
+'RepeatedTilt.wrong_duplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepeatedTilt.impossible_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]

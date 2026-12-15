@@ -1,0 +1,18 @@
+{
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorization.ir": "e07588112cd71270fbef8e17f38159f364638de5cd3e75bc96b2451bca1f2f2d",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorization.ir.sig": "8e31324c7ecd341b76417ff644bd6429c52992c243de2957148cf748681109fa",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorization.olean.private": "fa01f076b2fcc6fa59a8d0955a9557f2b96f257cc5dd9eb44f3d5230bce90ca0",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorization.olean.server": "9e41cc47dba1eab27d6ce1b8f84dede9e6a6503ff2b39718b6c99a8be8e9e48b",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.ir": "38e6a076ac048cc654a1f8f97c86c8613f84c580961085c57ca92877189224c5",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.ir.sig": "8bd8d02dfeb6cb4709fe0c55ed0d947305ba03222d814a81a10e7906910c39ad",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.olean.private": "1513afbd435902e22c3dcab54fd48253c81b52bd16bdb1e3b3bc2bd1923de4e9",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.olean.server": "1b0808ed1cfe5c9b9be9598c248b6236f7f14a0941cea4385667389e491b6f15",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxBasic.ir": "3f0e3016d9373fbbf31212346146acc202bdacd4bb6ddf5f4e8280a721acc75d",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxBasic.ir.sig": "bb0015e43d98f499582eafa21b6bbfcf0cd651f9949fc325ffc14cdcc4d0c5c8",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxBasic.olean.private": "a414b163e1225c4afbd069f0f0d1bfb53cea5846da5561832aae6445c7006549",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxBasic.olean.server": "df481b5c37eb9f28df3cbdb3a5e553af83b5d523abc701d545f60cb675219628",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxProduct.ir": "5319058adcf02717b5f2bad1a7d2f3de7e2e620a96114ea3270fa23fd3b1a0a6",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxProduct.ir.sig": "61bcee93a8a5b076eb1b0378e85b1a069ed3fffb87da8abeb854e42ba2b673f6",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxProduct.olean.private": "8f180641e1ee9467fd13c82bb72e60b417c61d951649568747f633eb3b860a47",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxProduct.olean.server": "26da4f3c8b375789cb1517445b364f0d94ee534c16cc1547e7272c64c67b1046"
+}

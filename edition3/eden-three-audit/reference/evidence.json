@@ -1,0 +1,994 @@
+{
+  "controls": {
+    "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "log": "f2249b811424057246cfcc4d54b907453f30bcfe101074aa365b7f75ac7a8432",
+    "mutated_transcripts": 3,
+    "negative": {
+      "15": "outside",
+      "16": "line",
+      "17": "clamped",
+      "18": "bounded",
+      "19": "wrong rate",
+      "20": "vertical",
+      "21": "normalization",
+      "22": "inequality",
+      "23": "random limit",
+      "24": "weak endpoint",
+      "25": "wrong precision",
+      "26": "other distance",
+      "27": "different event"
+    },
+    "positive": [
+      "Truth.mean",
+      "Truth.million",
+      "Truth.norm",
+      "Truth.third"
+    ],
+    "source": "d3f895196ce1595154a45b70f2c8984d9a0b8b729b1089c7e9580522f5e4a811",
+    "upstream": "ec15bcd4ba97279a295d3fd1176c053e1bbbb30e394329f2de2740f08aa82e6c"
+  },
+  "environment": {
+    "common/extra/RepeatedTilt": {
+      "checks": {
+        "RepeatedTilt.impossible_estimate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RepeatedTilt.wrong_duplication": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenCommon": "b859e3f28706894b1d83573814fe15660f9ad7bf0aed5973ea80c1691861130b",
+        "GammaStatic": "c4e54f169963121ac5e01963e45930a10e58acd71669b1d3d52086aa0a8a1f6a",
+        "PaperLower": "d685aeffe332c2f2c0cecc00b51bbc24e7760fea358f5482f097e40eb3621515",
+        "UpperChart": "b2a4abc107f020a604c87d94b563a06fb1beaa7a4e0be7dabc7d57225d1f8cf3"
+      },
+      "log": "4d533280e44018d3c906292661304b42df9803fe3047fe89d01e5dabbbd35697",
+      "module": "RepeatedTilt",
+      "object": "6bef259ce124b41a3b790f03b037b5d8b502c61c76fce8f98c2b42b3794f337e",
+      "replay": null,
+      "source": "a2a489242d24019d6126eb6b6a8e03f3b8a9f1aea40668d40ea7b8980e76e3f2"
+    },
+    "common/first/ReviewOne": {
+      "checks": {
+        "EdenBatch.AllBlocks": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenPaper.eden_fpp_time_constant_z2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenPaper.lower_data": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenPaper.unique_limit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenReviewOne.first": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenReviewOne.original_bounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenReviewOne.target": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenCommon": "b859e3f28706894b1d83573814fe15660f9ad7bf0aed5973ea80c1691861130b",
+        "PaperBounds": "8c5582d12ebe93b4fd8bbea0054cca039180b04ac61ca2ac46bdbcb4a947b7f7"
+      },
+      "log": "de0d158570ba10abd93cfe88d69385450eb01ec0f5409013380d63473bfcd1f8",
+      "module": "ReviewOne",
+      "object": "da92a9c551cd3991cda0834d2a0c83ffb1738e413c2390f40feab2d247361ad2",
+      "replay": "fcd123b7c160b3e398e36227a11fec728262e5692e583fd311df602afec7f569",
+      "source": "1559e104725a62cc43d260da6662ed8e48ef3bcad3c73ce61bb5b32d01539804"
+    },
+    "common/second/ReviewTwo": {
+      "checks": {
+        "EdenFiniteDistance.joint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.previous": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.stronger": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenReviewTwo.five": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenReviewTwo.second": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenT2.actual_bridge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenT2Review.minimum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenTails.late_harris": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenCommon": "b859e3f28706894b1d83573814fe15660f9ad7bf0aed5973ea80c1691861130b",
+        "TheoremTwoAudit": "7a2362906229a9cb235acfce2e828f12ed53b43a329beef812e55439116cf4e4",
+        "TheoremTwoMargins": "4dbf08b34e43625a596376792334b9508ffd249c72dcc946f2ce88670d54206c"
+      },
+      "log": "41e1da582d8f6f406573e62d1fb2050142e6585c0b470fdfcd98582c048059c2",
+      "module": "ReviewTwo",
+      "object": "ca023a5c3264037f25111671414f2d4b0c251075db253509bb3a69ee7f50f193",
+      "replay": "bf4b9473626f11d36a722b7217acc47c34c86c51faba46414782f879f285b59b",
+      "source": "f445c0bcc34ecd0c5a7e3ad815cdf8b77c5ca0e39674beec8989c4d8c1a1df43"
+    },
+    "common/shared/EdenCommon": {
+      "checks": {
+        "EdenCommon.inclusion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenCommon.one_law": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenCommon.only_limit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenCommon.opposite": [
+          "propext"
+        ],
+        "EdenCommon.speeds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "AxialSource": "c949e4b8854708598487da34eb757207f4ce059b60f8c2a760f6662d4d504175"
+      },
+      "log": "2f2503da6b522a5fe00e316aed3baab2f6deb10d2b5ab715ffefb8c6425adff4",
+      "module": "EdenCommon",
+      "object": "b859e3f28706894b1d83573814fe15660f9ad7bf0aed5973ea80c1691861130b",
+      "replay": "9c802f72205132391a419290faf0f1a035024be116853bc9a9add63de44bd586",
+      "source": "5b30da371e30d02093c281292d5394db5a42b6ee36a766251fefbdb1e2b3c556"
+    },
+    "common/shared/InMean": {
+      "checks": {
+        "EdenShared.L1": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenShared.mean_times": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenShared.rep": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "AxisBridge": "ee8d89a868a820f6e8c2934d46d52050e4b0233e4d99499164e0ccc905f9af97",
+        "EdenCommon": "b859e3f28706894b1d83573814fe15660f9ad7bf0aed5973ea80c1691861130b"
+      },
+      "log": "590aa454529307fa732321b757e34750ca576d666d34c248a4e6d78cb7112a88",
+      "module": "InMean",
+      "object": "449510906ea0bff2c971786e01b54b5a35d846aaf0247fb114d564f2018737ef",
+      "replay": "3bf1972fcb96fe7ffdbfb4f8c640591cabdf000ed4aea555b7c23d2a38252102",
+      "source": "292d6e1a6b9e15410e4dca15caa93557292f05ef0b77cfc2c7c6ed21232db40e"
+    },
+    "common/suite/EdenSuite": {
+      "checks": {
+        "EdenSuite.all_results": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenSuite.mean_convergence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "InMean": "449510906ea0bff2c971786e01b54b5a35d846aaf0247fb114d564f2018737ef",
+        "ReviewThree": "c8a875b5f55e99c148449448f9415739378f9876fb227697f1750f5b6d8918a6",
+        "ReviewTwo": "ca023a5c3264037f25111671414f2d4b0c251075db253509bb3a69ee7f50f193"
+      },
+      "log": "48a696e8382e4e8a7d9b3c752a22cb951d56da4981dc858a4136acf569984c7a",
+      "module": "EdenSuite",
+      "object": "dd338610a6c989ed2ae4d949efd7130c5604e9e11977d6122d830dc5062e3e12",
+      "replay": "5c13602ae46f368aa0446df3e6864cad676f5ff36a77ad32c79be3b4e8767929",
+      "source": "561dddf74576fab6a01a1cbd26dfc0def30e4de2affb8ea9b3d0d78cec2cc2ee"
+    },
+    "common/suite/ReviewTwo": {
+      "checks": {
+        "EdenFiniteDistance.joint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.previous": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.stronger": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenReviewTwo.five": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenReviewTwo.second": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenT2.actual_bridge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenT2Review.minimum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenTails.late_harris": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenCommon": "b859e3f28706894b1d83573814fe15660f9ad7bf0aed5973ea80c1691861130b",
+        "TheoremTwoAudit": "7a2362906229a9cb235acfce2e828f12ed53b43a329beef812e55439116cf4e4",
+        "TheoremTwoMargins": "4dbf08b34e43625a596376792334b9508ffd249c72dcc946f2ce88670d54206c"
+      },
+      "log": "41e1da582d8f6f406573e62d1fb2050142e6585c0b470fdfcd98582c048059c2",
+      "module": "ReviewTwo",
+      "object": "ca023a5c3264037f25111671414f2d4b0c251075db253509bb3a69ee7f50f193",
+      "replay": "bf4b9473626f11d36a722b7217acc47c34c86c51faba46414782f879f285b59b",
+      "source": "f445c0bcc34ecd0c5a7e3ad815cdf8b77c5ca0e39674beec8989c4d8c1a1df43"
+    },
+    "common/third/ReviewThree": {
+      "checks": {
+        "EdenReviewThree.exact_bounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenReviewThree.mean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenReviewThree.third": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenRevision.sharp_lower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenRevision.strong": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Quinn7463.checked": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Quinn7463.same": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Tight.AllMargins": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Tight.upper": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenCommon": "b859e3f28706894b1d83573814fe15660f9ad7bf0aed5973ea80c1691861130b",
+        "TheoremThree": "85c239a909b1be1b07242a501dddaf0b8a37a1677d3ca5a55e10b6ea22e98b8b"
+      },
+      "log": "2a04a0d0b3696ae5cdc3213ea362e0100fcdb368806ccca3ac361045751ce600",
+      "module": "ReviewThree",
+      "object": "c8a875b5f55e99c148449448f9415739378f9876fb227697f1750f5b6d8918a6",
+      "replay": "1a60924e52706b8c3ccfcb3b772c1d8ef083e06e451902860fb67cef01bc2ca2",
+      "source": "5904b37e827c14fee7a0f437a7143a110caa3e4ccf77205fbf8a880961e893f9"
+    },
+    "physical/all/MeanInterval": {
+      "checks": {
+        "EdenSlack.finite_mean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenSlack.walk_mean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenWalk": "ef995299e2d227b46ddbc75e0b3bb4e1c1fc0a7bc8355f0e339be69d3f7eab8d",
+        "MeanClosed": "de1885a33b66d0f07b0b705b2409df94d96886c0259525de8b3fc89a0d9b6225",
+        "MeanSlack": "ee253c149ec9a67cfd45deb476438e48fa48bb839ae3b6b34e55ae2b4da573ac"
+      },
+      "log": "b48fde3fa1fd88c585ddd70b4d36a89b4411af2c035dd954195db8718b43c238",
+      "module": "MeanInterval",
+      "object": "6322e2cd53f08e6f35c8ae8ba965526f1d10ae358f18aba7102bf403732c8416",
+      "replay": "7ef4e66ca986268c0503eedb330af95b51a52e41ca775f14b168b8df337987ae",
+      "source": "0c1482148870e7f87afd21fb7afabba9a937d21e013a9b89c821e13d8a384616"
+    },
+    "physical/all/MeanSlack": {
+      "checks": {
+        "EdenSlack.exp_upper": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenSlack.log_lower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenSlack.price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenScalar": "cb80da9f2ae22d84957f0acf041f8f1d8d98af07c97fc5b4d2a7482a67add87e"
+      },
+      "log": "afc2084bef9ce75869bf08112ec38606f2f77ee584be22dd1c113dde0a865cf6",
+      "module": "MeanSlack",
+      "object": "ee253c149ec9a67cfd45deb476438e48fa48bb839ae3b6b34e55ae2b4da573ac",
+      "replay": "761253b7243c8db627877833741e266479aadf4f0528b7b2c85ef08c65227628",
+      "source": "c5816146589795721dd25bc6b41405c98c04a51baef4898e26a757f4d973c9c8"
+    },
+    "physical/all/WalkAll": {
+      "checks": {
+        "EdenWalk.all": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.lattice_results": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenSuite": "dd338610a6c989ed2ae4d949efd7130c5604e9e11977d6122d830dc5062e3e12",
+        "WalkClaims": "b37530df5a9ab664f8a5dea23fa79eb4e10a92999ecc9f10c173d7696a50447f"
+      },
+      "log": "76d8c82355f4af030b0f0f3f795dd38b7f92283f5415e76af39818e6794edc3a",
+      "module": "WalkAll",
+      "object": "6cb2fc454bd7d371ed35bff0a5673fc58a81b6075994eaab6bd70a2990ad6cfe",
+      "replay": "14e31faa48a86f96c8e258b0e0581ee60a452925c5a0b123cc6bbea42ac05578",
+      "source": "96a55c3abbea0061f6985aca429779aa81617204e81bd2f812c66f957b6f91f0"
+    },
+    "physical/all/WalkMean": {
+      "checks": {
+        "EdenWalk.precise_mean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.precise_steps": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "MeanInterval": "6322e2cd53f08e6f35c8ae8ba965526f1d10ae358f18aba7102bf403732c8416",
+        "ReviewThree": "c8a875b5f55e99c148449448f9415739378f9876fb227697f1750f5b6d8918a6"
+      },
+      "log": "2afb016c912d4f3127b474928865bcc8997dad315ec68384b32b0845a1386f79",
+      "module": "WalkMean",
+      "object": "7f8823251cc09da0915192d67fba092de45784c417f2909127d4596fa3482ee6",
+      "replay": "f51c217506886a041ccfa2bd5e4b88d3425bc718e797c06128867a69f3c8efda",
+      "source": "3fffd163e91545915c9f180afc8e3631685c89cf8eeaf0a460a7cb84b57f9882"
+    },
+    "physical/first/WalkOne": {
+      "checks": {
+        "EdenWalk.first": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "InMean": "449510906ea0bff2c971786e01b54b5a35d846aaf0247fb114d564f2018737ef",
+        "ReviewOne": "da92a9c551cd3991cda0834d2a0c83ffb1738e413c2390f40feab2d247361ad2",
+        "WalkClaims": "b37530df5a9ab664f8a5dea23fa79eb4e10a92999ecc9f10c173d7696a50447f"
+      },
+      "log": "76747b22bf0adbea669ae581a5639bcfcb85a6d47258391716b8d1f177a91aa2",
+      "module": "WalkOne",
+      "object": "efcae314fd42304a2047bec4380f2d0100ee48c2854c761bbf3989ecd8cd213c",
+      "replay": "35003447a16712a3fb130335bf4e8ccf37f20517e00a5f7ac88a5c256be03516",
+      "source": "805d472139b3435eec3d9d66c9dad682e640b7312f8ba325f143c1de507f6251"
+    },
+    "physical/model/EdenWalk": {
+      "checks": {
+        "EdenWalk.absolute": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.adjacent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.coordinates": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.law_map": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.limit_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.line_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.line_integrable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.line_measurable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.line_minima": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.mean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.minima": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.pair": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.point_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.point_integrable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.probability": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.time_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenCommon": "b859e3f28706894b1d83573814fe15660f9ad7bf0aed5973ea80c1691861130b"
+      },
+      "log": "815b8971f61cd037b93c268fa9f6e2457264488304323c4aa9641af8f6cfa5c5",
+      "module": "EdenWalk",
+      "object": "ef995299e2d227b46ddbc75e0b3bb4e1c1fc0a7bc8355f0e339be69d3f7eab8d",
+      "replay": "1bc59fa0a8245b027a77f2fb21b396606bfe571efad0403f38ed7f252dd3aa71",
+      "source": "cd51b2570b85075d5355367ea2f9e8283836cdbd6d77dc369ac1d158c4c65a51"
+    },
+    "physical/model/WalkClaims": {
+      "checks": {
+        "EdenWalk.converge_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.intervals_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.measurable_intervals": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.tails_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.unique": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenWalk": "ef995299e2d227b46ddbc75e0b3bb4e1c1fc0a7bc8355f0e339be69d3f7eab8d"
+      },
+      "log": "be2916a2696a07e6557bb65cdc1619c1410ecf077d19d01778e068deffa32d1b",
+      "module": "WalkClaims",
+      "object": "b37530df5a9ab664f8a5dea23fa79eb4e10a92999ecc9f10c173d7696a50447f",
+      "replay": "80045f7b528c4e7716742f2b21a4e8ef85120a476a93a087f920e4a55015893b",
+      "source": "af88f1f3f54b589f49652c81d3735797d6dd29152a88fbdc092de8399b9a45c4"
+    },
+    "physical/model/WalkSteps": {
+      "checks": {
+        "EdenWalk.closed_crossing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.step_line_minimum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenWalk": "ef995299e2d227b46ddbc75e0b3bb4e1c1fc0a7bc8355f0e339be69d3f7eab8d"
+      },
+      "log": "595da14a354ec443dc16d74b098bfc3fdebefeb3a8e7200f09db2e884842a7f4",
+      "module": "WalkSteps",
+      "object": "b67527175aeb1196d7a725dd4bd6a28894f1f0d209854eec0e586d8c16bfe147",
+      "replay": "c08cc072c58cb068e5db84c51f875ec08578b98c8deb94dc00a8cf174d1af78e",
+      "source": "bbaac67cd66005a19c2ef116839508e739a8ba28694445ece5d4338be93be0b3"
+    },
+    "physical/second/MeanInterval": {
+      "checks": {
+        "EdenSlack.finite_mean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenSlack.walk_mean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenWalk": "ef995299e2d227b46ddbc75e0b3bb4e1c1fc0a7bc8355f0e339be69d3f7eab8d",
+        "MeanClosed": "e31131813e59ae5b68607b477e57be7c4a7ebcf3ab30e5e877ada202146a050b",
+        "MeanSlack": "ee253c149ec9a67cfd45deb476438e48fa48bb839ae3b6b34e55ae2b4da573ac"
+      },
+      "log": "b48fde3fa1fd88c585ddd70b4d36a89b4411af2c035dd954195db8718b43c238",
+      "module": "MeanInterval",
+      "object": "5e5f3ad4fb84af06fd57f7126d830fef3c87ec7cb2bde059c5f428b47142236c",
+      "replay": "7ef4e66ca986268c0503eedb330af95b51a52e41ca775f14b168b8df337987ae",
+      "source": "0c1482148870e7f87afd21fb7afabba9a937d21e013a9b89c821e13d8a384616"
+    },
+    "physical/second/MeanSlack": {
+      "checks": {
+        "EdenSlack.exp_upper": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenSlack.log_lower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenSlack.price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "EdenScalar": "cb80da9f2ae22d84957f0acf041f8f1d8d98af07c97fc5b4d2a7482a67add87e"
+      },
+      "log": "afc2084bef9ce75869bf08112ec38606f2f77ee584be22dd1c113dde0a865cf6",
+      "module": "MeanSlack",
+      "object": "ee253c149ec9a67cfd45deb476438e48fa48bb839ae3b6b34e55ae2b4da573ac",
+      "replay": "761253b7243c8db627877833741e266479aadf4f0528b7b2c85ef08c65227628",
+      "source": "c5816146589795721dd25bc6b41405c98c04a51baef4898e26a757f4d973c9c8"
+    },
+    "physical/second/WalkHarris": {
+      "checks": {
+        "EdenWalk.exact_from_tails": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.harris": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.joint_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.pair_on_graph": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.point_covers_line": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "T2Raw": "a21ad4801cf60261e8d6686055d042ca9b9069e1eb018e4af89558e2ffce7ee1",
+        "WalkClaims": "b37530df5a9ab664f8a5dea23fa79eb4e10a92999ecc9f10c173d7696a50447f"
+      },
+      "log": "e87977bd2d996e787cd525d12708508a9ab14c575b6cd29f158bb5cc51680026",
+      "module": "WalkHarris",
+      "object": "66be1aa00bc3dd49ec69298b7574d294bf5c382c5288ba7b1a1850f59dd9e03e",
+      "replay": "87322466bda5c1f31845f8f6115d59452c9c4de4286883dcdaa0d0c920882ae0",
+      "source": "6543f9b6df1d9eb18c995eeac506ec8c2595e23144e06d17a408d3585570ebd2"
+    },
+    "physical/second/WalkTwo": {
+      "checks": {
+        "EdenWalk.five": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.joint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.second": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.stronger": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.via_five": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "ReviewTwo": "ca023a5c3264037f25111671414f2d4b0c251075db253509bb3a69ee7f50f193",
+        "WalkHarris": "66be1aa00bc3dd49ec69298b7574d294bf5c382c5288ba7b1a1850f59dd9e03e"
+      },
+      "log": "2dedb3cf6fd7fefbe18c0be11db31b5633fcc6172467436b4d35ddfe6f727680",
+      "module": "WalkTwo",
+      "object": "959e7f72a6e7b009de224e455a1b4546a06dde5086ab861b6d1daa02c8abfe40",
+      "replay": "c6bc3505bc25bd4dc66f2f50c2a3bd29b284958687e27763561346dfc29f35e4",
+      "source": "82590fd339e7a6d6818d0804fc320e92af45994cbbf7636a2a5ebf82ecd5ec04"
+    },
+    "physical/second/Witness5064": {
+      "checks": {
+        "Witness5064.digits": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Witness5064.numerical_price": [
+          "propext"
+        ],
+        "Witness5064.packed_entry": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Witness5064.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Witness5064.physical": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Witness5064.slack": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "TiltLink": "5150eb1f1dd23ff7178a12e27929a9c3f84db988481f020eb85507efbe7ed694",
+        "TiltSeg1266": "143044177dc6f0dd2427ee115b59b2dc27815318e58119ba26899468d523ec40"
+      },
+      "log": "9db83779e658e43ef04e3b2730e8fed37eabe0e51b0e7bc64dd8d96397ee5975",
+      "module": "Witness5064",
+      "object": "f0aab2ce9a14e8fdd2aabe5812360c9ca7ef81eeb43d90ea5d980208a6d925eb",
+      "replay": "3ca2184510e9ba92df2d880a960abfcb68d4a1b1567f28d279d0006c8acab8a5",
+      "source": "44f0cb51e94972504ac84f2731792418c2ceb9c3dbefaaa955c56d158d44c620"
+    },
+    "physical/third/WalkThree": {
+      "checks": {
+        "EdenWalk.million": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenWalk.third": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "imports": {
+        "InMean": "449510906ea0bff2c971786e01b54b5a35d846aaf0247fb114d564f2018737ef",
+        "ReviewThree": "c8a875b5f55e99c148449448f9415739378f9876fb227697f1750f5b6d8918a6",
+        "WalkClaims": "b37530df5a9ab664f8a5dea23fa79eb4e10a92999ecc9f10c173d7696a50447f"
+      },
+      "log": "ceba5c0c42c7e21a4db9f51c4419c0fbd001042de1677e3d3f60413ef683dd63",
+      "module": "WalkThree",
+      "object": "ec15bcd4ba97279a295d3fd1176c053e1bbbb30e394329f2de2740f08aa82e6c",
+      "replay": "ff5098fcebc5175e92a410b1eefc5c750304504e4a4841ee9937ce7ffbea088f",
+      "source": "5d71ca94264bb9983115d376868cb60e8504e0ba67ccb57da7ad4c12650612c7"
+    },
+    "v3/TheoremTwo": {
+      "checks": {
+        "EdenFiniteDistance.checked": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.joint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.previous": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.tails": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.theorem2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "log": "86debf84dcba836582b3af2c97556dcedf1e8ea29f5b579a70cd4dc9c2e678de",
+      "module": "TheoremTwo",
+      "object": "1a08c2698e3e46f340338fc27319f49caede311a773c347a0fef67f5703c256d",
+      "source": "dd8c5cf1b624c5e6b0860d5aa7977b5c6bffd4bc3b99485b2c4ec47e0d7d5ceb"
+    },
+    "v3/TheoremTwoAudit": {
+      "checks": {
+        "EdenFiniteDistance.checked": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.early": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.events": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.joint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.line_integrable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.point_integrable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.previous": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.tails": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.theorem2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenT2.mean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenT2Literal.same_five": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenT2Literal.same_intervals": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenT2Review.minimum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenT2Review.original_environment": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "log": "11070e82469427a4470439190d27c99ec3c3c5e54d6989ee82a6ee3ecdf14b6a",
+      "module": "TheoremTwoAudit",
+      "object": "7a2362906229a9cb235acfce2e828f12ed53b43a329beef812e55439116cf4e4",
+      "source": "fbac267d85cee7e0f3cf464978e3a2b3a60a2a76e01a91eddc9c3a66c702996c"
+    },
+    "v3/TheoremTwoMargins": {
+      "checks": {
+        "EdenFiniteDistance.comparison": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.earlier_level": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenFiniteDistance.stronger": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "log": "c634774ab45304fc441d82840dfe68fdcabcbe5793efde6b986f40c7373605a5",
+      "module": "TheoremTwoMargins",
+      "object": "4dbf08b34e43625a596376792334b9508ffd249c72dcc946f2ce88670d54206c",
+      "source": "9a89a7d7ce2c96e5b3fc9bef8fe441ed2e493ea36514238315f7869cdbb74e03"
+    },
+    "v3/TiltAudit": {
+      "checks": {
+        "EdenMoment.all_checked": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenMoment.flat": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenMoment.leader": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenMoment.rangeU": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenMoment.rows": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "EdenMoment.seedMean": [
+          "propext"
+        ],
+        "EdenMoment.seedMeanLe": [
+          "propext"
+        ]
+      },
+      "log": "ee1f3381742a96c2685458ed8a537e5c5bec143bb5fe03dd0456000cd9b17f54",
+      "module": "TiltAudit",
+      "object": "ab139c0a7dbb326ed1c6ceab2fe9af86ec89c47b716363bc51e43f9dc766d16d",
+      "source": "3bdff7d08d349b0e25272176bbf26a53e25aec42c2b1ae50f9b7300c07e8c62e"
+    }
+  },
+  "full": true,
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mutations": 156,
+  "reports": 129
+}

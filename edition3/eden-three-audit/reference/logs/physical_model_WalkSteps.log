@@ -1,0 +1,7 @@
+EdenWalk.step_line_minimum :
+  ∀ᵐ (w : Edge → ℝ) ∂EdenCommon.P, ∀ (n : ℕ), ∃ j d, 0 + displacement d = (↑n, j) ∧ pathCost w 0 d = EdenCommon.L n w
+EdenWalk.closed_crossing :
+  ∀ᵐ (w : EdenCommon.Field) ∂EdenCommon.P,
+    ∀ (n : ℕ) (a : ℝ), EdenCommon.L n w ≤ a ↔ ∃ j d, 0 + displacement d = (↑n, j) ∧ pathCost w 0 d ≤ a
+'EdenWalk.step_line_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.closed_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]

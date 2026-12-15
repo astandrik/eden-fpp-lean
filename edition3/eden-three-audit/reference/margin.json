@@ -1,0 +1,47 @@
+{
+  "coverage": "margin",
+  "main": {
+    "canonical_sha256": "abdc034b1da2602465fb5ed1ade1e47e5a0597be65160253e3c73c873287a96d",
+    "edges": 1344152,
+    "kinds": {
+      "ctor": 31,
+      "def": 20734,
+      "inductive": 27,
+      "nat": 13829,
+      "rec": 5,
+      "thm": 46553
+    },
+    "modules": 2154,
+    "nodes": 81179
+  },
+  "root": "EdenSlack.walk_mean",
+  "targets": [
+    "EdenSlack.walk_mean"
+  ],
+  "whole": {
+    "canonical_sha256": "abdc034b1da2602465fb5ed1ade1e47e5a0597be65160253e3c73c873287a96d",
+    "edges": 1344152,
+    "kinds": {
+      "ctor": 31,
+      "def": 20734,
+      "inductive": 27,
+      "nat": 13829,
+      "rec": 5,
+      "thm": 46553
+    },
+    "modules": 2154,
+    "nodes": 81179
+  },
+  "witnesses": [
+    "EdenSlack.finite_mean",
+    "EdenSlack.price",
+    "EdenSlack.log_lower",
+    "EdenSlack.exp_upper",
+    "EdenT2.mean_of_lower",
+    "EdenT2.side_mean",
+    "EdenT2.clipped_neg",
+    "EdenT2.point_lower",
+    "EdenBatch.AllBlocks",
+    "EdenWalk.mean"
+  ]
+}

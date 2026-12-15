@@ -1,0 +1,8 @@
+EdenWalk.precise_mean :
+  384334085775197 / 1000000000 < ∫ (w : EdenWalk.Field), EdenWalk.point 1000000 w ∂EdenWalk.law ∧
+    ∫ (w : EdenWalk.Field), EdenWalk.point 1000000 w ∂EdenWalk.law ≤ 43750757932 / 10 ^ 5
+EdenWalk.precise_steps :
+  384334085775197 / 1000000000 < ∫ (w : EdenCommon.Field), EdenCommon.T 1000000 w ∂EdenCommon.P ∧
+    ∫ (w : EdenCommon.Field), EdenCommon.T 1000000 w ∂EdenCommon.P ≤ 43750757932 / 10 ^ 5
+'EdenWalk.precise_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWalk.precise_steps' depends on axioms: [propext, Classical.choice, Quot.sound]

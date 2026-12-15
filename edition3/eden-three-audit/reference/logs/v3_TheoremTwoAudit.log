@@ -1,0 +1,33 @@
+EdenFiniteDistance.early : P.real {w | L w ≤ 384326} ≤ 17615828 / 10 ^ 12
+EdenT2.mean :
+  3843339737 / 10000 ≤ ∫ (w : (ℤ × ℤ) × Bool → ℝ), EdenTails.rawPoint 1000000 w ∂EdenTails.rawLaw ∧
+    ∫ (w : (ℤ × ℤ) × Bool → ℝ), EdenTails.rawPoint 1000000 w ∂EdenTails.rawLaw ≤ 437508362247 / 10 ^ 6
+EdenFiniteDistance.tails :
+  P.real {w | L w ≤ 384326} ≤ 17615828 / 10 ^ 12 ∧
+    P.real {w | 435712 ≤ L w} ≤ 4942221280 / 10 ^ 12 ∧
+      P.real {w | 439102 ≤ T w} ≤ 4959512103 / 10 ^ 12 ∧
+        P.real {w | 435810 ≤ L w} ≤ 1253343628 / 10 ^ 12 ∧ P.real {w | 439165 ≤ T w} ≤ 3660463391 / 10 ^ 12
+EdenFiniteDistance.theorem2 :
+  (3843339737 / 10000 ≤ ∫ (w : (ℤ × ℤ) × Bool → ℝ), T w ∂P ∧
+      ∫ (w : (ℤ × ℤ) × Bool → ℝ), T w ∂P ≤ 437508362247 / 10 ^ 6) ∧
+    995040162892 / 10 ^ 12 ≤ P.real {w | 384326 ≤ L w ∧ L w ≤ 435712} ∧
+      995022872069 / 10 ^ 12 ≤ P.real {w | 384326 ≤ T w ∧ T w ≤ 439102} ∧
+        995073164971 / 10 ^ 12 ≤ P.real {w | (384326 ≤ L w ∧ L w ≤ 435810) ∧ 384326 ≤ T w ∧ T w ≤ 439165}
+EdenFiniteDistance.joint :
+  995073164971466637122548 / 10 ^ 24 ≤ P.real {w | (384326 ≤ L w ∧ L w ≤ 435810) ∧ 384326 ≤ T w ∧ T w ≤ 439165}
+EdenFiniteDistance.previous :
+  999899983576 / 10 ^ 12 ≤ P.real {w | (384327 ≤ L w ∧ L w ≤ 436800) ∧ 384327 ≤ T w ∧ T w ≤ 440165}
+'EdenFiniteDistance.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenT2.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.previous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenT2Literal.same_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenT2Literal.same_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenT2Review.original_environment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenT2Review.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.events' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.point_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFiniteDistance.line_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]

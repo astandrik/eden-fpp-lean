@@ -1,0 +1,27 @@
+{
+  "matrix_sha256": "71d864078d34914df5aadd8c59e9966fa4bc2bbf57adf52166680b5fb80a5a45",
+  "primary": {
+    "max_rss_bytes": 7941259264,
+    "max_seconds": 48.474,
+    "median_seconds": 14.539,
+    "p95_seconds": 25.607,
+    "peak_index": 145,
+    "segments": 1642,
+    "slowest_index": 795,
+    "sum_seconds": 23835.343
+  },
+  "repeat": {
+    "max_rss_bytes": 7949205504,
+    "max_seconds": 53.685,
+    "median_seconds": 10.6335,
+    "p95_seconds": 28.021,
+    "peak_index": 1026,
+    "segments": 1642,
+    "slowest_index": 571,
+    "sum_seconds": 21633.371
+  },
+  "scope": "One receipt per segment. No pause, scheduling overhead or compilation of other modules included.",
+  "states": 107586808,
+  "sum_primary_cpu_seconds": 18736.341,
+  "words": 13448351
+}

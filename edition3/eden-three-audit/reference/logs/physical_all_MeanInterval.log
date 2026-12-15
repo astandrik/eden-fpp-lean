@@ -1,0 +1,4 @@
+EdenSlack.finite_mean : ∫ (w : EdenCommon.Field), EdenCommon.T 1000000 w ∂EdenCommon.P ≤ 43750757932 / 10 ^ 5
+EdenSlack.walk_mean : ∫ (w : EdenWalk.Field), EdenWalk.point 1000000 w ∂EdenWalk.law ≤ 43750757932 / 10 ^ 5
+'EdenSlack.finite_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenSlack.walk_mean' depends on axioms: [propext, Classical.choice, Quot.sound]

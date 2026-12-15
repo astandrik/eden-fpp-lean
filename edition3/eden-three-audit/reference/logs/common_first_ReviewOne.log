@@ -1,0 +1,12 @@
+EdenReviewOne.first : ∃! μ, First μ ∧ Limit μ
+EdenReviewOne.original_bounds : First (actualSourceTimeConstant (latticeEmbed (1, 0)))
+EdenReviewOne.target :
+  1153 / 3000 < actualSourceTimeConstant (latticeEmbed (1, 0)) ∧
+    actualSourceTimeConstant (latticeEmbed (1, 0)) < 87 / 200
+'EdenReviewOne.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenReviewOne.original_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenReviewOne.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.lower_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenBatch.AllBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.unique_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPaper.eden_fpp_time_constant_z2' depends on axioms: [propext, Classical.choice, Quot.sound]
