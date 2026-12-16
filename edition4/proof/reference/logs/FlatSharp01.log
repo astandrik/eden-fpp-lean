@@ -1,0 +1,7 @@
+EdenForty.sharp_lower_of_planes01 (verified : ∀ (d : Fin 17), EdenForty.Passed01 ↑d) :
+  400150651079 / 10 ^ 12 < EdenAxis.mu
+'EdenForty.central_sharp01' depends on axioms: [propext]
+'EdenForty.free_sharp01' depends on axioms: [propext]
+'EdenForty.table_sharp01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.initial_sharp01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.sharp_lower_of_planes01' depends on axioms: [propext, Classical.choice, Quot.sound]

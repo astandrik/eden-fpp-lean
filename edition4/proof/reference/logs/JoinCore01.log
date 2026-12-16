@@ -1,0 +1,1 @@
+'EdenForty.Join.int_symm' depends on axioms: [propext, Quot.sound]

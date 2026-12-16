@@ -1,0 +1,20 @@
+EdenForty.Million.four_tails_of_lower (lo : 400150651079 / 10 ^ 12 < EdenAxis.mu) :
+  IndependentAxis.law.real {w | IndependentAxis.line 1000000 w < 395000} ≤ 8000000 * (1 / 2 ^ 48) ∧
+    IndependentAxis.law.real {w | 418000 < IndependentAxis.passage 1000000 w} ≤ 1564 / 100000000 ∧
+      IndependentAxis.law.real {w | IndependentAxis.line 1000000 w < 389600} ≤ 8000000 * (1 / 2 ^ 204) ∧
+        IndependentAxis.law.real {w | 425250 < IndependentAxis.passage 1000000 w} ≤ 1 / 2 ^ 180
+EdenForty.Million.windows_of_lower (lo : 400150651079 / 10 ^ 12 < EdenAxis.mu) :
+  (99998433 / 100000000 ≤
+        IndependentAxis.law.real
+          {w | 395000 ≤ IndependentAxis.line 1000000 w ∧ IndependentAxis.line 1000000 w ≤ 418000} ∧
+      99998433 / 100000000 ≤
+        IndependentAxis.law.real
+          {w | 395000 ≤ IndependentAxis.passage 1000000 w ∧ IndependentAxis.passage 1000000 w ≤ 418000}) ∧
+    1 - 1 / 10 ^ 54 ≤
+        IndependentAxis.law.real
+          {w | 389600 ≤ IndependentAxis.line 1000000 w ∧ IndependentAxis.line 1000000 w ≤ 425250} ∧
+      1 - 1 / 10 ^ 54 ≤
+        IndependentAxis.law.real
+          {w | 389600 ≤ IndependentAxis.passage 1000000 w ∧ IndependentAxis.passage 1000000 w ≤ 425250}
+'EdenForty.Million.four_tails_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Million.windows_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+EdenForty.Packed.fastLine_correct (d : ℕ) (m : EdenForty.Packed.Terms)
+  (hm : EdenForty.Packed.spread (-↑d) EdenForty.Packed.firstTable = m) (a : EdenForty.Atm) :
+  EdenForty.Packed.lineTarget d a ≡ EdenForty.Packed.fastLine d m a [ZMOD EdenForty.Packed.radix ^ 399]
+EdenForty.Packed.fastTarget_correct (d : ℕ) (m : EdenForty.Packed.Terms)
+  (hm : EdenForty.Packed.spread (-↑d) EdenForty.Packed.firstTable = m) (i : ℕ) :
+  EdenForty.Packed.target d i ≡ EdenForty.diffZ01 (-↑d - 61) i (EdenForty.Packed.fastLine d m) [ZMOD
+    EdenForty.Packed.radix ^ 399]
+'EdenForty.Packed.fastLine_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.fastTarget_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+EdenPrice.certified_of_coverage (d : ℕ) (A : ℕ → ℕ → ℤ) (gs : EdenPrice.Cover01.Groups)
+  (paths : ℕ → EdenPrice.Cover01.Route) (covered : EdenPrice.Cover01.Covered d gs paths)
+  (tests :
+    ∀ row ∈ List.flatten gs,
+      ∀ k < 156, row.2.2.2.testBit k = true → EdenPrice.BlockBound d A row.1 row.2.1 k row.2.2.1) :
+  EdenPrice.Certified EdenPrice.g01 d A
+'EdenPrice.certified_of_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

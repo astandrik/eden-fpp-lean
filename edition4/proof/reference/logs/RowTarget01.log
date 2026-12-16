@@ -1,0 +1,6 @@
+EdenForty.Packed.target_pow (d i : ℕ) :
+  EdenForty.Packed.target d i = ∑ j ∈ Finset.range 399, EdenForty.matrixZ01 d i j * 2 ^ (640 * j)
+EdenForty.Packed.target_diff (d i : ℕ) :
+  EdenForty.Packed.target d i = EdenForty.diffZ01 (-↑d - 61) i (EdenForty.Packed.lineTarget d)
+'EdenForty.Packed.target_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.target_diff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+EdenForty.edge01_eq (i : ℤ) (a b : EdenForty.Atm) :
+  EdenForty.edge01 i a b = ↑(EdenForty.edgeInt01 i a b) / ↑EdenForty.fd01
+EdenForty.contact01_eq (i j : ℤ) (a b : EdenForty.Atm) :
+  EdenForty.contact EdenForty.g01 EdenForty.join01 EdenForty.edge01 i j a b =
+    ↑(EdenForty.contactInt01 i j a b) / ↑EdenForty.cd01
+'EdenForty.fd01_eq' depends on axioms: [propext]
+'EdenForty.cd01_eq' depends on axioms: [propext]
+'EdenForty.jumpSum01_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.edge01_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.part01_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.contact01_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

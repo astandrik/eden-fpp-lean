@@ -1,0 +1,29 @@
+{
+ "catalog": "62c785ae4776cc61683060f89cefba9d075aaadd8d9aaacb69e56249e9001902",
+ "compilation_manifest": "6416be42352ef4fc82a295bebbb1422ee53266151b8069ca57dfcebe55788527",
+ "external": "d085ea88c55292255bb814fb5df53736e5728608cc93f72439ed57538b0e80e2",
+ "foundation": {
+  "base": "28ea851f2f1513828c91ecd7d7d5ade94677ee8fd07535c75444a97e1cc178e6",
+  "build": "eea3eaa93145994c2543f960246fa6b14e8f1bbcc5ec28602eff933efc5846ec",
+  "changed": [
+   "README.md",
+   "SHA256SUMS",
+   "eden-fpp-v4.tex"
+  ],
+  "files": 298
+ },
+ "foundation_replay": {
+  "build": "e855459aa08ee468bca9a1cf760b03582e21f130de7814de2c05a6001ea75159",
+  "checker": "9b9a22ecb11e8e5962ddfa09ed547851e599495e7eeb5eba2ee82ccf5ec930a1",
+  "inputs": 226,
+  "log": "b1d91a262552ff7b9b4eb5c19a1e2826fb33d96aa029389ef16c0d282561bc12",
+  "modules": 337,
+  "seconds": 11492.365,
+  "target": "ArticleV4",
+  "theorem": "IndependentAxis.enclosure"
+ },
+ "lean_files": 498,
+ "public_manifest": "e2d53fe605965de28553e139938c9fb6a21190e7e68041e3f5006c4bb6987f95",
+ "result": "07b479e75ef6cd15a8c99ff1bb621270e8c3b6a1e0126ae7eb938dbbe741027b",
+ "reviewed_inputs": "046abf41a8e0f54404d8be276078ba2f36179d685146e90fc9dfd921e0cbe0c3"
+}

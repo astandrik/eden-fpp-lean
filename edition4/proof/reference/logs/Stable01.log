@@ -1,0 +1,14 @@
+EdenForty.act_g01_low (i : ℤ) (hi : i ≤ -16) (x : EdenForty.Atm) (f : EdenForty.Atm → ℝ)
+  (low : ∀ (p : EdenForty.Pt), p.1 ≤ -12 → f (some p) = f none) :
+  EdenForty.act (EdenForty.g01 i x) f = EdenForty.act (EdenForty.g01 (-16) x) f
+EdenForty.g01_left_stable (i : ℤ) (hi : i ≤ -16) (x : EdenForty.Atm) (f : EdenForty.Atm → ℝ) :
+  (EdenForty.act (EdenForty.g01 i x) fun a => EdenForty.act (EdenForty.g01 0 a) f) =
+    EdenForty.act (EdenForty.g01 (-16) x) fun a => EdenForty.act (EdenForty.g01 0 a) f
+EdenForty.g01_right_stable (i : ℤ) (hi : i ≤ -15) (x : EdenForty.Atm) (f : EdenForty.Atm → ℝ) :
+  (EdenForty.act (EdenForty.g01 0 x) fun a => EdenForty.act (EdenForty.g01 i a) f) =
+    EdenForty.act (EdenForty.g01 0 x) fun a => EdenForty.act (EdenForty.g01 (-16) a) f
+'EdenForty.table01_tail' depends on axioms: [propext, Quot.sound]
+'EdenForty.act_g01_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.act_g01_low_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.g01_left_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.g01_right_stable' depends on axioms: [propext, Classical.choice, Quot.sound]

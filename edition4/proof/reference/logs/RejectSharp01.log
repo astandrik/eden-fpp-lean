@@ -1,0 +1,3 @@
+'EdenForty.Controls.too_small_on_free' depends on axioms: [propext]
+'EdenForty.Controls.passes_all_centers' depends on axioms: [propext]
+'EdenForty.Controls.shift_must_count_channels' depends on axioms: [propext]

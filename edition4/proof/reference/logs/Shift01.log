@@ -1,0 +1,3 @@
+'EdenForty.contact01_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.pairPrice01_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.pairPrice01_flip' depends on axioms: [propext, Classical.choice, Quot.sound]

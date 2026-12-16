@@ -1,0 +1,8 @@
+'EdenPrice.Cover01.spreadGroups_eq' depends on axioms: [propext]
+'EdenPrice.Cover01.spreadCovered' depends on axioms: [propext, Quot.sound]
+EdenPrice.certified_of_spreadPlan (A : ℕ → ℕ → ℤ)
+  (tests :
+    ∀ row ∈ EdenPrice.spreadPlan,
+      ∀ k < 156, row.2.2.2.testBit k = true → EdenPrice.BlockBound 16 A row.1 row.2.1 k row.2.2.1) :
+  EdenPrice.Certified EdenPrice.g01 16 A
+'EdenPrice.certified_of_spreadPlan' depends on axioms: [propext, Classical.choice, Quot.sound]

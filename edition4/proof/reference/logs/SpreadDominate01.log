@@ -1,0 +1,3 @@
+'EdenPrice.envelope_spread01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.twice_envelope01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.spreadBlock_to_padded' depends on axioms: [propext, Classical.choice, Quot.sound]

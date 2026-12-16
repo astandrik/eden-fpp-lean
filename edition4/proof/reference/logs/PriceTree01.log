@@ -1,0 +1,5 @@
+'EdenPrice.Cover01.root_has' depends on axioms: [propext]
+'EdenPrice.Cover01.children' depends on axioms: [propext, Quot.sound]
+'EdenPrice.Cover01.progress' depends on axioms: [propext, Quot.sound]
+'EdenPrice.Cover01.terminal' depends on axioms: [propext, Quot.sound]
+'EdenPrice.Cover01.singleton' depends on axioms: [propext, Quot.sound]

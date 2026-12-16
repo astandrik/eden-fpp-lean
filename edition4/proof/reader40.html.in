@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>Eden FPP · Two fifths · Lean 4.33.1</title>
+<style>
+:root{color-scheme:light;--text:#142f34;--muted:#486363;--ink:#08434b;--green:#00675d;--light:#eff7f3;--line:#c5d6d4;--accent:#f6cb80}
+*{box-sizing:border-box}body{font:16px/1.48 -apple-system,system-ui,sans-serif;background:#f6f7f3;color:var(--text);margin:0}
+main,header>div{max-width:1260px;padding:22px 4vw;margin:auto}header{background:#0b373e;color:#eef8f3}
+header>div{padding-top:32px;padding-bottom:24px}
+header .top{font:600 12px/1.3 system-ui;letter-spacing:.16em;color:var(--accent)}
+h1{font-size:clamp(28px,3.8vw,42px);line-height:1.15;letter-spacing:-.03em;margin:12px 0}
+h2{font-size:20px;line-height:1.3;margin:0 0 10px}p{margin:8px 0}header p{max-width:76ch;color:#d4e4e0}
+#totals{display:flex;flex-flow:row wrap;gap:12px 40px;margin-top:18px;border-top:1px solid #416369;padding-top:16px}#totals div{color:#bbd7d1;font-size:13px}
+#totals b{font-size:25px;display:block;font-weight:600;letter-spacing:-.01em;color:white;font-variant-numeric:tabular-nums}
+section{margin-bottom:20px}button,input{font:inherit;line-height:1.28;border:1px solid var(--line);border-radius:8px;color:var(--ink);background:white;padding:8px 11px;max-width:100%;overflow-wrap:anywhere}
+button{cursor:pointer}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ecac41;outline-offset:3px}
+button:hover{background:#e2f1e9;border-color:var(--green)}button[aria-current="true"],button.action{background:var(--green);border-color:var(--green);color:white}
+.panel{padding:18px 20px;background:white;border-radius:12px;border:1px solid var(--line);overflow-wrap:anywhere}
+.muted{font-size:14px;color:var(--muted)}
+nav,#found,#trail,#blocks{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#quick{margin-bottom:18px}#quick button{font-size:14px}
+.toolbar{display:flex;flex-flow:row wrap;gap:10px 24px;align-items:end;justify-content:space-between}
+.toolbar>div{flex:1 1 270px}label{font-weight:600;font-size:14px;display:block;margin-bottom:6px}
+#query{width:100%}#jump{display:flex;gap:8px}#block{flex:1;min-width:88px}#found:not(:empty),#blocks:not(:empty){margin-top:14px}
+#feedback{color:#794600;margin-top:6px;overflow-wrap:anywhere;font-size:14px}
+#decl{background:#f0f7f3;border:1px solid #b2d8ca}#symbol{font-family:ui-monospace,Menlo,monospace;font-size:clamp(18px,2.1vw,25px);letter-spacing:-.03em;color:#013d44}
+#trail button,#found button,#blocks button{font-size:13px;text-align:left}#trail{line-height:1.2;color:#697d7b}
+summary{font-weight:600;cursor:pointer;margin:12px 0 8px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:430px;overflow:auto;background:#102e35;color:#eff8f5;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border-radius:9px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.dep{max-height:400px;overflow-y:auto}
+.dep button{text-align:left;display:block;width:100%;border:0;border-bottom:1px solid #dde5e2;border-radius:0;font:13px/1.45 ui-monospace,Menlo,monospace;padding:9px 5px}
+table{width:100%;border-spacing:0;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+td,th{padding:10px 8px;border-bottom:1px solid #dfe9e6;vertical-align:middle;text-align:right}
+td:first-child,th:first-child{text-align:left}th{font-size:13px;color:var(--muted)}
+td button{font-size:14px;text-align:left}td:last-child{font-weight:600}
+.scroll{overflow:auto}footer{margin:0 0 30px;overflow-wrap:anywhere}#hash{font-family:ui-monospace,Menlo,monospace;font-size:12px}
+[hidden]{display:none!important}@media(max-width:780px){.grid{grid-template-columns:minmax(0,1fr)}.panel{padding:14px}td,th{padding:9px 4px}td button{padding:6px}.toolbar>div{flex-basis:100%}}
+@media print{body{background:white}header,header p,header .top,#totals div,#totals b{background:white;color:black}.grid{display:block}.toolbar,#quick,#found,#blocks{display:none}.dep,pre{max-height:none;overflow:visible}}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:12px}
+.summary>div{background:var(--light);border-left:4px solid var(--green);padding:14px}
+.summary span{display:block;font-size:14px;color:var(--muted);margin-bottom:2px}
+.summary b{color:var(--ink);font-size:clamp(14px,1.6vw,18px);font-variant-numeric:tabular-nums}
+#block{width:10ch}
+@media(max-width:600px){#totals{display:grid;grid-template-columns:1fr 1fr}#query{min-width:0}.panel{min-width:0}nav button{max-width:100%}}
+
+#family,#selector{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#selector button{min-width:42px;font-variant-numeric:tabular-nums}
+#family button[aria-current=true]{font-weight:600}
+#numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
+#numbers button{text-align:left;border-left:5px solid var(--green);padding:14px 15px}
+#numbers button:last-child{border-left-color:#b47218}
+#numbers span{display:block;font-size:14px}
+#numbers b{display:block;font-size:clamp(16px,2vw,21px);font-weight:600;margin:7px 0;font-variant-numeric:tabular-nums}
+#focus{margin:12px 0 0;font-variant-numeric:tabular-nums}
+#quick,#numbers{margin-bottom:16px}
+#selector{margin-top:10px}
+#hash,#owner,#trail,#focus{overflow-wrap:anywhere}
+#feedback{margin-top:6px} a{color:var(--green);text-underline-offset:.2em}
+@media(max-width:580px){main,header>div{padding-left:13px;padding-right:13px}.panel{padding:13px}#totals{gap:12px 24px}#selector button{min-width:39px}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--text:#e5f4ed;--ink:#cef0e3;--muted:#b5cfc7;--green:#68d1ba;--line:#315b58}
+body{background:#101b1e}header{background:#12363a}#decl,.panel{background:#172a2e;border-color:var(--line)}
+#symbol{color:var(--ink)}#feedback{color:var(--accent)}#trail{color:var(--muted)}
+input,button{background:#1b3337}button:hover{background:#295050}button[aria-current="true"],button.action{color:#0d2a2b}
+pre{background:#0e1e22;color:#e6f5eb}}
+
+#locale{float:right;font-size:.94rem;min-width:48px}header h1{clear:both}
+#origin{width:100%;max-width:100%;padding:.55rem;border-radius:6px;color:inherit;background:transparent;border:1px solid var(--line);font-size:15px}
+#numbers{grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr))}
+#numbers button b{overflow-wrap:anywhere;letter-spacing:-.02em}
+#numbers button:nth-child(2){border-left-color:#b47218}
+#numbers button:last-child{border-left-color:var(--green)}
+#query,#symbol,pre,#owner,.grid .dep button{overflow-wrap:anywhere;word-break:break-word}
+#query{width:100%}#feedback{overflow-wrap:anywhere}
+.toolbar>div{min-width:0}
+#routeLabel{display:block;margin:8px 0}
+#status{font-weight:600;letter-spacing:.04em}
+#trail button{font-size:14px;max-width:100%;text-align:left}
+#focus{font-size:14px;color:var(--muted)}
+.dep button{display:block;max-width:100%;font-family:ui-monospace,Menlo,monospace;font-size:13px;text-align:left}
+.dep button small{display:block;color:var(--muted);font:12px/1.4 system-ui}
+section{min-width:0}#decl{scroll-margin-top:12px}
+#reader pre{font-size:13px;white-space:pre-wrap}
+#langrow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+@media(pointer:coarse){button,select,input{min-height:44px}}
+button[aria-current="true"]{font-weight:650;text-decoration:underline;text-underline-offset:3px}#selector button{min-width:42px}#found button{max-width:100%;overflow-wrap:anywhere}
+</style></head>
+<body>
+<header><div>
+<div id="langrow"><div class="top">EDEN FPP &nbsp; / &nbsp; TWO FIFTHS &nbsp; / &nbsp; LEAN 4.33.1</div>
+<button id="locale" type="button">Русский</button></div>
+<h1 id="heading">Axial passage time on ℤ²</h1>
+<p id="intro"></p>
+<div id="totals"></div>
+</div></header>
+<main>
+<section id="numbers">
+<button id="toLower"><span id="l1"></span><b>0.400150651079 &lt; μ</b><span id="l2"></span></button>
+<button id="toUpper"><span id="h1"></span><b>μ &lt; 0.409959141001622</b><span id="h2"></span></button>
+<button id="toMillion"><span id="m1"></span><b>395 000 ≤ L ≤ T ≤ 418 000</b><span id="m2"></span></button>
+</section>
+<nav id="quick"></nav>
+<section class="panel">
+<div class="toolbar">
+<div><label for="query" id="look"></label>
+<input id="query" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="EdenForty.lower"></div>
+<div id="family"><button id="lo"></button><button id="hi"></button><button id="later"></button></div>
+</div>
+<div id="feedback" role="status"></div><div id="found"></div>
+<div id="selector"></div>
+<p id="focus" aria-live="polite"></p>
+</section>
+<section class="panel" id="decl">
+<h2 id="symbol" aria-live="polite"></h2>
+<p class="muted" id="owner"></p>
+<label for="origin" id="routeLabel"></label>
+<select id="origin"></select>
+<div id="trail"></div>
+<details id="reader"><summary id="openSource"></summary><pre id="code"></pre></details>
+</section>
+<div class="grid">
+<section class="panel"><h2 id="dependencies"></h2><div class="dep" id="down"></div></section>
+<section class="panel"><h2 id="dependents"></h2><div class="dep" id="up"></div></section>
+</div>
+<footer class="muted"><p id="help"></p><p id="boundary"></p><p id="hash"></p></footer></main>
+<script>
+"use strict";
+const DB=%%PAYLOAD%%;
+const {rows,modules,quick,stats,src,anchors}=DB, el=id=>document.getElementById(id);
+let ru=(navigator.language||"").startsWith("ru"), side=0, gap=0, selected=anchors[0], root=anchors[0];
+const lang=(r,e)=>ru?r:e, num=x=>x.toLocaleString(ru?"ru-RU":"en-US");
+const ids=new Map(rows.map((x,i)=>[x[0],i]));
+const parents=rows.map(()=>[]);
+for (let i=0;i<rows.length;i++)for (const [child,k] of rows[i][3])parents[child].push([i,k]);
+function bfs(i,body=false){
+ const queue=[i], p=new Int32Array(rows.length).fill(-1);
+ p[i]=i;
+ for(let x=0;x<queue.length;x++)for(const [j,kind] of rows[queue[x]][3]){
+   if(p[j]!==-1 || (body && kind!=="B" && kind!=="V"))continue;
+   p[j]=queue[x];queue.push(j);
+ }
+ return p
+}
+const trees=new Map(anchors.map(i=>[i,[bfs(i),bfs(i,true)]]));
+function trail(i,r){
+ const [all,proof]=trees.get(r), body=proof[i]!==-1, tree=body?proof:all;
+ if(tree[i]===-1)throw Error("Unreachable");
+ const path=[i];
+ while(tree[i]!==i){i=tree[i];path.push(i)}
+ return [path.reverse(),body]
+}
+function mark(id,txt){el(id).textContent=txt}
+function choose(i){
+ if(Number.isInteger(i) && i>=0 && i<rows.length){
+  if(location.hash==="#"+i)show(i);else location.hash="#"+i;
+ }
+}
+function button(i,text=rows[i][0]){
+ const b=document.createElement("button");
+ b.textContent=text;b.type="button";
+ b.setAttribute("aria-label",text+" · "+modules[rows[i][1]]+" · "+rows[i][0]);
+ b.onclick=()=>choose(i);
+ return b
+}
+function nameOfKind(k){
+ const d={B:["Тип и тело","Type and body"],V:["Тело","Body"],T:["Тип","Type"],S:["Структура","Structure"]};
+ return lang(...d[k])
+}
+function list(box,items){
+ box.replaceChildren();let j=0;
+ function more(){
+  const end=Math.min(items.length,j+40);
+  for(;j<end;j++){
+   const [i,k]=items[j],b=button(i),note=document.createElement("small");
+   note.textContent=nameOfKind(k)+" · "+modules[rows[i][1]];b.append(note);
+   box.append(b)
+  }
+  if(j<items.length){const b=document.createElement("button");
+    b.textContent=lang("Ещё","More")+" · "+num(items.length-j);
+    b.onclick=()=>{b.remove();more()};box.append(b)}
+ }
+ more()
+}
+function show(i){
+ if(!Number.isInteger(i)||i<0||i>=rows.length)i=anchors[0];
+ selected=i;
+ const [n,m,k,down]=rows[i],mod=modules[m],up=parents[i];
+ mark("symbol",n);
+ const status=src[m]?lang("текст в комплекте","source included"):
+      lang("сверить по архиву","see proof archive");
+ mark("owner",mod+".lean · "+k+" · "+status+" · SHA-256 "+DB.hashes[m]);
+ const roots=anchors.filter(r=>trees.get(r)[0][i]!==-1);
+ if(!roots.includes(root))root=roots[0];
+ const options=roots.map(r=>{const v=document.createElement("option");
+   v.value=String(r);v.textContent=rows[r][0];v.selected=(r===root);return v});
+ el("origin").replaceChildren(...options);
+ el("origin").value=String(root);
+ const [nodes,proof]=trail(i,root);
+ mark("routeLabel",proof?lang("Путь по телам деклараций","Path through declaration bodies"):
+   lang("Путь с учётом типов и структуры","Path including types and structure"));
+ const box=el("trail");box.replaceChildren();
+ for(const [a,v] of nodes.entries()){
+  if(a)box.append("→");
+  const b=button(v);
+  if(v===i)b.setAttribute("aria-current","true");
+  box.append(b)
+ }
+ el("reader").hidden=!src[m];
+ mark("openSource",lang("Исходник ","Source · ")+mod+".lean");
+ mark("code",src[m]||"");
+ el("code").scrollTop=0;
+ mark("dependencies",lang("Использует","Uses")+" · "+num(down.length));
+ mark("dependents",lang("Где используется","Used by")+" · "+num(up.length));
+ list(el("down"),down);list(el("up"),up);
+ for(let j=0;j<quick.length;j++)el("quick").children[j].setAttribute("aria-current",String(quick[j][2]===i))
+}
+el("origin").onchange=()=>{root=Number(el("origin").value);show(selected)};
+function search(){
+ const s=el("query").value.trim().toLowerCase(),results=[];
+ if(s)for(let i=0;i<rows.length;i++){
+  const name=rows[i][0].toLowerCase(),mod=modules[rows[i][1]].toLowerCase();
+  if(name.includes(s)||mod.includes(s))results.push([name===s?0:name.startsWith(s)?1:2,i])
+ }
+ results.sort((a,b)=>a[0]-b[0]);
+ el("found").replaceChildren(...results.slice(0,36).map(x=>button(x[1])));
+ mark("feedback",s?(results.length?num(Math.min(results.length,36))+lang(" из "," of ")+num(results.length):lang("Ничего не найдено","No matches")):"")
+}
+el("query").oninput=search;
+function fill(q){
+ side=q;
+ const host=el("selector");host.replaceChildren();
+ ["lo","hi","later"].forEach((key,i)=>el(key).setAttribute("aria-current",String(q===i)));
+ for(const [j,v] of DB.groups[q].entries()){
+   const id=ids.get(v.node);
+   const b=button(id??anchors[0],v.label);
+   b.disabled=id===undefined;b.onclick=()=>pick(j);
+   host.append(b)
+ }
+}
+function pick(i,go=true){
+ const v=DB.groups[side][i];
+ gap=i;
+ let text="";
+ if(side===0)text=lang("Зазор ","Gap ")+v.label+" · "+num(v.rows)+" × 399 · "+num(399*v.rows)+lang(" координат"," coordinates");
+ else if(side===1)text=lang("Зазор ","Gap ")+v.label+" · "+num(v.masks)+lang(" масок"," masks")+" · "+num(v.lanes)+lang(" сравнений"," comparisons");
+ else text="#897 · "+lang("Зазор ","Gap ")+v.label+" · "+num(v.count)+lang(" контактов"," contacts")+" · "+num(v.zero)+lang(" нулевых"," zeros");
+ mark("focus",text);
+ for(const [k,b]of Array.from(el("selector").children).entries())b.setAttribute("aria-current",String(k===i));
+ if(go){root=anchors[0];choose(ids.get(v.node))}
+}
+el("lo").onclick=()=>{fill(0);pick(0)};
+el("hi").onclick=()=>{fill(1);pick(4)};
+el("later").onclick=()=>{fill(2);pick(0)};
+el("toLower").onclick=()=>{fill(0);pick(0,false);root=ids.get("EdenForty.lower");choose(root)};
+el("toUpper").onclick=()=>{fill(2);pick(9,false);root=ids.get("Eden897.upper");choose(root)};
+el("toMillion").onclick=()=>{root=anchors[0];choose(ids.get("EdenForty.million"))};
+function initialize(){
+ document.documentElement.lang=ru?"ru":"en";
+ mark("locale",lang("English","Русский"));
+ mark("heading",lang("Предел времени прохождения на ℤ²","The axial time constant on ℤ²"));
+ mark("intro",!DB.verified?"Development sample":lang(
+  "Выберите вывод, чтобы проследить путь до проверенных в Lean лемм и чисел. На каждом неориентированном ребре один независимый вес Exp(1).",
+  "Trace the bounds back to the finite checks. Unordered bonds carry independent Exp(1) weights."));
+ const total=el("totals");total.replaceChildren();
+ for(const [k,t]of [["nodes",lang("Декларации","Declarations")],["edges",lang("Ссылки","Direct references")],["modules",lang("Модули графа","Modules in graph")]]){
+   const x=document.createElement("div"),y=document.createElement("b");y.textContent=num(stats[k]);x.append(y,t);total.append(x)
+ }
+ mark("l1",lang("Нижняя граница · открытая стена","Lower bound · Open wall"));
+ mark("h1",lang("Верхняя граница · №897","Upper bound · #897"));
+ mark("m1",lang("Точка и прямая · n = 10⁶","Point and line · n = 10⁶"));
+ mark("l2",lang("17 матриц · 2 869 209 координат","17 matrices · 2,869,209 entries"));
+ mark("h2",lang("32 405 184 контакта · 8 масок","32,405,184 contacts · 8 masks"));
+ mark("m2",lang("Совместная вероятность ≥ 0,99998433","Joint probability ≥ 0.99998433"));
+ mark("look",lang("Декларация или модуль","Declaration or module"));
+ mark("lo",lang("Строки матриц","Matrix rows"));mark("hi",lang("Интервалы","Envelopes"));mark("later",lang("Верх · №897","Upper · #897"));
+ el("selector").setAttribute("aria-label",lang("Зазор","Gap"));
+ el("quick").setAttribute("aria-label",lang("Переход к результату","Find a result"));
+ el("quick").replaceChildren(...quick.map(([r,e,i])=>{
+    const b=button(i,lang(r,e));b.onclick=()=>{root=anchors[0];choose(i)};return b
+ }));
+ mark("help",lang("Карта содержит ссылки из типов и тел деклараций выбранных теорем. Стрелка указывает на зависимость. Для каждого корня сначала ищется путь только по телам. Стандартные библиотеки опущены.",
+    "Each arrow points to a dependency. Edges come from types, bodies or inductive structure. Paths through bodies are preferred. Library internals are omitted."));
+ mark("boundary",lang("Встроены короткие исходники. Для больших таблиц указан хеш файла из архива. Ветка №897 использует восстановленные исходники v4. Включения в общий интервал проверяются по отдельности для каждого зазора.",
+    "Small source files are embedded. Large tables are identified by their source hashes. The upper proof uses the reconstructed v4 sources. Each gap has an individual proof of inclusion in the shared envelope."));
+ mark("hash",lang("Граф","Graph")+" · SHA-256 "+stats.sha256);
+ fill(side);pick(gap,false);search();update()
+}
+function update(){show(location.hash?Number(location.hash.slice(1)):anchors[0])}
+el("locale").onclick=()=>{ru=!ru;initialize()};
+window.addEventListener("hashchange",update);
+initialize();
+</script></body></html>

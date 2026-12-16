@@ -1,0 +1,7 @@
+EdenForty.Packed.directChecked193 (j : ℕ) (hj : j < 399) :
+  2 *
+      |2 ^ 61 * EdenForty.matrixZ01 3 193 j -
+          EdenForty.scaleZ01 * EdenForty.Packed.rowCell01 EdenForty.Packed.directSelected193 j| ≤
+    EdenForty.scaleZ01
+'EdenForty.Packed.directMask193' depends on axioms: [propext]
+'EdenForty.Packed.directChecked193' depends on axioms: [propext, Classical.choice, Quot.sound]

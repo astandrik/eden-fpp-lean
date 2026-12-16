@@ -1,0 +1,26 @@
+{
+ "proof_SHA256": "c3365a1d2a8076ce9011aeb2c5c35da96fe4ee3c160e280049817ebbc5ce52fb",
+ "formal_graph": {
+  "classes": {
+   "B": 23801,
+   "S": 74,
+   "T": 12644,
+   "V": 50578
+  },
+  "edges": 87097,
+  "modules": 636,
+  "nodes": 21913,
+  "sha256": "a277d009f6271a99231d7237171edbd30b8d26f5853618db83bb4cb7c457c6c0"
+ },
+ "article": "eden-kernel-v4",
+ "proof_modules": 498,
+ "reports": 666,
+ "replay": "25cfefe53255dfa75a35bc2740a8cce9b5c2447ac79ece6400a78d65935cbac7",
+ "result": "07b479e75ef6cd15a8c99ff1bb621270e8c3b6a1e0126ae7eb938dbbe741027b",
+ "external_commit": "54f1ba9968341030b13b621426ee3b92e71c61fb",
+ "external_files": {
+  "README.md": "379a42dfc5dfea930219d2eca642abf395d34b59c95f516a683cf9a58b7bbfe0",
+  "claim.json": "4d5cb5dd287c59ea01db1c87ccc7e9e7d5675256c392596fa7c513188ed86af5",
+  "run.py": "d085ea88c55292255bb814fb5df53736e5728608cc93f72439ed57538b0e80e2"
+ }
+}

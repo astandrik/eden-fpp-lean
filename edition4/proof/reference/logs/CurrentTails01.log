@@ -1,0 +1,8 @@
+'EdenForty.s01_low_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.s01_high_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.j01_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.freeFlux01_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.norm01_low_left61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.norm01_high_left80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.norm01_low_right61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.norm01_high_right80' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+EdenForty.Packed.exactRows11 (i : ℕ) : i < 432 → EdenForty.Packed.rowClaim01 11 EdenPrice.matrixRows11 i
+'EdenForty.Packed.exactRows11' depends on axioms: [propext, Classical.choice, Quot.sound]

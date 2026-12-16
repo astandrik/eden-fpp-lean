@@ -1,0 +1,10 @@
+EdenForty.view01_template (q : EdenForty.View) :
+  q = none ∨
+    ∃ h k,
+      ∀ (t : ℤ),
+        ∀ c < 3,
+          EdenForty.view EdenForty.g01 (fun a => ↑(EdenForty.pos01 a t c)) q = ↑(EdenForty.template01 k h t c) / 10 ^ 52
+'EdenForty.shape01_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.viewNum01_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.view01_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.view01_template' depends on axioms: [propext, Classical.choice, Quot.sound]

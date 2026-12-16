@@ -1,0 +1,3 @@
+'EdenPrice.tight3_ok' depends on axioms: [propext]
+'EdenPrice.tight3_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.plan3_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

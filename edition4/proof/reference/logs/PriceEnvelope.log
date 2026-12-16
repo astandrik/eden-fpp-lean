@@ -1,0 +1,8 @@
+EdenPrice.contact_le_envelope {R ι κ : Type} [CommRing R] [LinearOrder R] [IsStrictOrderedRing R] (I : Finset ι)
+  (J : Finset κ) (A : ι → κ → R) (x m r : ι → R) (y n s : κ → R) (hx : ∀ i ∈ I, |x i - m i| ≤ r i)
+  (hy : ∀ j ∈ J, |y j - n j| ≤ s j) : EdenPrice.contact I J A x y ≤ EdenPrice.envelope I J A m r n s
+EdenPrice.contact_round {R ι κ : Type} [CommRing R] [LinearOrder R] [IsStrictOrderedRing R] (I : Finset ι)
+  (J : Finset κ) (A B : ι → κ → R) (x : ι → R) (y : κ → R) (ε : R) (h : ∀ i ∈ I, ∀ j ∈ J, |A i j - B i j| ≤ ε) :
+  EdenPrice.contact I J A x y ≤ EdenPrice.contact I J B x y + (∑ i ∈ I, |x i|) * ε * ∑ j ∈ J, |y j|
+'EdenPrice.contact_le_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.contact_round' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+EdenForty.Packed.close_shared_4 (h : ∀ i < 411, EdenForty.Packed.rowClaim01 4 EdenPrice.matrixRows4 i)
+  (ok : EdenPrice.Lanes.spreadCheck 16 EdenPrice.centerRows16 EdenPrice.deltaRows16 EdenPrice.spreadPlan = true) :
+  EdenForty.Passed01 4
+'EdenForty.Packed.close_shared01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.close_shared_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.close_shared_16' depends on axioms: [propext, Classical.choice, Quot.sound]

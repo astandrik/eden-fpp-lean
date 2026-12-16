@@ -1,0 +1,8 @@
+EdenForty.of_machine {G : EdenForty.Rule} {I J : EdenForty.Two} {E : ℤ → EdenForty.Two} {v η : ℝ}
+  (growth : EdenForty.Growth G) (glue : EdenForty.Glue G I) (ac : EdenForty.Accounting G I J E v)
+  (loc : EdenForty.Local G I E η) :
+  ∃ F,
+    (∀ (h : List ℤ), ∀ j ∈ h, ↑j ≤ F h) ∧
+      F (List.replicate 200000000001 0) ≤ 900000 ∧
+        ∀ (h : List ℤ), h ≠ [] → 4 * EdenWall.drift F h ≤ 4 * v + (↑h.length + 1) * η
+'EdenForty.of_machine' depends on axioms: [propext, Classical.choice, Quot.sound]

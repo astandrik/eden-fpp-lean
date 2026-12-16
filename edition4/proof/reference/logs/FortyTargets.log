@@ -1,0 +1,3 @@
+'EdenTwoFifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenSharper40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenMillion40' depends on axioms: [propext, Classical.choice, Quot.sound]

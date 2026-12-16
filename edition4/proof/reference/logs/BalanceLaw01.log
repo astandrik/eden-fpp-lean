@@ -1,0 +1,5 @@
+EdenForty.bal01_join (a : EdenForty.Atm) : EdenForty.Bal01 (EdenForty.join01 a)
+EdenForty.bal01_g (f : EdenForty.Atm → ℝ) (h : EdenForty.Bal01 f) (i : ℤ) :
+  EdenForty.Bal01 fun a => EdenForty.act (EdenForty.g01 i a) f
+'EdenForty.bal01_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.bal01_g' depends on axioms: [propext, Classical.choice, Quot.sound]

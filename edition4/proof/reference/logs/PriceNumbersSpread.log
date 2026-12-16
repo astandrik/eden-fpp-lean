@@ -1,0 +1,3 @@
+EdenPrice.numbersSpread :
+  EdenPrice.Lanes.spreadCheck 16 EdenPrice.centerRows16 EdenPrice.deltaRows16 EdenPrice.spreadPlan = true
+'EdenPrice.numbersSpread' depends on axioms: [propext, Classical.choice, Quot.sound]

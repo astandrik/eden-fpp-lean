@@ -1,0 +1,2 @@
+'EdenPrice.alignment10' depends on axioms: [propext]
+'EdenPrice.inSpread10' depends on axioms: [propext, Classical.choice, Quot.sound]

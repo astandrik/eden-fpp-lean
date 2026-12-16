@@ -1,0 +1,4 @@
+'EdenPrice.Cover01.leaf_checked' depends on axioms: [propext, Quot.sound]
+'EdenPrice.Cover01.edges_checked' depends on axioms: [propext, Quot.sound]
+'EdenPrice.Cover01.assigned' depends on axioms: [propext, Quot.sound]
+'EdenPrice.Cover01.descend' depends on axioms: [propext, Classical.choice, Quot.sound]

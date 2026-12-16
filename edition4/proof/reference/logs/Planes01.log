@@ -1,0 +1,14 @@
+EdenForty.unique_of_planes01 (verified : ∀ (d : Fin 17), EdenForty.Passed01 ↑d) :
+  ∃! c,
+    2 / 5 < c ∧
+      c < 41 / 100 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+            Filter.Tendsto (fun n => IndependentAxis.passage n w / ↑n) Filter.atTop (nhds c)) ∧
+          (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.passage n w / ↑n) IndependentAxis.law) ∧
+            Filter.Tendsto
+              (fun n => ∫ (w : IndependentAxis.Field), |IndependentAxis.passage n w / ↑n - c| ∂IndependentAxis.law)
+              Filter.atTop (nhds 0)
+'EdenForty.plane40_of_passed01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.lower_of_planes01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.strict_of_planes01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.unique_of_planes01' depends on axioms: [propext, Classical.choice, Quot.sound]

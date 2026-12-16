@@ -1,0 +1,6 @@
+EdenPrice.bound_of_certified (S : EdenPrice.Shapes) (d : ℕ) (A : ℕ → ℕ → ℤ) (proof : EdenPrice.Certified S d A)
+  (budget : 0 ≤ EdenPrice.cap d) (x y : ℕ → ℤ) (hx : EdenPrice.Fits S (-↑d - 61) (133 + d) x)
+  (hy : EdenPrice.Fits S (-61) 133 y) :
+  EdenPrice.contact (Finset.range (3 * (133 + d))) (Finset.range 399) A x y * EdenPrice.scaleT ^ 2 ≤
+    EdenPrice.cap d * (EdenPrice.denom ^ 2) ^ 2
+'EdenPrice.bound_of_certified' depends on axioms: [propext, Classical.choice, Quot.sound]

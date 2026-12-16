@@ -1,0 +1,2 @@
+EdenPrice.SpreadBlock (d : ℕ) (C Δ : ℕ → ℕ → ℤ) (h a k b : ℕ) : Prop
+EdenPrice.InSpread01 (d D : ℕ) (A C Δ : ℕ → ℕ → ℤ) : Prop

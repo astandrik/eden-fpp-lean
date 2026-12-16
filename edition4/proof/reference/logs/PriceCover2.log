@@ -1,0 +1,8 @@
+'EdenPrice.Cover01.groups2_eq' depends on axioms: [propext]
+'EdenPrice.Cover01.covered2' depends on axioms: [propext, Quot.sound]
+EdenPrice.certified_of_plan2 (A : ℕ → ℕ → ℤ)
+  (tests :
+    ∀ row ∈ EdenPrice.plan2,
+      ∀ k < 156, row.2.2.2.testBit k = true → EdenPrice.BlockBound 2 A row.1 row.2.1 k row.2.2.1) :
+  EdenPrice.Certified EdenPrice.g01 2 A
+'EdenPrice.certified_of_plan2' depends on axioms: [propext, Classical.choice, Quot.sound]

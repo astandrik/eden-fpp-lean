@@ -1,0 +1,2 @@
+'EdenForty.contact01_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.of_contracted01' depends on axioms: [propext, Classical.choice, Quot.sound]

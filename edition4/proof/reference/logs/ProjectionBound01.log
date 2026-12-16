@@ -1,0 +1,18 @@
+EdenForty.projected_bound01_of_matrix (d : ℕ) (hd : d ≤ 16) (x y : EdenForty.View) (A : ℕ → ℕ → ℤ)
+  (err :
+    ∀ i < 3 * (133 + d),
+      ∀ j < 399, 2 * |2 ^ 61 * EdenForty.matrixZ01 d i j - EdenForty.scaleZ01 * A i j| ≤ EdenForty.scaleZ01)
+  (cert : EdenPrice.Certified EdenPrice.g01 d A) :
+  10 ^ 13 *
+      EdenPrice.contact (Finset.range (3 * (133 + d))) (Finset.range 399) (EdenForty.matrixZ01 d)
+        (EdenForty.projection01 x (-↑d - 61)) (EdenForty.projection01 y (-61)) ≤
+    EdenForty.scaleZ01 * (10 ^ 52) ^ 2
+EdenForty.projected_bound01 (d : ℕ) (hd : d ≤ 16) (x y : EdenForty.View)
+  (cert : EdenPrice.Certified EdenPrice.g01 d (EdenForty.approxZ01 d)) :
+  10 ^ 13 *
+      EdenPrice.contact (Finset.range (3 * (133 + d))) (Finset.range 399) (EdenForty.matrixZ01 d)
+        (EdenForty.projection01 x (-↑d - 61)) (EdenForty.projection01 y (-61)) ≤
+    EdenForty.scaleZ01 * (10 ^ 52) ^ 2
+'EdenForty.projection01_round_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.projected_bound01_of_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.projected_bound01' depends on axioms: [propext, Classical.choice, Quot.sound]

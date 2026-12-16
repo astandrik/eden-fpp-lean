@@ -1,0 +1,868 @@
+{
+ "by_root": {
+  "Eden897.upper": {
+   "classes": {
+    "B": 5344,
+    "S": 32,
+    "T": 905,
+    "V": 6247
+   },
+   "edges": 12528,
+   "modules": 95,
+   "nodes": 2557,
+   "sha256": "aa11bdd4167a64685cee7eac36ee1b21fce5e023a7ba701e1a0e67091fe6b171"
+  },
+  "EdenForty.Packed.allExact01": {
+   "classes": {
+    "B": 7773,
+    "S": 6,
+    "T": 6898,
+    "V": 14736
+   },
+   "edges": 29413,
+   "modules": 259,
+   "nodes": 6589,
+   "sha256": "d33e369c5e657c1f15d3062910536098fd2fface8b95162366e8867e983cf77c"
+  },
+  "EdenForty.Packed.allPriced01": {
+   "classes": {
+    "B": 6960,
+    "S": 6,
+    "T": 3177,
+    "V": 21543
+   },
+   "edges": 31686,
+   "modules": 164,
+   "nodes": 10046,
+   "sha256": "612ab4484892b35a94de8e85dea1e394371acfc7a18185468f447ccc78fde0cc"
+  },
+  "EdenForty.Packed.verified01": {
+   "classes": {
+    "B": 15757,
+    "S": 22,
+    "T": 11292,
+    "V": 40584
+   },
+   "edges": 67655,
+   "modules": 461,
+   "nodes": 18114,
+   "sha256": "72a6dc9db42d1870ccedcac493704d97e90a367b470c65f0b4c0c679da7bb9a2"
+  },
+  "EdenForty.common": {
+   "classes": {
+    "B": 23780,
+    "S": 74,
+    "T": 12611,
+    "V": 50543
+   },
+   "edges": 87008,
+   "modules": 635,
+   "nodes": 21902,
+   "sha256": "038c74dfdd1a2fba83ce396b61761633461a34e57a51f7a364c879b26a0ca78f"
+  },
+  "EdenForty.lower": {
+   "classes": {
+    "B": 19000,
+    "S": 54,
+    "T": 11778,
+    "V": 44482
+   },
+   "edges": 75314,
+   "modules": 531,
+   "nodes": 19545,
+   "sha256": "0e40b886d567e7976813e3d76394f9fa95b34f8424572d55f4ce827703444a7b"
+  },
+  "EdenForty.million": {
+   "classes": {
+    "B": 23780,
+    "S": 74,
+    "T": 12617,
+    "V": 50547
+   },
+   "edges": 87018,
+   "modules": 635,
+   "nodes": 21903,
+   "sha256": "f1e656c553b51fe435f812e9d498041aaaf50c376fb009d7f42f0164a36a537a"
+  },
+  "EdenForty.separate_tails": {
+   "classes": {
+    "B": 23659,
+    "S": 74,
+    "T": 12592,
+    "V": 50302
+   },
+   "edges": 86627,
+   "modules": 632,
+   "nodes": 21851,
+   "sha256": "8778327d2fd6addf13332cc53664ef5e8e0331a9535b344441c26d290704fd6e"
+  },
+  "EdenForty.separate_windows": {
+   "classes": {
+    "B": 23695,
+    "S": 74,
+    "T": 12602,
+    "V": 50317
+   },
+   "edges": 86688,
+   "modules": 633,
+   "nodes": 21859,
+   "sha256": "340c434e2e169db364fdfc62dac8b4aba0dbe75a4d4224a22b0d63ac45e351cc"
+  },
+  "EdenForty.sharper_limit": {
+   "classes": {
+    "B": 23780,
+    "S": 74,
+    "T": 12616,
+    "V": 50547
+   },
+   "edges": 87017,
+   "modules": 635,
+   "nodes": 21903,
+   "sha256": "36a35603f298f9724d77d855bba5ffd7528b8520206551f87379085b0460804f"
+  },
+  "EdenForty.strict": {
+   "classes": {
+    "B": 23508,
+    "S": 74,
+    "T": 12572,
+    "V": 50102
+   },
+   "edges": 86256,
+   "modules": 624,
+   "nodes": 21800,
+   "sha256": "9daaf314fffb3d81fdcd46b46e265b3b90c7b1e0924906e88fbddbcab0fb5ba1"
+  },
+  "EdenForty.two_fifths_limit": {
+   "classes": {
+    "B": 23597,
+    "S": 74,
+    "T": 12591,
+    "V": 50230
+   },
+   "edges": 86492,
+   "modules": 627,
+   "nodes": 21833,
+   "sha256": "ff2b2111e9eef062e0bf652e5da5c480ddd8a038276f122241f3f998b9e70d7e"
+  },
+  "IndependentAxis.identify": {
+   "classes": {
+    "B": 1572,
+    "S": 14,
+    "T": 176,
+    "V": 1393
+   },
+   "edges": 3155,
+   "modules": 7,
+   "nodes": 583,
+   "sha256": "0e503896e564a004d9bcdf39bb778563ddfe5709e6e720b1657b3d69c26c87ea"
+  },
+  "IndependentAxis.limits": {
+   "classes": {
+    "B": 1562,
+    "S": 14,
+    "T": 172,
+    "V": 1383
+   },
+   "edges": 3131,
+   "modules": 7,
+   "nodes": 580,
+   "sha256": "cb9cf0fd7762574fe85b6b568593f79337537c981c05237d033bff107e6ca6b1"
+  }
+ },
+ "checked_paths": {
+  "Eden897.mean_high": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.Million.mean",
+   "Eden897.mean_high"
+  ],
+  "Eden897.slow_one": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.Million.narrow",
+   "Eden897.slow_one"
+  ],
+  "Eden897.upper": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.sharper_of_verified01",
+   "Eden897.upper"
+  ],
+  "EdenForty.Million.early389": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.Million.wide",
+   "EdenForty.Million.early389"
+  ],
+  "EdenForty.Million.early395": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.Million.narrow",
+   "EdenForty.Million.early395"
+  ],
+  "EdenForty.Million.late425": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.Million.wide",
+   "EdenForty.Million.late425"
+  ],
+  "EdenForty.Million.mean": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.Million.mean"
+  ],
+  "EdenForty.Million.narrow": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.Million.narrow"
+  ],
+  "EdenForty.Million.wide": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.Million.wide"
+  ],
+  "EdenForty.Packed.accepted01_sound": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenForty.Packed.close_shared01",
+   "EdenForty.Packed.passed_of_claims01",
+   "EdenForty.Packed.claims_enclose01",
+   "EdenForty.Packed.accepted01_sound"
+  ],
+  "EdenForty.Packed.allExact01": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.allExact01"
+  ],
+  "EdenForty.Packed.allPriced01": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.allPriced01"
+  ],
+  "EdenForty.Packed.claims_enclose01": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenForty.Packed.close_shared01",
+   "EdenForty.Packed.passed_of_claims01",
+   "EdenForty.Packed.claims_enclose01"
+  ],
+  "EdenForty.Packed.exactRows16": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.allExact01",
+   "EdenForty.Packed.exactRows16"
+  ],
+  "EdenForty.Packed.join01_rows": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.allExact01",
+   "EdenForty.Packed.exactRows00",
+   "EdenForty.Packed.join01_rows"
+  ],
+  "EdenForty.Packed.joined01": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01"
+  ],
+  "EdenForty.Packed.of_checked01": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.allExact01",
+   "EdenForty.Packed.exactRows00",
+   "EdenForty.Packed.rows00_000",
+   "_private.CheckGap00At000.0.EdenForty.Packed.batch00_000",
+   "EdenForty.Packed.of_checked01"
+  ],
+  "EdenForty.Packed.passed_of_claims01": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenForty.Packed.close_shared01",
+   "EdenForty.Packed.passed_of_claims01"
+  ],
+  "EdenForty.Packed.verified01": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01"
+  ],
+  "EdenForty.accounting01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.lower01",
+   "EdenForty.accounting01"
+  ],
+  "EdenForty.central_sharp01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.initial_sharp01",
+   "EdenForty.flat_sq_sharp01",
+   "EdenForty.one_flat_sharp01",
+   "EdenForty.table_sharp01",
+   "EdenForty.central_sharp01"
+  ],
+  "EdenForty.ends40": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.grid40_of_passed01",
+   "EdenForty.ends40"
+  ],
+  "EdenForty.flat_sq_sharp01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.initial_sharp01",
+   "EdenForty.flat_sq_sharp01"
+  ],
+  "EdenForty.free_sharp01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.initial_sharp01",
+   "EdenForty.flat_sq_sharp01",
+   "EdenForty.one_flat_sharp01",
+   "EdenForty.table_sharp01",
+   "EdenForty.free_sharp01"
+  ],
+  "EdenForty.glue01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.glue01"
+  ],
+  "EdenForty.grid40_of_passed01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.grid40_of_passed01"
+  ],
+  "EdenForty.growth01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.initial_sharp01",
+   "EdenForty.growth01"
+  ],
+  "EdenForty.initial_sharp01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.initial_sharp01"
+  ],
+  "EdenForty.local40": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.local40"
+  ],
+  "EdenForty.lower01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.lower01"
+  ],
+  "EdenForty.plane40_of_passed01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.grid40_of_passed01",
+   "EdenForty.plane40_of_passed01"
+  ],
+  "EdenForty.projected_bound01_of_matrix": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.grid40_of_passed01",
+   "EdenForty.plane40_of_passed01",
+   "EdenForty.projected_bound01_of_matrix"
+  ],
+  "EdenForty.sharp_lower_of_planes01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01"
+  ],
+  "EdenForty.table_sharp01": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.initial_sharp01",
+   "EdenForty.flat_sq_sharp01",
+   "EdenForty.one_flat_sharp01",
+   "EdenForty.table_sharp01"
+  ],
+  "EdenPrice.Lanes.slice_sound": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenForty.Packed.close_single_0",
+   "EdenForty.Packed.close_single01",
+   "EdenPrice.certified_of_small_numbers",
+   "EdenPrice.Lanes.slice_sound"
+  ],
+  "EdenPrice.Lanes.spread_sound": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenForty.Packed.close_shared01",
+   "EdenPrice.certified_of_spread_numbers",
+   "EdenPrice.Lanes.spread_sound"
+  ],
+  "EdenPrice.certified_of_small_numbers": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenForty.Packed.close_single_0",
+   "EdenForty.Packed.close_single01",
+   "EdenPrice.certified_of_small_numbers"
+  ],
+  "EdenPrice.certified_of_spread_numbers": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenForty.Packed.close_shared01",
+   "EdenPrice.certified_of_spread_numbers"
+  ],
+  "EdenPrice.inSpread4": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenForty.Packed.close_shared_4",
+   "EdenPrice.inSpread4"
+  ],
+  "EdenPrice.inSpread5": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenPrice.inSpread5"
+  ],
+  "EdenPrice.inSpread6": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenPrice.inSpread6"
+  ],
+  "EdenPrice.inSpread7": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenPrice.inSpread7"
+  ],
+  "EdenPrice.inSpread8": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenPrice.inSpread8"
+  ],
+  "EdenPrice.inSpread_of_aligned01": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.joined01",
+   "EdenPrice.inSpread10",
+   "EdenPrice.inSpread_of_aligned01"
+  ],
+  "EdenPrice.verifiedSpread_36": [
+   "EdenForty.common",
+   "EdenForty.Packed.verified01",
+   "EdenForty.Packed.allPriced01",
+   "EdenPrice.numbersSpread",
+   "EdenPrice.verifiedSpread_36"
+  ],
+  "EdenRect.rectangle_bound": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.lower01",
+   "EdenRect.rectangle_bound"
+  ],
+  "EdenV4.fast": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.Million.narrow",
+   "EdenForty.Million.early395",
+   "EdenV4.fast"
+  ],
+  "EdenV4.slow": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.Million.narrow",
+   "Eden897.slow_one",
+   "EdenV4.slow"
+  ],
+  "EdenV4.window": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.Million.narrow",
+   "EdenV4.window"
+  ],
+  "EdenWall.scaled_bound": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.million_of_verified01",
+   "EdenForty.sharp_lower_of_planes01",
+   "EdenForty.lower01",
+   "EdenWall.scaled_bound"
+  ],
+  "IndependentAxis.identify": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.sharper_of_verified01",
+   "IndependentAxis.identify"
+  ],
+  "IndependentAxis.limits": [
+   "EdenForty.common",
+   "EdenForty.from_verified01",
+   "EdenForty.sharper_of_verified01",
+   "IndependentAxis.limits"
+  ]
+ },
+ "numerical_checks": {
+  "CheckGap00At000": 7,
+  "CheckGap00At049": 7,
+  "CheckGap00At098": 7,
+  "CheckGap00At147": 7,
+  "CheckGap00At173": 7,
+  "CheckGap00At199": 7,
+  "CheckGap00At225": 9,
+  "CheckGap00At283": 9,
+  "CheckGap00At341": 9,
+  "CheckGap01At000": 7,
+  "CheckGap01At049": 7,
+  "CheckGap01At098": 7,
+  "CheckGap01At147": 7,
+  "CheckGap01At174": 7,
+  "CheckGap01At201": 7,
+  "CheckGap01At228": 9,
+  "CheckGap01At286": 9,
+  "CheckGap01At344": 9,
+  "CheckGap02At000": 7,
+  "CheckGap02At049": 7,
+  "CheckGap02At098": 7,
+  "CheckGap02At147": 7,
+  "CheckGap02At175": 7,
+  "CheckGap02At203": 7,
+  "CheckGap02At231": 9,
+  "CheckGap02At289": 9,
+  "CheckGap02At347": 9,
+  "CheckGap03At000": 7,
+  "CheckGap03At049": 7,
+  "CheckGap03At098": 7,
+  "CheckGap03At147": 8,
+  "CheckGap03At176": 8,
+  "CheckGap03At205": 8,
+  "CheckGap03At234": 9,
+  "CheckGap03At292": 9,
+  "CheckGap03At350": 9,
+  "CheckGap04At000": 7,
+  "CheckGap04At049": 7,
+  "CheckGap04At098": 7,
+  "CheckGap04At147": 8,
+  "CheckGap04At177": 8,
+  "CheckGap04At207": 8,
+  "CheckGap04At237": 9,
+  "CheckGap04At295": 9,
+  "CheckGap04At353": 9,
+  "CheckGap05At000": 7,
+  "CheckGap05At049": 7,
+  "CheckGap05At098": 7,
+  "CheckGap05At147": 8,
+  "CheckGap05At178": 8,
+  "CheckGap05At209": 8,
+  "CheckGap05At240": 9,
+  "CheckGap05At298": 9,
+  "CheckGap05At356": 9,
+  "CheckGap06At000": 7,
+  "CheckGap06At049": 7,
+  "CheckGap06At098": 7,
+  "CheckGap06At147": 8,
+  "CheckGap06At179": 8,
+  "CheckGap06At211": 8,
+  "CheckGap06At243": 9,
+  "CheckGap06At301": 9,
+  "CheckGap06At359": 9,
+  "CheckGap07At000": 7,
+  "CheckGap07At049": 7,
+  "CheckGap07At098": 7,
+  "CheckGap07At147": 9,
+  "CheckGap07At180": 9,
+  "CheckGap07At213": 9,
+  "CheckGap07At246": 9,
+  "CheckGap07At304": 9,
+  "CheckGap07At362": 9,
+  "CheckGap08At000": 7,
+  "CheckGap08At049": 7,
+  "CheckGap08At098": 7,
+  "CheckGap08At147": 9,
+  "CheckGap08At181": 9,
+  "CheckGap08At215": 9,
+  "CheckGap08At249": 9,
+  "CheckGap08At307": 9,
+  "CheckGap08At365": 9,
+  "CheckGap09At000": 7,
+  "CheckGap09At049": 7,
+  "CheckGap09At098": 7,
+  "CheckGap09At147": 9,
+  "CheckGap09At182": 9,
+  "CheckGap09At217": 9,
+  "CheckGap09At252": 9,
+  "CheckGap09At310": 9,
+  "CheckGap09At368": 9,
+  "CheckGap10At000": 7,
+  "CheckGap10At049": 7,
+  "CheckGap10At098": 7,
+  "CheckGap10At147": 9,
+  "CheckGap10At183": 9,
+  "CheckGap10At219": 9,
+  "CheckGap10At255": 9,
+  "CheckGap10At313": 9,
+  "CheckGap10At371": 9,
+  "CheckGap11At000": 7,
+  "CheckGap11At049": 7,
+  "CheckGap11At098": 7,
+  "CheckGap11At147": 10,
+  "CheckGap11At184": 10,
+  "CheckGap11At221": 10,
+  "CheckGap11At258": 9,
+  "CheckGap11At316": 9,
+  "CheckGap11At374": 9,
+  "CheckGap12At000": 7,
+  "CheckGap12At049": 7,
+  "CheckGap12At098": 7,
+  "CheckGap12At147": 10,
+  "CheckGap12At185": 10,
+  "CheckGap12At223": 10,
+  "CheckGap12At261": 9,
+  "CheckGap12At319": 9,
+  "CheckGap12At377": 9,
+  "CheckGap13At000": 7,
+  "CheckGap13At049": 7,
+  "CheckGap13At098": 7,
+  "CheckGap13At147": 10,
+  "CheckGap13At186": 10,
+  "CheckGap13At225": 10,
+  "CheckGap13At264": 9,
+  "CheckGap13At322": 9,
+  "CheckGap13At380": 9,
+  "CheckGap14At000": 7,
+  "CheckGap14At049": 7,
+  "CheckGap14At098": 7,
+  "CheckGap14At147": 10,
+  "CheckGap14At187": 10,
+  "CheckGap14At227": 10,
+  "CheckGap14At267": 9,
+  "CheckGap14At325": 9,
+  "CheckGap14At383": 9,
+  "CheckGap15At000": 7,
+  "CheckGap15At049": 7,
+  "CheckGap15At098": 7,
+  "CheckGap15At147": 11,
+  "CheckGap15At188": 11,
+  "CheckGap15At229": 11,
+  "CheckGap15At270": 9,
+  "CheckGap15At328": 9,
+  "CheckGap15At386": 9,
+  "CheckGap16At000": 7,
+  "CheckGap16At049": 7,
+  "CheckGap16At098": 7,
+  "CheckGap16At147": 11,
+  "CheckGap16At189": 11,
+  "CheckGap16At231": 11,
+  "CheckGap16At273": 9,
+  "CheckGap16At331": 9,
+  "CheckGap16At389": 9,
+  "PriceArithmetic0G00": 24,
+  "PriceArithmetic0G01": 24,
+  "PriceArithmetic0G02": 24,
+  "PriceArithmetic0G03": 24,
+  "PriceArithmetic0G04": 24,
+  "PriceArithmetic0G05": 24,
+  "PriceArithmetic0G06": 24,
+  "PriceArithmetic0G07": 24,
+  "PriceArithmetic0G08": 24,
+  "PriceArithmetic0G09": 24,
+  "PriceArithmetic0G10": 24,
+  "PriceArithmetic0G11": 24,
+  "PriceArithmetic0G12": 24,
+  "PriceArithmetic0G13": 24,
+  "PriceArithmetic0G14": 10,
+  "PriceArithmetic1G00": 24,
+  "PriceArithmetic1G01": 24,
+  "PriceArithmetic1G02": 24,
+  "PriceArithmetic1G03": 24,
+  "PriceArithmetic1G04": 24,
+  "PriceArithmetic1G05": 24,
+  "PriceArithmetic1G06": 24,
+  "PriceArithmetic1G07": 24,
+  "PriceArithmetic1G08": 24,
+  "PriceArithmetic1G09": 24,
+  "PriceArithmetic1G10": 24,
+  "PriceArithmetic1G11": 24,
+  "PriceArithmetic1G12": 24,
+  "PriceArithmetic1G13": 24,
+  "PriceArithmetic1G14": 24,
+  "PriceArithmetic1G15": 24,
+  "PriceArithmetic1G16": 24,
+  "PriceArithmetic1G17": 24,
+  "PriceArithmetic1G18": 24,
+  "PriceArithmetic1G19": 24,
+  "PriceArithmetic1G20": 24,
+  "PriceArithmetic1G21": 24,
+  "PriceArithmetic1G22": 24,
+  "PriceArithmetic1G23": 6,
+  "PriceArithmetic2G00": 24,
+  "PriceArithmetic2G01": 24,
+  "PriceArithmetic2G02": 24,
+  "PriceArithmetic2G03": 24,
+  "PriceArithmetic2G04": 24,
+  "PriceArithmetic2G05": 24,
+  "PriceArithmetic2G06": 24,
+  "PriceArithmetic2G07": 24,
+  "PriceArithmetic2G08": 24,
+  "PriceArithmetic2G09": 24,
+  "PriceArithmetic2G10": 24,
+  "PriceArithmetic2G11": 24,
+  "PriceArithmetic2G12": 24,
+  "PriceArithmetic2G13": 24,
+  "PriceArithmetic2G14": 24,
+  "PriceArithmetic2G15": 24,
+  "PriceArithmetic2G16": 24,
+  "PriceArithmetic2G17": 24,
+  "PriceArithmetic2G18": 24,
+  "PriceArithmetic2G19": 24,
+  "PriceArithmetic2G20": 24,
+  "PriceArithmetic2G21": 24,
+  "PriceArithmetic2G22": 24,
+  "PriceArithmetic2G23": 24,
+  "PriceArithmetic2G24": 24,
+  "PriceArithmetic2G25": 24,
+  "PriceArithmetic2G26": 18,
+  "PriceArithmetic3G00": 24,
+  "PriceArithmetic3G01": 24,
+  "PriceArithmetic3G02": 24,
+  "PriceArithmetic3G03": 24,
+  "PriceArithmetic3G04": 24,
+  "PriceArithmetic3G05": 24,
+  "PriceArithmetic3G06": 24,
+  "PriceArithmetic3G07": 24,
+  "PriceArithmetic3G08": 24,
+  "PriceArithmetic3G09": 24,
+  "PriceArithmetic3G10": 24,
+  "PriceArithmetic3G11": 24,
+  "PriceArithmetic3G12": 24,
+  "PriceArithmetic3G13": 24,
+  "PriceArithmetic3G14": 24,
+  "PriceArithmetic3G15": 24,
+  "PriceArithmetic3G16": 24,
+  "PriceArithmetic3G17": 24,
+  "PriceArithmetic3G18": 24,
+  "PriceArithmetic3G19": 24,
+  "PriceArithmetic3G20": 24,
+  "PriceArithmetic3G21": 24,
+  "PriceArithmetic3G22": 24,
+  "PriceArithmetic3G23": 24,
+  "PriceArithmetic3G24": 24,
+  "PriceArithmetic3G25": 24,
+  "PriceArithmetic3G26": 24,
+  "PriceArithmetic3G27": 24,
+  "PriceArithmetic3G28": 24,
+  "PriceArithmetic3G29": 11,
+  "PriceArithmeticSpreadG00": 24,
+  "PriceArithmeticSpreadG01": 24,
+  "PriceArithmeticSpreadG02": 24,
+  "PriceArithmeticSpreadG03": 24,
+  "PriceArithmeticSpreadG04": 24,
+  "PriceArithmeticSpreadG05": 24,
+  "PriceArithmeticSpreadG06": 24,
+  "PriceArithmeticSpreadG07": 24,
+  "PriceArithmeticSpreadG08": 24,
+  "PriceArithmeticSpreadG09": 24,
+  "PriceArithmeticSpreadG10": 24,
+  "PriceArithmeticSpreadG11": 24,
+  "PriceArithmeticSpreadG12": 24,
+  "PriceArithmeticSpreadG13": 24,
+  "PriceArithmeticSpreadG14": 24,
+  "PriceArithmeticSpreadG15": 24,
+  "PriceArithmeticSpreadG16": 24,
+  "PriceArithmeticSpreadG17": 24,
+  "PriceArithmeticSpreadG18": 24,
+  "PriceArithmeticSpreadG19": 24,
+  "PriceArithmeticSpreadG20": 24,
+  "PriceArithmeticSpreadG21": 24,
+  "PriceArithmeticSpreadG22": 24,
+  "PriceArithmeticSpreadG23": 24,
+  "PriceArithmeticSpreadG24": 24,
+  "PriceArithmeticSpreadG25": 24,
+  "PriceArithmeticSpreadG26": 24,
+  "PriceArithmeticSpreadG27": 24,
+  "PriceArithmeticSpreadG28": 24,
+  "PriceArithmeticSpreadG29": 24,
+  "PriceArithmeticSpreadG30": 24,
+  "PriceArithmeticSpreadG31": 24,
+  "PriceArithmeticSpreadG32": 24,
+  "PriceArithmeticSpreadG33": 24,
+  "PriceArithmeticSpreadG34": 24,
+  "PriceArithmeticSpreadG35": 24,
+  "PriceArithmeticSpreadG36": 19
+ },
+ "price_modules": 133,
+ "row_modules": 153,
+ "total": {
+  "classes": {
+   "B": 23801,
+   "S": 74,
+   "T": 12644,
+   "V": 50578
+  },
+  "edges": 87097,
+  "modules": 636,
+  "nodes": 21913,
+  "sha256": "a277d009f6271a99231d7237171edbd30b8d26f5853618db83bb4cb7c457c6c0"
+ },
+ "upper_signs": 168,
+ "v4_common": 3196,
+ "value_counts": {
+  "Eden897.upper": 2554,
+  "EdenForty.Packed.allExact01": 6588,
+  "EdenForty.Packed.allPriced01": 10045,
+  "EdenForty.Packed.verified01": 18101,
+  "EdenForty.common": 21886,
+  "EdenForty.lower": 19532,
+  "EdenForty.million": 21887,
+  "EdenForty.separate_tails": 21835,
+  "EdenForty.separate_windows": 21843,
+  "EdenForty.sharper_limit": 21887,
+  "EdenForty.strict": 21784,
+  "EdenForty.two_fifths_limit": 21817,
+  "IndependentAxis.identify": 582,
+  "IndependentAxis.limits": 579
+ }
+}

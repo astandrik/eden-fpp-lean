@@ -1,0 +1,38 @@
+[
+ {
+  "stamp": "2026-12-16T05:46:43+00:00",
+  "phase": "build",
+  "workers": 3,
+  "catalog": "62c785ae4776cc61683060f89cefba9d075aaadd8d9aaacb69e56249e9001902",
+  "manifest": "6416be42352ef4fc82a295bebbb1422ee53266151b8069ca57dfcebe55788527",
+  "exit": 0,
+  "wall": 5609.101,
+  "stop": "2026-12-16T07:20:12+00:00",
+  "cpu": 13043.2,
+  "peak_child_rss": 12137676800
+ },
+ {
+  "stamp": "2026-12-16T07:20:20+00:00",
+  "phase": "audit",
+  "workers": 3,
+  "catalog": "62c785ae4776cc61683060f89cefba9d075aaadd8d9aaacb69e56249e9001902",
+  "manifest": "6416be42352ef4fc82a295bebbb1422ee53266151b8069ca57dfcebe55788527",
+  "exit": 0,
+  "wall": 76.442,
+  "stop": "2026-12-16T07:21:36+00:00",
+  "cpu": 85.908,
+  "peak_child_rss": 6281166848
+ },
+ {
+  "stamp": "2026-12-16T17:08:36+00:00",
+  "phase": "replay",
+  "workers": 3,
+  "catalog": "62c785ae4776cc61683060f89cefba9d075aaadd8d9aaacb69e56249e9001902",
+  "manifest": "6416be42352ef4fc82a295bebbb1422ee53266151b8069ca57dfcebe55788527",
+  "exit": 0,
+  "wall": 21682.127,
+  "stop": "2026-12-16T23:09:59+00:00",
+  "cpu": 16648.835,
+  "peak_child_rss": 13454524416
+ }
+]

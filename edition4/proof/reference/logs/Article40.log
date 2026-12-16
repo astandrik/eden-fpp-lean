@@ -1,0 +1,67 @@
+EdenForty.lower : 400150651079 / 10 ^ 12 < EdenAxis.mu
+EdenForty.strict : 2 / 5 < EdenAxis.mu ∧ EdenAxis.mu < 41 / 100
+EdenForty.two_fifths_limit :
+  ∃! c,
+    2 / 5 < c ∧
+      c < 41 / 100 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+            Filter.Tendsto (fun n => IndependentAxis.passage n w / ↑n) Filter.atTop (nhds c)) ∧
+          (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.passage n w / ↑n) IndependentAxis.law) ∧
+            Filter.Tendsto
+              (fun n => ∫ (w : IndependentAxis.Field), |IndependentAxis.passage n w / ↑n - c| ∂IndependentAxis.law)
+              Filter.atTop (nhds 0)
+EdenForty.sharper_limit :
+  ∃! c,
+    400150651079 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 27 / 2439267478112032667356825409 ∧
+        c < 0.409959141001622 ∧
+          2439267478112032667356825409 / 10 ^ 27 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400150651079 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+                  Filter.Tendsto (fun n => IndependentAxis.passage n w / ↑n) Filter.atTop (nhds c)) ∧
+                (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.passage n w / ↑n) IndependentAxis.law) ∧
+                  Filter.Tendsto
+                    (fun n =>
+                      ∫ (w : IndependentAxis.Field), |IndependentAxis.passage n w / ↑n - c| ∂IndependentAxis.law)
+                    Filter.atTop (nhds 0)
+EdenForty.million :
+  (400150651079 / 1000000 < ∫ (w : IndependentAxis.Field), IndependentAxis.passage 1000000 w ∂IndependentAxis.law ∧
+      ∫ (w : IndependentAxis.Field), IndependentAxis.passage 1000000 w ∂IndependentAxis.law < 414962108 / 1000) ∧
+    99998433 / 100000000 ≤
+        IndependentAxis.law.real
+          {w |
+            395000 ≤ IndependentAxis.line 1000000 w ∧
+              IndependentAxis.line 1000000 w ≤ IndependentAxis.passage 1000000 w ∧
+                IndependentAxis.passage 1000000 w ≤ 418000} ∧
+      1 - 1 / 10 ^ 54 ≤
+        IndependentAxis.law.real
+          {w |
+            389600 ≤ IndependentAxis.line 1000000 w ∧
+              IndependentAxis.line 1000000 w ≤ IndependentAxis.passage 1000000 w ∧
+                IndependentAxis.passage 1000000 w ≤ 425250}
+EdenForty.separate_tails :
+  IndependentAxis.law.real {w | IndependentAxis.line 1000000 w < 395000} ≤ 8000000 * (1 / 2 ^ 48) ∧
+    IndependentAxis.law.real {w | 418000 < IndependentAxis.passage 1000000 w} ≤ 1564 / 100000000 ∧
+      IndependentAxis.law.real {w | IndependentAxis.line 1000000 w < 389600} ≤ 8000000 * (1 / 2 ^ 204) ∧
+        IndependentAxis.law.real {w | 425250 < IndependentAxis.passage 1000000 w} ≤ 1 / 2 ^ 180
+EdenForty.separate_windows :
+  (99998433 / 100000000 ≤
+        IndependentAxis.law.real
+          {w | 395000 ≤ IndependentAxis.line 1000000 w ∧ IndependentAxis.line 1000000 w ≤ 418000} ∧
+      99998433 / 100000000 ≤
+        IndependentAxis.law.real
+          {w | 395000 ≤ IndependentAxis.passage 1000000 w ∧ IndependentAxis.passage 1000000 w ≤ 418000}) ∧
+    1 - 1 / 10 ^ 54 ≤
+        IndependentAxis.law.real
+          {w | 389600 ≤ IndependentAxis.line 1000000 w ∧ IndependentAxis.line 1000000 w ≤ 425250} ∧
+      1 - 1 / 10 ^ 54 ≤
+        IndependentAxis.law.real
+          {w | 389600 ≤ IndependentAxis.passage 1000000 w ∧ IndependentAxis.passage 1000000 w ≤ 425250}
+'EdenForty.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.two_fifths_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.sharper_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.million' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.separate_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.separate_windows' depends on axioms: [propext, Classical.choice, Quot.sound]

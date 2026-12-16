@@ -1,0 +1,121 @@
+{
+ "matrices": [
+  {
+   "gap": 0,
+   "rows": 399,
+   "sha256_int64le": "b46ebfe495a69d3964738baf2c2af4a61edb88fcdb8668f762624f1113554ebb"
+  },
+  {
+   "gap": 1,
+   "rows": 402,
+   "sha256_int64le": "9b8dc61b010011b77ed52216a61f75b3473b0bab2020e64f82c4a123986b1e5e"
+  },
+  {
+   "gap": 2,
+   "rows": 405,
+   "sha256_int64le": "04a0ea4d337cf826ed80a43c7459b10c60c9389df28027c238605fd28b44b5c8"
+  },
+  {
+   "gap": 3,
+   "rows": 408,
+   "sha256_int64le": "4a937ee09fd4fb6709f6ed38cd1cb212807c26d176543b75a8b08efcb88d46b1"
+  },
+  {
+   "gap": 4,
+   "rows": 411,
+   "sha256_int64le": "3f88b43c0875f7deb33a4b427287be1633aa95ba1256c4d12e0d165b8ea805ef"
+  },
+  {
+   "gap": 5,
+   "rows": 414,
+   "sha256_int64le": "e7c20feeb9083299b3e46b1f4f1861db8d186b02433a9acbb25b02f9fa1bbde8"
+  },
+  {
+   "gap": 6,
+   "rows": 417,
+   "sha256_int64le": "08c09d37b89873b961bf786d78bf0b897c5b07b1d5ff4205a2d8c7cea9f08971"
+  },
+  {
+   "gap": 7,
+   "rows": 420,
+   "sha256_int64le": "59665adfefa1c8f9386ccfe42375c3c55d258571cc587d95828adf887649e24d"
+  },
+  {
+   "gap": 8,
+   "rows": 423,
+   "sha256_int64le": "ce80ff3cb7115796a01dbab8d4538ce7be91df4dd041d8a27f7e3e5c01e75ea9"
+  },
+  {
+   "gap": 9,
+   "rows": 426,
+   "sha256_int64le": "0ad224678552f4f3b7143b842b449ecbaf04fa92a9b67f4f71eaa74885796d3c"
+  },
+  {
+   "gap": 10,
+   "rows": 429,
+   "sha256_int64le": "12ca5326c5f3a879eb4f9c37a6812362807d35d9741245ae34040ebc31769232"
+  },
+  {
+   "gap": 11,
+   "rows": 432,
+   "sha256_int64le": "e5c189c7d3f8f8ce634e5ebf1f8e557c7a94427ff340c7abf7ef7116d1626cd5"
+  },
+  {
+   "gap": 12,
+   "rows": 435,
+   "sha256_int64le": "4557d4214de3048652601714123a15dc40717e6fdbf99ee93957144042cd39c4"
+  },
+  {
+   "gap": 13,
+   "rows": 438,
+   "sha256_int64le": "baad9fdf8b2cc140804b0a951805b7d0735b1fbb6fc8b1854293c43ca5768022"
+  },
+  {
+   "gap": 14,
+   "rows": 441,
+   "sha256_int64le": "22a69608d0e21d8ff4f3338a4878c6dae52b2c9449176e307d7b51571a83c574"
+  },
+  {
+   "gap": 15,
+   "rows": 444,
+   "sha256_int64le": "5405c4b7ac3ea3f151cb172bfd0fd6140e7cebc6150932fe33a52179547a907c"
+  },
+  {
+   "gap": 16,
+   "rows": 447,
+   "sha256_int64le": "6faf65ffb18feb8644adbdb00e540eebc0804dcab91d6d9fce106699c833ce9d"
+  }
+ ],
+ "plans": {
+  "0": {
+   "groups": 15,
+   "masks": 1381,
+   "lanes": 28104,
+   "covered": 188457984
+  },
+  "1": {
+   "groups": 24,
+   "masks": 2231,
+   "lanes": 29439,
+   "covered": 189666048
+  },
+  "2": {
+   "groups": 27,
+   "masks": 2565,
+   "lanes": 30339,
+   "covered": 190874112
+  },
+  "3": {
+   "groups": 30,
+   "masks": 2825,
+   "lanes": 31006,
+   "covered": 192082176
+  },
+  "Spread": {
+   "groups": 37,
+   "masks": 3529,
+   "lanes": 34432,
+   "covered": 207787008
+  }
+ }
+}

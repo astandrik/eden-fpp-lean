@@ -1,0 +1,3 @@
+'EdenForty.from_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.from_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.goal_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

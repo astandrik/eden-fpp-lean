@@ -1,0 +1,3 @@
+'EdenForty.Packed.join01_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.of_checked01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.covered01' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+EdenPrice.matrix12 (i j : ℕ) : ℤ
+'EdenPrice.matrix12_well' depends on axioms: [propext]

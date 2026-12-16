@@ -1,0 +1,5 @@
+EdenForty.from_verified01 (verified : ∀ (d : Fin 17), EdenForty.Passed01 ↑d) :
+  EdenTwoFifths ∧ EdenSharper40 ∧ EdenMillion40
+'EdenForty.sharper_of_verified01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.million_of_verified01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.from_verified01' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+EdenPrice.certified_of_plan3 (A : ℕ → ℕ → ℤ)
+  (tests :
+    ∀ row ∈ EdenPrice.plan3,
+      ∀ k < 156, row.2.2.2.testBit k = true → EdenPrice.BlockBound 3 A row.1 row.2.1 k row.2.2.1) :
+  EdenPrice.Certified EdenPrice.g01 3 A
+'EdenPrice.certified_of_plan3' depends on axioms: [propext, Classical.choice, Quot.sound]

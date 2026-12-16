@@ -1,0 +1,2 @@
+EdenPrice.numbers2 : EdenPrice.Lanes.sliceCheck 2 EdenPrice.matrixRows2 EdenPrice.plan2 = true
+'EdenPrice.numbers2' depends on axioms: [propext, Classical.choice, Quot.sound]

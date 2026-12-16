@@ -1,0 +1,4 @@
+'EdenPrice.placed_suffix01' depends on axioms: [propext, Quot.sound]
+'EdenPrice.pad_envelope01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.cap_antitone01' depends on axioms: [propext, Quot.sound]
+'EdenPrice.certified_of_pad01' depends on axioms: [propext, Classical.choice, Quot.sound]
