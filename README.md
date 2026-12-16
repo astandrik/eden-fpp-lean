@@ -1,5 +1,11 @@
 # Improved Certified Bounds for the Axial Time Constant in Exponential First-Passage Percolation
 
+**Version 3.** For the [preprint](https://doi.org/10.83249/7p4k-9p26), download all three proof packages from
+[Zenodo (DOI 10.5281/zenodo.25305549)](https://doi.org/10.5281/zenodo.25305549).
+The [reproduction guide](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v3/edition3/README.md)
+covers the Lean proofs and numerical certificates. The material below describes
+the earlier numerical supplement.
+
 Anton Standrik · Draft 5 for the alphaXiv AI Track · December 2026
 
 On the undirected square lattice with independent mean-one exponential bond
