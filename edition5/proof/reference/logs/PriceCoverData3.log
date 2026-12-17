@@ -1,0 +1,2 @@
+'EdenPrice.Cover01.groups3_eq' depends on axioms: [propext]
+'EdenPrice.Cover01.covered3' depends on axioms: [propext, Quot.sound]

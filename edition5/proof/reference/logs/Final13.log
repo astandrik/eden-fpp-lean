@@ -1,0 +1,13 @@
+EdenFinal.strict_interval (g : EdenLower.Tables) (low : EdenLower.LowerInput g)
+  (T : Counts EdenFinal.Cells EdenFinal.Starts13) (V : EdenFinal.Starts13 → ℤ) (W : EdenFinal.Cells → ℤ)
+  (sl : ∀ (i : EdenFinal.Cells), 0 ≤ T.slack V W i ∧ T.slack V W i ≤ T.advance i * 33)
+  (bounds :
+    ∀ (s : EdenFinal.Starts13), 434953262 ≤ W (EdenFinal.start13 s) - V s ∧ W (EdenFinal.start13 s) - V s ≤ 434953314)
+  (cmp : EdenFinal.FiniteBlockComparison (EdenFinal.strategy T)) :
+  1153 / 3000 < actualSourceTimeConstant (latticeEmbed (1, 0)) ∧
+    actualSourceTimeConstant (latticeEmbed (1, 0)) < 87 / 200
+'EdenFinal.seed_address' depends on axioms: [propext, Quot.sound]
+'EdenFinal.index_inj' depends on axioms: [propext, Quot.sound]
+'EdenFinal.policy13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFinal.checked_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFinal.strict_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

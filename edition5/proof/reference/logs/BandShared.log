@@ -1,0 +1,3 @@
+'EdenForty.Packed.Band.allFans' depends on axioms: [propext, Quot.sound]
+'EdenForty.Packed.Band.prepared' depends on axioms: [propext, Quot.sound]
+'EdenForty.Packed.Band.fromFans' depends on axioms: [propext, Classical.choice, Quot.sound]

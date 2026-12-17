@@ -1,0 +1,11 @@
+Match839.physical (n : ℕ) (w : EdenCommon.Field) :
+  sInf (Match839.indexed w (0, 0) (↑n, 0)) = EdenWalk.point n (EdenWalk.coordinates w)
+Match839.upper_of_paper (paper : PaperStatement) : EdenAxis.mu ≤ 25000000000000000000 / 60980195994378997037
+Match839.strict_of_paper (paper : PaperStatement) : EdenAxis.mu < 0.40996916445307
+'PaperStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Match839.costs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Match839.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Match839.walk_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Match839.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Match839.upper_of_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Match839.strict_of_paper' depends on axioms: [propext, Classical.choice, Quot.sound]

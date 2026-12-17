@@ -1,0 +1,15 @@
+EdenForty.view01_iff (P : ((EdenForty.Atm → ℝ) → ℝ) → Prop) :
+  (∀ (v : EdenForty.View), P fun f => EdenForty.view EdenForty.g01 f v) ↔
+    (P fun f => f none) ∧ ∀ (j : Fin 101) (h : ℤ), P (EdenForty.act (EdenForty.form01 j h))
+EdenForty.view01_finite_iff (f : EdenForty.Atm → ℝ) (L U : ℤ) (a b : ℝ)
+  (lo : ∀ (p : EdenForty.Pt), p.1 < L → f (some p) = a) (hi : ∀ (p : EdenForty.Pt), U < p.1 → f (some p) = b)
+  (P : ℝ → Prop) :
+  (∀ (v : EdenForty.View), P (EdenForty.view EdenForty.g01 f v)) ↔
+    P (f none) ∧
+      P a ∧ P b ∧ ∀ (j : Fin 101), ∀ h ∈ Finset.Icc (L - 21) (U + 9), P (EdenForty.act (EdenForty.form01 j h) f)
+'EdenForty.view01_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.sample01_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.shape01_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.shape01_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.view01_finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.view01_tight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

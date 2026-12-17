@@ -1,0 +1,2 @@
+'EdenForty.bal01_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.bal01_j' depends on axioms: [propext, Classical.choice, Quot.sound]

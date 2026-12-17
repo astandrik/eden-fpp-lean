@@ -1,0 +1,4 @@
+'EdenPrice.row_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.packed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.series_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.series_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

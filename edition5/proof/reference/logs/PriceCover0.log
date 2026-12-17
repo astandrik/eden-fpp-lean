@@ -1,0 +1,3 @@
+'EdenPrice.Cover01.groups0_eq' depends on axioms: [propext]
+'EdenPrice.Cover01.covered0' depends on axioms: [propext, Quot.sound]
+'EdenPrice.certified_of_plan0' depends on axioms: [propext, Classical.choice, Quot.sound]

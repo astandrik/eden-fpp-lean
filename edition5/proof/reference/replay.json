@@ -1,0 +1,32 @@
+{
+ "attempt": "fresh-ftp13i_0",
+ "audits": {
+  "audit-4kcc1bey": "1c21058b32d1c6d569610909c14606de17952d557317769f2ee63a16341dfc86"
+ },
+ "before": "f8e36630fc96016be1d72ac36916933af30841ef1583ca6cc3f6cd5184d12d4a",
+ "checker": "9b9a22ecb11e8e5962ddfa09ed547851e599495e7eeb5eba2ee82ccf5ec930a1",
+ "command": [
+  "leanchecker",
+  "-v",
+  "--fresh",
+  "ArticleV5"
+ ],
+ "created": "2026-12-17T09:30:58+00:00",
+ "objects": "1848fa18480affbd38b0c32b250b0a747d61e6c65700c55367d0066cb518692a",
+ "plan": "65aba9b3caadb69c4a85f7e58b0fdf544ba88d2072c426905eaa6d5b4bde9001",
+ "record_set": "fffde04aca4095a4198b0bf0c89015ed55dfc81452f5fb86efabf2724650ea94",
+ "result": {
+  "cpu": 3292.918017,
+  "elapsed_ns": 3387193941291,
+  "exit": 0,
+  "log": "dd38e18575959d4e7fb40a062ba7f9698288cc4bb41a179e08a7e9f2d9ba119d",
+  "rss": 8115093504,
+  "seconds": 3387.193941291,
+  "start": "2026-12-17T09:30:58+00:00",
+  "stop": "2026-12-17T10:27:26+00:00",
+  "wall_clock_ns": 3387136788000
+ },
+ "runtime": "f86dca40e4ab27777e9a83c4c964927f8e3c22e2d7d2effb1229e170e6b8e009",
+ "stats": "646c5ad1491ae3f9fda1034da1488a597a912fae1579eb7e07d36048b97e01e2",
+ "verified": true
+}

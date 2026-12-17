@@ -1,0 +1,3 @@
+'EdenForty.Packed.Band.shared_sound' depends on axioms: [propext, Quot.sound]
+'EdenForty.Packed.Band.block_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.Band.contract' depends on axioms: [propext, Classical.choice, Quot.sound]

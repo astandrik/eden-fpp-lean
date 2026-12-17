@@ -1,0 +1,2 @@
+'Arithmetic897.all_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arithmetic897.sign' depends on axioms: [propext, Classical.choice, Quot.sound]

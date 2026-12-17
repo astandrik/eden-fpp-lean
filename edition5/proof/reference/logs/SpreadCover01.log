@@ -1,0 +1,3 @@
+'EdenPrice.Cover01.spreadGroups_eq' depends on axioms: [propext]
+'EdenPrice.Cover01.spreadCovered' depends on axioms: [propext, Quot.sound]
+'EdenPrice.certified_of_spreadPlan' depends on axioms: [propext, Classical.choice, Quot.sound]

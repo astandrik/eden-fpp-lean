@@ -1,0 +1,7 @@
+EdenForty.v5_initial : EdenForty.Mixture.price EdenForty.g01 (List.replicate 196000000001 0) ≤ 576902
+'EdenForty.V5Moment.central' depends on axioms: [propext]
+'EdenForty.V5Moment.free' depends on axioms: [propext]
+'EdenForty.V5Moment.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.V5Moment.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.V5Moment.flat_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.v5_initial' depends on axioms: [propext, Classical.choice, Quot.sound]

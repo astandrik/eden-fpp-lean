@@ -1,0 +1,5 @@
+'EdenV4.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.fast_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.slow_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.wide' depends on axioms: [propext, Classical.choice, Quot.sound]

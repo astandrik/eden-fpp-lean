@@ -1,0 +1,2 @@
+'EdenRect.trip_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRect.mean_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+EdenForty.Packed.verified01 (d : Fin 17) : EdenForty.Passed01 ↑d
+'EdenForty.Packed.allExact01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.allPriced01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.verified01' depends on axioms: [propext, Classical.choice, Quot.sound]

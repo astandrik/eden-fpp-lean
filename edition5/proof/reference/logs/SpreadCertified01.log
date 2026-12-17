@@ -1,0 +1,11 @@
+EdenPrice.certified_of_spread_blocks (d : ℕ) (hd : d ≤ 16) (A C Δ : ℕ → ℕ → ℤ) (fit : EdenPrice.InSpread01 d 16 A C Δ)
+  (tests :
+    ∀ row ∈ EdenPrice.spreadPlan,
+      ∀ k < 156, row.2.2.2.testBit k = true → EdenPrice.SpreadBlock 16 C Δ row.1 row.2.1 k row.2.2.1) :
+  EdenPrice.Certified EdenPrice.g01 d A
+EdenPrice.certified_of_spread_numbers (d : ℕ) (hd : d ≤ 16) (A : ℕ → ℕ → ℤ)
+  (fit : EdenPrice.InSpread01 d 16 A EdenPrice.center16 EdenPrice.delta16)
+  (ok : EdenPrice.Lanes.spreadCheck 16 EdenPrice.centerRows16 EdenPrice.deltaRows16 EdenPrice.spreadPlan = true) :
+  EdenPrice.Certified EdenPrice.g01 d A
+'EdenPrice.certified_of_spread_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.certified_of_spread_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+G01Examples.unprocessed :
+  1623 / 10 ^ 6 < EdenForty.contact EdenForty.g01 EdenForty.join01 EdenForty.edge01 0 0 G01Examples.raw G01Examples.raw
+G01Examples.different_at_fifteen :
+  EdenForty.contact EdenForty.g01 EdenForty.join01 EdenForty.edge01 (-16) 0 none none <
+    EdenForty.contact EdenForty.g01 EdenForty.join01 EdenForty.edge01 (-15) 0 none none
+G01Examples.from_sixteen (i : ℤ) (hi : i ≤ -16) (x y : EdenForty.Atm) :
+  EdenForty.contact EdenForty.g01 EdenForty.join01 EdenForty.edge01 i 0 x y =
+    EdenForty.contact EdenForty.g01 EdenForty.join01 EdenForty.edge01 (-16) 0 x y
+'G01Examples.unprocessed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G01Examples.different_at_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'G01Examples.from_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]

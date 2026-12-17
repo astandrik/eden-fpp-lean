@@ -1,0 +1,11 @@
+EdenForty.edge01_tail_left (i : ℤ) (b : EdenForty.Atm) :
+  EdenForty.Tail01 (i - 60) (i + 62) fun a => EdenForty.edge01 i a b
+EdenForty.edge01_tail_right (i : ℤ) (a : EdenForty.Atm) : EdenForty.Tail01 (i - 60) (i + 62) (EdenForty.edge01 i a)
+'EdenForty.norm01_high_left63' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.edge01_low_left61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.edge01_low_right61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.edge01_high_left63' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.edge01_high_right63' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.edge01_tail_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.edge01_tail_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.edge01_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+EdenForty.projection01_abs_sum (q : EdenForty.View) (lo : ℤ) (n : ℕ) :
+  ∑ i ∈ Finset.range (3 * n), |EdenForty.projection01 q lo i| ≤ (↑n + 1) * 10 ^ 52
+EdenForty.projection01_cap (d : ℕ) (A : ℕ → ℕ → ℤ) (proof : EdenPrice.Certified EdenPrice.g01 d A)
+  (budget : 0 ≤ EdenPrice.cap d) (x y : EdenForty.View) :
+  EdenPrice.contact (Finset.range (3 * (133 + d))) (Finset.range 399) A (EdenForty.projection01 x (-↑d - 61))
+        (EdenForty.projection01 y (-61)) *
+      EdenPrice.scaleT ^ 2 ≤
+    EdenPrice.cap d * (EdenPrice.denom ^ 2) ^ 2
+'EdenForty.projection01_abs_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.projection01_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

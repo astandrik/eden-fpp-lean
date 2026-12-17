@@ -1,0 +1,2 @@
+'FPP.axial_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FPP.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

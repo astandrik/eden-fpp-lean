@@ -1,0 +1,2 @@
+'Packed897.encoded_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed897.encoded_q' depends on axioms: [propext, Classical.choice, Quot.sound]

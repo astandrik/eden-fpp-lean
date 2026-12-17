@@ -1,0 +1,2 @@
+'Memo897.NextW.diff_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.NextW.checkRow_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

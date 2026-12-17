@@ -1,0 +1,7 @@
+EdenV4.fast_scalar :
+  8000000 * Real.exp (122 / 10000 * 390000 - Real.log (1 + 122 / 10000) * (394763709667 / 1000000000000 * 1000000)) ≤
+    21 / 10000000
+EdenV4.slow_scalar :
+  Real.exp (-(724 / 100000) * 418000 - Real.log (1 - 724 / 100000) * (414972194 / 1000)) ≤ 169 / 10000000
+'EdenV4.fast_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.slow_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]

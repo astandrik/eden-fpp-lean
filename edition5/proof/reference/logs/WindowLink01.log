@@ -1,0 +1,5 @@
+EdenForty.Packed.reducedTarget_correct (d : ℕ) (m : EdenForty.Packed.Terms)
+  (hm : EdenForty.Packed.spread (-↑d) EdenForty.Packed.firstTable = m) (i : ℕ) :
+  EdenForty.Packed.target d i ≡ EdenForty.Packed.reducedTarget d m i [ZMOD EdenForty.Packed.radix ^ 399]
+'EdenForty.Packed.reducedTarget_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.reducedTarget_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

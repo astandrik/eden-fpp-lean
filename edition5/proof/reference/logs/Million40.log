@@ -1,0 +1,23 @@
+EdenForty.Million.mean (lo : 400150651079 / 10 ^ 12 < mu) :
+  400150651079 / 1000000 < ∫ (w : IndependentAxis.Field), IndependentAxis.passage 1000000 w ∂IndependentAxis.law ∧
+    ∫ (w : IndependentAxis.Field), IndependentAxis.passage 1000000 w ∂IndependentAxis.law < 414962108 / 1000
+EdenForty.Million.narrow (lo : 400150651079 / 10 ^ 12 < mu) :
+  99998433 / 100000000 ≤
+    IndependentAxis.law.real
+      {w |
+        395000 ≤ IndependentAxis.line 1000000 w ∧
+          IndependentAxis.line 1000000 w ≤ IndependentAxis.passage 1000000 w ∧
+            IndependentAxis.passage 1000000 w ≤ 418000}
+EdenForty.Million.wide (lo : 400150651079 / 10 ^ 12 < mu) :
+  1 - 1 / 10 ^ 54 ≤
+    IndependentAxis.law.real
+      {w |
+        389600 ≤ IndependentAxis.line 1000000 w ∧
+          IndependentAxis.line 1000000 w ≤ IndependentAxis.passage 1000000 w ∧
+            IndependentAxis.passage 1000000 w ≤ 425250}
+'EdenForty.Million.early395' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Million.early389' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Million.late425' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Million.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Million.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Million.wide' depends on axioms: [propext, Classical.choice, Quot.sound]

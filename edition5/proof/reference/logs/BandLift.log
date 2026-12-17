@@ -1,0 +1,2 @@
+'EdenForty.Packed.Band.widen_eq' depends on axioms: [propext]
+'EdenForty.Packed.shorter_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'EdenPolicy.rounding_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPolicy.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPolicy.policy_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPolicy.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPolicy.effective_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPolicy.average_squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPolicy.limit_between' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'EdenForty.Packed.Band.pack_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.Band.pack_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.Band.test_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.Band.pad_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

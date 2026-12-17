@@ -1,0 +1,2 @@
+'FPP.saving_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FPP.excess_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]

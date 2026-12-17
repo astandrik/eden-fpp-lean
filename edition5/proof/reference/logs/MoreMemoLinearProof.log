@@ -1,0 +1,6 @@
+'Memo897.site_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.twistCost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.slabFused_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.slabOnlyFused_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.batchFused_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.batchOnlyFused_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+EdenForty.view01_projection (q : EdenForty.View) (lo : ℤ) (i : ℕ) :
+  EdenForty.view EdenForty.g01 (fun a => ↑(EdenForty.pos01 a (lo + ↑(i / 3)) (i % 3))) q =
+    ↑(EdenForty.projection01 q lo i) / 10 ^ 52
+EdenForty.projection01_fits (q : EdenForty.View) (lo : ℤ) (n : ℕ) :
+  EdenPrice.Fits EdenPrice.g01 lo n (EdenForty.projection01 q lo)
+'EdenForty.view01_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.projection01_fits' depends on axioms: [propext, Classical.choice, Quot.sound]

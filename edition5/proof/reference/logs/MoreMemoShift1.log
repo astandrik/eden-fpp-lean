@@ -1,0 +1,4 @@
+'Memo897.pk2_1_eq' depends on axioms: [propext, Quot.sound]
+'Memo897.pk2_5_eq' depends on axioms: [propext, Quot.sound]
+'Memo897.pk3_3_eq' depends on axioms: [propext, Quot.sound]
+'Memo897.pk4_7_eq' depends on axioms: [propext, Quot.sound]

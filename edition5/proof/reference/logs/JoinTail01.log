@@ -1,0 +1,3 @@
+'EdenForty.Join.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Join.anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Join.canon_value' depends on axioms: [propext, Classical.choice, Quot.sound]

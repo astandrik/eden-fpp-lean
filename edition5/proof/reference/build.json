@@ -1,0 +1,15 @@
+{
+ "cpu": 5044.705641,
+ "initial": 0,
+ "jobs": 2,
+ "maxrss": 8877064192,
+ "modules": 585,
+ "objects": "1848fa18480affbd38b0c32b250b0a747d61e6c65700c55367d0066cb518692a",
+ "products": 601,
+ "record_set": "fffde04aca4095a4198b0bf0c89015ed55dfc81452f5fb86efabf2724650ea94",
+ "runtime": "f86dca40e4ab27777e9a83c4c964927f8e3c22e2d7d2effb1229e170e6b8e009",
+ "seconds": 2807.676011375,
+ "start": "2026-12-17T08:43:11+00:00",
+ "stop": "2026-12-17T09:29:59+00:00",
+ "wall_clock_ns": 2807637850000
+}

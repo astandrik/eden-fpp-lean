@@ -1,0 +1,50 @@
+{
+ "AlteredV5": {
+  "cpu": 2.689475,
+  "elapsed_ns": 2699961583,
+  "exit": 1,
+  "log": "598590c6644f480000fbb4659ae00a475ab6decdddaa0a504206395ef1eb4264",
+  "rss": 3222175744,
+  "seconds": 2.699961583,
+  "source": "c62d9a1763161839aca196fd77fd37f4f9f13b2f78dfc3cafd3147923624265b",
+  "start": "2026-12-17T09:30:11+00:00",
+  "stop": "2026-12-17T09:30:14+00:00",
+  "wall_clock_ns": 2699535000
+ },
+ "AssertV5": {
+  "cpu": 1.968928,
+  "elapsed_ns": 1977358959,
+  "exit": 0,
+  "log": "a69c8527216d0255b6a87162ab8218dec5d65b20f20a0a05e71cf7fd31359aaa",
+  "rss": 3207380992,
+  "seconds": 1.977358959,
+  "source": "be49c1fcd4306cf391b1c66fc7fda54d27d609de82bf9f4ded212df3626c4305",
+  "start": "2026-12-17T09:30:09+00:00",
+  "stop": "2026-12-17T09:30:11+00:00",
+  "wall_clock_ns": 1976996000
+ },
+ "ExpectedV5": {
+  "cpu": 2.4243230000000002,
+  "elapsed_ns": 2437490416,
+  "exit": 0,
+  "log": "2f2583373d05fce080000095fc9a389d91dfaf8d1c934357298281ef0341bd0f",
+  "rss": 2910601216,
+  "seconds": 2.437490416,
+  "source": "b5b3c86963a7ee6dfe4b976c630569f1ad439d30acafe818c9cdf971e340b7b1",
+  "start": "2026-12-17T09:30:07+00:00",
+  "stop": "2026-12-17T09:30:09+00:00",
+  "wall_clock_ns": 2436972000
+ },
+ "TraceV5": {
+  "cpu": 23.665287,
+  "elapsed_ns": 24612494542,
+  "exit": 0,
+  "log": "8990aad4a38990ef076b73450689384a54764dd97fe82a353136e86a697f55e1",
+  "rss": 3559227392,
+  "seconds": 24.612494542,
+  "source": "4e63f432870df1a8b967176ee2b36386a78a0a1fb5ef1149f6925ed97c7fb8e6",
+  "start": "2026-12-17T09:30:14+00:00",
+  "stop": "2026-12-17T09:30:38+00:00",
+  "wall_clock_ns": 24610715000
+ }
+}

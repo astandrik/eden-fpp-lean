@@ -1,0 +1,2 @@
+'FPP.Engine.avg_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FPP.Engine.avg_end' depends on axioms: [propext, Classical.choice, Quot.sound]

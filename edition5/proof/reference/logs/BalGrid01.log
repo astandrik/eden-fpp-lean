@@ -1,0 +1,2 @@
+'EdenForty.Label.free_balanced' depends on axioms: [propext]
+'EdenForty.Label.center_balanced' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'EdenRequestedV5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenSharpV5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenMillionV5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenTailsV5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenMarginalV5' depends on axioms: [propext, Classical.choice, Quot.sound]

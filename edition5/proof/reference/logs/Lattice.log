@@ -1,0 +1,2 @@
+'FPP.canonical_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FPP.iid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

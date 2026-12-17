@@ -1,0 +1,8 @@
+'Accelerate897.slabDQuot_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Accelerate897.batchDQuot_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Accelerate897.slabDPower_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Accelerate897.batchDPower_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Accelerate897.slabDClip_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Accelerate897.batchDClip_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Accelerate897.slabDClipShift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Accelerate897.batchDClipShift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

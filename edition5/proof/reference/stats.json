@@ -1,0 +1,15 @@
+{
+ "attempt": "fresh-ftp13i_0",
+ "before": "f8e36630fc96016be1d72ac36916933af30841ef1583ca6cc3f6cd5184d12d4a",
+ "result": {
+  "cpu": 3292.918017,
+  "elapsed_ns": 3387193941291,
+  "exit": 0,
+  "log": "dd38e18575959d4e7fb40a062ba7f9698288cc4bb41a179e08a7e9f2d9ba119d",
+  "rss": 8115093504,
+  "seconds": 3387.193941291,
+  "start": "2026-12-17T09:30:58+00:00",
+  "stop": "2026-12-17T10:27:26+00:00",
+  "wall_clock_ns": 3387136788000
+ }
+}

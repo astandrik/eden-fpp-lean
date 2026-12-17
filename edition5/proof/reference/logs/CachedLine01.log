@@ -1,0 +1,5 @@
+EdenForty.Packed.cachedLine_correct (d : ℕ) (m : EdenForty.Packed.Terms)
+  (hm : EdenForty.Packed.spread (-↑d) EdenForty.Packed.firstTable = m) (a : EdenForty.Atm) :
+  EdenForty.Packed.lineTarget d a ≡ EdenForty.Packed.cachedLine d m a [ZMOD EdenForty.Packed.radix ^ 399]
+'EdenForty.Packed.cachedLine_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.cachedTarget_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

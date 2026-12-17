@@ -1,0 +1,10 @@
+EdenForty.view01_pair_iff (K : EdenForty.Two) (L U R V : ℤ) (hu : L ≤ U) (hv : R ≤ V)
+  (rows : ∀ (b : EdenForty.Atm), EdenForty.Tail01 L U fun a => K a b)
+  (cols : ∀ (a : EdenForty.Atm), EdenForty.Tail01 R V (K a)) (P : ℝ → Prop) :
+  (∀ (x y : EdenForty.View), P (EdenForty.view EdenForty.g01 (fun a => EdenForty.view EdenForty.g01 (K a) y) x)) ↔
+    ∀ (p : EdenForty.ViewBox01 L U) (q : EdenForty.ViewBox01 R V),
+      P
+        (EdenForty.view EdenForty.g01 (fun a => EdenForty.view EdenForty.g01 (K a) (EdenForty.boxView01 q))
+          (EdenForty.boxView01 p))
+'EdenForty.view01_pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.view01_representative' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'EdenPrice.Cover01.pick_sound' depends on axioms: [propext, Quot.sound]
+'EdenPrice.Cover01.walk_sound' depends on axioms: [propext, Quot.sound]
+'EdenPrice.Cover01.locate' depends on axioms: [propext, Quot.sound]

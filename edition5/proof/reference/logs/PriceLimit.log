@@ -1,0 +1,9 @@
+EdenFinal.integer_policy_mean {σ S : Type} [Fintype σ] [Fintype S] (T : Counts σ S) (start : S → σ) (V : S → ℤ)
+  (W : σ → ℤ) (sl : ∀ (i : σ), 0 ≤ T.slack V W i ∧ T.slack V W i ≤ T.advance i * 33)
+  (bounds : ∀ (s : S), 434953262 ≤ W (start s) - V s ∧ W (start s) - V s ≤ 434953314) :
+  ∃ x,
+    (transition (T.network.P start)) x = x ∧
+      ∀ (s : S),
+        Tendsto (fun n => total (transition (T.network.P start)) (T.network.g start 1) s n / ↑n) atTop (𝓝 (x s)) ∧
+          434953229 / 10 ^ 9 ≤ x s ∧ x s ≤ 434953314 / 10 ^ 9
+'EdenFinal.integer_policy_mean' depends on axioms: [propext, Classical.choice, Quot.sound]

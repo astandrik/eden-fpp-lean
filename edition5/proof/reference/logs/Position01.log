@@ -1,0 +1,2 @@
+'EdenForty.pos01_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.view01_empty_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

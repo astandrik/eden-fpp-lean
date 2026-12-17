@@ -1,0 +1,6 @@
+'EdenV4.first_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.line_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.line_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.exp_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.slow' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3657 @@
+{
+ "BothCore.lean": [
+  "import MoreZPacket\nimport NextWDirect\nimport MoreFold\n\nnamespace Both897\nopen",
+  [
+   91,
+   14
+  ],
+  " Accelerate897 Memo897 Tail",
+  [
+   102,
+   84
+  ],
+  "6",
+  [
+   187,
+   41
+  ],
+  "1000000",
+  [
+   5924,
+   14
+  ],
+  "pack : Faces897.Layout) (right : Right)",
+  [
+   5936,
+   30
+  ],
+  [
+   6357,
+   26
+  ],
+  "siteD directK v (factored d u v) i +\n     ",
+  [
+   6401,
+   17
+  ],
+  "(Memo897.NextW.permute Memo897.NextW.directW) v u (-(d:Int)) false (hitB d u)",
+  [
+   6444,
+   40
+  ],
+  "(1:Int) * right d u v",
+  [
+   6531,
+   58
+  ],
+  "pack l",
+  [
+   6801,
+   51
+  ],
+  "7) 18",
+  [
+   6857,
+   156
+  ],
+  "shiftMul (T c j) l",
+  [
+   7029,
+   115
+  ],
+  "fastS",
+  [
+   7145,
+   29
+  ],
+  "maskFast d).toNat\n\n\ndef run (pack : Faces897.Layout) (right : Right)",
+  [
+   7199,
+   24
+  ],
+  "\n  (packet pack right d u v &&& maskFast d) == maskFast d\n\n\ntheorem recover : run Faces897.stock referenceZ = Memo897.NextW.slabDirect := by rfl\n",
+  [
+   9234,
+   15
+  ],
+  "recover\n\ndef slabFull := run Faces897.balanced tryZ\ndef batchFull := gather slabFull\n\ndef slabRights := run Faces897.stock tryZ\ndef batchRights := gather slabRights\n\ndef slabTreeW := run Faces897.balanced referenceZ\ndef batchTreeW := gather slabTreeW\nend Both897\n"
+ ],
+ "Match839.lean": [
+  "import PaperStatement\nimport AxisBridge\nimport EdenWalk\n\n/-! Identify the axial limit of the isolated PaperStatement on the actual\nundirected lattice. The indexed and step-list costs agree on every real\nconfiguration. Only the final limit argument uses almost sure convergence. -/\n",
+  [
+   89,
+   45
+  ],
+  "OAI.PlanarFPP",
+  [
+   140,
+   21
+  ],
+  [
+   15,
+   23
+  ],
+  "namespace Match839",
+  [
+   37,
+   31
+  ],
+  "set_option maxHeartbeats 6000000\nset_option maxRecDepth 8192",
+  [
+   406,
+   19
+  ],
+  "ertex",
+  [
+   425,
+   101
+  ],
+  "ertex) : Edge :=\n ",
+  [
+   538,
+   15
+  ],
+  " min u.2 v.2), ",
+  [
+   566,
+   25
+  ],
+  "indexed (w : EdenCommon.Field) (a b : Vertex",
+  [
+   621,
+   40
+  ],
+  "ertex, p 0 = a ∧ p m = b ∧\n   ",
+  [
+   682,
+   46
+  ],
+  "Finset.range m, w",
+  [
+   738,
+   30
+  ],
+  "lemma as_step {u v : Vertex",
+  [
+   1629,
+   19
+  ],
+  "∃ d : Step, u+d.delta =",
+  [
+   929,
+   40
+  ],
+  "h with rfl | rfl | rfl |",
+  [
+   1470,
+   15
+  ],
+  "⟨.east, by simp [Step.delta]⟩\n  · exact ⟨.west, by simp [Step.delta, sub_eq_add_neg]⟩\n  · exact ⟨.north, by simp [Step.delta]⟩\n  · exact ⟨.south, by simp [Step.delta, sub_eq_add_neg]⟩\n\nlemma one (u : Vertex) (d : Step) :\n    step u (u + d.delta) ∧ key u (u + d.delta) = d.edge u",
+  [
+   931,
+   31
+  ],
+  "have hx : x < x+1 := by omega\n  have hx' : x + (-1) < x := by omega\n  cases d",
+  [
+   1714,
+   15
+  ],
+  "step, key, Step.delta, Step.edge, Prod.ext_iff, sub_eq_add_neg,\n      hx.ne, hx'.ne']\n\nlemma indexed_of_steps (w : EdenCommon.Field) (x : Vertex) (ds : List Step) :\n    pathCost w x ds ∈ indexed w x (x + displacement ds",
+  [
+   3677,
+   20
+  ],
+  "ds",
+  [
+   2977,
+   36
+  ],
+  "refine ⟨0, fun _ => x, rfl, by simp, by simp, by simp [pathCost]⟩\n  | cons d ds",
+  [
+   3081,
+   30
+  ],
+  "a,hc⟩ := ih (x+d.delta)\n    let f : ℕ → Vertex",
+  [
+   3144,
+   35
+  ],
+  "refine ⟨m+1,f,rfl,?_",
+  [
+   3271,
+   14
+  ],
+  "change p m = _\n      rw [hy, displacement_cons, add_assoc]",
+  [
+   3278,
+   16
+  ],
+  " | ",
+  [
+   3295,
+   14
+  ],
+  "change step x (p 0)\n        rw [",
+  [
+   3319,
+   19
+  ],
+  "one x d).1\n      · exact ha",
+  [
+   3374,
+   18
+  ],
+  "·",
+  [
+   3391,
+   27
+  ],
+  "]\n      change (∑ i ∈ Finset.range m, w",
+  [
+   738,
+   24
+  ],
+  "+ w (key x (p 0)) = _\n      rw [hc, hp, (one x d).2, pathCost, add_comm]\n\nlemma steps_of_indexed (w : EdenCommon.Field",
+  [
+   3497,
+   20
+  ],
+  "ertex)\n    (ha",
+  [
+   3522,
+   42
+  ],
+  "ds : List Step, p 0 + displacement ds = p m ∧\n      pathCost w (p 0) ds = ∑ i ∈ Finset.range m, w",
+  [
+   3656,
+   85
+  ],
+  [
+   3039,
+   17
+  ],
+  "pathCost",
+  [
+   3764,
+   24
+  ],
+  "obtain ⟨d,hd⟩ := as_step (ha",
+  [
+   3820,
+   27
+  ],
+  "ds,he",
+  [
+   3851,
+   38
+  ],
+  " => ha (i+1)",
+  [
+   3822,
+   17
+  ],
+  "change p 1 + displacement ds = p (m+1) at he\n    change p 0 + d.delta = p 1 at hd\n    change pathCost w (p 1) ds =\n      ∑ i ∈ Finset.range m, w (key (p (i+1)) (p (i+1+1))) at hc\n    have hkey : ",
+  [
+   4035,
+   15
+  ],
+  " = d.edge (p 0) := by\n      rw [← hd]\n      exact (one _ _).2\n    refine ⟨d::ds",
+  [
+   3271,
+   15
+  ],
+  "w [displacement_cons, ← add_assoc, hd, he]\n    · rw [pathCost, hd, hc, ",
+  [
+   3396,
+   23
+  ],
+  " hkey, ",
+  [
+   3457,
+   19
+  ],
+  "costs_eq (w : EdenCommon.Field) (x y : Vertex) :\n    indexed w x y = {z : ℝ | ∃ ds : List Step,\n      x + displacement ds = y ∧ pathCost w x ds = z}",
+  [
+   4210,
+   45
+  ],
+  "h0,hm,hs,hz",
+  [
+   4269,
+   14
+  ],
+  "ds,he,hcost⟩ := steps_of_indexed w m p hs\n    rw [h0,hm] at he\n    rw [h0] at hcost\n    exact ⟨ds,he,hcost.trans hz",
+  [
+   4341,
+   14
+  ],
+  "ds,rfl,rfl⟩",
+  [
+   4408,
+   18
+  ],
+  "_of_steps w x ds\n\ntheorem physical (n : ℕ) (w : EdenCommon.Field) :\n    sInf (indexed w (0,0) ((n:ℤ),0)) = EdenWalk.point n (EdenWalk.coordinates w) := by\n  rw [costs_eq]\n  exact (EdenWalk.point_eq n w).symm\n\ntheorem walk_limit (c : ℝ) :\n    (∀ᵐ w ∂EdenCommon.P",
+  [
+   5220,
+   23
+  ],
+  "\n      sInf (indexed w (0,0) ((n:ℤ),0)",
+  [
+   5265,
+   16
+  ],
+  "c)) ↔\n    (∀ᵐ w ∂EdenWalk.law",
+  [
+   5220,
+   23
+  ],
+  "\n      EdenWalk.point n w",
+  [
+   5266,
+   15
+  ],
+  "c)) := by\n  rw [← EdenWalk.law_map, ← EdenWalk.coordinates.map_ae, Filter.eventually_map]",
+  [
+   981,
+   14
+  ],
+  "physical]\n\ntheorem axis_limit : EdenCommon.Limit EdenAxis.mu := by",
+  [
+   5590,
+   19
+  ],
+  "EdenAxis.conv, EdenAxis.ae_weights] with w hi hw\n  simpa only [EdenAxis.point, EdenAxis.axis_scale, hw, EdenCommon.T,\n    EdenCommon.reach, passageTime] using hi\n\ntheorem identify (c : ℝ) (hc : ∀ᵐ w ∂EdenCommon.P",
+  [
+   5220,
+   23
+  ],
+  "\n    sInf (indexed w (0,0) ((n:ℤ),0)",
+  [
+   5265,
+   16
+  ],
+  "c)) : c = EdenAxis.mu :=\n  EdenCommon.only_limit ((EdenWalk.limit_iff c).mp ((walk_limit c).mp hc)) axis_limit\n\ntheorem upper_of_paper (paper : PaperStatement) :\n    EdenAxis.mu ≤ 25000000000000000000 / 60980195994378997037 := by\n  obtain ⟨_,_,_,c,_,_,hc,_,_,hlim⟩ := paper\n  exact (identify c hlim).symm.le.trans hc\n\ntheorem strict_of_paper (paper : PaperStatement) : EdenAxis.mu < 0.40996916445307 :=\n  (upper_of_paper paper).trans_lt (by norm_num)\n\nend Match839\nend\n\n#check Match839.physical\n#check Match839.upper_of_paper\n#check Match839.strict_of_paper",
+  [
+   5660,
+   15
+  ],
+  "PaperStatemen",
+  [
+   5705,
+   16
+  ],
+  "Match839.costs",
+  [
+   5683,
+   18
+  ],
+  "Match839.physical",
+  [
+   5660,
+   15
+  ],
+  "Match839.walk_",
+  [
+   5701,
+   20
+  ],
+  "Match839.identify",
+  [
+   5660,
+   15
+  ],
+  "Match839.upper_of_paper",
+  [
+   5660,
+   15
+  ],
+  "Match839.strict_of_paper\n"
+ ],
+ "MoreAxial.lean": [
+  [
+   0,
+   1422
+  ],
+  "00",
+  [
+   1409,
+   20
+  ],
+  "5186016480318590202839368",
+  [
+   1439,
+   160
+  ],
+  "1693989",
+  [
+   1605,
+   273
+  ],
+  "00",
+  [
+   1409,
+   20
+  ],
+  "5186016480318590202839368",
+  [
+   1895,
+   388
+  ],
+  "00",
+  [
+   1409,
+   20
+  ],
+  "5186016480318590202839368",
+  [
+   2300,
+   265
+  ]
+ ],
+ "MoreCommutation.lean": [
+  [
+   0,
+   257
+  ],
+  "(Lam*B)",
+  [
+   258,
+   22
+  ],
+  "5186016480318590202839368",
+  [
+   290,
+   17
+  ],
+  "00",
+  [
+   294,
+   453
+  ],
+  "(Lam*B)",
+  [
+   748,
+   125
+  ],
+  "norm_num [Lam,B,speed]",
+  [
+   876,
+   4049
+  ]
+ ],
+ "MoreContact.lean": [
+  [
+   0,
+   3027
+  ],
+  "7) (t.h+10",
+  [
+   3036,
+   1034
+  ]
+ ],
+ "MoreDiffSize.lean": [
+  [
+   0,
+   1953
+  ],
+  "48",
+  [
+   1955,
+   1274
+  ],
+  "Lam * ",
+  [
+   3229,
+   370
+  ],
+  "30",
+  [
+   3601,
+   434
+  ],
+  "Lam,",
+  [
+   4035,
+   61
+  ]
+ ],
+ "MoreDirectDefs.lean": [
+  "import MoreFastDefs\nnamespace Accelerate897\nopen",
+  [
+   91,
+   141
+  ],
+  "\n\n/- One compiled row for each fixed linear form. The proofs compare each family\n   against its source K, X or Z by conversion, before any packet is used. -/\nabbrev RowF := Signal → Int\nabbrev Family := Nat → Signal → Signal\n\ndef rowFold (idx row",
+  [
+   2656,
+   18
+  ],
+  "Signal) :=\n  (idx.zip row",
+  [
+   3196,
+   15
+  ],
+  "p => if p.2 = 0 then x else x+p.2*f p.1) 0\n\ndef applyRow",
+  [
+   3096,
+   19
+  ],
+  "rows : List RowF) (f : Signal) (i : Int) :=\n  (rows",
+  [
+   3161,
+   20
+  ],
+  "(fun _ => 0)) f\n\n@@EDEN_V5_DIRECT@@\ndef siteD (matK : Family)",
+  [
+   3246,
+   125
+  ],
+  "matK u f i\n\ndef diffD (matX : Family) (atRow : Site)",
+  [
+   4104,
+   83
+  ],
+  "atRow",
+  [
+   4191,
+   135
+  ],
+  "atRow",
+  [
+   4330,
+   271
+  ],
+  "matX u",
+  [
+   4615,
+   85
+  ],
+  "atRow u f (i+t) - atRow",
+  [
+   4721,
+   42
+  ],
+  "atRow",
+  [
+   4767,
+   26
+  ],
+  "atRow",
+  [
+   4797,
+   50
+  ],
+  "Lam *",
+  [
+   4846,
+   71
+  ],
+  "acketD (readAt : Reader) (matZ : Family) (stepF : Signal → Signal) (atRow : Site)\n    (changeAt : Edit) (mulAt : Multiply)",
+  [
+   5936,
+   69
+  ],
+  "readAt",
+  [
+   6010,
+   35
+  ],
+  "readAt",
+  [
+   6050,
+   17
+  ],
+  "changeAt u v h true L",
+  [
+   6089,
+   14
+  ],
+  "readAt",
+  [
+   6108,
+   16
+  ],
+  "atRow u L",
+  [
+   6137,
+   16
+  ],
+  " Int := 1\n  let q := readAt (-21) 54",
+  [
+   6188,
+   17
+  ],
+  "readAt",
+  [
+   6210,
+   23
+  ],
+  "stepF Lt",
+  [
+   6247,
+   18
+  ],
+  "matZ u q",
+  [
+   6285,
+   19
+  ],
+  "readAt",
+  [
+   6309,
+   20
+  ],
+  "stepF L",
+  [
+   6342,
+   42
+  ],
+  "atRow v A",
+  [
+   6397,
+   21
+  ],
+  "changeAt",
+  [
+   6422,
+   17
+  ],
+  [
+   6444,
+   49
+  ],
+  "matZ v (fun j => L",
+  [
+   6523,
+   329
+  ],
+  "7) 18",
+  [
+   6857,
+   156
+  ],
+  "mulAt (T c j) l",
+  [
+   7029,
+   170
+  ],
+  "D (readAt : Reader) (matK matX matZ : Family)\n    (stepF : Signal → Signal) (mulAt : Multiply)",
+  [
+   7199,
+   24
+  ],
+  "\n  let act := siteD matK\n  let pkt := packetD readAt matZ stepF act (diffD matX act) mulAt d u v\n  (pkt",
+  [
+   7237,
+   27
+  ],
+  "\ndef batchD (readAt : Reader) (matK matX matZ : Family)\n    (stepF : Signal → Signal) (mulAt : Multiply)",
+  [
+   8960,
+   22
+  ],
+  [
+   8303,
+   27
+  ],
+  "slabD readAt matK matX matZ stepF mulAt d u)\n\ndef batchRow : Nat → Nat → Bool := batchD arrays directK directX directZ kernel ordinary\n\ndef slabRow : Nat → Nat → Nat → Bool := slabD arrays directK directX directZ kernel ordinary\n\ndef batchCoil : Nat → Nat → Bool := batchD arrays rawK rawX rawZ stepK ordinary\n\ndef slabCoil : Nat → Nat → Nat → Bool := slabD arrays rawK rawX rawZ stepK ordinary\n\ndef batchDirect : Nat → Nat → Bool := batchD arrays directK directX directZ stepK ordinary\n\ndef slabDirect : Nat → Nat → Nat → Bool := slabD arrays directK directX directZ stepK ordinary\n\ndef batchDirectCut : Nat → Nat → Bool := batchD cut directK directX directZ stepK ordinary\n\ndef slabDirectCut : Nat → Nat → Nat → Bool := slabD cut directK directX directZ stepK ordinary\n\ndef batchDirectShift : Nat → Nat → Bool := batchD arrays directK directX directZ stepK shiftMul\n\ndef slabDirectShift : Nat → Nat → Nat → Bool := slabD arrays directK directX directZ stepK shiftMul\n\ndef batchDirectAll : Nat → Nat → Bool := batchD cut directK directX directZ stepK shiftMul\n\ndef slabDirectAll : Nat → Nat → Nat → Bool := slabD cut directK directX directZ stepK shiftMul\n\nend Accelerate897\n"
+ ],
+ "MoreEndpoints.lean": [
+  [
+   0,
+   2110
+  ],
+  "7",
+  [
+   2111,
+   18
+  ],
+  "10",
+  [
+   2130,
+   1944
+  ]
+ ],
+ "MoreExpandDefs.lean": [
+  "import MoreSeriesDefs\nimport MoreDirectDefs\n\nnamespace Accelerate897\nopen",
+  [
+   91,
+   145
+  ],
+  "packetJ (divide : Divide) (mark : Stripe) (readAt : Reader) (matZ : Family) (stepF : Signal → Signal) (atRow : Site)\n    (changeAt : Edit) (mulAt : Multiply)",
+  [
+   5936,
+   69
+  ],
+  "readAt",
+  [
+   6010,
+   35
+  ],
+  "readAt",
+  [
+   6050,
+   17
+  ],
+  "changeAt u v h true L",
+  [
+   6089,
+   14
+  ],
+  "readAt",
+  [
+   6108,
+   16
+  ],
+  "atRow u L",
+  [
+   6137,
+   16
+  ],
+  " Int := 1\n  let q := readAt (-21) 54",
+  [
+   6188,
+   17
+  ],
+  "readAt",
+  [
+   6210,
+   23
+  ],
+  "stepF Lt",
+  [
+   6247,
+   18
+  ],
+  "matZ u q",
+  [
+   6285,
+   19
+  ],
+  "readAt",
+  [
+   6309,
+   20
+  ],
+  "stepF L",
+  [
+   6342,
+   42
+  ],
+  "atRow v A",
+  [
+   6397,
+   21
+  ],
+  "changeAt",
+  [
+   6422,
+   17
+  ],
+  [
+   6444,
+   49
+  ],
+  "matZ v (fun j => L",
+  [
+   6523,
+   329
+  ],
+  "7) 18",
+  [
+   6857,
+   156
+  ],
+  "mulAt (T c j) l",
+  [
+   7029,
+   115
+  ],
+  "divide",
+  [
+   7150,
+   24
+  ],
+  "mark",
+  [
+   7180,
+   19
+  ],
+  "J (divide : Divide) (mark : Stripe) (readAt : Reader) (mulAt : Multiply)",
+  [
+   7199,
+   24
+  ],
+  "\n  let pkt := packetJ divide mark readAt directZ stepK (siteD directK) (diffD directX (siteD directK)) mulAt d u v\n  (pkt &&& mark d) == mark d\n\ndef batchJ (divide : Divide) (mark : Stripe) (readAt : Reader) (mulAt : Multiply)",
+  [
+   8960,
+   22
+  ],
+  [
+   8303,
+   27
+  ],
+  "slabJ divide mark readAt mulAt d u)\n\ndef slabDQuot : Nat → Nat → Nat → Bool := slabJ fastSeries maskFast arrays ordinary\n\ndef batchDQuot : Nat → Nat → Bool := batchJ fastSeries maskFast arrays ordinary\n\ndef slabDPower : Nat → Nat → Nat → Bool := slabJ fastSeries maskFast arrays shiftMul\n\ndef batchDPower : Nat → Nat → Bool := batchJ fastSeries maskFast arrays shiftMul\n\ndef slabDClip : Nat → Nat → Nat → Bool := slabJ fastSeries maskFast cut ordinary\n\ndef batchDClip : Nat → Nat → Bool := batchJ fastSeries maskFast cut ordinary\n\ndef slabDClipShift : Nat → Nat → Nat → Bool := slabJ fastSeries maskFast cut shiftMul\n\ndef batchDClipShift : Nat → Nat → Bool := batchJ fastSeries maskFast cut shiftMul\n\nend Accelerate897\n"
+ ],
+ "MoreFastDefs.lean": [
+  "import MoreLayer\n\n/- Verified refactoring of the upper arithmetic layer. The definitions of\n  ",
+  [
+   91,
+   14
+  ],
+  " and the data, including all signs and masks, are unchanged",
+  [
+   77,
+   16
+  ],
+  "ccelerate897\nopen",
+  [
+   91,
+   141
+  ],
+  "\nabbrev Signal := Int → Int\nabbrev Reader := Int → Nat → Signal → Signal\nabbrev Linear :=",
+  [
+   3079,
+   16
+  ],
+  " → List Int → Signal → Signal\nabbrev Site := Nat → Signal → Signal\nabbrev Edit := Nat → Nat → Int → Bool → Signal → Signal\nabbrev Multiply := Signal → Nat → Int → Int\n\ndef unchanged (f : Signal) : Signal := f\n\ndef force (f : Signal",
+  [
+   3128,
+   23
+  ],
+  "match i with\n  | .ofNat .zero => f (.ofNat .zero)\n  | .ofNat (.succ n) => f (.ofNat (.succ n))\n  | .negSucc .zero => f (.negSucc .zero)\n  | .negSucc (.succ n) => f (.negSucc (.succ n))\n\ndef arrays",
+  [
+   3452,
+   27
+  ],
+  "Signal) : Signal := (table lo n f).pick\n\ndef cut",
+  [
+   3452,
+   27
+  ],
+  "Signal) : Signal :=\n  force fun i => if lo ≤ i ∧ i < lo + n then f i else 0\n\ndef sparse",
+  [
+   3074,
+   45
+  ],
+  "Signal",
+  [
+   3128,
+   89
+  ],
+  "if jw.2 = 0 then x else",
+  [
+   3216,
+   22
+  ],
+  "\ndef ordinary (w : Signal)",
+  [
+   5217,
+   14
+  ],
+  ": Int) := poly w l * v\n\ndef shiftMul (w : Signal)",
+  [
+   5217,
+   14
+  ],
+  ": Int)",
+  [
+   4952,
+   26
+  ],
+  "if w e ",
+  [
+   3767,
+   16
+  ],
+  "(w e * v)",
+  [
+   4981,
+   22
+  ],
+  "\n\ndef siteF (mat : Linear)",
+  [
+   3246,
+   125
+  ],
+  "mat",
+  [
+   3374,
+   18
+  ],
+  "def diffF (mat : Linear) (atRow : Site)",
+  [
+   4104,
+   83
+  ],
+  "atRow",
+  [
+   4191,
+   135
+  ],
+  "atRow",
+  [
+   4330,
+   271
+  ],
+  "mat",
+  [
+   4604,
+   96
+  ],
+  "atRow u f (i+t) - atRow",
+  [
+   4721,
+   42
+  ],
+  "atRow",
+  [
+   4767,
+   26
+  ],
+  "atRow",
+  [
+   4797,
+   50
+  ],
+  "Lam *",
+  [
+   4846,
+   71
+  ],
+  "acketF (readAt : Reader) (mat : Linear) (atRow : Site)\n    (changeAt : Edit) (mulAt : Multiply)",
+  [
+   5936,
+   69
+  ],
+  "readAt",
+  [
+   6010,
+   35
+  ],
+  "readAt",
+  [
+   6050,
+   17
+  ],
+  "changeAt u v h true L",
+  [
+   6089,
+   14
+  ],
+  "readAt",
+  [
+   6108,
+   16
+  ],
+  "atRow u L",
+  [
+   6137,
+   16
+  ],
+  " Int := 1\n  let q := readAt (-21) 54",
+  [
+   6188,
+   17
+  ],
+  "readAt",
+  [
+   6210,
+   32
+  ],
+  [
+   6247,
+   18
+  ],
+  "mat (Z u) raw q",
+  [
+   6285,
+   19
+  ],
+  "readAt",
+  [
+   6309,
+   29
+  ],
+  [
+   6343,
+   41
+  ],
+  "atRow v A",
+  [
+   6397,
+   21
+  ],
+  "changeAt",
+  [
+   6422,
+   17
+  ],
+  [
+   6444,
+   49
+  ],
+  "mat",
+  [
+   6496,
+   23
+  ],
+  [
+   6524,
+   328
+  ],
+  "7) 18",
+  [
+   6857,
+   156
+  ],
+  "mulAt (T c j) l",
+  [
+   7029,
+   170
+  ],
+  "F (readAt : Reader) (mat : Linear) (mulAt : Multiply)",
+  [
+   7199,
+   24
+  ],
+  "\n  let act := siteF mat\n  let pkt := packetF readAt mat act (diffF mat act) mulAt d u v\n  (pkt",
+  [
+   7237,
+   27
+  ],
+  "\ndef batchF (readAt : Reader) (mat : Linear) (mulAt : Multiply)",
+  [
+   8960,
+   22
+  ],
+  [
+   8303,
+   27
+  ],
+  "slabF readAt mat mulAt d u)\n\ndef batchRefactor : Nat → Nat → Bool := batchF arrays lin ordinary\ndef slabRefactor : Nat → Nat → Nat → Bool := slabF arrays lin ordinary\n\ndef batchClip : Nat → Nat → Bool := batchF cut lin ordinary\ndef slabClip : Nat → Nat → Nat → Bool := slabF cut lin ordinary\n\ndef batchNZ : Nat → Nat → Bool := batchF arrays sparse ordinary\ndef slabNZ : Nat → Nat → Nat → Bool := slabF arrays sparse ordinary\n\ndef batchShift : Nat → Nat → Bool := batchF arrays lin shiftMul\ndef slabShift : Nat → Nat → Nat → Bool := slabF arrays lin shiftMul\n\ndef batchCutNZ : Nat → Nat → Bool := batchF cut sparse ordinary\ndef slabCutNZ : Nat → Nat → Nat → Bool := slabF cut sparse ordinary\n\ndef batchFast : Nat → Nat → Bool := batchF cut sparse shiftMul\ndef slabFast : Nat → Nat → Nat → Bool := slabF cut sparse shiftMul\n\nend Accelerate897\n"
+ ],
+ "MoreFold.lean": [
+  "import MoreLayer\n\n/- Balanced evaluation of the two sums used to pack a face",
+  [
+   77,
+   15
+  ],
+  "Faces897\nopen",
+  [
+   91,
+   70
+  ],
+  "180",
+  [
+   187,
+   16
+  ],
+  "maxRecDepth 12000\n\nabbrev Face := Int × Int\nabbrev Signal := Int → Int\nabbrev Layout := Nat → Signal → Int → Nat → List Face\n\ninductive Shape where\n  | tip\n  | join (left right : Shape)\n\ndef Shape.size : Shape → Nat\n  | .tip => 1\n  | .join a b => a.size + b.size\n\ndef plus (x y : Face) : Face := (x.1 + y.1, x.2 + y.2)\ndef push (n : Nat) (v : Face) : Face := (v.1 <<< n, v.2)\n\ndef block (l : Nat) (f : Signal) (c : Int) : Shape → Int → Face\n  | .tip, i => let t := f (3*i+c); (t,t)\n  | .join a b, i =>\n    plus (block l f c a i) (push (l*a.size) (block l f c b (i+a.size)))\n\ndef step (l : Nat) (f : Signal) (c : Int) (acc : Face",
+  [
+   3128,
+   14
+  ],
+  "Face :=\n",
+  [
+   6721,
+   23
+  ],
+  [
+   6750,
+   44
+  ],
+  "\n\ntheorem span_add",
+  [
+   2577,
+   15
+  ],
+  "m : Nat) :\n    span lo (n+m) = span lo n ++ span (lo+n) m := by\n  simp only [span, List.range_add, List.map_append, List.map_map, Function.comp_def,\n    Int.natCast_add, Int.add_assoc]\n\ntheorem push_plus (n : Nat) (a b : Face) :\n    push n (plus a b) = plus (push n a) (push n b) := by\n  simp only [plus, push, Int.shiftLeft_eq, Int.add_mul]\n\ntheorem push_twice (l : Nat) (i : Int) (h : -11 ≤ i) (n : Nat) (v : Face) :\n    push",
+  [
+   6765,
+   17
+  ],
+  " (push (l*n) v) = push (l*(i+n+11).toNat) v := by\n  have e : (i+n+11).toNat = n+(i+11).toNat := by omega\n  rw [e, Nat.mul_add]\n  simp only [push, Int.shiftLeft_add]\n\ntheorem block_eq (l : Nat) (f : Signal) (c : Int) (t : Shape)\n    (i : Int) (h : -11 ≤ i) (a : Face) :\n    (span i t.size).foldl (step l f c) a =\n      plus a (push",
+  [
+   6765,
+   17
+  ],
+  " (block l f c t i)) := by\n  induction t generalizing i a with\n  | tip =>\n    have hs : span i 1 = [i] := by\n      change [i + ((0:Nat):Int)] = [i]\n      simp\n    rw [Shape.size, hs, List.foldl_cons, List.foldl_nil]\n    rfl\n  | join x y ix iy =>\n    rw [Shape.size, span_add, List.foldl_append, ix i h, iy (i+x.size) (by omega),\n        block, push_plus, push_twice l i h]\n    simp only [plus, Int.add_assoc]\n\ndef stock (l : Nat) (f : Signal",
+  [
+   6607,
+   14
+  ],
+  "n : Nat) : List Face :=\n",
+  [
+   6637,
+   23
+  ],
+  " (span lo n).foldl (step l f c) (0,0)\n\ndef packedTree (l : Nat) (f : Signal",
+  [
+   6607,
+   14
+  ],
+  "t : Shape) : List Face :=\n",
+  [
+   6637,
+   23
+  ],
+  " push (l*(lo+11).toNat) (block l f c t lo)\n\ntheorem packedTree_eq (l : Nat) (f : Signal",
+  [
+   6607,
+   14
+  ],
+  "h : -11 ≤ lo) (t : Shape) :\n    packedTree l f lo t = stock l f lo t.size := by\n  unfold stock packedTree\n  apply congrArg (fun g : Int → Face =>",
+  [
+   6638,
+   14
+  ],
+  "g)\n  funext c\n  rw [block_eq l f c t lo h]\n  simp [plus]\n\ndef pair : Shape := .join .tip .tip\ndef four : Shape := .join pair pair\ndef eight : Shape := .join four four\ndef sixteen : Shape := .join eight eight\ndef long : Shape := .join sixteen (.join sixteen .tip)\ndef short : Shape := .join sixteen pair\n\ndef balanced (l : Nat) (f : Signal",
+  [
+   6607,
+   14
+  ],
+  "n : Nat) : List Face :=\n  if -11 ≤ lo then\n    if n = 33 then packedTree l f lo long\n    else if n = 18 then packedTree l f lo short\n    else stock l f lo n\n  else stock l f lo n\n\ntheorem balanced_eq : balanced = stock := by\n  funext l f lo n\n  unfold balanced\n  split\n  next h =>\n    split\n    next hn => rw [packedTree_eq _ _ _ h,hn]; rfl\n    split\n    next hn => rw [packedTree_eq _ _ _ h,hn]; rfl\n    · rfl\n  · rfl\n",
+  [
+   9234,
+   15
+  ],
+  "balanced_eq\nend Faces897\n"
+ ],
+ "MoreIntegerMoves.lean": [
+  [
+   0,
+   3111
+  ],
+  "Lam*",
+  [
+   3111,
+   239
+  ],
+  "l := Lam_pos.ne'",
+  [
+   3341,
+   316
+  ],
+  "Lam *",
+  [
+   3642,
+   211
+  ],
+  "Lam*",
+  [
+   3853,
+   208
+  ],
+  "mul,Lam_cast,B_cast",
+  [
+   2851,
+   14
+  ],
+  [
+   4091,
+   14
+  ],
+  [
+   4074,
+   17
+  ],
+  [
+   4096,
+   26
+  ],
+  [
+   4129,
+   16
+  ],
+  "\n    ",
+  [
+   4145,
+   179
+  ],
+  "norm",
+  [
+   4301,
+   40
+  ]
+ ],
+ "MoreInterlace.lean": [
+  [
+   0,
+   3797
+  ],
+  "21) 54",
+  [
+   3803,
+   37
+  ],
+  "21) 54",
+  [
+   3846,
+   260
+  ]
+ ],
+ "MoreLayer.lean": [
+  "/- Upper witness from lettuceclashroyale-dev, Left to Solve candidate 12926,\ncommit 080b1a4ed69f8b1188de5890f33208090f38f597. Adapted to the arithmetic schema\nof mrcoven94 (#897, #1014) and s-d-h (#735). The 897 suffix denotes the\noriginal schema. All constants and all sign obligations are checked afresh",
+  [
+   77,
+   4770
+  ],
+  "Lam *",
+  [
+   4846,
+   1307
+  ],
+  " Int := 1",
+  [
+   6162,
+   20
+  ],
+  "21) 54",
+  [
+   6188,
+   664
+  ],
+  "7) 18",
+  [
+   6857,
+   646
+  ],
+  "(if n == 52 then 10^67 else 10^14)",
+  [
+   7508,
+   789
+  ],
+  "30",
+  [
+   8299,
+   727
+  ],
+  "private def conePair",
+  [
+   7298,
+   17
+  ],
+  "x y",
+  [
+   3829,
+   20
+  ],
+  "x.natAbs ≤ (if n == 52 then 10^67 else 10^14) && x == sign * y\n\nprivate def coneLine",
+  [
+   7298,
+   26
+  ],
+  "Nat → List Int →",
+  [
+   3079,
+   16
+  ],
+  " → Bool\n  | 0, _, _ => true\n  | Nat.succ _, [], _ => false\n  | Nat.succ _, _ :: _, [] => false\n  | k+1, x :: xs, y :: ys =>\n    conePair n sign x (y[0]?.getD 0) && coneLine n sign k xs ys\n\nprivate def coneColumns (m",
+  [
+   3077,
+   20
+  ],
+  [
+   3078,
+   17
+  ],
+  " :=\n  m.map",
+  [
+   7356,
+   17
+  ],
+  "tail)\n\nprivate def coneWalk",
+  [
+   7298,
+   25
+  ],
+  "\n    Nat →",
+  [
+   3079,
+   16
+  ],
+  " →",
+  [
+   3079,
+   16
+  ],
+  " → Bool\n  | 0, _, _ => true\n  | Nat.succ _, [], _ => false\n  | k+1, r :: rs, cs =>\n    coneLine n sign n r cs && coneWalk n sign k rs (coneColumns cs)\n\nprivate def coneShape",
+  [
+   7276,
+   112
+  ],
+  " coneWalk n sign n a a\n\nprivate theorem coneColumns_get",
+  [
+   7276,
+   24
+  ],
+  "i j : Nat) :\n    ((coneColumns a)",
+  [
+   7527,
+   24
+  ],
+  " =\n      ",
+  [
+   7525,
+   17
+  ],
+  "+1]?.getD 0 := by\n  induction a generalizing j with\n  | nil => simp [coneColumns]\n  | cons r rs ih =>\n    cases j with\n    | zero =>\n      cases r <;> simp [coneColumns]\n    | succ j =>\n      simpa only [coneColumns, List.map_cons, List.getElem?_cons_succ] using ih j\n\nprivate theorem coneLine_get",
+  [
+   7298,
+   24
+  ],
+  "(k : Nat)\n    (r",
+  [
+   2656,
+   14
+  ],
+  "cs",
+  [
+   3077,
+   21
+  ],
+  "h : coneLine n sign k r cs = true)\n    (j : Nat) (hj : j < k) :\n    conePair n sign (r[j]?.getD 0) ((cs",
+  [
+   7527,
+   14
+  ],
+  "0]?.getD 0) = true := by\n  induction k generalizing r cs j with\n  | zero => exact False.elim (Nat.not_lt_zero _ hj)\n  | succ k ih =>\n    cases r with\n    | nil => simp [coneLine] at h\n    | cons x xs =>\n      cases cs with\n      | nil => simp [coneLine] at h\n      | cons y ys =>\n        rw [coneLine, Bool.and_eq_true] at h\n        cases j with\n        | zero => simpa using h.1\n        | succ",
+  [
+   8789,
+   15
+  ],
+  " simpa only [List.getElem?_cons_succ] using\n            ih xs ys h.2 j (Nat.lt_of_succ_lt_succ hj)\n\nprivate theorem coneWalk_get",
+  [
+   7298,
+   24
+  ],
+  "(k : Nat)\n    (rs cs",
+  [
+   3077,
+   21
+  ],
+  "h : coneWalk n sign k rs cs = true)\n    (i : Nat) (hi : i < k) (j : Nat) (hj : j < n) :\n    conePair n sign ((rs",
+  [
+   7463,
+   24
+  ],
+  ")\n      ((cs",
+  [
+   7527,
+   25
+  ],
+  " = true := by\n  induction k generalizing rs cs i with\n  | zero => exact False.elim (Nat.not_lt_zero _ hi)\n  | succ k ih =>\n    cases rs with\n    | nil => simp [coneWalk] at h\n    | cons r rs =>\n      rw [coneWalk, Bool.and_eq_true] at h\n      cases i with\n      | zero => simpa using coneLine_get n sign n r cs h.1 j hj\n      | succ",
+  [
+   6709,
+   14
+  ],
+  "have prev := ih rs (coneColumns cs) h.2 i (Nat.lt_of_succ_lt_succ hi)\n        rw [coneColumns_get] at prev\n        simpa only [List.getElem?_cons_succ] using prev\n\nprivate theorem allLoop (q : Nat → Bool) (n : Nat)\n    (ok : ∀ i, i < n → q i = true) (xs : List Nat) (last : xs.all q = true) :\n    (List.range.loop n xs).all q = true := by\n  induction n generalizing xs with\n  | zero => exact last\n  | succ n ih =>\n    change (List.range.loop n (n :: xs)).all q = true\n    apply ih (fun i hi => ok i (Nat.lt_succ_of_lt hi))\n    rw [List.all_cons, ok n (Nat.lt_succ_self n), last]\n    rfl\n\nprivate theorem allAt {q : Nat → Bool} {n : Nat} (ok : ∀ i, i < n → q i = true) :\n  ",
+  [
+   7389,
+   21
+  ],
+  "q = true := allLoop q n ok [] rfl\n\nprivate theorem coneShape_sound",
+  [
+   7276,
+   45
+  ],
+  "\n    (h : coneShape a n sign = true) : matrixOK a n sign = true := by\n  rw [coneShape, Bool.and_eq_true] at h\n  rw [matrixOK, Bool.and_eq_true]\n  exact ⟨h.1, allAt fun i hi => allAt fun j hj =>\n    coneWalk_get n sign n a a h.2 i hi j hj⟩\n\nprivate def baseline",
+  [
+   7661,
+   636
+  ],
+  "30)\nprivate def oneMask",
+  [
+   8457,
+   23
+  ],
+  "coneShape",
+  [
+   8351,
+   25
+  ],
+  "coneShape",
+  [
+   8384,
+   31
+  ],
+  "coneShape",
+  [
+   8423,
+   22
+  ],
+  "\n\nprivate theorem ok0 : baseline",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskOk0 : oneMask 0",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskOk1 : oneMask 1",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskOk2 : oneMask 2",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskOk3 : oneMask 3",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskOk4 : oneMask 4",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskOk5 : oneMask 5",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskOk6 : oneMask 6",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskOk7 : oneMask 7",
+  [
+   9053,
+   29
+  ],
+  "\nprivate def originalMask",
+  [
+   8457,
+   23
+  ],
+  [
+   8343,
+   102
+  ],
+  "\n\nprivate theorem transferMask (u : Nat) (q : oneMask u = true) : originalMask u = true := by\n  simp only [oneMask, originalMask, Bool.and_eq_true] at q ⊢\n  exact ⟨⟨coneShape_sound _ _ _ q.1.1, coneShape_sound _ _ _ q.1.2⟩, coneShape_sound _ _ _ q.2⟩\n",
+  [
+   9025,
+   41
+  ],
+  "\n  rw [dataOK, Bool.and_eq_true]\n  refine ⟨ok0, ?_⟩\n  change [0,1,2,3,4,5,6,7].all originalMask = true\n  simp only [List.all_cons, List.all_nil, transferMask 0 maskOk0, transferMask 1 maskOk1,\n    transferMask 2 maskOk2, transferMask 3 maskOk3, transferMask 4 maskOk4, transferMask 5 maskOk5,\n    transferMask 6 maskOk6, transferMask 7 maskOk7, Bool.and_true]",
+  [
+   9081,
+   81
+  ],
+  "private theorem allCertified {α : Type} {xs : List α} {q : α → Bool} :\n    xs.all q = true ↔ ∀ a ∈ xs, q a = true := by\n  induction xs with\n  | nil =>\n    constructor\n    · intro _ a ha\n      cases ha\n    · intro _; rfl\n  | cons a xs ih =>\n    rw [List.all_cons, Bool.and_eq_true]\n    constructor\n    · intro h x hx\n      cases hx with\n      | head => exact h.1\n      | tail _ h1 => exact ih.mp h.2 x h1\n    · intro h\n      exact ⟨h a (.head _), ih.mpr (fun x hx => h x (.tail _ hx))⟩\n\nprivate def coneDot : List",
+  [
+   1054,
+   15
+  ],
+  " → Int → Int\n  | [], _, z => z\n  | _ :: _, [], z => z\n  | k :: ks, x :: xs, z => coneDot ks xs (z + k*x)\n\nprivate theorem coneDot_eval (idx",
+  [
+   3424,
+   18
+  ],
+  [
+   3112,
+   19
+  ],
+  "z : Int) :\n    coneDot values (idx.map f) z =\n      (idx.zip values)",
+  [
+   2696,
+   14
+  ],
+  "p => y + p.2 * f p.1) z := by\n  induction idx generalizing values z with\n  | nil => cases values <;> rfl\n  | cons i idx ih =>\n    cases values with\n    | nil => rfl\n    | cons k values => exact ih values (z + k*f i)\n\nprivate def coneCoordinates",
+  [
+   2668,
+   19
+  ],
+  "List Int × Int :=\n  (sites.map f, f 21)\n\nprivate def coneSource (x a : Int) : List Int × Int :=\n  coneCoordinates (",
+  [
+   8546,
+   44
+  ],
+  ").pick\n\nprivate def coneAt (u : Nat) (p : List Int ×",
+  [
+   3267,
+   85
+  ],
+  "p.2",
+  [
+   3355,
+   16
+  ],
+  "coneDot ((K u).getD (sites.idxOf i) []) p.1 0\n\nprivate theorem coneHigh (i : Int) (hi : i ∈ span (-9) 33) :\n    i ≥ 21 → i % 3 = 0 → i = 21 := by\n  have checked : (span (-9) 33).all (fun k => decide (k ≥ 21 → k % 3 = 0 → k = 21)) =\n     ",
+  [
+   9055,
+   27
+  ],
+  "  exact of_decide_eq_true (allCertified.mp checked i hi)\n\nprivate theorem coneAt_eq",
+  [
+   3246,
+   37
+  ],
+  "(hi : i ∈ span (-9) 33) :\n    coneAt u (coneCoordinates f) i = site u f i := by\n  unfold coneAt site\n  split\n  · rfl\n  · split\n    · rename_i top\n      split\n      · rename_i physical\n        exact congrArg (fun k => b * f k) (coneHigh i hi top physical).symm\n      · rfl\n    · exact coneDot_eval sites ((K u).getD (sites.idxOf i) []) f 0\n\nprivate theorem coneMap",
+  [
+   2652,
+   20
+  ],
+  "g : Int → Int)\n    (eq : ∀ i ∈ xs, f i = g i) : xs.map f = xs.map g := by\n  induction xs with\n  | nil => rfl\n  | cons i xs ih =>\n    have head := eq i (.head _)\n    have rest := ih (fun j hj => eq j (.tail _ hj))\n    rw [List.map_cons, List.map_cons, head, rest]\n\nprivate theorem coneOut_eq",
+  [
+   3246,
+   27
+  ],
+  ":\n   ",
+  [
+   8545,
+   16
+  ],
+  "coneAt u (coneCoordinates f)) ",
+  [
+   8604,
+   24
+  ],
+  "f) := by\n  exact congrArg (fun vals => Tab.mk (-9) vals)\n    (coneMap (span (-9) 33) (coneAt u (coneCoordinates f)) (site u f)\n      (fun i hi => coneAt_eq u f i hi))\n\nprivate def coneTail (out : Tab",
+  [
+   8466,
+   22
+  ],
+  [
+   8650,
+   24
+  ],
+  [
+   8676,
+   52
+  ],
+  "let lhs := ",
+  [
+   8835,
+   16
+  ],
+  "1) + shift 1 * jump\n    let rhs := ",
+  [
+   8835,
+   16
+  ],
+  "2) + shift 2 * jump",
+  [
+   6634,
+   14
+  ],
+  [
+   8739,
+   35
+  ],
+  "\n      ((0 + (3*eta i 1*3)*lhs) + (3*eta i 2*1)*rhs))\n\nprivate theorem coneTail_eq (out : Tab) :\n    coneTail out =\n      (",
+  [
+   8642,
+   34
+  ],
+  [
+   8674,
+   56
+  ],
+  [
+   8728,
+   76
+  ],
+  [
+   8803,
+   70
+  ],
+  ") := by\n  rfl\n\nprivate def coneSource00 : List Int × Int :=\n  ([",
+  [
+   2503,
+   14
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource01 : List Int × Int :=\n  ([999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource02 : List Int × Int :=\n  ([999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource03 : List Int × Int :=\n  ([997152990797282136308440, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource04 : List Int × Int :=\n  ([997663859785282136308440, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource05 : List Int × Int :=\n  ([997858603446282136308440, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource06 : List Int × Int :=\n  ([987838293367833650603436, 997152990797282136308440, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource07 : List Int × Int :=\n  ([989055453117833650603436, 997663859785282136308440, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource08 : List Int × Int :=\n  ([990121778126833650603436, 997858603446282136308440, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource09 : List Int × Int :=\n  ([966566413096423814663744, 987838293367833650603436, 997152990797282136308440, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource10 : List Int × Int :=\n  ([953504149464423814663744, 989055453117833650603436, 997663859785282136308440, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource11 : List Int × Int :=\n  ([964506062561423814663744, 990121778126833650603436, 997858603446282136308440, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource12 : List Int × Int :=\n  ([879331558644823514866436, 966566413096423814663744, 987838293367833650603436, 997152990797282136308440, 999777344082000000000000, 999992636009000000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource13 : List Int × Int :=\n  ([859375251366823514866436, 953504149464423814663744, 989055453117833650603436, 997663859785282136308440, 999777344082000000000000, 999992636009000000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource14 : List Int × Int :=\n  ([885476950119823514866436, 964506062561423814663744, 990121778126833650603436, 997858603446282136308440, 999777344082000000000000, 999992636009000000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource15 : List Int × Int :=\n  ([735605192052088208521300, 879331558644823514866436, 966566413096423814663744, 987838293367833650603436, 997152990797282136308440, 999777344082000000000000, 135586341009000000000000, -63031117874000000000000, 999992636009000000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource16 : List Int × Int :=\n  ([603978939262088208521300, 859375251366823514866436, 953504149464423814663744, 989055453117833650603436, 997663859785282136308440, 999777344082000000000000, 135586341009000000000000, -63031117874000000000000, 999992636009000000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource17 : List Int × Int :=\n  ([701375924882088208521300, 885476950119823514866436, 964506062561423814663744, 990121778126833650603436, 997858603446282136308440, 999777344082000000000000, 135586341009000000000000, -63031117874000000000000, 999992636009000000000000, 135586341009000000000000, -63031117874000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource18 : List Int × Int :=\n  ([275611794042509582232052, 735605192052088208521300, 879331558644823514866436, 966566413096423814663744, 987838293367833650603436, 997152990797282136308440, 135229472369298532267688, -63058278395198642640856, 999777344082000000000000, 135586341009000000000000, -63031117874000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource19 : List Int × Int :=\n  ([203757844772509582232052, 603978939262088208521300, 859375251366823514866436, 953504149464423814663744, 989055453117833650603436, 997663859785282136308440, 135585671717298532267688, -63130400215198642640856, 999777344082000000000000, 135586341009000000000000, -63031117874000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource20 : List Int × Int :=\n  ([313179565045509582232052, 701375924882088208521300, 885476950119823514866436, 964506062561423814663744, 990121778126833650603436, 997858603446282136308440, 135586391735298532267688, -63023601594198642640856, 999777344082000000000000, 135586341009000000000000, -63031117874000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource21 : List Int × Int :=\n  ([77806615072709989591640, 275611794042509582232052, 735605192052088208521300, 879331558644823514866436, 966566413096423814663744, 987838293367833650603436, 132178065377123361576972, -62935066172097585169664, 997152990797282136308440, 135229472369298532267688, -63058278395198642640856, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource22 : List Int × Int :=\n  ([59944971020709989591640, 203757844772509582232052, 603978939262088208521300, 859375251366823514866436, 953504149464423814663744, 989055453117833650603436, 131508470647123361576972, -63674868652097585169664, 997663859785282136308440, 135585671717298532267688, -63130400215198642640856, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource23 : List Int × Int :=\n  ([120631005276709989591640, 313179565045509582232052, 701375924882088208521300, 885476950119823514866436, 964506062561423814663744, 990121778126833650603436, 133039652730123361576972, -63063189003097585169664, 997858603446282136308440, 135586391735298532267688, -63023601594198642640856, 999777344082000000000000, 999992636009000000000000,",
+  [
+   2502,
+   15
+  ],
+  "00000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource24 : List Int × Int :=\n  ([34271315615878521638156, 77806615072709989591640, 275611794042509582232052, 735605192052088208521300, 879331558644823514866436, 966566413096423814663744, 127015623998846264209392, -59387907248709275861376, 987838293367833650603436, 132178065377123361576972, -62935066172097585169664, 997152990797282136308440, 999777344082000000000000, 999992636009000000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource25 : List Int × Int :=\n  ([21039921797878521638156, 59944971020709989591640, 203757844772509582232052, 603978939262088208521300, 859375251366823514866436, 953504149464423814663744, 123896885782846264209392, -58869004416709275861376, 989055453117833650603436, 131508470647123361576972, -63674868652097585169664, 997663859785282136308440, 999777344082000000000000, 999992636009000000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource26 : List Int × Int :=\n  ([37421105525878521638156, 120631005276709989591640, 313179565045509582232052, 701375924882088208521300, 885476950119823514866436, 964506062561423814663744, 126499350348846264209392, -59925424321709275861376, 990121778126833650603436, 133039652730123361576972, -63063189003097585169664, 997858603446282136308440, 999777344082000000000000, 999992636009000000000000],",
+  [
+   2502,
+   15
+  ],
+  "00000000000)\n\nprivate def coneSource27 : List Int × Int :=\n  ([13004031843911123543464, 34271315615878521638156, 77806615072709989591640, 275611794042509582232052, 735605192052088208521300, 879331558644823514866436, 117432935676426842105580, -43622256774712904040968, 966566413096423814663744, 127015623998846264209392, -59387907248709275861376, 987838293367833650603436, 997152990797282136308440, 999777344082000000000000], 999992636009000000000000)\n\nprivate def coneSource28 : List Int × Int :=\n  ([7695131927911123543464, 21039921797878521638156, 59944971020709989591640, 203757844772509582232052, 603978939262088208521300, 859375251366823514866436, 113943150946426842105580, -37087781194712904040968, 953504149464423814663744, 123896885782846264209392, -58869004416709275861376, 989055453117833650603436, 997663859785282136308440, 999777344082000000000000], 999992636009000000000000)\n\nprivate def coneSource29 : List Int × Int :=\n  ([10124222161911123543464, 37421105525878521638156, 120631005276709989591640, 313179565045509582232052, 701375924882088208521300, 885476950119823514866436, 117645969131426842105580, -43016596226712904040968, 964506062561423814663744, 126499350348846264209392, -59925424321709275861376, 990121778126833650603436, 997858603446282136308440, 999777344082000000000000], 999992636009000000000000)\n\nprivate def coneSource30 : List Int × Int :=\n  ([2155102330000000000000, 13004031843911123543464, 34271315615878521638156, 77806615072709989591640, 275611794042509582232052, 735605192052088208521300, 101333572686583621254344, -15297188173817213225768, 879331558644823514866436, 117432935676426842105580, -43622256774712904040968, 966566413096423814663744, 987838293367833650603436, 997152990797282136308440], 999777344082000000000000)\n\nprivate def coneSource31 : List Int × Int :=\n  ([2155102330000000000000, 7695131927911123543464, 21039921797878521638156, 59944971020709989591640, 203757844772509582232052, 603978939262088208521300, 64375401458583621254344, -15365725729817213225768, 859375251366823514866436, 113943150946426842105580, -37087781194712904040968, 953504149464423814663744, 989055453117833650603436, 997663859785282136308440], 999777344082000000000000)\n\nprivate def coneSource32 : List Int × Int :=\n  ([2155102330000000000000, 10124222161911123543464, 37421105525878521638156, 120631005276709989591640, 313179565045509582232052, 701375924882088208521300, 82751680738583621254344, -18308173633817213225768, 885476950119823514866436, 117645969131426842105580, -43016596226712904040968, 964506062561423814663744, 990121778126833650603436, 997858603446282136308440], 999777344082000000000000)\n\nprivate def coneSource33 : List Int × Int :=\n  ([222655918000000000000, 2155102330000000000000, 13004031843911123543464, 34271315615878521638156, 77806615072709989591640, 275611794042509582232052, 8401078435057099860780, -5797449631991428553968, 735605192052088208521300, 101333572686583621254344, -15297188173817213225768, 879331558644823514866436, 966566413096423814663744, 987838293367833650603436], 997152990797282136308440)\n\nprivate def coneSource34 : List Int × Int :=\n  ([222655918000000000000, 2155102330000000000000, 7695131927911123543464, 21039921797878521638156, 59944971020709989591640, 203757844772509582232052, 4911293705057099860780, -4492165751991428553968, 603978939262088208521300, 64375401458583621254344, -15365725729817213225768, 859375251366823514866436, 953504149464423814663744, 989055453117833650603436], 997663859785282136308440)\n\nprivate def coneSource35 : List Int × Int :=\n  ([222655918000000000000, 2155102330000000000000, 10124222161911123543464, 37421105525878521638156, 120631005276709989591640, 313179565045509582232052, 16457899440057099860780, -7806384933991428553968, 701375924882088208521300, 82751680738583621254344, -18308173633817213225768, 885476950119823514866436, 964506062561423814663744, 990121778126833650603436], 997858603446282136308440)\n\nprivate def coneSource36 : List Int × Int :=\n  ([7363991000000000000, 222655918000000000000, 2155102330000000000000, 13004031843911123543464, 34271315615878521638156, 77806615072709989591640, 6612656514494510453552, -1829910890019548696776, 275611794042509582232052, 8401078435057099860780, -5797449631991428553968, 735605192052088208521300, 879331558644823514866436, 966566413096423814663744], 987838293367833650603436)\n\nprivate def coneSource37 : List Int × Int :=\n  ([7363991000000000000, 222655918000000000000, 2155102330000000000000, 7695131927911123543464, 21039921797878521638156, 59944971020709989591640, 3493918298494510453552, -1134513918019548696776, 203757844772509582232052, 4911293705057099860780, -4492165751991428553968, 603978939262088208521300, 859375251366823514866436, 953504149464423814663744], 989055453117833650603436)\n\nprivate def coneSource38 : List Int × Int :=\n  ([7363991000000000000, 222655918000000000000, 2155102330000000000000, 10124222161911123543464, 37421105525878521638156, 120631005276709989591640, 5831641654494510453552, -2279180893019548696776, 313179565045509582232052, 16457899440057099860780, -7806384933991428553968, 701375924882088208521300, 885476950119823514866436, 964506062561423814663744], 990121778126833650603436)\n\nprivate def coneSource39 : List Int × Int :=\n  ([0, 7363991000000000000, 222655918000000000000, 2155102330000000000000, 13004031843911123543464, 34271315615878521638156, 525950133051118153420, -1359984742087210465784, 77806615072709989591640, 6612656514494510453552, -1829910890019548696776, 275611794042509582232052, 735605192052088208521300, 879331558644823514866436], 966566413096423814663744)\n\nprivate def coneSource40 : List Int × Int :=\n  ([0, 7363991000000000000, 222655918000000000000, 2155102330000000000000, 7695131927911123543464, 21039921797878521638156, -143644596948881846580, -562394930087210465784, 59944971020709989591640, 3493918298494510453552, -1134513918019548696776, 203757844772509582232052, 603978939262088208521300, 859375251366823514866436], 953504149464423814663744)\n\nprivate def coneSource41 : List Int × Int :=\n  ([0, 7363991000000000000, 222655918000000000000, 2155102330000000000000, 10124222161911123543464, 37421105525878521638156, -918550951948881846580, -719411427087210465784, 120631005276709989591640, 5831641654494510453552, -2279180893019548696776, 313179565045509582232052, 701375924882088208521300, 885476950119823514866436], 964506062561423814663744)\n\nprivate def coneSource42 : List Int × Int :=\n  ([0, 0, 7363991000000000000, 222655918000000000000, 2155102330000000000000, 13004031843911123543464, -345499414202886978200, -279620252694085021136, 34271315615878521638156, 525950133051118153420, -1359984742087210465784, 77806615072709989591640, 275611794042509582232052, 735605192052088208521300], 879331558644823514866436)\n\nprivate def coneSource43 : List Int × Int :=\n  ([0, 0, 7363991000000000000, 222655918000000000000, 2155102330000000000000, 7695131927911123543464, 10699933797113021800, -160407124694085021136, 21039921797878521638156, -143644596948881846580, -562394930087210465784, 59944971020709989591640, 203757844772509582232052, 603978939262088208521300], 859375251366823514866436)\n\nprivate def coneSource44 : List Int × Int :=\n  ([0, 0, 7363991000000000000, 222655918000000000000, 2155102330000000000000, 10124222161911123543464, -275582470202886978200, -149275977694085021136, 37421105525878521638156, -918550951948881846580, -719411427087210465784, 120631005276709989591640, 313179565045509582232052, 701375924882088208521300], 885476950119823514866436)\n\nprivate def coneSource45 : List Int × Int :=\n  ([0, 0, 0, 7363991000000000000, 222655918000000000000, 2155102330000000000000, 0, 0, 13004031843911123543464, -345499414202886978200, -279620252694085021136, 34271315615878521638156, 77806615072709989591640, 275611794042509582232052], 735605192052088208521300)\n\nprivate def coneSource46 : List Int × Int :=\n  ([0, 0, 0, 7363991000000000000, 222655918000000000000, 2155102330000000000000, 0, 0, 7695131927911123543464, 10699933797113021800, -160407124694085021136, 21039921797878521638156, 59944971020709989591640, 203757844772509582232052], 603978939262088208521300)\n\nprivate def coneSource47 : List Int × Int :=\n  ([0, 0, 0, 7363991000000000000, 222655918000000000000, 2155102330000000000000, 0, 0, 10124222161911123543464, -275582470202886978200, -149275977694085021136, 37421105525878521638156, 120631005276709989591640, 313179565045509582232052], 701375924882088208521300)\n\nprivate def coneSource48 : List Int × Int :=\n  ([0, 0, 0, 0, 7363991000000000000, 222655918000000000000, 0, 0, 2155102330000000000000, 0, 0, 13004031843911123543464, 34271315615878521638156, 77806615072709989591640], 275611794042509582232052)\n\nprivate def coneSource49 : List Int × Int :=\n  ([0, 0, 0, 0, 7363991000000000000, 222655918000000000000, 0, 0, 2155102330000000000000, 0, 0, 7695131927911123543464, 21039921797878521638156, 59944971020709989591640], 203757844772509582232052)\n\nprivate def coneSource50 : List Int × Int :=\n  ([0, 0, 0, 0, 7363991000000000000, 222655918000000000000, 0, 0, 2155102330000000000000, 0, 0, 10124222161911123543464, 37421105525878521638156, 120631005276709989591640], 313179565045509582232052)\n\nprivate def coneSource51 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 7363991000000000000, 0, 0, 222655918000000000000, 0, 0, 2155102330000000000000, 13004031843911123543464, 34271315615878521638156], 77806615072709989591640)\n\nprivate def coneSource52 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 7363991000000000000, 0, 0, 222655918000000000000, 0, 0, 2155102330000000000000, 7695131927911123543464, 21039921797878521638156], 59944971020709989591640)\n\nprivate def coneSource53 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 7363991000000000000, 0, 0, 222655918000000000000, 0, 0, 2155102330000000000000, 10124222161911123543464, 37421105525878521638156], 120631005276709989591640)\n\nprivate def coneSource54 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 0, 0, 0, 7363991000000000000, 0, 0, 222655918000000000000, 2155102330000000000000, 13004031843911123543464], 34271315615878521638156)\n\nprivate def coneSource55 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 0, 0, 0, 7363991000000000000, 0, 0, 222655918000000000000, 2155102330000000000000, 7695131927911123543464], 21039921797878521638156)\n\nprivate def coneSource56 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 0, 0, 0, 7363991000000000000, 0, 0, 222655918000000000000, 2155102330000000000000, 10124222161911123543464], 37421105525878521638156)\n\nprivate def coneSource57 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7363991000000000000, 222655918000000000000, 2155102330000000000000], 13004031843911123543464)\n\nprivate def coneSource58 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7363991000000000000, 222655918000000000000, 2155102330000000000000], 7695131927911123543464)\n\nprivate def coneSource59 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7363991000000000000, 222655918000000000000, 2155102330000000000000], 10124222161911123543464)\n\nprivate def coneSource60 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7363991000000000000, 222655918000000000000], 2155102330000000000000)\n\nprivate def coneSource61 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7363991000000000000], 222655918000000000000)\n\nprivate def coneSource62 : List Int × Int :=\n  ([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 7363991000000000000)\n\nprivate def coneSources",
+  [
+   3077,
+   14
+  ],
+  "(List Int × Int)) :=\n  [[coneSource00, coneSource00, coneSource00],\n   [coneSource01, coneSource01, coneSource01],\n   [coneSource02, coneSource02, coneSource02],\n   [coneSource03, coneSource04, coneSource05],\n   [coneSource06, coneSource07, coneSource08],\n   [coneSource09, coneSource10, coneSource11],\n   [coneSource12, coneSource13, coneSource14],\n   [coneSource15, coneSource16, coneSource17],\n   [coneSource18, coneSource19, coneSource20],\n   [coneSource21, coneSource22, coneSource23],\n   [coneSource24, coneSource25, coneSource26],\n   [coneSource27, coneSource28, coneSource29],\n   [coneSource30, coneSource31, coneSource32],\n   [coneSource33, coneSource34, coneSource35],\n   [coneSource36, coneSource37, coneSource38],\n   [coneSource39, coneSource40, coneSource41],\n   [coneSource42, coneSource43, coneSource44],\n   [coneSource45, coneSource46, coneSource47],\n   [coneSource48, coneSource49, coneSource50],\n   [coneSource51, coneSource52, coneSource53],\n   [coneSource54, coneSource55, coneSource56],\n   [coneSource57, coneSource58, coneSource59],\n   [coneSource60, coneSource60, coneSource60],\n   [coneSource61, coneSource61, coneSource61],\n   [coneSource62, coneSource62, coneSource62]]\n\nprivate def coneStored (x a : Int) : List Int × Int :=\n  (coneSources.getD (x+10).toNat []).getD a.toNat ([],0)\n\nprivate theorem coneLookup (x a : Int) (hx : x ∈ ",
+  [
+   8481,
+   14
+  ],
+  " (ha : a ∈ channels) :\n    coneStored x a = coneSource x a := by\n  have h :",
+  [
+   8479,
+   21
+  ],
+  "(fun z",
+  [
+   8505,
+   21
+  ],
+  "i =>\n      decide (coneStored z i = coneSource z i))",
+  [
+   9053,
+   29
+  ],
+  "  exact of_decide_eq_true (allCertified.mp (allCertified.mp h x hx) a ha)\n\nprivate def coneCase (u : Nat) (x a",
+  [
+   3829,
+   20
+  ],
+  "coneTail (",
+  [
+   8546,
+   15
+  ],
+  "coneAt u (coneStored x a)))\n\nprivate theorem coneWindow (u : Nat) (x a : Int)\n    (hx : x ∈ ",
+  [
+   8481,
+   14
+  ],
+  " (ha : a ∈ channels)\n    (ok : coneCase u x a = true) :\n    coneTail (",
+  [
+   8606,
+   22
+  ],
+  "(table (-9) 33\n     ",
+  [
+   8559,
+   31
+  ],
+  ").pick)) = true := by\n  unfold coneCase at ok\n  rw [coneLookup x a hx ha, coneSource, coneOut_eq] at ok\n  exact ok\n\nprivate def coneGood",
+  [
+   8457,
+   73
+  ],
+  " coneCase u x a\n\n\nprivate theorem maskC0 : coneGood 0",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskC1 : coneGood 1",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskC2 : coneGood 2",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskC3 : coneGood 3",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskC4 : coneGood 4",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskC5 : coneGood 5",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskC6 : coneGood 6",
+  [
+   9053,
+   29
+  ],
+  "private theorem maskC7 : coneGood 7",
+  [
+   9053,
+   29
+  ],
+  "\nprivate theorem coneAll",
+  [
+   9174,
+   30
+  ],
+  "Good = true := by\n  change [0,1,2,3,4,5,6,7].all coneGood = true\n  simp only [List.all_cons, List.all_nil, maskC0, maskC1, maskC2, maskC3,\n    maskC4, maskC5, maskC6, maskC7, Bool.and_true]\n\n\n\nprivate theorem coneAccept",
+  [
+   3814,
+   14
+  ],
+  "hu : u ∈ ",
+  [
+   8307,
+   17
+  ],
+  "\n    (x : Int) (hx : x ∈ ",
+  [
+   8481,
+   14
+  ],
+  " (a : Int) (ha : a ∈ channels) :\n    coneCase u x a = true :=\n  allCertified.mp (allCertified.mp (allCertified.mp coneAll u hu) x hx) a ha\n",
+  [
+   9161,
+   58
+  ],
+  "\n  apply allCertified.mpr\n  intro u hu\n  unfold coneOK\n  apply allCertified.mpr\n  intro x hx\n  apply allCertified.mpr\n  intro a ha\n  have w := coneWindow u x a hx ha (coneAccepted u hu x hx a ha)\n  rw [coneTail_eq] at w\n  exact w",
+  [
+   9234,
+   84
+  ]
+ ],
+ "MoreMagnitude.lean": [
+  [
+   0,
+   1860
+  ],
+  "(if idx.length = 52 then 10^67 else 10^14) ∧\n     ",
+  [
+   1867,
+   546
+  ],
+  "rw",
+  [
+   2417,
+   29
+  ],
+  ",abs_zero,mul_zero]\n      exact ⟨by split <;> decide,rfl⟩\n  · rw",
+  [
+   2456,
+   29
+  ],
+  ",abs_zero,mul_zero]\n    exact ⟨by split <;> decide,rfl⟩",
+  [
+   2486,
+   1069
+  ],
+  "(if idx.length = 52 then (10:ℤ)^69 else 10^16)",
+  [
+   3560,
+   241
+  ],
+  "by_cases size : idx.length = 52\n  · rw [if_pos size, if_pos size]\n    omega\n  · rw [if_neg size, if_neg size]\n  ",
+  [
+   3799,
+   1170
+  ]
+ ],
+ "MoreMatching.lean": [
+  [
+   0,
+   2653
+  ],
+  "Lam",
+  [
+   2497,
+   23
+  ],
+  "Lam : ℝ) = Lam",
+  [
+   2530,
+   31
+  ],
+  "Lam,Lam",
+  [
+   2642,
+   1380
+  ],
+  "/-- The raw skew contains the full scaled correction. The underlying\nmatrix already contributes one factor B through its denominator. -/",
+  [
+   4021,
+   63
+  ],
+  "4*Lam*B^2*D^2",
+  [
+   4085,
+   65
+  ],
+  [
+   3748,
+   18
+  ],
+  "Z",
+  [
+   3180,
+   28
+  ],
+  [
+   4174,
+   37
+  ],
+  " i, Z_at]\n  have hl := Lam_pos.ne'",
+  [
+   3043,
+   26
+  ],
+  [
+   4772,
+   23
+  ],
+  [
+   3069,
+   28
+  ],
+  [
+   4229,
+   602
+  ],
+  "Z",
+  [
+   4808,
+   67
+  ]
+ ],
+ "MoreMemoInputPacket.lean": [
+  "import MoreMemoInputs\nimport MoreExpandDefs\nnamespace Memo897\nopen",
+  [
+   91,
+   14
+  ],
+  " Accelerate",
+  [
+   102,
+   84
+  ],
+  "6",
+  [
+   187,
+   41
+  ],
+  "1000000\n\nabbrev Pair := Nat → Nat → Sig\nabbrev Triple := Nat → Nat → Nat → Sig\nabbrev Run := Nat → Nat → Nat → Bool\n\ndef lowWindow (p : Sig) (d : Nat) : Sig := cut",
+  [
+   6010,
+   17
+  ],
+  "\n\ndef originalK (p : Sig)",
+  [
+   8960,
+   15
+  ],
+  "Sig :=\n  cut",
+  [
+   6108,
+   20
+  ],
+  "D directK u (lowWindow p d))\n\ndef originalB (p : Sig)",
+  [
+   8960,
+   15
+  ],
+  "Sig :=\n  cut",
+  [
+   6309,
+   20
+  ],
+  "stepK (originalK p d u) (i+3*(d:Int)))\n\ndef originalZ (a : Sig) (u : Nat) : Sig :=\n  directZ u (cut (-21) 54 a)\n\ndef originalD (p : Sig)",
+  [
+   5936,
+   17
+  ],
+  "Sig :=\n  diffD directX (siteD directK) u v (d:Int) true (lowWindow p d)\n\ndef first (mat : Nat → Sig) (low : Triple)",
+  [
+   5936,
+   17
+  ],
+  "Sig :=",
+  [
+   5978,
+   14
+  ],
+  "(d:Int)\n  let lt := cut",
+  [
+   6050,
+   17
+  ],
+  "low d u v)\n  cut",
+  [
+   6210,
+   18
+  ],
+  " stepK lt (i+k) - 1 * mat u (i+k))\n\ndef output (input shift : Pair) (left : Triple)",
+  [
+   5936,
+   30
+  ],
+  "k := 3*(d:Int",
+  [
+   6349,
+   34
+  ],
+  "siteD directK v (left d u v) i +\n     ",
+  [
+   6401,
+   21
+  ],
+  "D directX (siteD directK) v u (-(d:Int)) false (shift d u)",
+  [
+   6444,
+   40
+  ],
+  "(1:Int) * directZ v (fun j => input d u",
+  [
+   6524,
+   328
+  ],
+  "7) 18",
+  [
+   6857,
+   156
+  ],
+  "shiftMul (T c j) l",
+  [
+   7029,
+   115
+  ],
+  "fastS",
+  [
+   7145,
+   29
+  ],
+  "maskFast",
+  [
+   7180,
+   15
+  ],
+  "test (input right : Pair) (left : Triple)",
+  [
+   7199,
+   24
+  ],
+  "\n  (output input right left d u v &&& maskFast d) == maskFast d\n\ndef gather (run : Run)",
+  [
+   8960,
+   22
+  ],
+  [
+   8303,
+   27
+  ],
+  "run d u)\n\ndef slabInputs : Run :=\n  test (originalK cacheP) (originalB cacheP) (first (originalZ cacheA) (originalD cacheP))\n\ndef batchInputs := gather slabInputs\n\ntheorem input_substitution : slabInputs = slabDClipShift := by\n  unfold slabInputs\n  rw [cacheP_eq, cacheA_eq] <;> rfl\n",
+  [
+   9234,
+   15
+  ],
+  "input_substitution\nend Memo897\n"
+ ],
+ "MoreMemoLinear.lean": [
+  "import MoreMemoPacket\nnamespace Memo897\nopen",
+  [
+   91,
+   14
+  ],
+  " Accelerate",
+  [
+   102,
+   84
+  ],
+  "6",
+  [
+   187,
+   41
+  ],
+  "1000000\n\n/- Factor the sum of shifts through a single multiplication by the row operator.\n   The two appearances of the shifted signal are independent of the outer mask. -/\ndef twist (f : Sig",
+  [
+   3128,
+   23
+  ],
+  [
+   4641,
+   28
+  ],
+  [
+   4812,
+   28
+  ],
+  "(f (i+3*k) - f (i-3*k))\n\ndef twistCost",
+  [
+   3246,
+   16
+  ],
+  "Sig",
+  [
+   3128,
+   23
+  ],
+  "twist (force (siteD directK u f)) i -\n    siteD directK u (force (twist f)) i\n\ndef evalDelta",
+  [
+   3246,
+   16
+  ],
+  "Sig) (i",
+  [
+   7566,
+   21
+  ],
+  [
+   4234,
+   48
+  ],
+  "else\n",
+  [
+   4291,
+   27
+  ],
+  "siteD directK u f i - siteD directK",
+  [
+   4330,
+   36
+  ],
+  "\ndef evalVert",
+  [
+   4104,
+   24
+  ],
+  "f : Sig",
+  [
+   3128,
+   23
+  ],
+  [
+   4488,
+   54
+  ],
+  "evalDelta u f i",
+  [
+   4547,
+   15
+  ],
+  "\ndef evalHoriz",
+  [
+   3246,
+   16
+  ],
+  "Sig",
+  [
+   3128,
+   23
+  ],
+  [
+   4381,
+   54
+  ],
+  "evalDelta u f i (1-j) + evalDelta u f i",
+  [
+   4454,
+   16
+  ],
+  "\ndef evalFlux",
+  [
+   3246,
+   16
+  ],
+  "Sig",
+  [
+   3271,
+   26
+  ],
+  [
+   4579,
+   22
+  ],
+  "directX u f i",
+  [
+   3058,
+   16
+  ],
+  "earD",
+  [
+   4101,
+   43
+  ],
+  "Sig",
+  [
+   3128,
+   23
+  ],
+  "Lam*b*(2*evalHoriz u f i + 4*evalVert u v d f i +\n     ",
+  [
+   4874,
+   24
+  ],
+  "evalFlux u f i) - twistCost u f i\n\ndef hitFastD",
+  [
+   5936,
+   15
+  ],
+  [
+   3130,
+   25
+  ],
+  "f := lowWindow cacheP d\n  let variablePart := Lam*b*(4*evalVert u v (d:Int) f i)\n  if i ≤ 41 then cacheF u i + variablePart\n  else if 45 ≤ i then variablePart\n  else originalD cacheP d u v i\n\ndef fused (changeAt : Edit) (input shift : Pair) (left : Triple)",
+  [
+   5936,
+   30
+  ],
+  "k := 3*(d:Int",
+  [
+   6349,
+   34
+  ],
+  "siteD directK v (left d u v) i +\n     ",
+  [
+   6401,
+   17
+  ],
+  "changeAt v u (-(d:Int)) false (shift d u)",
+  [
+   6444,
+   40
+  ],
+  "(1:Int) * directZ v (fun j => input d u",
+  [
+   6524,
+   328
+  ],
+  "7) 18",
+  [
+   6857,
+   156
+  ],
+  "shiftMul (T c j) l",
+  [
+   7029,
+   115
+  ],
+  "fastS",
+  [
+   7145,
+   29
+  ],
+  "maskFast",
+  [
+   7180,
+   15
+  ],
+  "runWith (changeAt : Edit) (input right : Pair) (left : Triple)",
+  [
+   7199,
+   24
+  ],
+  "\n  (fused changeAt input right left d u v &&& maskFast d) == maskFast d\n\ndef slabFused : Run := runWith linearDiff hitK hitB (first cacheZ hitFastD)\ndef batchFused := gather slabFused\ndef slabOnlyFused : Run :=\n  runWith linearDiff (originalK cacheP) (originalB cacheP) (first (originalZ cacheA) (originalD cacheP))\ndef batchOnlyFused := gather slabOnlyFused\nend Memo897\n"
+ ],
+ "MoreMemoParts.lean": [
+  "import MoreMemoBase\n\nnamespace Memo897\nopen",
+  [
+   91,
+   95
+  ],
+  "60000\n\n/- In the first face only the vertical arrows read the opposite mask.\n   Keep all three validity tests, including unchanged insertions. -/\ndef increment",
+  [
+   3246,
+   16
+  ],
+  "Sig) (i",
+  [
+   7566,
+   21
+  ],
+  [
+   4234,
+   48
+  ],
+  "else\n",
+  [
+   4291,
+   27
+  ],
+  "site u f i",
+  [
+   4323,
+   43
+  ],
+  "\ndef horiz",
+  [
+   3246,
+   16
+  ],
+  "Sig",
+  [
+   3128,
+   23
+  ],
+  [
+   4381,
+   54
+  ],
+  "increment u f i (1-j) + increment u f i",
+  [
+   4454,
+   16
+  ],
+  "\ndef vert",
+  [
+   4104,
+   24
+  ],
+  "f : Sig",
+  [
+   3128,
+   23
+  ],
+  [
+   4488,
+   54
+  ],
+  "increment u f i",
+  [
+   4547,
+   15
+  ],
+  "\ndef flux",
+  [
+   3246,
+   16
+  ],
+  "Sig",
+  [
+   3271,
+   26
+  ],
+  [
+   4579,
+   48
+  ],
+  "\ndef commPart",
+  [
+   3246,
+   16
+  ],
+  "Sig) (i k",
+  [
+   3132,
+   23
+  ],
+  "t := 3*k\n",
+  [
+   4686,
+   75
+  ],
+  [
+   4763,
+   47
+  ],
+  [
+   4812,
+   33
+  ],
+  "\ndef normTerm",
+  [
+   3246,
+   16
+  ],
+  "Sig",
+  [
+   3128,
+   23
+  ],
+  [
+   4641,
+   15
+  ],
+  "(commPart u f i)\n\ndef fix",
+  [
+   3814,
+   14
+  ],
+  "f : Sig",
+  [
+   3128,
+   23
+  ],
+  "Lam *",
+  [
+   4846,
+   14
+  ],
+  "u f i + (-4)*flux u f i) - normTerm u f i\n\nend Memo897\n"
+ ],
+ "MoreNoCarry.lean": [
+  [
+   0,
+   460
+  ],
+  "89",
+  [
+   462,
+   157
+  ],
+  "21) 54",
+  [
+   625,
+   446
+  ],
+  "106",
+  [
+   1073,
+   303
+  ],
+  "111",
+  [
+   1378,
+   958
+  ],
+  "7) 11",
+  [
+   2340,
+   719
+  ]
+ ],
+ "MorePacking.lean": [
+  [
+   0,
+   2635
+  ],
+  "7:ℤ) 11",
+  [
+   2641,
+   1098
+  ]
+ ],
+ "MoreParameters.lean": [
+  [
+   0,
+   379
+  ],
+  "52",
+  [
+   381,
+   124
+  ],
+  "(if idx.length = 52 then 10^67 else 10^14)",
+  [
+   510,
+   139
+  ],
+  "52",
+  [
+   651,
+   363
+  ],
+  "refine ⟨?_,h'.2⟩\n  have hb := h'.1\n",
+  [
+   1832,
+   16
+  ],
+  "by_cases",
+  [
+   358,
+   19
+  ],
+  "= 52 <;>",
+  [
+   1770,
+   16
+  ],
+  "size, ↓reduceIte] at hb ⊢ <;>",
+  [
+   1849,
+   17
+  ],
+  [
+   1059,
+   379
+  ],
+  " +kernel",
+  [
+   1438,
+   82
+  ],
+  "30",
+  [
+   1522,
+   1913
+  ]
+ ],
+ "MoreRightData.lean": [
+  [
+   0,
+   569
+  ],
+  "7) 18",
+  [
+   574,
+   149
+  ],
+  "7) 18",
+  [
+   728,
+   1428
+  ],
+  "7:ℤ) 11",
+  [
+   2162,
+   197
+  ],
+  "7:ℤ) 11",
+  [
+   2365,
+   448
+  ],
+  "7:ℤ) 11",
+  [
+   2819,
+   76
+  ],
+  "7:ℤ) 11",
+  [
+   2901,
+   841
+  ]
+ ],
+ "MoreSample.lean": [
+  [
+   0,
+   230
+  ],
+  "1",
+  [
+   237,
+   437
+  ],
+  "21) 54",
+  [
+   680,
+   1872
+  ],
+  "7) 11",
+  [
+   2556,
+   1066
+  ]
+ ],
+ "MoreSeriesDefs.lean": [
+  "import MoreFastDefs\n\nnamespace Accelerate897\nopen",
+  [
+   91,
+   141
+  ],
+  "\nabbrev Divide := Nat → Int → Int → Int\nabbrev Stripe := Nat → Nat\n\ndef doubleTail (n : Nat) (x",
+  [
+   5844,
+   16
+  ],
+  " x + (x >>> n)\n\ndef guess (l x",
+  [
+   5943,
+   23
+  ],
+  "a := doubleTail l x\n  let b := doubleTail (2*l) a\n  let c := doubleTail (4*l) b\n  let d := doubleTail (8*l) c\n  let e := doubleTail (16*l) d\n  let f := doubleTail (32*l) e\n  (f + (1 <<< (l-1))) >>> l\n\ndef exactOrDivide (l : Nat) (x q",
+  [
+   3275,
+   22
+  ],
+  "0 < l ∧ (q <<< l) - q = x then q\n  else x / (((1 : Int) <<< l) - 1)\n\ndef fastS",
+  [
+   5212,
+   19
+  ],
+  "a : Int) :=\n  let x := (v <<< l) - a\n  let g : Int := guess l x.natAbs\n  exactOrDivide l x (if x < 0 then -g else g)\n\ndef flag448 (n",
+  [
+   5844,
+   19
+  ],
+  "(((1:Nat) <<< (448*n+447)) - (1 <<< 447)) / (2^448-1)\n\ndef maskFast",
+  [
+   5841,
+   19
+  ],
+  " flag448 ((141+3*d)*141)\ndef packetQ (divide : Divide) (mark : Stripe) (readAt : Reader) (mat : Linear) (atRow : Site)\n    (changeAt : Edit) (mulAt : Multiply)",
+  [
+   5936,
+   69
+  ],
+  "readAt",
+  [
+   6010,
+   35
+  ],
+  "readAt",
+  [
+   6050,
+   17
+  ],
+  "changeAt u v h true L",
+  [
+   6089,
+   14
+  ],
+  "readAt",
+  [
+   6108,
+   16
+  ],
+  "atRow u L",
+  [
+   6137,
+   16
+  ],
+  " Int := 1\n  let q := readAt (-21) 54",
+  [
+   6188,
+   17
+  ],
+  "readAt",
+  [
+   6210,
+   32
+  ],
+  [
+   6247,
+   18
+  ],
+  "mat (Z u) raw q",
+  [
+   6285,
+   19
+  ],
+  "readAt",
+  [
+   6309,
+   29
+  ],
+  [
+   6343,
+   41
+  ],
+  "atRow v A",
+  [
+   6397,
+   21
+  ],
+  "changeAt",
+  [
+   6422,
+   17
+  ],
+  [
+   6444,
+   49
+  ],
+  "mat",
+  [
+   6496,
+   23
+  ],
+  [
+   6524,
+   328
+  ],
+  "7) 18",
+  [
+   6857,
+   156
+  ],
+  "mulAt (T c j) l",
+  [
+   7029,
+   115
+  ],
+  "divide",
+  [
+   7150,
+   24
+  ],
+  "mark",
+  [
+   7180,
+   19
+  ],
+  "Q (divide : Divide) (mark : Stripe) (readAt : Reader) (mulAt : Multiply) (mat : Linear)",
+  [
+   7199,
+   24
+  ],
+  "\n  let pkt := packetQ divide mark readAt mat (siteF mat) (diffF mat (siteF mat)) mulAt d u v\n  (pkt &&& mark d) == mark d\n\ndef batchQ (divide : Divide) (mark : Stripe) (readAt : Reader) (mulAt : Multiply) (mat : Linear)",
+  [
+   8960,
+   22
+  ],
+  [
+   8303,
+   27
+  ],
+  "slabQ divide mark readAt mulAt mat d u)\n\ndef slabGeom : Nat → Nat → Nat → Bool := slabQ fastSeries stripe arrays ordinary lin\n\ndef batchGeom : Nat → Nat → Bool := batchQ fastSeries stripe arrays ordinary lin\n\ndef slabMask : Nat → Nat → Nat → Bool := slabQ series maskFast arrays ordinary lin\n\ndef batchMask : Nat → Nat → Bool := batchQ series maskFast arrays ordinary lin\n\ndef slabQuot : Nat → Nat → Nat → Bool := slabQ fastSeries maskFast arrays ordinary lin\n\ndef batchQuot : Nat → Nat → Bool := batchQ fastSeries maskFast arrays ordinary lin\n\ndef slabSparseQuot : Nat → Nat → Nat → Bool := slabQ fastSeries maskFast arrays ordinary sparse\n\ndef batchSparseQuot : Nat → Nat → Bool := batchQ fastSeries maskFast arrays ordinary sparse\n\ndef slabShiftQuot : Nat → Nat → Nat → Bool := slabQ fastSeries maskFast arrays shiftMul lin\n\ndef batchShiftQuot : Nat → Nat → Bool := batchQ fastSeries maskFast arrays shiftMul lin\n\ndef slabQuick : Nat → Nat → Nat → Bool := slabQ fastSeries maskFast cut shiftMul sparse\n\ndef batchQuick : Nat → Nat → Bool := batchQ fastSeries maskFast cut shiftMul sparse\n\nend Accelerate897\n"
+ ],
+ "MoreSiteLaws.lean": [
+  [
+   0,
+   1887
+  ],
+  "7",
+  [
+   1353,
+   19
+  ],
+  "10",
+  [
+   1908,
+   32
+  ],
+  " by\n  have eq :=",
+  [
+   1942,
+   20
+  ],
+  [
+   1620,
+   19
+  ],
+  "Z",
+  [
+   1640,
+   63
+  ],
+  [
+   2467,
+   14
+  ],
+  "Z,LinearMap.smul_apply,eq",
+  [
+   2915,
+   20
+  ],
+  [
+   2022,
+   745
+  ],
+  [
+   2465,
+   16
+  ],
+  "Z,LinearMap.smul_apply,Row.raise,local_slide,map_smul",
+  [
+   2915,
+   19
+  ],
+  [
+   2804,
+   1223
+  ]
+ ],
+ "MoreSites.lean": [
+  [
+   0,
+   3227
+  ],
+  "7",
+  [
+   2430,
+   15
+  ],
+  "10",
+  [
+   3244,
+   186
+  ],
+  "/-- The expanded raw skew includes the mass correction. The matrix operator\nalready divides its entries by B. -/",
+  [
+   3429,
+   18
+  ],
+  " Op :=\n  (4*Lam*B*D^2 : ℝ)⁻¹ •",
+  [
+   3448,
+   61
+  ],
+  "theorem Z_at",
+  [
+   4452,
+   21
+  ],
+  [
+   403,
+   14
+  ],
+  "Z r f i = (4*Lam*B*D^2)⁻¹ * (",
+  [
+   3449,
+   58
+  ],
+  " f) i :=\n  rfl",
+  [
+   3507,
+   1416
+  ],
+  "7) (r.h+10",
+  [
+   4932,
+   18
+  ],
+  "intro i hi\n  rw [Z_at] at hi\n  have h :=",
+  [
+   5022,
+   56
+  ],
+  " i (right_ne_zero_of_mul hi)\n  omega",
+  [
+   5078,
+   711
+  ],
+  "have hz :=",
+  [
+   5307,
+   49
+  ],
+  "simp only [Z,LinearMap.smul_apply,dot_scale]\n  rw [hz",
+  [
+   2188,
+   15
+  ],
+  [
+   5572,
+   37
+  ],
+  ",mul_neg]",
+  [
+   5897,
+   59
+  ]
+ ],
+ "MoreTableBridge.lean": [
+  [
+   0,
+   328
+  ],
+  "Lam*",
+  [
+   328,
+   493
+  ],
+  "Lam*",
+  [
+   821,
+   14
+  ],
+  "Lam*",
+  [
+   835,
+   387
+  ],
+  "Lam*",
+  [
+   1222,
+   204
+  ],
+  "Lam*",
+  [
+   1426,
+   1258
+  ],
+  "Lam*",
+  [
+   2684,
+   194
+  ],
+  "7)) (t.h+11",
+  [
+   2888,
+   749
+  ],
+  "mul_pos Lam",
+  [
+   3631,
+   22
+  ],
+  [
+   3652,
+   36
+  ],
+  "W_match",
+  [
+   3673,
+   15
+  ],
+  "R_match",
+  [
+   3673,
+   21
+  ],
+  "eq",
+  [
+   3673,
+   43
+  ]
+ ],
+ "MoreWalkMatrix.lean": [
+  [
+   0,
+   209
+  ],
+  "def Lam : ℝ := 3600",
+  [
+   195,
+   108
+  ],
+  "theorem Lam_pos : 0 < Lam",
+  [
+   230,
+   14
+  ],
+  "Lam",
+  [
+   292,
+   4414
+  ]
+ ],
+ "MoreWindows.lean": [
+  [
+   0,
+   2051
+  ],
+  "Lam*",
+  [
+   2051,
+   460
+  ],
+  "4*Lam*B^2*D^2",
+  [
+   2512,
+   92
+  ],
+  "21) 54",
+  [
+   2610,
+   79
+  ],
+  "21) 54",
+  [
+   2695,
+   20
+  ],
+  "7) (r.h+10",
+  [
+   2724,
+   69
+  ],
+  "7) (r.h+10",
+  [
+   2802,
+   126
+  ],
+  "1 := by norm_num",
+  [
+   2952,
+   15
+  ],
+  [
+   3035,
+   123
+  ],
+  "Lam*",
+  [
+   3158,
+   528
+  ],
+  "Lam*",
+  [
+   3686,
+   511
+  ],
+  "Lam*B^3*D^3 = B*(Lam*",
+  [
+   4210,
+   381
+  ],
+  "raw_match",
+  [
+   4576,
+   15
+  ],
+  "first_match",
+  [
+   4576,
+   69
+  ]
+ ],
+ "MoreZPacket.lean": [
+  "import MoreZWords\nimport MoreMemoFactored\n\nnamespace Tail897\nopen",
+  [
+   91,
+   14
+  ],
+  " Accelerate897 Memo",
+  [
+   102,
+   84
+  ],
+  "6",
+  [
+   187,
+   41
+  ],
+  "1000000\n\nabbrev Right := Nat → Nat → Nat → Sig\n\ndef referenceZ",
+  [
+   5936,
+   15
+  ],
+  [
+   3130,
+   21
+  ],
+  "directZ v (fun j => hitK d u (j+3*(d:Int))) i\n\ndef tryZ",
+  [
+   5936,
+   15
+  ],
+  [
+   3130,
+   25
+  ],
+  "p := rowsZ v (i+21).toNat\n  if d < 21 ∧ v < 8 ∧ -21 ≤ i ∧ i ≤ 32 ∧ p.gate ≤ d then emit d p\n  else referenceZ d u v i\n\ndef farZ",
+  [
+   5936,
+   15
+  ],
+  [
+   3273,
+   24
+  ],
+  "14 ≤ d then tryZ d u v i else referenceZ d u v i\n\ndef fuseWith (right : Right)",
+  [
+   5936,
+   30
+  ],
+  [
+   6357,
+   26
+  ],
+  "siteD directK v (factored d u v) i +\n     ",
+  [
+   6401,
+   17
+  ],
+  "linearDiff v u (-(d:Int)) false (hitB d u)",
+  [
+   6444,
+   40
+  ],
+  "(1:Int) * right d u v",
+  [
+   6531,
+   321
+  ],
+  "7) 18",
+  [
+   6857,
+   156
+  ],
+  "shiftMul (T c j) l",
+  [
+   7029,
+   115
+  ],
+  "fastS",
+  [
+   7145,
+   29
+  ],
+  "maskFast d).toNat\n\n\ndef withZ (right : Right)",
+  [
+   7199,
+   24
+  ],
+  "\n  (fuseWith right d u v &&& maskFast d) == maskFast d\n\ndef slabRows := withZ tryZ\ndef slabFar := withZ farZ\ndef batchRows := gather slabRows\ndef batchFar := gather slabFar\n\ntheorem rebuild : withZ referenceZ = slabFactored := by rf",
+  [
+   9233,
+   16
+  ],
+  "rebuild\n\nend Tail897\n"
+ ],
+ "PaperStatement.lean": [
+  [
+   0,
+   1230
+  ],
+  "2500000",
+  [
+   1231,
+   16
+  ],
+  "60980195994378997037 ∧ μ < 0.40996916445307",
+  [
+   1281,
+   73
+  ]
+ ]
+}

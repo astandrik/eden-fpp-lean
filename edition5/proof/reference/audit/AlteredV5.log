@@ -1,0 +1,641 @@
+AlteredV5.lean:12:2: error: Type mismatch
+  EdenFive.requested_limit
+has type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234239066 / 10 ^ 12 ≤ c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:18:2: error: Type mismatch
+  EdenFive.requested_limit
+has type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c ≤ 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:24:2: error: Type mismatch
+  EdenFive.requested_limit
+has type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234239067 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:30:2: error: Type mismatch
+  EdenFive.requested_limit
+has type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939893 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:36:2: error: Type mismatch
+  EdenFive.requested_limit
+has type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃ c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:42:2: error: Type mismatch
+  EdenFive.requested_limit
+has type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law + law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:48:2: error: Type mismatch
+  EdenFive.requested_limit
+has type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => line n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:54:2: error: Type mismatch
+  EdenFive.requested_limit
+has type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / (↑n + 1)) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:60:2: error: Type mismatch
+  EdenFive.requested_limit
+has type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) (law + law)) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:66:2: error: Type mismatch
+  EdenFive.requested_limit
+has type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:72:2: error: Type mismatch
+  EdenFive.requested_limit
+has type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 1)
+AlteredV5.lean:83:2: error: Type mismatch
+  EdenFive.sharper_limit
+has type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234241706 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:94:2: error: Type mismatch
+  EdenFive.sharper_limit
+has type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c < 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:105:2: error: Type mismatch
+  EdenFive.sharper_limit
+has type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 27 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:116:2: error: Type mismatch
+  EdenFive.sharper_limit
+has type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839369 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:127:2: error: Type mismatch
+  EdenFive.sharper_limit
+has type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939893 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:138:2: error: Type mismatch
+  EdenFive.sharper_limit
+has type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 < 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:149:2: error: Type mismatch
+  EdenFive.sharper_limit
+has type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c ≤ 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:160:2: error: Type mismatch
+  EdenFive.sharper_limit
+has type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241704 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+                (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                  Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV5.lean:168:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241706 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:176:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491964 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:184:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), line 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:192:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998855 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:200:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395001 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:208:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 417999} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:216:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 144 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:224:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389601 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:232:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425249}
+AlteredV5.lean:240:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ passage 1000000 w ≤ line 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:248:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000001 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:256:2: error: Type mismatch
+  EdenFive.million
+has type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        (law + law).real
+          {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:262:2: error: Type mismatch
+  EdenFive.separate_tails
+has type
+  law.real {w | line 1000000 w < 395000} ≤ 8000000 * (8 / 7 / 2 ^ 50) ∧
+    law.real {w | 418000 < passage 1000000 w} ≤ 1501 / 1000 / 2 ^ 17 ∧
+      law.real {w | line 1000000 w < 389600} ≤ 8000000 * (10 / 7 / 2 ^ 208) ∧
+        law.real {w | 425250 < passage 1000000 w} ≤ 10 / 7 / 2 ^ 183
+but is expected to have type
+  law.real {w | line 1000000 w ≤ 395000} ≤ 8000000 * (8 / 7 / 2 ^ 50) ∧
+    law.real {w | 418000 < passage 1000000 w} ≤ 1501 / 1000 / 2 ^ 17 ∧
+      law.real {w | line 1000000 w < 389600} ≤ 8000000 * (10 / 7 / 2 ^ 208) ∧
+        law.real {w | 425250 < passage 1000000 w} ≤ 10 / 7 / 2 ^ 183
+AlteredV5.lean:268:2: error: Type mismatch
+  EdenFive.separate_tails
+has type
+  law.real {w | line 1000000 w < 395000} ≤ 8000000 * (8 / 7 / 2 ^ 50) ∧
+    law.real {w | 418000 < passage 1000000 w} ≤ 1501 / 1000 / 2 ^ 17 ∧
+      law.real {w | line 1000000 w < 389600} ≤ 8000000 * (10 / 7 / 2 ^ 208) ∧
+        law.real {w | 425250 < passage 1000000 w} ≤ 10 / 7 / 2 ^ 183
+but is expected to have type
+  law.real {w | line 1000000 w < 395000} ≤ 8000000 * (8 / 7 / 2 ^ 50) ∧
+    law.real {w | 418000 < passage 1000000 w} ≤ 1501 / 1001 / 2 ^ 17 ∧
+      law.real {w | line 1000000 w < 389600} ≤ 8000000 * (10 / 7 / 2 ^ 208) ∧
+        law.real {w | 425250 < passage 1000000 w} ≤ 10 / 7 / 2 ^ 183
+AlteredV5.lean:274:2: error: Type mismatch
+  EdenFive.separate_tails
+has type
+  law.real {w | line 1000000 w < 395000} ≤ 8000000 * (8 / 7 / 2 ^ 50) ∧
+    law.real {w | 418000 < passage 1000000 w} ≤ 1501 / 1000 / 2 ^ 17 ∧
+      law.real {w | line 1000000 w < 389600} ≤ 8000000 * (10 / 7 / 2 ^ 208) ∧
+        law.real {w | 425250 < passage 1000000 w} ≤ 10 / 7 / 2 ^ 183
+but is expected to have type
+  law.real {w | line 1000000 w < 395000} ≤ 8000000 * (8 / 7 / 2 ^ 50) ∧
+    law.real {w | 418000 < passage 1000000 w} ≤ 1501 / 1000 / 2 ^ 17 ∧
+      law.real {w | line 1000000 w < 389600} ≤ 8000000 * (10 / 7 / 2 ^ 209) ∧
+        law.real {w | 425250 < passage 1000000 w} ≤ 10 / 7 / 2 ^ 183
+AlteredV5.lean:280:2: error: Type mismatch
+  EdenFive.separate_tails
+has type
+  law.real {w | line 1000000 w < 395000} ≤ 8000000 * (8 / 7 / 2 ^ 50) ∧
+    law.real {w | 418000 < passage 1000000 w} ≤ 1501 / 1000 / 2 ^ 17 ∧
+      law.real {w | line 1000000 w < 389600} ≤ 8000000 * (10 / 7 / 2 ^ 208) ∧
+        law.real {w | 425250 < passage 1000000 w} ≤ 10 / 7 / 2 ^ 183
+but is expected to have type
+  law.real {w | line 1000000 w < 395000} ≤ 8000000 * (8 / 7 / 2 ^ 50) ∧
+    law.real {w | 418000 < passage 1000000 w} ≤ 1501 / 1000 / 2 ^ 17 ∧
+      law.real {w | line 1000000 w < 389600} ≤ 8000000 * (10 / 7 / 2 ^ 208) ∧
+        law.real {w | 425250 < passage 1000000 w} ≤ 10 / 7 / 2 ^ 184
+AlteredV5.lean:286:2: error: Type mismatch
+  EdenFive.separate_windows
+has type
+  (99998854 / 100000000 ≤ law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ 418000} ∧
+      99998854 / 100000000 ≤ law.real {w | 395000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000}) ∧
+    1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ 425250} ∧
+      1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (99998854 / 100000000 ≤ law.real {w | 395000 < line 1000000 w ∧ line 1000000 w ≤ 418000} ∧
+      99998854 / 100000000 ≤ law.real {w | 395000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000}) ∧
+    1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ 425250} ∧
+      1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:292:2: error: Type mismatch
+  EdenFive.separate_windows
+has type
+  (99998854 / 100000000 ≤ law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ 418000} ∧
+      99998854 / 100000000 ≤ law.real {w | 395000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000}) ∧
+    1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ 425250} ∧
+      1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (99998854 / 100000000 ≤ law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ 418000} ∧
+      99998854 / 100000000 ≤ law.real {w | 395000 ≤ passage 1000000 w ∧ line 1000000 w ≤ 418000}) ∧
+    1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ 425250} ∧
+      1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:298:2: error: Type mismatch
+  EdenFive.separate_windows
+has type
+  (99998854 / 100000000 ≤ law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ 418000} ∧
+      99998854 / 100000000 ≤ law.real {w | 395000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000}) ∧
+    1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ 425250} ∧
+      1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (99998854 / 100000000 ≤ law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ 418000} ∧
+      99998854 / 100000000 ≤ law.real {w | 395000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000}) ∧
+    1 - 145 / 10 ^ 58 ≤ law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ 425250} ∧
+      1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV5.lean:304:2: error: Type mismatch
+  EdenFive.separate_windows
+has type
+  (99998854 / 100000000 ≤ law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ 418000} ∧
+      99998854 / 100000000 ≤ law.real {w | 395000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000}) ∧
+    1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ 425250} ∧
+      1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (99998854 / 100000000 ≤ law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ 418000} ∧
+      99998854 / 100000000 ≤ law.real {w | 395000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000}) ∧
+    1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ 425250} ∧
+      1 - 145 / 10 ^ 57 ≤ law.real {w | 389600 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425249}

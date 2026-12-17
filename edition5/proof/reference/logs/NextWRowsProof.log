@@ -1,0 +1,3 @@
+'Memo897.NextW.sparse_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.NextW.slabRows_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.NextW.batchRows_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

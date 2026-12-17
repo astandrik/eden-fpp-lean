@@ -1,0 +1,2 @@
+'EdenForty.rim40' depends on axioms: [propext]
+'EdenForty.ends40' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+EdenFitted.dominates (hs : List ℤ) (x : ℤ) (hx : x ∈ hs) : ↑x ≤ EdenFitted.price hs
+EdenFitted.initial (n a : ℕ) (ha : 0 < a) (hb : ↑n * 1919031 / 1000000 ≤ ↑a ^ 2) :
+  EdenFitted.price (List.replicate (n + 1) 0) ≤ ↑a
+'EdenFitted.Initial.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFitted.Initial.Law.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFitted.Initial.flat_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFitted.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFitted.initial' depends on axioms: [propext, Classical.choice, Quot.sound]

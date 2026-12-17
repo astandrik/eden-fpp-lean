@@ -1,0 +1,6 @@
+EdenPrice.certified_of_small_numbers (d : ℕ) (hd : d ≤ 3) (coeff : List EdenPrice.Triple)
+  (count : coeff.length = 3 * (133 + d)) (valid : EdenPrice.Lanes.rowsOK coeff = true)
+  (ok : EdenPrice.Lanes.sliceCheck d coeff (EdenPrice.smallPlanAt d) = true) :
+  EdenPrice.Certified EdenPrice.g01 d fun i => EdenPrice.Lanes.rowAt (EdenPrice.Lanes.fromRows coeff i)
+'EdenPrice.certified_of_small_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.certified_of_small_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]

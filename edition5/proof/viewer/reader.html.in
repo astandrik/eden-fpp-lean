@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>Eden FPP · v5 · Lean 4.33.1</title>
+<style>
+:root{color-scheme:light;--text:#142f34;--muted:#486363;--ink:#08434b;--green:#00675d;--light:#eff7f3;--line:#c5d6d4;--accent:#f6cb80}
+*{box-sizing:border-box}body{font:16px/1.48 -apple-system,system-ui,sans-serif;background:#f6f7f3;color:var(--text);margin:0}
+main,header>div{max-width:1260px;padding:22px 4vw;margin:auto}header{background:#0b373e;color:#eef8f3}
+header>div{padding-top:32px;padding-bottom:24px}
+header .top{font:600 12px/1.3 system-ui;letter-spacing:.16em;color:var(--accent)}
+h1{font-size:clamp(28px,3.8vw,42px);line-height:1.15;letter-spacing:-.03em;margin:12px 0}
+h2{font-size:20px;line-height:1.3;margin:0 0 10px}p{margin:8px 0}header p{max-width:76ch;color:#d4e4e0}
+#totals{display:flex;flex-flow:row wrap;gap:12px 40px;margin-top:18px;border-top:1px solid #416369;padding-top:16px}#totals div{color:#bbd7d1;font-size:13px}
+#totals b{font-size:25px;display:block;font-weight:600;letter-spacing:-.01em;color:white;font-variant-numeric:tabular-nums}
+section{margin-bottom:20px}button,input{font:inherit;line-height:1.28;border:1px solid var(--line);border-radius:8px;color:var(--ink);background:white;padding:8px 11px;max-width:100%;overflow-wrap:anywhere}
+button{cursor:pointer}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ecac41;outline-offset:3px}
+button:hover{background:#e2f1e9;border-color:var(--green)}button[aria-current="true"],button.action{background:var(--green);border-color:var(--green);color:white}
+.panel{padding:18px 20px;background:white;border-radius:12px;border:1px solid var(--line);overflow-wrap:anywhere}
+.muted{font-size:14px;color:var(--muted)}
+nav,#found,#trail,#blocks{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#quick{margin-bottom:18px}#quick button{font-size:14px}
+.toolbar{display:flex;flex-flow:row wrap;gap:10px 24px;align-items:end;justify-content:space-between}
+.toolbar>div{flex:1 1 270px}label{font-weight:600;font-size:14px;display:block;margin-bottom:6px}
+#query{width:100%}#jump{display:flex;gap:8px}#block{flex:1;min-width:88px}#found:not(:empty),#blocks:not(:empty){margin-top:14px}
+#feedback{color:#794600;margin-top:6px;overflow-wrap:anywhere;font-size:14px}
+#decl{background:#f0f7f3;border:1px solid #b2d8ca}#symbol{font-family:ui-monospace,Menlo,monospace;font-size:clamp(18px,2.1vw,25px);letter-spacing:-.03em;color:#013d44}
+#trail button,#found button,#blocks button{font-size:13px;text-align:left}#trail{line-height:1.2;color:#697d7b}
+summary{font-weight:600;cursor:pointer;margin:12px 0 8px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:430px;overflow:auto;background:#102e35;color:#eff8f5;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border-radius:9px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.dep{max-height:400px;overflow-y:auto}
+.dep button{text-align:left;display:block;width:100%;border:0;border-bottom:1px solid #dde5e2;border-radius:0;font:13px/1.45 ui-monospace,Menlo,monospace;padding:9px 5px}
+table{width:100%;border-spacing:0;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+td,th{padding:10px 8px;border-bottom:1px solid #dfe9e6;vertical-align:middle;text-align:right}
+td:first-child,th:first-child{text-align:left}th{font-size:13px;color:var(--muted)}
+td button{font-size:14px;text-align:left}td:last-child{font-weight:600}
+.scroll{overflow:auto}footer{margin:0 0 30px;overflow-wrap:anywhere}#hash{font-family:ui-monospace,Menlo,monospace;font-size:12px}
+[hidden]{display:none!important}@media(max-width:780px){.grid{grid-template-columns:minmax(0,1fr)}.panel{padding:14px}td,th{padding:9px 4px}td button{padding:6px}.toolbar>div{flex-basis:100%}}
+@media print{body{background:white}header,header p,header .top,#totals div,#totals b{background:white;color:black}.grid{display:block}.toolbar,#quick,#found,#blocks{display:none}.dep,pre{max-height:none;overflow:visible}}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:12px}
+.summary>div{background:var(--light);border-left:4px solid var(--green);padding:14px}
+.summary span{display:block;font-size:14px;color:var(--muted);margin-bottom:2px}
+.summary b{color:var(--ink);font-size:clamp(14px,1.6vw,18px);font-variant-numeric:tabular-nums}
+#block{width:10ch}
+@media(max-width:600px){#totals{display:grid;grid-template-columns:1fr 1fr}#query{min-width:0}.panel{min-width:0}nav button{max-width:100%}}
+
+#family,#selector{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#selector button{min-width:42px;font-variant-numeric:tabular-nums}
+#family button[aria-current=true]{font-weight:600}
+#numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
+#numbers button{text-align:left;border-left:5px solid var(--green);padding:14px 15px}
+#numbers button:last-child{border-left-color:#b47218}
+#numbers span{display:block;font-size:14px}
+#numbers b{display:block;font-size:clamp(16px,2vw,21px);font-weight:600;margin:7px 0;font-variant-numeric:tabular-nums}
+#focus{margin:12px 0 0;font-variant-numeric:tabular-nums}
+#quick,#numbers{margin-bottom:16px}
+#selector{margin-top:10px}
+#hash,#owner,#trail,#focus{overflow-wrap:anywhere}
+#feedback{margin-top:6px} a{color:var(--green);text-underline-offset:.2em}
+@media(max-width:580px){main,header>div{padding-left:13px;padding-right:13px}.panel{padding:13px}#totals{gap:12px 24px}#selector button{min-width:39px}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--text:#e5f4ed;--ink:#cef0e3;--muted:#b5cfc7;--green:#68d1ba;--line:#315b58}
+body{background:#101b1e}header{background:#12363a}#decl,.panel{background:#172a2e;border-color:var(--line)}
+#symbol{color:var(--ink)}#feedback{color:var(--accent)}#trail{color:var(--muted)}
+input,button{background:#1b3337}button:hover{background:#295050}button[aria-current="true"],button.action{color:#0d2a2b}
+pre{background:#0e1e22;color:#e6f5eb}}
+
+#locale{float:right;font-size:.94rem;min-width:48px}header h1{clear:both}
+#origin{width:100%;max-width:100%;padding:.55rem;border-radius:6px;color:inherit;background:transparent;border:1px solid var(--line);font-size:15px}
+#numbers{grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr))}
+#numbers button b{overflow-wrap:anywhere;letter-spacing:-.02em}
+#numbers button:nth-child(2){border-left-color:#b47218}
+#numbers button:last-child{border-left-color:var(--green)}
+#query,#symbol,pre,#owner,.grid .dep button{overflow-wrap:anywhere;word-break:break-word}
+#query{width:100%}#feedback{overflow-wrap:anywhere}
+.toolbar>div{min-width:0}
+#routeLabel{display:block;margin:8px 0}
+#status{font-weight:600;letter-spacing:.04em}
+#trail button{font-size:14px;max-width:100%;text-align:left}
+#focus{font-size:14px;color:var(--muted)}
+.dep button{display:block;max-width:100%;font-family:ui-monospace,Menlo,monospace;font-size:13px;text-align:left}
+.dep button small{display:block;color:var(--muted);font:12px/1.4 system-ui}
+section{min-width:0}#decl{scroll-margin-top:12px}
+#reader pre{font-size:13px;white-space:pre-wrap}
+#langrow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+@media(pointer:coarse){button,select,input{min-height:44px}}
+button[aria-current="true"]{font-weight:650;text-decoration:underline;text-underline-offset:3px}#selector button{min-width:42px}#found button{max-width:100%;overflow-wrap:anywhere}
+
+#langrow .top{letter-spacing:.13em}
+#locale{flex-shrink:0;white-space:nowrap}
+#origin,#library{font:inherit;color:var(--ink);background:var(--light);border:1px solid var(--line);border-radius:7px;width:100%;max-width:100%;padding:8px}
+#library{font-size:14px}#policy{margin:4px 0 14px}
+#trail{margin:13px 0}#trail small{font-size:12px;color:var(--muted)}
+#trail button{font-size:13px}
+#quick,#aux{display:flex;gap:6px;flex-wrap:wrap}#quick button,#aux button{font-size:14px;overflow-wrap:anywhere}
+#quick{margin:0}#aux{margin:10px 0}#quickNav,#tools{margin-bottom:16px}
+#direct{display:inline-block;font-size:14px}
+#mode{color:var(--accent);font-size:14px;font-weight:650}
+#cardsTitle{font-size:15px}
+#claimText{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:8px}
+#claimText article{border-radius:8px;padding:13px;background:var(--light);font-size:14px}
+#claimText h3{margin:0 0 8px;font-size:16px;color:var(--ink)}#claimText p{margin:0;line-height:1.56}
+#exact{font:500 14px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+#help,#boundary,#sourceNote{max-width:110ch}
+#edges{display:flex;gap:6px 20px;flex-flow:row wrap;font-size:13px}
+#tools,#decl{overflow-wrap:anywhere}#reader pre{max-height:420px}
+#quickNav summary{font-size:15px;display:list-item}
+#feedback:empty{margin-top:0}
+#totals div b{font-size:23px}
+#numbers button{display:flex;flex-direction:column;justify-content:space-between}
+#numbers button:hover,#quick button:hover,#aux button:hover{box-shadow:inset 0 0 0 1px var(--green)}
+select:focus-visible,a:focus-visible{outline:3px solid #ecac41;outline-offset:3px}
+@media(prefers-color-scheme:dark){:root{--light:#1b3337}#claimText article{background:#13262a}}
+@media(max-width:580px){#langrow .top{letter-spacing:.04em}#totals div b{font-size:21px}#numbers{gap:9px}
+#numbers button{font-size:15px;padding:11px}#claimText article{padding:10px}#quick button,#aux button{font-size:13px}}
+</style></head>
+<body>
+<header><div>
+<div id="langrow"><div class="top">EDEN FPP &nbsp; / &nbsp; v5 &nbsp; / &nbsp; LEAN 4.33.1</div>
+<button id="locale" type="button">Русский</button></div>
+<h1 id="heading">The axial time constant on ℤ²</h1>
+<p id="mode"></p><p id="intro"></p>
+<div id="totals"></div>
+</div></header>
+<main>
+<section id="numbers">
+<button id="toLower"><span id="l1"></span><b id="lowNumber"></b><span id="l2"></span></button>
+<button id="toUpper"><span id="h1"></span><b id="topNumber"></b><span id="exact"></span></button>
+<button id="toMillion"><span id="m1"></span><b>395 000 ≤ L ≤ T ≤ 418 000</b><span id="m2"></span></button>
+</section>
+<section id="quickNav" class="panel">
+<h2 id="results"></h2><nav id="quick"></nav>
+<details><summary id="bridges"></summary><nav id="aux"></nav></details>
+<details><summary id="cardsTitle"></summary>
+<div id="claimText">
+<article><h3 id="claim1"></h3><p id="desc1"></p></article>
+<article><h3 id="claim2"></h3><p id="desc2"></p></article>
+<article><h3 id="claim3"></h3><p id="desc3"></p></article>
+<article><h3 id="claim4"></h3><p id="desc4"></p></article>
+</div>
+</details>
+</section>
+<section class="panel" id="tools">
+<div class="toolbar">
+<div><label for="query" id="look"></label><input id="query" type="search" autocomplete="off"
+autocapitalize="off" spellcheck="false" placeholder="EdenFive.lower"></div>
+<div id="family"><button id="lo"></button><button id="hi"></button><button id="later"></button></div>
+</div>
+<div id="feedback" role="status"></div><div id="found"></div>
+<div id="selector"></div><p id="focus" aria-live="polite"></p>
+</section>
+<section class="panel" id="decl">
+<h2 id="symbol" aria-live="polite"></h2><p class="muted" id="owner"></p>
+<label for="origin" id="routeLabel"></label><select id="origin"></select>
+<div id="trail"></div>
+<a id="direct" href="work/src/ArticleV5.lean" rel="noopener noreferrer" target="_blank"></a>
+<details id="reader"><summary id="openSource"></summary><pre id="code"></pre></details>
+<details id="shelf"><summary id="catalog"></summary>
+<p id="policy" class="muted"></p>
+<label for="library" id="browse"></label><select id="library"></select></details>
+</section>
+<div class="grid">
+<section class="panel"><h2 id="dependencies"></h2><div class="dep" id="down"></div></section>
+<section class="panel"><h2 id="dependents"></h2><div class="dep" id="up"></div></section>
+</div>
+<footer class="muted"><div id="edges"></div><p id="help"></p><p id="boundary"></p>
+<p id="sourceNote"></p><p id="hash"></p></footer></main>
+<script>
+"use strict";
+const DB=%%PAYLOAD%%;
+const {rows,modules,quick,stats,src,anchors}=DB, el=id=>document.getElementById(id);
+const main=quick.slice(0,13),extra=quick.slice(13);
+const lang=(ruText,enText)=>ru?ruText:enText, num=x=>x.toLocaleString(ru?"ru-RU":"en-US");
+const ids=new Map(rows.map((x,i)=>[x[0],i])), parents=rows.map(()=>[]);
+const short=Object.keys(src).map(Number), firstByModule=new Map();
+const groupId=new Map();
+DB.groups.forEach((items,q)=>items.forEach((v,k)=>groupId.set(v.node,[q,k])));
+let ru=(navigator.language||"").startsWith("ru"),side=0,gap=-1,selected=anchors[0],root=anchors[0];
+for(const [i,[name,mid,kind,edges]] of rows.entries()){
+  if(!firstByModule.has(mid)||(!name.startsWith("_")&&kind==="thm"&&rows[firstByModule.get(mid)][2]!=="thm"))firstByModule.set(mid,i);
+  for(const [child,k] of edges)parents[child].push([i,k]);
+}
+function bfs(i,body=false){
+  const queue=[i],p=new Int32Array(rows.length).fill(-1);
+  p[i]=i;
+  for(let n=0;n<queue.length;n++)for(const [j,kind] of rows[queue[n]][3]){
+    if(p[j]!==-1 || (body && kind!=="B" && kind!=="V"))continue;
+    p[j]=queue[n];queue.push(j)
+  }
+  return p
+}
+const trees=new Map(anchors.map(i=>[i,[bfs(i),bfs(i,true)]]));
+function trail(i,r){
+  const [all,proof]=trees.get(r), onlyBody=proof[i]!==-1, tree=onlyBody?proof:all;
+  if(tree[i]===-1)throw Error("Unreachable declaration");
+  const path=[i];
+  while(tree[i]!==i){i=tree[i];path.push(i)}
+  return [path.reverse(),onlyBody]
+}
+function nameOfKind(k){
+  const d={B:["Тип и тело","Type and body"],V:["Тело","Body"],T:["Тип","Type"],S:["Структура","Structure"]};
+  return lang(...d[k])
+}
+function mark(key,text){el(key).textContent=text}
+function choose(i){
+  if(Number.isInteger(i)&&i>=0&&i<rows.length){
+    if(location.hash==="#"+i)show(i);else location.hash="#"+i
+  }
+}
+function button(i,text=rows[i][0]){
+  const b=document.createElement("button");
+  b.textContent=text;b.type="button";
+  b.setAttribute("aria-label",text+" · "+modules[rows[i][1]]+" · "+rows[i][0]);
+  b.onclick=()=>choose(i);
+  return b
+}
+function list(box,items){
+  box.replaceChildren();let j=0;
+  function more(){
+    const end=Math.min(items.length,j+36);
+    for(;j<end;j++){
+      const [i,k]=items[j],b=button(i),note=document.createElement("small");
+      note.textContent=nameOfKind(k)+" · "+modules[rows[i][1]];b.append(note);box.append(b)
+    }
+    if(j<items.length){
+      const b=document.createElement("button");b.textContent=lang("Ещё","More")+" · "+num(items.length-j);
+      b.onclick=()=>{b.remove();more()};box.append(b)
+    }
+  }
+  more()
+}
+function show(i){
+  if(!Number.isInteger(i)||i<0||i>=rows.length)i=anchors[0];
+  selected=i;
+  const [n,m,k,down]=rows[i],mod=modules[m],up=parents[i];
+  mark("symbol",n);
+  const status=DB.kinds[m]==="short"?lang("исходник в карте","embedded source"):
+    DB.kinds[m]==="rebuilt"?lang("локальная реконструкция","locally reconstructed"):
+    DB.kinds[m]==="licensed"?lang("порт с лицензией","licensed port"):lang("локальный файл","local file");
+  mark("owner",mod+".lean · "+k+" · "+status+" · SHA-256 "+DB.hashes[m]);
+  const roots=anchors.filter(r=>trees.get(r)[0][i]!==-1);
+  if(!roots.includes(root))root=roots.find(r=>trees.get(r)[1][i]!==-1)??roots[0];
+  const options=roots.map(r=>{
+    const v=document.createElement("option"), counts=stats.counts[anchors.indexOf(r)];
+    v.value=String(r);v.textContent=rows[r][0]+" · "+num(counts[1])+" / "+num(counts[0]);v.selected=(r===root);return v
+  });
+  el("origin").replaceChildren(...options);el("origin").value=String(root);
+  const [nodes,proof]=trail(i,root);
+  mark("routeLabel",proof?lang("Путь по телам · только тела / все зависимости","Body path · body reach / full reach"):
+    lang("Путь через типы или структуры · только тела / все зависимости","Path through types or structure · body reach / full reach"));
+  const box=el("trail");box.replaceChildren();
+  for(const [a,v] of nodes.entries()){
+    if(a){
+      const edge=rows[nodes[a-1]][3].find(z=>z[0]===v)[1],note=document.createElement("small");
+      note.textContent="→ "+nameOfKind(edge)+" →";box.append(note)
+    }
+    const b=button(v);if(v===i)b.setAttribute("aria-current","true");box.append(b)
+  }
+  const filename=mod.replaceAll(".","/")+".lean";
+  el("direct").setAttribute("href","work/src/"+filename);
+  mark("direct",lang("Открыть локальный файл","Open local file")+" · "+filename);
+  el("reader").hidden=!src[m];mark("openSource",lang("Исходник · ","Source · ")+mod+".lean");
+  mark("code",src[m]||"");el("code").scrollTop=0;
+  el("library").value=src[m]?String(m):"";
+  mark("dependencies",lang("Использует","Uses")+" · "+num(down.length));
+  mark("dependents",lang("Где используется","Used by")+" · "+num(up.length));
+  list(el("down"),down);list(el("up"),up);
+  for(const [items,key] of [[main,"quick"],[extra,"aux"]])
+    for(let t=0;t<items.length;t++)el(key).children[t].setAttribute("aria-current",String(items[t][2]===i));
+  const loc=groupId.get(n);
+  if(loc){if(side!==loc[0])fill(loc[0]);pick(loc[1],false)}
+  else pick(-1,false)
+}
+el("origin").onchange=()=>{root=Number(el("origin").value);show(selected)};
+el("library").onchange=()=>{
+  const v=el("library").value;if(v!==""){el("reader").open=true;choose(firstByModule.get(Number(v)))}
+};
+function search(){
+  const s=el("query").value.trim().toLowerCase(),results=[];
+  if(s)for(let i=0;i<rows.length;i++){
+    const name=rows[i][0].toLowerCase(),mod=modules[rows[i][1]].toLowerCase();
+    if(name.includes(s)||mod.includes(s))results.push([name===s?0:name.startsWith(s)?1:2,i])
+  }
+  results.sort((a,b)=>a[0]-b[0]);
+  el("found").replaceChildren(...results.slice(0,36).map(x=>button(x[1])));
+  mark("feedback",s?(results.length?num(Math.min(results.length,36))+lang(" из "," of ")+num(results.length):
+    lang("Ничего не найдено","No matches")):"")
+}
+el("query").oninput=search;
+function fill(q){
+  side=q;
+  const host=el("selector");host.replaceChildren();
+  ["lo","hi","later"].forEach((key,i)=>el(key).setAttribute("aria-current",String(q===i)));
+  for(const [j,v] of DB.groups[q].entries()){
+    const b=button(ids.get(v.node),v.label);b.onclick=()=>pick(j);host.append(b)
+  }
+}
+function pick(i,go=true){
+  const v=DB.groups[side][i];
+  gap=i;
+  let text="";
+  if(i<0)text=[lang("17 матриц G01 · 2 869 209 координат · масштаб 2⁷²","17 G01 matrices · 2,869,209 entries · scale 2⁷²"),
+      lang("5 планов · 6 411 заданий · 1 000 116 позиций масок","5 plans · 6,411 jobs · 1,000,116 mask positions"),
+      lang("21 расстояние · 168 групп · 32 405 184 позиции","21 gaps · 168 groups · 32,405,184 positions")][side];
+  else if(side===0)text=lang("Зазор ","Gap ")+v.label+" · "+num(v.rows)+" × 399 · "+num(v.rows*399)+lang(" координат"," entries")+
+    (v.band?lang(" · общая полоса 4–16"," · shared band 4–16"):"");
+  else if(side===1)text=lang("Зазор ","Gap ")+v.label+" · "+num(v.jobs)+lang(" заданий"," jobs")+" · "+
+    num(v.cells)+lang(" позиций масок"," mask positions")+" · "+num(v.claims)+lang(" групп"," groups")+
+    (v.packets?" · "+num(v.packets)+lang(" пакетов"," packets"):"");
+  else text=lang("№12926 · зазор ","#12926 · gap ")+v.label+" · "+num(v.masks)+lang(" пар масок"," mask pairs")+
+    " · "+num(v.count)+lang(" групп"," groups")+" · "+num(v.cells)+lang(" позиций"," positions");
+  mark("focus",text);
+  for(const [k,b] of Array.from(el("selector").children).entries())b.setAttribute("aria-current",String(k===i));
+  if(go&&v){root=ids.get(side===2?"EdenFive.upper":"EdenFive.lower");choose(ids.get(v.node))}
+}
+el("lo").onclick=()=>{fill(0);pick(0)};
+el("hi").onclick=()=>{fill(1);pick(4)};
+el("later").onclick=()=>{fill(2);pick(0)};
+function jump(k,q){if(q!==undefined)fill(q);root=ids.get(k);choose(root)}
+el("toLower").onclick=()=>jump("EdenFive.lower",0);
+el("toUpper").onclick=()=>jump("EdenFive.upper",2);
+el("toMillion").onclick=()=>jump("EdenFive.million");
+function initialize(){
+  document.documentElement.lang=ru?"ru":"en";
+  mark("locale",lang("English","Русский"));
+  mark("heading",lang("Предел T(0, ne₁) / n на ℤ²","The axial time constant on ℤ²"));
+  mark("mode",DB.preview?lang("МАКЕТ · учебные связи, фактический граф отсутствует","PREVIEW · sample links, actual graph unavailable"):
+    lang("Карта зависимостей Lean · 13 результатов и 11 вспомогательных деклараций","Lean dependency map · 13 results and 11 supporting declarations"));
+  mark("intro",lang("Каждому неориентированному ребру соответствует независимый вес Exp(1). Суммы весов вдоль путей определяют время прохождения. Нормированные времена сходятся к одной константе μ почти наверное и в L¹.",
+    "Each undirected edge carries one independent Exp(1) weight. Path sums define passage times. The normalized times converge to one constant μ almost surely and in L¹."));
+  const total=el("totals");total.replaceChildren();
+  for(const [k,t]of [["nodes",lang("Декларации","Declarations")],["edges",lang("Прямые ссылки","Direct references")],
+      ["modules",lang("Модули графа","Graph modules")],["embedded",lang("Встроенные исходники","Embedded sources")]]){
+    const x=document.createElement("div"),y=document.createElement("b");y.textContent=num(stats[k]);x.append(y,t);total.append(x)
+  }
+  mark("l1",lang("Нижняя граница · G01","Lower bound · G01"));
+  mark("h1",lang("Верхняя граница · №12926","Upper bound · #12926"));
+  mark("m1",lang("Прямая и точка · n = 10⁶","Line and point · n = 10⁶"));
+  mark("lowNumber",lang("0,400234241705 < μ","0.400234241705 < μ"));
+  mark("topNumber",lang("μ < 0,409916939894","μ < 0.409916939894"));
+  mark("l2",lang("Усиление №11505 · 0,400234239066 < μ","Strengthens #11505 · 0.400234239066 < μ"));
+  mark("exact","μ ≤ 10²⁸ / 24395186016480318590202839368");
+  mark("m2",lang("Совместная вероятность ≥ 0,99998854","Joint probability ≥ 0.99998854"));
+  mark("results",lang("Итоговые утверждения","Results"));
+  mark("bridges",lang("Вспомогательные декларации","Supporting declarations"));
+  mark("cardsTitle",lang("Условия, границы и происхождение данных","Model, bounds and data sources"));
+  mark("claim1",lang("Нижняя оценка","Lower endpoint"));
+  mark("desc1",lang("Антон Стандрик предложил оценку 0,400234239066 в №11505. В версии 5 граница уточнена на тех же таблицах G01. Параметры L = 98 000 000 000, B = 576 902, s = 1/26 760.",
+    "Anton Standrik submitted the bound 0.400234239066 in #11505. Version 5 sharpens it using the same G01 tables with L = 98,000,000,000, B = 576,902 and s = 1/26,760."));
+  mark("claim2",lang("Верхняя оценка","Upper endpoint"));
+  mark("desc2",lang("Восемь сдвигов и 2 215 переносов взяты из №12926 автора lettuceclashroyale-dev. Метод опирается на работы s-d-h и mrcoven94. Суффикс 897 в именах Lean обозначает схему вычислений.",
+    "The eight shifts and 2,215 transfers come from #12926 by lettuceclashroyale-dev. The approach builds on s-d-h and mrcoven94. The suffix 897 in Lean names identifies the arithmetic scheme."));
+  mark("claim3",lang("Миллион шагов","At one million steps"));
+  mark("desc3",lang("L — время до прямой, T — время до точки на одном поле. 400 234,241705 < 𝔼T < 414 919,65. Для 389 600 ≤ L ≤ T ≤ 425 250 вероятность не меньше 1 − 145/10⁵⁷. Обе оценки вероятности действуют также для L и T по отдельности.",
+    "L is the time to the line and T the time to the point on the same field. 400,234.241705 < 𝔼T < 414,919.65. The probability of 389,600 ≤ L ≤ T ≤ 425,250 is at least 1 − 145/10⁵⁷. Both probability bounds also hold for L and T separately."));
+  mark("claim4",lang("Конечные прямоугольники","Finite rectangles"));
+  mark("desc4",lang("Для целых r, L ≥ 0 при L ≥ 16(r+1)4ʳ рациональная оценка сверху имеет ошибку не более 2⁻ʳ. Здесь L — размер прямоугольника. Вычисление начинается в начале координат и сходится к μ.",
+    "For nonnegative integers r and L with L ≥ 16(r+1)4ʳ, the rational upper estimate has error at most 2⁻ʳ. Here L denotes the rectangle size. The calculation starts at the origin and converges to μ."));
+  mark("look",lang("Название декларации или модуля","Search declarations or modules"));
+  mark("lo",lang("Строки G01","G01 rows"));
+  mark("hi",lang("Планы оценок","Estimate plans"));
+  mark("later",lang("Верх · №12926","Upper · #12926"));
+  el("selector").setAttribute("aria-label",lang("Зазоры","Gaps"));
+  for(const [items,key,title]of [[main,"quick","results"],[extra,"aux","bridges"]]){
+    el(key).setAttribute("aria-label",el(title).textContent);
+    el(key).replaceChildren(...items.map(([r,e,i])=>{
+      const b=button(i,lang(r,e));b.onclick=()=>jump(rows[i][0]);return b
+    }))
+  }
+  mark("catalog",lang("Все встроенные исходники","All embedded sources")+" · "+num(short.length));
+  mark("browse",lang("Открыть модуль","Browse modules"));
+  mark("policy",lang("Только короткие исходники. Для восстановленных файлов и лицензированных портов доступны ссылки и контрольные суммы.",
+     "Short files are available here. Reconstructed files and licensed ports have links and checksums."));
+  const prompt=document.createElement("option");prompt.textContent=lang("Выберите файл","Choose a file");prompt.value="";
+  el("library").replaceChildren(prompt,...short.map(m=>{
+    const item=document.createElement("option");item.value=String(m);item.textContent=modules[m].replaceAll(".","/")+".lean";return item
+  }));
+  el("edges").replaceChildren(...["B","V","T","S"].map(tag=>{
+    const item=document.createElement("span");item.textContent=nameOfKind(tag)+" · "+num(stats.kinds[tag]||0);return item
+  }));
+  mark("help",lang("Стрелка ведёт к зависимости. Если существует путь только по телам деклараций, карта выбирает его. В списке корней показаны числа достижимых деклараций по телам и по всем ссылкам, включая сам корень.",
+     "Arrows point to dependencies. Paths through declaration bodies are preferred. Root counts include the root itself and compare body reachability with all links."));
+  mark("boundary",lang("Граф отражает ссылки внутри проекта. Стандартные библиотеки опущены. Для проверки доказательств ядром служит отдельная процедура сборки.",
+     "The graph shows references within this project. Standard library internals are omitted. Kernel checking is a separate step of the proof build."));
+  mark("sourceNote",lang("Локальные ссылки рассчитаны на папку work/src после восстановления комплекта. Поиск и просмотр встроенных файлов доступны без сети.",
+     "Local links use work/src after the source tree has been reconstructed. Search and embedded sources work offline."));
+  mark("hash",DB.preview?lang("Демонстрационный индекс","Sample index"):"proof.tsv · SHA-256 "+stats.sha256);
+  fill(side);pick(gap,false);search();update()
+}
+function update(){show(/^#\d+$/.test(location.hash)?Number(location.hash.slice(1)):anchors[0])}
+el("locale").onclick=()=>{ru=!ru;initialize()};
+window.addEventListener("hashchange",update);
+initialize();
+</script></body></html>

@@ -1,0 +1,7 @@
+EdenPrice.Lanes.plan_sound (d : ℕ) (hd : d ≤ 16) (p : ℕ → EdenPrice.Triple)
+  (hp : ∀ i < 3 * (133 + d), EdenPrice.Lanes.Valid (p i)) (plan : List EdenPrice.Lanes.Job)
+  (ok : plan.all (EdenPrice.Lanes.rowCheck d p) = true) (j : EdenPrice.Lanes.Job) :
+  j ∈ plan →
+    ∀ k < 156,
+      j.2.2.2.testBit k = true → EdenPrice.BlockBound d (fun i => EdenPrice.Lanes.rowAt (p i)) j.1 j.2.1 k j.2.2.1
+'EdenPrice.Lanes.plan_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

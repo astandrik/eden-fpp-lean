@@ -1,0 +1,14 @@
+EdenForty.square_lattice_from_grid (h : EdenForty.Grid40 (1 / 10 ^ 12)) :
+  ∃! c,
+    2 / 5 < c ∧
+      c < 41 / 100 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+            Filter.Tendsto (fun n => IndependentAxis.passage n w / ↑n) Filter.atTop (nhds c)) ∧
+          (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.passage n w / ↑n) IndependentAxis.law) ∧
+            Filter.Tendsto
+              (fun n => ∫ (w : IndependentAxis.Field), |IndependentAxis.passage n w / ↑n - c| ∂IndependentAxis.law)
+              Filter.atTop (nhds 0)
+'EdenForty.local40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.of_finite_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.of_fine_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.square_lattice_from_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

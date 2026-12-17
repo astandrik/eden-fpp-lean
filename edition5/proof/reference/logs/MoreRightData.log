@@ -1,0 +1,2 @@
+'Packed897.packet_eq' depends on axioms: [propext]
+'Packed897.right_ray' depends on axioms: [propext, Classical.choice, Quot.sound]

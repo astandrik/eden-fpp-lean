@@ -1,0 +1,2 @@
+'Carry.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Carry.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]

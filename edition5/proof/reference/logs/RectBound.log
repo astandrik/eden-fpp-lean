@@ -1,0 +1,4 @@
+'EdenRect.payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRect.rectangle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+EdenRect.rectangle_bound {L : ℕ} (hl : 0 < L) {s : ℝ} (hs : 0 < s) :
+  (Real.log (1 + s) * (↑L * EdenRect.U L) - Real.log (8 * ↑L)) / (s * ↑L) ≤ mu ∧ mu ≤ EdenRect.U L

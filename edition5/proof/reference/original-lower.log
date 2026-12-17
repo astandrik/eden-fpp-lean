@@ -1,0 +1,4 @@
+PASS verify b89eeeb2ef225dd9d19a7c89f839466c3df46106b139102d1e1c8763dd0e0782
+PASS controls 0da33135891962cc2bc6ebfb117bc369bc454243d42d0d650440e03b28684cc5
+PASS readme_control 137f2e12f14d23348e6d9e436d2caa3554901a61a4688c0f2c191f1dc58e9bfc
+Lower arithmetic, controls and the scaling counterexample agree with the three stored outputs.

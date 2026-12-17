@@ -1,0 +1,2 @@
+'EdenPrice.Lanes.HourPrice.one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.Lanes.HourPrice.spreadOne_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

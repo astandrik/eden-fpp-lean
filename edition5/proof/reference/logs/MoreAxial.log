@@ -1,0 +1,4 @@
+'FPP.axial897_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FPP.axial897_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FPP.axial897_fpp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FPP.axial897_iid' depends on axioms: [propext, Classical.choice, Quot.sound]

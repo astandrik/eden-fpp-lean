@@ -1,0 +1,7 @@
+EdenForty.Packed.close_single_3 (h : ∀ i < 408, EdenForty.Packed.rowClaim01 3 EdenPrice.matrixRows3 i)
+  (ok : EdenPrice.Lanes.sliceCheck 3 EdenPrice.matrixRows3 EdenPrice.plan3 = true) : EdenForty.Passed01 3
+'EdenForty.Packed.close_single01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.close_single_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.close_single_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.close_single_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.Packed.close_single_3' depends on axioms: [propext, Classical.choice, Quot.sound]

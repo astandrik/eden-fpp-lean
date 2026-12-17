@@ -1,0 +1,2 @@
+'EdenPrice.Lanes.NextMixed.one_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.Lanes.NextMixed.spread_imp' depends on axioms: [propext, Classical.choice, Quot.sound]

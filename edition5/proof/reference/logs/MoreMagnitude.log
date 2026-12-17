@@ -1,0 +1,2 @@
+'Packed897.Data.lin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Packed897.Limit.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

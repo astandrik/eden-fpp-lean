@@ -1,0 +1,7 @@
+'Memo897.k_vert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.low_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.factored_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.slabFactored_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.batchFactored_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.slabFactoredOldRight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.batchFactoredOldRight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

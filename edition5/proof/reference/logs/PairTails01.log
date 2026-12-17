@@ -1,0 +1,24 @@
+EdenForty.contact01_tail_left (d : ℤ) (b : EdenForty.Atm) (hd : 0 ≤ d) :
+  EdenForty.Tail01 (-d - 61) 71 fun a => EdenForty.contact EdenForty.g01 EdenForty.join01 EdenForty.edge01 (-d) 0 a b
+EdenForty.contact01_tail_right (d : ℤ) (a : EdenForty.Atm) (hd : 0 ≤ d) :
+  EdenForty.Tail01 (-61) 71 (EdenForty.contact EdenForty.g01 EdenForty.join01 EdenForty.edge01 (-d) 0 a)
+EdenForty.contact01_box_le (d : ℤ) (hd : 0 ≤ d) (η : ℝ) :
+  (∀ (x y : EdenForty.View),
+      EdenForty.view EdenForty.g01
+          (fun a =>
+            EdenForty.view EdenForty.g01 (EdenForty.contact EdenForty.g01 EdenForty.join01 EdenForty.edge01 (-d) 0 a) y)
+          x ≤
+        η) ↔
+    ∀ (p : EdenForty.ViewBox01 (-d - 61) 71) (q : EdenForty.ViewBox01 (-61) 71),
+      EdenForty.view EdenForty.g01
+          (fun a =>
+            EdenForty.view EdenForty.g01 (EdenForty.contact EdenForty.g01 EdenForty.join01 EdenForty.edge01 (-d) 0 a)
+              (EdenForty.boxView01 q))
+          (EdenForty.boxView01 p) ≤
+        η
+'EdenForty.contact01_first_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.contact01_first_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.contact01_tail_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.contact01_tail_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.contact01_box_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.contact01_box_le' depends on axioms: [propext, Classical.choice, Quot.sound]

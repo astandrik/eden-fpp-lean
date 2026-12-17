@@ -1,0 +1,6 @@
+'Memo897.slabKB_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.slabKBZ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.slabShared_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.batchKB_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.batchKBZ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.batchShared_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+{
+ "axioms": {
+  "Candidate12926.physical": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Candidate12926.strict": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "log": "b700d7de41a0ab520225d23c093fd9ea14c9aa196551bceed54e5355ecf42d5c",
+ "plan": "65aba9b3caadb69c4a85f7e58b0fdf544ba88d2072c426905eaa6d5b4bde9001",
+ "result": {
+  "cpu": 2.04434,
+  "elapsed_ns": 2108231875,
+  "exit": 0,
+  "log": "b700d7de41a0ab520225d23c093fd9ea14c9aa196551bceed54e5355ecf42d5c",
+  "rss": 3212328960,
+  "seconds": 2.108231875,
+  "wall_clock_ns": 2108245000
+ },
+ "source": "af4b4b9d47a3b1439d4113f50b6f0e103f056a608e35520dc6c6aae7cfda98a6"
+}

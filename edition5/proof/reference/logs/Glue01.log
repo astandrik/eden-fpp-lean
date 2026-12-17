@@ -1,0 +1,2 @@
+EdenForty.glue01 : EdenForty.Glue EdenForty.g01 EdenForty.join01
+'EdenForty.glue01' depends on axioms: [propext, Classical.choice, Quot.sound]

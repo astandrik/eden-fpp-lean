@@ -1,0 +1,2 @@
+'Both897.slabFull_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Both897.batchFull_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

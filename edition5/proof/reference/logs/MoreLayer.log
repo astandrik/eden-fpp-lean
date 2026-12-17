@@ -1,0 +1,3 @@
+'Arithmetic897.parameters' depends on axioms: [propext]
+'Arithmetic897.speed' depends on axioms: [propext]
+'Arithmetic897.cone' depends on axioms: [propext]

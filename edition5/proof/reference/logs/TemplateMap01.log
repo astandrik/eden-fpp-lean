@@ -1,0 +1,2 @@
+'EdenForty.template01_span' does not depend on any axioms
+'EdenForty.template01_cells' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,79 @@
+EdenFive.lower : 400234241705 / 10 ^ 12 < EdenAxis.mu
+EdenFive.lower11505 : 400234239066 / 10 ^ 12 < EdenAxis.mu
+EdenFive.upper : EdenAxis.mu ≤ 10 ^ 28 / 24395186016480318590202839368
+EdenFive.upper12926 : EdenAxis.mu < 409916939894 / 10 ^ 12
+EdenFive.bounds : 400234239066 / 10 ^ 12 < EdenAxis.mu ∧ EdenAxis.mu < 409916939894 / 10 ^ 12
+EdenFive.requested_limit :
+  ∃! c,
+    400234239066 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+            Filter.Tendsto (fun n => IndependentAxis.passage n w / ↑n) Filter.atTop (nhds c)) ∧
+          (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.passage n w / ↑n) IndependentAxis.law) ∧
+            Filter.Tendsto
+              (fun n => ∫ (w : IndependentAxis.Field), |IndependentAxis.passage n w / ↑n - c| ∂IndependentAxis.law)
+              Filter.atTop (nhds 0)
+EdenFive.sharper_limit :
+  ∃! c,
+    400234241705 / 10 ^ 12 < c ∧
+      c ≤ 10 ^ 28 / 24395186016480318590202839368 ∧
+        c < 0.409916939894 ∧
+          24395186016480318590202839368 / 10 ^ 28 ≤ 1 / c ∧
+            1 / c < 10 ^ 12 / 400234241705 ∧
+              (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+                  Filter.Tendsto (fun n => IndependentAxis.passage n w / ↑n) Filter.atTop (nhds c)) ∧
+                (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.passage n w / ↑n) IndependentAxis.law) ∧
+                  Filter.Tendsto
+                    (fun n =>
+                      ∫ (w : IndependentAxis.Field), |IndependentAxis.passage n w / ↑n - c| ∂IndependentAxis.law)
+                    Filter.atTop (nhds 0)
+EdenFive.million :
+  (400234241705 / 1000000 < ∫ (w : IndependentAxis.Field), IndependentAxis.passage 1000000 w ∂IndependentAxis.law ∧
+      ∫ (w : IndependentAxis.Field), IndependentAxis.passage 1000000 w ∂IndependentAxis.law < 41491965 / 100) ∧
+    99998854 / 100000000 ≤
+        IndependentAxis.law.real
+          {w |
+            395000 ≤ IndependentAxis.line 1000000 w ∧
+              IndependentAxis.line 1000000 w ≤ IndependentAxis.passage 1000000 w ∧
+                IndependentAxis.passage 1000000 w ≤ 418000} ∧
+      1 - 145 / 10 ^ 57 ≤
+        IndependentAxis.law.real
+          {w |
+            389600 ≤ IndependentAxis.line 1000000 w ∧
+              IndependentAxis.line 1000000 w ≤ IndependentAxis.passage 1000000 w ∧
+                IndependentAxis.passage 1000000 w ≤ 425250}
+EdenFive.separate_tails :
+  IndependentAxis.law.real {w | IndependentAxis.line 1000000 w < 395000} ≤ 8000000 * (8 / 7 / 2 ^ 50) ∧
+    IndependentAxis.law.real {w | 418000 < IndependentAxis.passage 1000000 w} ≤ 1501 / 1000 / 2 ^ 17 ∧
+      IndependentAxis.law.real {w | IndependentAxis.line 1000000 w < 389600} ≤ 8000000 * (10 / 7 / 2 ^ 208) ∧
+        IndependentAxis.law.real {w | 425250 < IndependentAxis.passage 1000000 w} ≤ 10 / 7 / 2 ^ 183
+EdenFive.separate_windows :
+  (99998854 / 100000000 ≤
+        IndependentAxis.law.real
+          {w | 395000 ≤ IndependentAxis.line 1000000 w ∧ IndependentAxis.line 1000000 w ≤ 418000} ∧
+      99998854 / 100000000 ≤
+        IndependentAxis.law.real
+          {w | 395000 ≤ IndependentAxis.passage 1000000 w ∧ IndependentAxis.passage 1000000 w ≤ 418000}) ∧
+    1 - 145 / 10 ^ 57 ≤
+        IndependentAxis.law.real
+          {w | 389600 ≤ IndependentAxis.line 1000000 w ∧ IndependentAxis.line 1000000 w ≤ 425250} ∧
+      1 - 145 / 10 ^ 57 ≤
+        IndependentAxis.law.real
+          {w | 389600 ≤ IndependentAxis.passage 1000000 w ∧ IndependentAxis.passage 1000000 w ≤ 425250}
+EdenFive.effective (r L : ℕ) (h : 16 * (r + 1) * 4 ^ r ≤ L) :
+  ↑(EdenRect.compute L) - (2 ^ r)⁻¹ ≤ EdenAxis.mu ∧ EdenAxis.mu ≤ ↑(EdenRect.compute L)
+EdenFive.converges : Filter.Tendsto (fun L => ↑(EdenRect.compute L)) Filter.atTop (nhds EdenAxis.mu)
+EdenFive.common : EdenRequestedV5 ∧ EdenSharpV5 ∧ EdenMillionV5 ∧ EdenTailsV5 ∧ EdenMarginalV5
+'EdenFive.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.lower11505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.upper12926' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.requested_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.sharper_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.million' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.separate_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.separate_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFive.common' depends on axioms: [propext, Classical.choice, Quot.sound]

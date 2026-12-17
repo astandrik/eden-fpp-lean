@@ -1,0 +1,6 @@
+'Tail897.shift_law' depends on axioms: [propext, Quot.sound]
+'Tail897.tryZ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tail897.slabRows_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tail897.slabFar_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tail897.batchRows_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tail897.batchFar_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'Series.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Series.cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Series.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Series.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]

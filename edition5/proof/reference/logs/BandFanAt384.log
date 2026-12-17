@@ -1,0 +1,1 @@
+'EdenForty.Packed.Band.fanSpan384' depends on axioms: [propext, Quot.sound]

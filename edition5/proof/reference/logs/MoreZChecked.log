@@ -1,0 +1,2 @@
+'Tail897.checkedShifts' depends on axioms: [propext]
+'Tail897.checkedAll' depends on axioms: [propext, Quot.sound]

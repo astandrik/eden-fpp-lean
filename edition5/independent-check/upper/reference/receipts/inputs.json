@@ -1,0 +1,10 @@
+{
+ "inputs": "911e997faefec784cdd7b9b9070c820cbf42b028cc8a8458737a6584514de933",
+ "operators": "fa242985e646be76511b2dd412e7427a31f6f6b778a67a1f25211bf5dd97140b",
+ "source": {
+  "README.md": "36ae9b5d5d77ec4f8673fa7fabfbdbb7997b0ee83183166e4f851b6f44a0f9cb",
+  "claim.json": "24d44947494c0f008174cb796922cb07c121e2629b617e4168b5c84776940576",
+  "run.py": "b0bcdef1981463f718f689ec3f0ae1110fa63c9ea22d53a685cafc3ff7cde433"
+ },
+ "version": "3.12.14"
+}

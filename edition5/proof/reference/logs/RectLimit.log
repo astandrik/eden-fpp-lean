@@ -1,0 +1,4 @@
+'EdenRect.effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRect.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+EdenRect.effective (r L : ℕ) (h : 16 * (r + 1) * 4 ^ r ≤ L) : EdenRect.U L - (2 ^ r)⁻¹ ≤ mu ∧ mu ≤ EdenRect.U L
+EdenRect.converges : Tendsto EdenRect.U atTop (𝓝 mu)

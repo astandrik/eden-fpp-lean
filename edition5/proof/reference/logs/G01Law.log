@@ -1,0 +1,2 @@
+EdenForty.growth01 : EdenForty.Growth EdenForty.g01
+'EdenForty.growth01' depends on axioms: [propext, Classical.choice, Quot.sound]

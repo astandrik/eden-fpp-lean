@@ -1,0 +1,31 @@
+{
+ "axioms": {
+  "G01Examples.different_at_fifteen": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "G01Examples.from_sixteen": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "G01Examples.unprocessed": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "log": "52d3d0de09ed652d1db11d60af4733a5e8f8528a8243cb5a0c8a336ca2699009",
+ "plan": "65aba9b3caadb69c4a85f7e58b0fdf544ba88d2072c426905eaa6d5b4bde9001",
+ "result": {
+  "cpu": 8.95044,
+  "elapsed_ns": 9260340917,
+  "exit": 0,
+  "log": "52d3d0de09ed652d1db11d60af4733a5e8f8528a8243cb5a0c8a336ca2699009",
+  "rss": 4296720384,
+  "seconds": 9.260340917,
+  "wall_clock_ns": 9260391000
+ },
+ "source": "8737e63212f9764c03f5448aa01720d627c832ab482e88cda976b8094e607156"
+}

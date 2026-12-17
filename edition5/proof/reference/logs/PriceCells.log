@@ -1,0 +1,2 @@
+EdenPrice.BlockBound (d : ℕ) (A : ℕ → ℕ → ℤ) (h a k b : ℕ) : Prop
+'EdenPrice.node_count' does not depend on any axioms

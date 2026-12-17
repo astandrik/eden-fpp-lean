@@ -1,0 +1,7 @@
+'EdenPrice.Lanes.NextSparse.mark_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.Lanes.NextSparse.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.Lanes.NextSparse.gather_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.Lanes.NextSparse.rest_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.Lanes.NextSparse.plusCost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.Lanes.NextSparse.one_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenPrice.Lanes.NextSparse.spread_imp' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Memo897.NextW.direct_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.NextW.slabDirect_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.NextW.batchDirect_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

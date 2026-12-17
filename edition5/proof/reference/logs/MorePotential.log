@@ -1,0 +1,2 @@
+'Marked897.U_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked897.Mixture.settled' depends on axioms: [propext, Classical.choice, Quot.sound]

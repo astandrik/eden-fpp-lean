@@ -1,0 +1,5 @@
+EdenForty.Packed.Band.passed (d : ℕ) (lo : 4 ≤ d) (hd : d ≤ 16)
+  (complete : ∀ i < 3 * (133 + d), EdenForty.Packed.Band.Row d i)
+  (pricing : EdenPrice.Lanes.spreadCheck 16 EdenPrice.centerRows16 EdenPrice.deltaRows16 EdenPrice.spreadPlan = true) :
+  EdenForty.Passed01 d
+'EdenForty.Packed.Band.passed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'EdenPrice.Lanes.quickCheck_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+EdenPrice.Lanes.spread_sound (d : ℕ) (hd : d ≤ 16) (center delta : List EdenPrice.Triple)
+  (hc : center.length = 3 * (133 + d)) (hδ : delta.length = 3 * (133 + d)) (vc : EdenPrice.Lanes.rowsOK center = true)
+  (vδ : EdenPrice.Lanes.rowsOK delta = true) (plan : List EdenPrice.Lanes.Job)
+  (ok : EdenPrice.Lanes.spreadCheck d center delta plan = true) (j : EdenPrice.Lanes.Job) :
+  j ∈ plan →
+    ∀ k < 156,
+      j.2.2.2.testBit k = true →
+        EdenPrice.SpreadBlock d (fun i => EdenPrice.Lanes.rowAt (EdenPrice.Lanes.fromRows center i))
+          (fun i => EdenPrice.Lanes.rowAt (EdenPrice.Lanes.fromRows delta i)) j.1 j.2.1 k j.2.2.1
+'EdenPrice.Lanes.spread_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

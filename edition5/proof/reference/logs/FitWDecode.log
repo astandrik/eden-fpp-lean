@@ -1,0 +1,3 @@
+'EdenFitted.series_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFitted.grid_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFitted.repeated_series' depends on axioms: [propext, Classical.choice, Quot.sound]

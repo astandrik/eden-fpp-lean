@@ -1,0 +1,7 @@
+EdenForty.V5Budget.sharp
+  (checks : EdenForty.Local EdenForty.g01 EdenForty.join01 EdenForty.edge01 (1 / 1000799917193443)) :
+  400234241705 / 10 ^ 12 < EdenAxis.mu
+'EdenForty.V5Budget.open_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.V5Budget.fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.V5Budget.discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenForty.V5Budget.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

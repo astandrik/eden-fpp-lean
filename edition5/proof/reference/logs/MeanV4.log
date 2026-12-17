@@ -1,0 +1,6 @@
+'EdenV4.mean_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.price_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.mean_high_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.mean_low_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

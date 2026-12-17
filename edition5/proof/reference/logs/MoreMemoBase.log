@@ -1,0 +1,2 @@
+'Memo897.backed_eq' depends on axioms: [propext, Quot.sound]
+'Memo897.family_eq' depends on axioms: [propext, Quot.sound]

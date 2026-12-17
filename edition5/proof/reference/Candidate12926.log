@@ -1,0 +1,10 @@
+Candidate12926.strict : 400137598881 / 10 ^ 12 < EdenAxis.mu ∧ EdenAxis.mu < 409916939894 / 10 ^ 12
+Candidate12926.physical :
+  ∃! c,
+    400137598881 / 10 ^ 12 < c ∧
+      c < 409916939894 / 10 ^ 12 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+'Candidate12926.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Candidate12926.physical' depends on axioms: [propext, Classical.choice, Quot.sound]

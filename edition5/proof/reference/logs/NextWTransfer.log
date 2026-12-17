@@ -1,0 +1,4 @@
+'Memo897.NextW.permute_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.NextW.run_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.NextW.run_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Memo897.NextW.batch_original' depends on axioms: [propext, Classical.choice, Quot.sound]

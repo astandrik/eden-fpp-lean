@@ -1,0 +1,2 @@
+'Marked897.moves_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked897.degree' depends on axioms: [propext, Classical.choice, Quot.sound]

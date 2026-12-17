@@ -1,0 +1,2 @@
+'EdenV4.older_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenV4.older_slow' depends on axioms: [propext, Classical.choice, Quot.sound]
