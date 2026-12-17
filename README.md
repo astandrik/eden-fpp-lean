@@ -1,12 +1,27 @@
 # Improved Certified Bounds for the Axial Time Constant in Exponential First-Passage Percolation
 
-**Version 3.** For the [preprint](https://doi.org/10.83249/7p4k-9p26), download all three proof packages from
-[Zenodo (DOI 10.5281/zenodo.25305549)](https://doi.org/10.5281/zenodo.25305549).
-The [reproduction guide](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v3/edition3/README.md)
-covers the Lean proofs and numerical certificates. The material below describes
-the earlier numerical supplement.
+Anton Standrik · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.eden-fpp-lean) · [Preprint DOI](https://doi.org/10.83249/7p4k-9p26)
 
-Anton Standrik · Draft 5 for the alphaXiv AI Track · December 2026
+## Version 5
+
+For independent rate-one exponential weights on undirected nearest-neighbor edges of the square lattice, the deterministic axial time constant satisfies
+
+$$
+0.400234241705 < \mu(e_1) \le \frac{10^{28}}{24395186016480318590202839368} < 0.409916939894.
+$$
+
+[Download the paper and proof kits](https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v5) · [Version 5 guide](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v5/edition5/README.md) · [Lean statements](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v5/edition5/proof/src/ArticleV5.lean) · [Verification](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v5/edition5/proof/Verification.md)
+
+The lower bound formalizes and sharpens the G01 estimate from version 4. The new upper witness is due to lettuceclashroyale-dev. The proof includes almost-sure and mean convergence, two joint probability estimates and a rational approximation method. For the commands and external source archive, use the version 5 guide above.
+
+## Earlier releases
+
+- [Version 4](https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v4) proved $0.40<\mu(e_1)<0.41$ in Lean.
+- [Version 3 guide](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v3/edition3/README.md) and [its three proof packages on Zenodo](https://doi.org/10.5281/zenodo.25305549).
+
+## Historical numerical supplement
+
+The files and instructions below describe the earlier supplement on the default branch. For the current results use the versioned proof above.
 
 On the undirected square lattice with independent mean-one exponential bond
 weights the interval certified here is **[0.3843339737, 0.434953314]**.
@@ -15,7 +30,7 @@ at rate 1.3728496 and the upper program with 13 row residues are part of
 this supplement. The public PR outputs alone give different numbers.
 See [SOURCES.md](SOURCES.md) for attribution and exact inputs.
 
-## Additions in draft 5
+## Numerical methods in this earlier supplement
 
 The numerical claims are unchanged. The [rate schedule](axial-proof.md)
 distinguishes candidate generation, the original validation rate and the
@@ -62,7 +77,7 @@ to the fixed point. Each row has its own thresholds.
 | 384326 ≤ L ≤ 435712 | 0.995040162892 |
 | 384326 ≤ T ≤ 439102 | 0.995022872069 |
 | 384326 ≤ L ≤ 435810 and 384326 ≤ T ≤ 439165 | 0.995073164971 |
-| 384327 ≤ L ≤ 436800 and 384327 ≤ T ≤ 440165 (draft 3 thresholds) | 0.999899983576 |
+| 384327 ≤ L ≤ 436800 and 384327 ≤ T ≤ 440165 (an earlier set of thresholds) | 0.999899983576 |
 
 The mean of T is in [384333.9737, 437508.362247].
 [The numerical argument](axial-proof.md) and [the strip proof](STRIP.md)
@@ -130,16 +145,16 @@ Alternatively run `python3 -IB verify.py --lean-project /path/to/pinned/project`
 where that directory already has the required repositories and compiled
 dependencies under `.lake/packages`. All nine revisions and tracked files are
 checked. The incoming Lean search path is replaced. For the 17 modules of
-the current theorem chain use `--draft-project` instead of `--lean-project`.
+this historical chain use `--draft-project` instead of `--lean-project`.
 Use `--harris-project` for the six Harris modules. For only the new plane lemma use `(cd lean && python3 -IB ../verify.py --plane-project .)` with the same prepared dependencies.
 
 Expect 187 distinct axiom lists across 57 modules in the full check,
-83 across 17 for the current conclusions, 35 across six for Harris
+83 across 17 for the earlier conclusions, 35 across six for Harris
 and 12 across two for the plane lemma.
 The allowlist is `propext`, `Quot.sound`, `Classical.choice`.
 The selected modules are also replayed with Lean's `leanchecker`.
 [HARRIS.md](HARRIS.md) specifies the conditional statements and exact
 scope. Earlier comparison modules retain their historical constants.
 
-The complete result is computer-assisted and partially formalized. Hashes
+This historical computation was partially formalized. Hashes
 detect accidental changes but cannot authenticate an untrusted source.
