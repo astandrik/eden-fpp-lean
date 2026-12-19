@@ -1,0 +1,41 @@
+{
+ "archive": "eden-1184-integer-r2.zip",
+ "sha256": "b9db5fa58717fc543185ca23cfa6010f7b5a56ef35e3040607f383d5f84b8737",
+ "length": 538342,
+ "manifest": "3eae6aa845decdf4a922da055be7a0171bff407221b9a54ad47417e7a359e551",
+ "elapsed_seconds": {
+  "compile-price": 1.466,
+  "compile-forest": 0.614,
+  "compile-proof_check": 0.52,
+  "buffers": 0.047,
+  "control": 4.323,
+  "small": 6.856,
+  "signs": 1239.309,
+  "combine": 0.482,
+  "regression": 1.499,
+  "surveyA": 1103.339,
+  "collect": 5.704,
+  "assemble": 2.883,
+  "rays": 14.346
+ },
+ "total_stage_seconds": 2381.388,
+ "numerical_target": "100000000000000000/244506386786418781",
+ "runs": {
+  "reproduce-archiveB.log": "5d3c21bd2cbadaada632ab3176b44a19d3de89837a213ed7f94c3ce34801f3e4",
+  "reproduce-archiveB-verify.log": "ade7f797f209c920e590f6315ab8bcf372af3f7e73464ee1abc635c86dab3ee6",
+  "reproduce-archiveB-inspect.log": "ee69404ea3a629abff57354587be4b067f3f0c7851922a15f018059fee53ebd0",
+  "readback-archive-completeA.log": "9900d0c962e3dd723475a809eb0f85c858bf66793c05748ade172c311a9de0a2"
+ },
+ "signatures": {
+  "full": "b30e28946fc707471e6ef3a80f05bbb9a9822f8c42827e3c3f81e24d6395a358",
+  "survey": "90c4758c3f1626a42e1cc93339a717d6355d0172ff818c45fc558f47757e3d20"
+ },
+ "classes": "74853857bfaad253e6968d49d5aae7868ad99c8cabbc441cd7bf496048d7b9b2",
+ "entries": 196,
+ "replay": [
+  "python3.12 -IB -S replay.py verify",
+  "python3.12 -IB -S replay.py full",
+  "python3.12 -IB -S replay.py inspect"
+ ],
+ "scope": "Directed numerical verification, original and zero-bond variants. Lean status is separate."
+}

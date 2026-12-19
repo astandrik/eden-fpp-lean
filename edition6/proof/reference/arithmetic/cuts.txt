@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "GainCode": "5a715c97eefba34fe803e4f45147f5d8cddc3c24929dbf5f6cb3a8ef1a0ebcef",
+    "TrCashData": "494b5fd3b62474827a34f67af3bb9d8db6f68eeb824b9a0bc09f0b104c600013",
+    "TrData": "5bc0081f7954143b971d99f3fc11dce9f3620a69503cef702d965bb0ec57b4dd"
+  },
+  "omitted_row": 1,
+  "ordinary_cut_floor_at_1e12": 503558796574,
+  "probes": 126048,
+  "second_excess_positive": true,
+  "sharp_gains": 300,
+  "tail_tests": 1296
+}

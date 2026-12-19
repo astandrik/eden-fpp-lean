@@ -1,0 +1,966 @@
+AlteredV6.lean:10:2: error: Type mismatch
+  EdenSix.lower
+has type
+  401430268786 / 10 ^ 12 ≤ EdenAxis.mu
+but is expected to have type
+  401430268787 / 10 ^ 12 ≤ EdenAxis.mu
+AlteredV6.lean:13:2: error: Type mismatch
+  EdenSix.lower
+has type
+  401430268786 / 10 ^ 12 ≤ EdenAxis.mu
+but is expected to have type
+  401430268786 / 10 ^ 12 < EdenAxis.mu
+AlteredV6.lean:16:2: error: Type mismatch
+  EdenSix.upper
+has type
+  EdenAxis.mu ≤ 10 ^ 17 / 244506386786418781
+but is expected to have type
+  EdenAxis.mu ≤ 10 ^ 17 / 244506386786418782
+AlteredV6.lean:19:2: error: Type mismatch
+  EdenSix.upper
+has type
+  EdenAxis.mu ≤ 10 ^ 17 / 244506386786418781
+but is expected to have type
+  EdenAxis.mu ≤ 10 ^ 16 / 244506386786418781
+AlteredV6.lean:22:2: error: Type mismatch
+  EdenSix.upper
+has type
+  EdenAxis.mu ≤ 10 ^ 17 / 244506386786418781
+but is expected to have type
+  EdenAxis.mu < 10 ^ 17 / 244506386786418781
+AlteredV6.lean:25:2: error: Type mismatch
+  EdenSix.strict
+has type
+  40143 / 10 ^ 5 < EdenAxis.mu ∧ EdenAxis.mu < 408987271516 / 10 ^ 12
+but is expected to have type
+  40144 / 10 ^ 5 < EdenAxis.mu ∧ EdenAxis.mu < 408987271516 / 10 ^ 12
+AlteredV6.lean:28:2: error: Type mismatch
+  EdenSix.strict
+has type
+  40143 / 10 ^ 5 < EdenAxis.mu ∧ EdenAxis.mu < 408987271516 / 10 ^ 12
+but is expected to have type
+  40143 / 10 ^ 5 < EdenAxis.mu ∧ EdenAxis.mu < 408987271515 / 10 ^ 12
+AlteredV6.lean:32:2: error: Type mismatch
+  EdenSix.original_request
+has type
+  401401002706 / 10 ^ 12 < EdenAxis.mu ∧ EdenAxis.mu ≤ 10 ^ 17 / 244506386786418781
+but is expected to have type
+  401401002707 / 10 ^ 12 < EdenAxis.mu ∧ EdenAxis.mu ≤ 10 ^ 17 / 244506386786418781
+AlteredV6.lean:36:2: error: Type mismatch
+  EdenSix.bounds
+has type
+  401430268786 / 10 ^ 12 ≤ EdenAxis.mu ∧ EdenAxis.mu ≤ 10 ^ 17 / 244506386786418781
+but is expected to have type
+  401430268786 / 10 ^ 12 ≤ EdenAxis.mu ∨ EdenAxis.mu ≤ 10 ^ 17 / 244506386786418781
+AlteredV6.lean:45:2: error: Type mismatch
+  EdenSix.axial
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃ c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV6.lean:54:2: error: Type mismatch
+  EdenSix.axial
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c < 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV6.lean:63:2: error: Type mismatch
+  EdenSix.axial
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV6.lean:72:2: error: Type mismatch
+  EdenSix.axial
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418780 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV6.lean:81:2: error: Type mismatch
+  EdenSix.axial
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law + law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV6.lean:90:2: error: Type mismatch
+  EdenSix.axial
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => line n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV6.lean:99:2: error: Type mismatch
+  EdenSix.axial
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / (↑n + 1)) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV6.lean:108:2: error: Type mismatch
+  EdenSix.axial
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∃ n, Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV6.lean:117:2: error: Type mismatch
+  EdenSix.axial
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w - c| ∂law) atTop (𝓝 0)
+AlteredV6.lean:126:2: error: Type mismatch
+  EdenSix.axial
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 1)
+AlteredV6.lean:135:2: error: Type mismatch
+  EdenSix.axial
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        244506386786418781 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 12 / 401430268786 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+              (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) (law + law)) ∧
+                Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+AlteredV6.lean:140:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 5 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:145:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303254 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:150:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ≤ 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:155:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 6 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:160:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 56 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:165:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ passage 1000000 w ≤ line 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:170:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        (law + law).real
+          {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:175:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), line 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:180:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397201 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:185:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416199} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:190:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391001 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:195:2: error: Type mismatch
+  EdenSix.million
+has type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+    1 - 1 / 10 ^ 5 ≤
+        law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 55 ≤
+        law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423399}
+AlteredV6.lean:199:2: error: Type mismatch
+  EdenSix.previous_windows
+has type
+  1 - 136 / 10 ^ 15 ≤
+      law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+    1 - 39 / 10 ^ 74 ≤
+      law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  1 - 17 / 10 ^ 14 ≤
+      law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+    1 - 39 / 10 ^ 74 ≤
+      law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV6.lean:203:2: error: Type mismatch
+  EdenSix.previous_windows
+has type
+  1 - 136 / 10 ^ 15 ≤
+      law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+    1 - 39 / 10 ^ 74 ≤
+      law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  1 - 136 / 10 ^ 15 ≤
+      law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+    1 - 39 / 10 ^ 75 ≤
+      law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV6.lean:207:2: error: Type mismatch
+  EdenSix.previous_windows
+has type
+  1 - 136 / 10 ^ 15 ≤
+      law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+    1 - 39 / 10 ^ 74 ≤
+      law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  1 - 136 / 10 ^ 15 ≤
+      law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+    1 - 39 / 10 ^ 74 ≤
+      law.real {w | 389601 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV6.lean:211:2: error: Type mismatch
+  EdenSix.previous_windows
+has type
+  1 - 136 / 10 ^ 15 ≤
+      law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000} ∧
+    1 - 39 / 10 ^ 74 ≤
+      law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  1 - 136 / 10 ^ 15 ≤
+      law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418001} ∧
+    1 - 39 / 10 ^ 74 ≤
+      law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+AlteredV6.lean:215:2: error: Type mismatch
+  EdenSix.marginals
+has type
+  (1 - 1 / 10 ^ 5 ≤ law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 5 ≤ law.real {w | 397200 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200}) ∧
+    1 - 1 / 10 ^ 55 ≤ law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ 423400} ∧
+      1 - 1 / 10 ^ 55 ≤ law.real {w | 391000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (1 - 1 / 10 ^ 5 ≤ law.real {w | 397200 < line 1000000 w ∧ line 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 5 ≤ law.real {w | 397200 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200}) ∧
+    1 - 1 / 10 ^ 55 ≤ law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ 423400} ∧
+      1 - 1 / 10 ^ 55 ≤ law.real {w | 391000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:219:2: error: Type mismatch
+  EdenSix.marginals
+has type
+  (1 - 1 / 10 ^ 5 ≤ law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 5 ≤ law.real {w | 397200 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200}) ∧
+    1 - 1 / 10 ^ 55 ≤ law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ 423400} ∧
+      1 - 1 / 10 ^ 55 ≤ law.real {w | 391000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  (1 - 1 / 10 ^ 5 ≤ law.real {w | 397200 ≤ line 1000000 w ∧ line 1000000 w ≤ 416200} ∧
+      1 - 1 / 10 ^ 5 ≤ law.real {w | 397200 ≤ passage 1000000 w ∧ line 1000000 w ≤ 416200}) ∧
+    1 - 1 / 10 ^ 55 ≤ law.real {w | 391000 ≤ line 1000000 w ∧ line 1000000 w ≤ 423400} ∧
+      1 - 1 / 10 ^ 55 ≤ law.real {w | 391000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:223:2: error: Type mismatch
+  EdenSix.previous_marginals
+has type
+  (1 - 136 / 10 ^ 15 ≤ law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ 418000} ∧
+      1 - 136 / 10 ^ 15 ≤ law.real {w | 395000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000}) ∧
+    1 - 39 / 10 ^ 74 ≤ law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ 425250} ∧
+      1 - 39 / 10 ^ 74 ≤ law.real {w | 389600 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 425250}
+but is expected to have type
+  (1 - 136 / 10 ^ 15 ≤ law.real {w | 395000 ≤ line 1000000 w ∧ line 1000000 w ≤ 418000} ∧
+      1 - 136 / 10 ^ 15 ≤ law.real {w | 395000 ≤ passage 1000000 w ∧ passage 1000000 w ≤ 418000}) ∧
+    1 - 39 / 10 ^ 74 ≤ law.real {w | 389600 ≤ line 1000000 w ∧ line 1000000 w ≤ 425250} ∧
+      1 - 39 / 10 ^ 74 ≤ law.real {w | 389600 ≤ passage 1000000 w ∧ passage 1000001 w ≤ 425250}
+AlteredV6.lean:229:2: error: Type mismatch
+  EdenSix.tails
+has type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+but is expected to have type
+  (law.real {w | line 1000000 w < 397200} ≤ 8342 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+AlteredV6.lean:235:2: error: Type mismatch
+  EdenSix.tails
+has type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+but is expected to have type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10459 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+AlteredV6.lean:241:2: error: Type mismatch
+  EdenSix.tails
+has type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+but is expected to have type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12889 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+AlteredV6.lean:247:2: error: Type mismatch
+  EdenSix.tails
+has type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+but is expected to have type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12912 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+AlteredV6.lean:253:2: error: Type mismatch
+  EdenSix.tails
+has type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+but is expected to have type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 255) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+AlteredV6.lean:259:2: error: Type mismatch
+  EdenSix.tails
+has type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+but is expected to have type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391001} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+AlteredV6.lean:265:2: error: Type mismatch
+  EdenSix.tails
+has type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+but is expected to have type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 ≤ passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+AlteredV6.lean:271:2: error: Type mismatch
+  EdenSix.tails
+has type
+  (law.real {w | line 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+but is expected to have type
+  (law.real {w | passage 1000000 w < 397200} ≤ 8343 * (10460 / 10000 / 2 ^ 31) ∧
+      law.real {w | 416200 < passage 1000000 w} ≤ 14819 / 10000 / 2 ^ 18) ∧
+    (law.real {w | line 1000000 w < 391000} ≤ 21063 * (14005 / 10000 / 2 ^ 198) ∧
+        law.real {w | 423400 < passage 1000000 w} ≤ 12890 / 10000 / 2 ^ 185) ∧
+      (law.real {w | line 1000000 w < 395000} ≤ 12913 * (12561 / 10000 / 2 ^ 74) ∧
+          law.real {w | 418000 < passage 1000000 w} ≤ 11873 / 10000 / 2 ^ 43) ∧
+        law.real {w | line 1000000 w < 389600} ≤ 23819 * (18542 / 10000 / 2 ^ 256) ∧
+          law.real {w | 425250 < passage 1000000 w} ≤ 12669 / 10000 / 2 ^ 256
+AlteredV6.lean:274:2: error: Type mismatch
+  EdenSix.converges
+has type
+  Tendsto (fun L => ↑(EdenRect.compute L)) atTop (𝓝 EdenAxis.mu)
+but is expected to have type
+  Tendsto (fun L => ↑(EdenRect.compute L)) atTop (𝓝 (EdenAxis.mu + 1))
+AlteredV6.lean:286:2: error: Type mismatch
+  EdenSix.common
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0) ∧
+              Tendsto (fun L => ↑(EdenRect.compute L)) atTop (𝓝 c) ∧
+                (∀ (r L : ℕ),
+                    16 * (r + 1) * 4 ^ r ≤ L → ↑(EdenRect.compute L) - (2 ^ r)⁻¹ ≤ c ∧ c ≤ ↑(EdenRect.compute L)) ∧
+                  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+                      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+                    1 - 1 / 10 ^ 5 ≤
+                        law.real
+                          {w |
+                            397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+                      1 - 1 / 10 ^ 55 ≤
+                        law.real
+                          {w |
+                            391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0) ∧
+              Tendsto (fun L => ↑(EdenRect.compute L)) atTop (𝓝 c) ∧
+                (∀ (r L : ℕ),
+                    16 * (r + 1) * 3 ^ r ≤ L → ↑(EdenRect.compute L) - (2 ^ r)⁻¹ ≤ c ∧ c ≤ ↑(EdenRect.compute L)) ∧
+                  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+                      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+                    1 - 1 / 10 ^ 5 ≤
+                        law.real
+                          {w |
+                            397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+                      1 - 1 / 10 ^ 55 ≤
+                        law.real
+                          {w |
+                            391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:298:2: error: Type mismatch
+  EdenSix.common
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0) ∧
+              Tendsto (fun L => ↑(EdenRect.compute L)) atTop (𝓝 c) ∧
+                (∀ (r L : ℕ),
+                    16 * (r + 1) * 4 ^ r ≤ L → ↑(EdenRect.compute L) - (2 ^ r)⁻¹ ≤ c ∧ c ≤ ↑(EdenRect.compute L)) ∧
+                  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+                      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+                    1 - 1 / 10 ^ 5 ≤
+                        law.real
+                          {w |
+                            397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+                      1 - 1 / 10 ^ 55 ≤
+                        law.real
+                          {w |
+                            391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0) ∧
+              Tendsto (fun L => ↑(EdenRect.compute L)) atTop (𝓝 c) ∧
+                (∀ (r L : ℕ),
+                    16 * (r + 1) * 4 ^ r ≤ L →
+                      ↑(EdenRect.compute L) - (2 ^ (r + 1))⁻¹ ≤ c ∧ c ≤ ↑(EdenRect.compute L)) ∧
+                  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+                      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+                    1 - 1 / 10 ^ 5 ≤
+                        law.real
+                          {w |
+                            397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+                      1 - 1 / 10 ^ 55 ≤
+                        law.real
+                          {w |
+                            391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:310:2: error: Type mismatch
+  EdenSix.common
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0) ∧
+              Tendsto (fun L => ↑(EdenRect.compute L)) atTop (𝓝 c) ∧
+                (∀ (r L : ℕ),
+                    16 * (r + 1) * 4 ^ r ≤ L → ↑(EdenRect.compute L) - (2 ^ r)⁻¹ ≤ c ∧ c ≤ ↑(EdenRect.compute L)) ∧
+                  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+                      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+                    1 - 1 / 10 ^ 5 ≤
+                        law.real
+                          {w |
+                            397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+                      1 - 1 / 10 ^ 55 ≤
+                        law.real
+                          {w |
+                            391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0) ∧
+              Tendsto (fun L => ↑(EdenRect.compute L)) atTop (𝓝 c) ∧
+                (∀ (r L : ℕ),
+                    16 * (r + 1) * 4 ^ r ≤ L → ↑(EdenRect.compute L) - (2 ^ r)⁻¹ ≤ c ∧ c ≤ ↑(EdenRect.compute L)) ∧
+                  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+                      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+                    1 - 1 / 10 ^ 5 ≤
+                        law.real
+                          {w |
+                            397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+                      1 - 1 / 10 ^ 54 ≤
+                        law.real
+                          {w |
+                            391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:322:2: error: Type mismatch
+  EdenSix.common
+has type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0) ∧
+              Tendsto (fun L => ↑(EdenRect.compute L)) atTop (𝓝 c) ∧
+                (∀ (r L : ℕ),
+                    16 * (r + 1) * 4 ^ r ≤ L → ↑(EdenRect.compute L) - (2 ^ r)⁻¹ ≤ c ∧ c ≤ ↑(EdenRect.compute L)) ∧
+                  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+                      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+                    1 - 1 / 10 ^ 5 ≤
+                        law.real
+                          {w |
+                            397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+                      1 - 1 / 10 ^ 55 ≤
+                        law.real
+                          {w |
+                            391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+but is expected to have type
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      c ≤ 10 ^ 17 / 244506386786418781 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+          (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+            Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0) ∧
+              Tendsto (fun L => ↑(EdenRect.compute L)) atTop (𝓝 (c + 1)) ∧
+                (∀ (r L : ℕ),
+                    16 * (r + 1) * 4 ^ r ≤ L → ↑(EdenRect.compute L) - (2 ^ r)⁻¹ ≤ c ∧ c ≤ ↑(EdenRect.compute L)) ∧
+                  (401430268786 / 10 ^ 6 ≤ ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law ∧
+                      ∫ (w : IndependentAxis.Field), passage 1000000 w ∂law < 41303255 / 100) ∧
+                    1 - 1 / 10 ^ 5 ≤
+                        law.real
+                          {w |
+                            397200 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 416200} ∧
+                      1 - 1 / 10 ^ 55 ≤
+                        law.real
+                          {w |
+                            391000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 423400}
+AlteredV6.lean:325:2: error: Type mismatch
+  EdenSix.lower
+has type
+  401430268786 / 10 ^ 12 ≤ EdenAxis.mu
+but is expected to have type
+  True →
+    True →
+      True →
+        True →
+          True →
+            True →
+              True →
+                True →
+                  True →
+                    True →
+                      True →
+                        True →
+                          True →
+                            True →
+                              True →
+                                True →
+                                  True →
+                                    True →
+                                      True →
+                                        True →
+                                          True →
+                                            True →
+                                              True →
+                                                True →
+                                                  True →
+                                                    True →
+                                                      True →
+                                                        True →
+                                                          True →
+                                                            True →
+                                                              True →
+                                                                True →
+                                                                  True →
+                                                                    True →
+                                                                      True →
+                                                                        True →
+                                                                          True →
+                                                                            True →
+                                                                              True →
+                                                                                True →
+                                                                                  True →
+                                                                                    True →
+                                                                                      True →
+                                                                                        True →
+                                                                                          True →
+                                                                                            True →
+                                                                                              True →
+                                                                                                True →
+                                                                                                  True →
+                                                                                                    True →
+                                                                                                      True →
+                                                                                                        True →
+                                                                                                          True →
+                                                                                                            True →
+                                                                                                              True →
+                                                                                                                True →
+                                                                                                                  True →
+                                                                                                                    True →
+                                                                                                                      True →
+                                                                                                                        True →
+                                                                                                                          True →
+                                                                                                                            True →
+                                                                                                                              True →
+                                                                                                                                True →
+                                                                                                                                  True →
+                                                                                                                                    401430268786 /
+                                                                                                                                        10 ^
+                                                                                                                                          12 ≤
+                                                                                                                                      EdenAxis.mu
+AlteredV6.lean:328:2: error: Type mismatch
+  EdenSix.lower
+has type
+  401430268786 / 10 ^ 12 ≤ EdenAxis.mu
+but is expected to have type
+  (∀ (x : Fin 65), True) → 401430268786 / 10 ^ 12 ≤ EdenAxis.mu

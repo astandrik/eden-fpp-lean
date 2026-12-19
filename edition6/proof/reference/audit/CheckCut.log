@@ -1,0 +1,13 @@
+V6CutAudit.omission (r : EdenTri.Row) :
+  EdenTri.psi EdenTri.Paid.G (EdenTri.Cash.lookup false) 1 (fun x => r) 1 -
+        EdenTri.psi EdenTri.Paid.G (EdenTri.Cash.lookup false) 1 (fun x => r) 4 =
+      1 ∧
+    EdenTri.both EdenTri.Paid.G [r] [r, r] (EdenTri.Cash.lookup false) -
+        EdenTri.psi EdenTri.Paid.G (EdenTri.Cash.lookup false) 1 (fun x => r) 4 <
+      1
+'V6CutAudit.centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6CutAudit.strict_cash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6CutAudit.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6CutAudit.weight_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6CutAudit.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6CutAudit.omission' depends on axioms: [propext, Classical.choice, Quot.sound]

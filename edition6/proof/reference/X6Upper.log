@@ -1,0 +1,5 @@
+EdenUpper1184.upper : EdenAxis.mu ≤ 100000000000000000 / 244506386786418781
+EdenUpper1184.strict : EdenAxis.mu < 408987271516 / 10 ^ 12
+'EdenUpper1184.all_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenUpper1184.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenUpper1184.strict' depends on axioms: [propext, Classical.choice, Quot.sound]

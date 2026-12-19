@@ -1,0 +1,7 @@
+EdenSix.lower : 401430268786 / 10 ^ 12 ≤ EdenAxis.mu
+EdenSix.lower_requested : 401401002706 / 10 ^ 12 < EdenAxis.mu
+EdenSix.lower_strict : 40143 / 10 ^ 5 < EdenAxis.mu
+'EdenSix.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenSix.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenSix.lower_requested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenSix.lower_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

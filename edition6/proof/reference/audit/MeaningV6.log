@@ -1,0 +1,4 @@
+'TestMeaning.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestMeaning.not_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestMeaning.unique_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestMeaning.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

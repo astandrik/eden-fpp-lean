@@ -1,0 +1,5 @@
+V6Exterior.raw : Signed1184.cBase 0 8 8 63 63 = V6Exterior.negativeEntry ∧ Signed1184.cBase 0 8 8 63 63 < 0
+'V6Exterior.extracted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6Exterior.numeric' depends on axioms: [propext]
+'V6Exterior.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6Exterior.prefix_price' depends on axioms: [propext]

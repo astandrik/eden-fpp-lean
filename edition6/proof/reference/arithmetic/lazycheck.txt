@@ -1,0 +1,17 @@
+{
+ "Q1024": "0.9550073235102715",
+ "Q1100": "0.9550019606163356",
+ "conditional_endpoint": "0.4014302687860000",
+ "display": "Fractional values rounded down to 16 decimal places after the exact checks",
+ "horizontal_room": "0.0000001405105593",
+ "input_sha256": "5bc0081f7954143b971d99f3fc11dce9f3620a69503cef702d965bb0ec57b4dd",
+ "omitted_error_gap": "0.0470100493559100",
+ "physical_steps": 15,
+ "second_differences": 1845,
+ "squared_room": "316.5844480000000000",
+ "start_bound": 187887,
+ "starting_width": 31496581531,
+ "steps171_violation_lower_bound": "0.0000005958141144",
+ "variance": "1.7537761966539220",
+ "vertical_room": "0.0000002404669510"
+}

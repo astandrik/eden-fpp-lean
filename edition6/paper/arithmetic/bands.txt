@@ -1,0 +1,5 @@
+Mean bounds verified
+[397200,416200]   joint failure <= 1/10^5
+[391000,423400]   joint failure <= 1/10^55
+[395000,418000]   joint failure <= 136/10^15
+[389600,425250]   joint failure <= 39/10^74

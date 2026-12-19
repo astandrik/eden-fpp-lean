@@ -1,0 +1,72 @@
+{
+ "commands": {
+  "expanded": 282,
+  "index": "1d6746cd270ee366c92b9474849f145b06bc2935458592ce1379c216bd36192e",
+  "lines": 5938,
+  "names": 5937
+ },
+ "diagnostic_count": 54,
+ "fingerprints": {
+  "files": 3591,
+  "initial": "f7ff0508752432c7b3ea46e54c5d0419e36ece84d0713b0c7b380077154677c7",
+  "modules": 3575,
+  "objects": "b533ae6d2cd033c64451d1c353d8a3c662b9b604f07b5595ee2a53c8891abbc1",
+  "plan": "c49a9508976e6b92a77c19805505fd7828c56cb0be25502a390906fac6192bfc",
+  "records": "cf088ad64121f6eed8999d58228ea67217f80d51bed8df90bd5d5b02d5c858d7",
+  "runtime": "c2813e6363106ad0bf01040f9b6071c2d377f35a896c28b9c85e0d5ef29b8c00"
+ },
+ "graph": {
+  "axis": 222530,
+  "bindings": {
+   "lower": {
+    "centres": 144,
+    "leaves": 3511,
+    "rectangles": 147,
+    "rows": 45084
+   },
+   "upper": {
+    "dense_checks": 418,
+    "dense_classes": 162,
+    "direct_checks": 33,
+    "direct_classes": 9,
+    "grid_keys": 2486
+   }
+  },
+  "common": 222863,
+  "coverage": {
+   "centres": 144,
+   "classes": 171,
+   "contacts": 2486,
+   "rectangles": 147,
+   "tokens": 144
+  },
+  "declarations": 223011,
+  "edges": 771155,
+  "finite": 222741,
+  "full_lower": 168448,
+  "full_upper": 54389,
+  "input": "266416caba04c5a7fad4488c2d8dbdf267397d468417c133e03694dd2cef439e",
+  "kinds": {
+   "B": 138792,
+   "S": 140,
+   "T": 71354,
+   "V": 560869
+  },
+  "lower": 168447,
+  "modules": 3524,
+  "upper": 54382
+ },
+ "statement_count": 16,
+ "swaps": 1431,
+ "timings": {
+  "build_module_cpu_seconds": 23647.828,
+  "build_module_seconds": 25689.712,
+  "build_peak_single_module_bytes": 8659599360,
+  "build_span_seconds": 13985,
+  "build_started": "2026-12-19T11:46:41+00:00",
+  "build_stopped": "2026-12-19T15:39:46+00:00",
+  "replay_cpu_seconds": 12576.83597,
+  "replay_rss_bytes": 9418211328,
+  "replay_seconds": 13454.473617333
+ }
+}

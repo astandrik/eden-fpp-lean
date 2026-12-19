@@ -1,0 +1,652 @@
+{
+ "AxisLimit": [
+  "FPP.time_constant"
+ ],
+ "Barrier": [
+  "FPP.Engine.one_block"
+ ],
+ "Boundary": [
+  "FPP.policy"
+ ],
+ "Budget": [
+  "FPP.bill_mean"
+ ],
+ "Carry": [
+  "Carry.decode",
+  "Carry.nonnegative"
+ ],
+ "ClockBridge": [
+  "FPP.Engine.bound"
+ ],
+ "EdgeDrop": [
+  "FPP.drop_eq"
+ ],
+ "Lattice": [
+  "FPP.canonical_limit",
+  "FPP.iid_limit"
+ ],
+ "OneClock": [
+  "FPP.clock_identity"
+ ],
+ "Passage": [
+  "FPP.uncap",
+  "FPP.μ_le"
+ ],
+ "Plane": [
+  "Plane.transfer"
+ ],
+ "Resample": [
+  "FPP.resample_integral"
+ ],
+ "Semantics": [
+  "SquareAudit.distance_eq",
+  "SquareAudit.limit",
+  "SquareAudit.label_inj",
+  "SquareAudit.label_onto"
+ ],
+ "Series": [
+  "Series.geometric",
+  "Series.cumulative",
+  "Series.rectangle",
+  "Series.expansion"
+ ],
+ "Stationary": [
+  "FPP.axial_add",
+  "FPP.edge_bound"
+ ],
+ "Symmetric": [
+  "FPP.Engine.avg_step",
+  "FPP.Engine.avg_end"
+ ],
+ "TailEvent": [
+  "FPP.saving_dichotomy",
+  "FPP.excess_dichotomy"
+ ],
+ "UpperSlope": [
+  "FPP.upper_slope"
+ ],
+ "W6Address": [
+  "Marked1184.slide_dot"
+ ],
+ "W6Adjoint": [
+  "Marked1184.cost_adj",
+  "Marked1184.arm_box",
+  "Marked1184.tail_box"
+ ],
+ "W6AllBands": [
+  "Fast1184.rightOp_correct"
+ ],
+ "W6Arrows": [
+  "Marked1184.moves_props",
+  "Marked1184.degree"
+ ],
+ "W6Atoms": [
+  "Marked1184.P_atom"
+ ],
+ "W6Axial": [
+  "Marked1184.axial"
+ ],
+ "W6AxisRay": [
+  "Packed1184.poly_ray"
+ ],
+ "W6Balance": [
+  "Marked1184.sweep_lower",
+  "Marked1184.gross_lower"
+ ],
+ "W6Band0": [
+  "Fast1184.checkedMat0"
+ ],
+ "W6Band1": [
+  "Fast1184.checkedMat1"
+ ],
+ "W6Band10": [
+  "Fast1184.checkedMat10"
+ ],
+ "W6Band2": [
+  "Fast1184.checkedMat2"
+ ],
+ "W6Band3": [
+  "Fast1184.checkedMat3"
+ ],
+ "W6Band4": [
+  "Fast1184.checkedMat4"
+ ],
+ "W6Band5": [
+  "Fast1184.checkedMat5"
+ ],
+ "W6Band6": [
+  "Fast1184.checkedMat6"
+ ],
+ "W6Band7": [
+  "Fast1184.checkedMat7"
+ ],
+ "W6Band8": [
+  "Fast1184.checkedMat8"
+ ],
+ "W6Band9": [
+  "Fast1184.checkedMat9"
+ ],
+ "W6Barrier": [
+  "FPP.U1184.Engine.one_block"
+ ],
+ "W6BaseSheet": [
+  "Marked1184.baseTest",
+  "Signed1184.packetBase_correct"
+ ],
+ "W6Bond": [
+  "Marked1184.cut_slide",
+  "Marked1184.cut_stable",
+  "Marked1184.blank_aux1",
+  "Marked1184.blank_aux2"
+ ],
+ "W6BondCast": [
+  "Marked1184.bond_cast",
+  "Marked1184.c_cast",
+  "Marked1184.correction_cast"
+ ],
+ "W6Bounds": [
+  "Packed1184.K_limit",
+  "Packed1184.ext_limit",
+  "Packed1184.Limit.kernel"
+ ],
+ "W6CMB0": [
+  "Fast1184.cacheB0_eq"
+ ],
+ "W6CMF0": [
+  "Fast1184.cacheF0_eq"
+ ],
+ "W6CMF1": [
+  "Fast1184.cacheF1_eq"
+ ],
+ "W6CMF10": [
+  "Fast1184.cacheF10_eq"
+ ],
+ "W6CMF2": [
+  "Fast1184.cacheF2_eq"
+ ],
+ "W6CMF3": [
+  "Fast1184.cacheF3_eq"
+ ],
+ "W6CMF4": [
+  "Fast1184.cacheF4_eq"
+ ],
+ "W6CMF5": [
+  "Fast1184.cacheF5_eq"
+ ],
+ "W6CMF6": [
+  "Fast1184.cacheF6_eq"
+ ],
+ "W6CMF7": [
+  "Fast1184.cacheF7_eq"
+ ],
+ "W6CMF8": [
+  "Fast1184.cacheF8_eq"
+ ],
+ "W6CMF9": [
+  "Fast1184.cacheF9_eq"
+ ],
+ "W6CMK0": [
+  "Fast1184.cacheK0_eq"
+ ],
+ "W6CMK1": [
+  "Fast1184.cacheK1_eq"
+ ],
+ "W6CMK10": [
+  "Fast1184.cacheK10_eq"
+ ],
+ "W6CMK2": [
+  "Fast1184.cacheK2_eq"
+ ],
+ "W6CMK3": [
+  "Fast1184.cacheK3_eq"
+ ],
+ "W6CMK4": [
+  "Fast1184.cacheK4_eq"
+ ],
+ "W6CMK5": [
+  "Fast1184.cacheK5_eq"
+ ],
+ "W6CMK6": [
+  "Fast1184.cacheK6_eq"
+ ],
+ "W6CMK7": [
+  "Fast1184.cacheK7_eq"
+ ],
+ "W6CMK8": [
+  "Fast1184.cacheK8_eq"
+ ],
+ "W6CMK9": [
+  "Fast1184.cacheK9_eq"
+ ],
+ "W6CML0": [
+  "Fast1184.cacheL0_eq"
+ ],
+ "W6CML1": [
+  "Fast1184.cacheL1_eq"
+ ],
+ "W6CML10": [
+  "Fast1184.cacheL10_eq"
+ ],
+ "W6CML2": [
+  "Fast1184.cacheL2_eq"
+ ],
+ "W6CML3": [
+  "Fast1184.cacheL3_eq"
+ ],
+ "W6CML4": [
+  "Fast1184.cacheL4_eq"
+ ],
+ "W6CML5": [
+  "Fast1184.cacheL5_eq"
+ ],
+ "W6CML6": [
+  "Fast1184.cacheL6_eq"
+ ],
+ "W6CML7": [
+  "Fast1184.cacheL7_eq"
+ ],
+ "W6CML8": [
+  "Fast1184.cacheL8_eq"
+ ],
+ "W6CML9": [
+  "Fast1184.cacheL9_eq"
+ ],
+ "W6CacheSupport": [
+  "Fast1184.backed_eq",
+  "Fast1184.family_eq"
+ ],
+ "W6Calc": [
+  "Marked1184.Matches.norm",
+  "Marked1184.Matches.long",
+  "Marked1184.Matches.modified",
+  "Marked1184.Matches.rawAux"
+ ],
+ "W6ClockBridge": [
+  "FPP.U1184.Engine.bound"
+ ],
+ "W6Codes": [
+  "Marked1184.legal_code",
+  "Marked1184.cover"
+ ],
+ "W6Commutation": [
+  "Marked1184.comm_symm",
+  "Marked1184.norm_window"
+ ],
+ "W6ConeTable": [
+  "Marked1184.tested_valid"
+ ],
+ "W6Contact": [
+  "Marked1184.contact_sides",
+  "Marked1184.contact_slide"
+ ],
+ "W6Counting": [
+  "Marked1184.top_budget",
+  "Marked1184.bottom_budget"
+ ],
+ "W6Distribution": [
+  "Signed1184.law_nonneg",
+  "Signed1184.atomMass_sum",
+  "Signed1184.synth78"
+ ],
+ "W6Endpoints": [
+  "Marked1184.P_blank"
+ ],
+ "W6Execution": [
+  "Marked1184.physical_drift"
+ ],
+ "W6FastSeries": [
+  "Signed1184.abs_cBase_tight",
+  "Fast1184.fastSeries_eq",
+  "Fast1184.center_eq",
+  "Fast1184.balanced_eq"
+ ],
+ "W6Finish": [
+  "Packed1184.enc_finish"
+ ],
+ "W6Fixed": [
+  "Fast1184.fixed_dep",
+  "Fast1184.well_cut",
+  "Fast1184.originalRealizes"
+ ],
+ "W6HighShare": [
+  "Fast1184.share_eq"
+ ],
+ "W6Increments": [
+  "Marked1184.inc_back",
+  "Marked1184.sum_first"
+ ],
+ "W6Inputs": [
+  "Fast1184.cacheP_eq",
+  "Fast1184.cacheA_eq"
+ ],
+ "W6Labels": [
+  "Marked1184.synth_jump",
+  "Marked1184.synth_aux"
+ ],
+ "W6Layer": [
+  "Arithmetic1184.parameters",
+  "Arithmetic1184.speed",
+  "Arithmetic1184.cone"
+ ],
+ "W6Ledgers": [
+  "Marked1184.pp_change",
+  "Marked1184.rim_start",
+  "Marked1184.faces",
+  "Marked1184.boundary"
+ ],
+ "W6Linear": [
+  "Marked1184.baseCost_smul",
+  "Marked1184.all_of_sorted"
+ ],
+ "W6Magnitude": [
+  "Packed1184.Limit.sideOp",
+  "Packed1184.Limit.auxAt"
+ ],
+ "W6Matching": [
+  "Marked1184.Matches.Z",
+  "Marked1184.Matches.P",
+  "Marked1184.Matches.site"
+ ],
+ "W6Moments": [
+  "Marked1184.Mixture.move_bound"
+ ],
+ "W6Move": [
+  "Fast1184.centerPart_eq",
+  "Fast1184.centerPart_fast"
+ ],
+ "W6Operators": [
+  "Fast1184.fixed_eq",
+  "Fast1184.local_step"
+ ],
+ "W6PP": [
+  "Marked1184.double_symm",
+  "Marked1184.pairTerm_congr",
+  "Marked1184.ppStable"
+ ],
+ "W6PackedArm": [
+  "Marked1184.rev_ok",
+  "Marked1184.left_ok",
+  "Marked1184.arm_ok₁",
+  "Marked1184.arm_ok₂",
+  "Marked1184.tail_ok"
+ ],
+ "W6PackedInput": [
+  "Marked1184.packed_incoming",
+  "Marked1184.raw_ok",
+  "Marked1184.upper_ok"
+ ],
+ "W6Padding": [
+  "Marked1184.F_padding"
+ ],
+ "W6Paid": [
+  "Marked1184.paid_stable",
+  "Marked1184.paid_slide",
+  "Marked1184.pp_virtual",
+  "Marked1184.aux_virtual"
+ ],
+ "W6Pairing": [
+  "Marked1184.dot_on",
+  "Marked1184.dot_add"
+ ],
+ "W6Parameters": [
+  "Packed1184.arrays",
+  "Packed1184.walk",
+  "Packed1184.Data.entry"
+ ],
+ "W6Potential": [
+  "Marked1184.U_total",
+  "Marked1184.Mixture.settled"
+ ],
+ "W6Preserve": [
+  "Marked1184.Exterior.transfer"
+ ],
+ "W6Profiles": [
+  "Marked1184.chain_price"
+ ],
+ "W6Projection": [
+  "Marked1184.mapped",
+  "Marked1184.proj_equiv",
+  "Marked1184.cost_projected",
+  "Marked1184.fee_projected"
+ ],
+ "W6Quick": [
+  "Fast1184.packet_eq"
+ ],
+ "W6Raw": [
+  "Marked1184.V_skew",
+  "Marked1184.VK_window",
+  "Marked1184.VK_congr",
+  "Marked1184.V_slide"
+ ],
+ "W6Reconstruction": [
+  "Marked1184.Ends.mixture"
+ ],
+ "W6Records": [
+  "Marked1184.retained"
+ ],
+ "W6RimExample": [
+  "Marked1184.RimExample.reached",
+  "Marked1184.RimExample.exactBill",
+  "Marked1184.RimExample.at_left",
+  "Marked1184.RimExample.at_right",
+  "Marked1184.RimExample.signs"
+ ],
+ "W6RimReal": [
+  "Marked1184.RimReal.reached",
+  "Marked1184.RimReal.separated",
+  "Marked1184.RimReal.exactBill",
+  "Marked1184.RimReal.at_left",
+  "Marked1184.RimReal.at_right",
+  "Marked1184.RimReal.signs"
+ ],
+ "W6RowOps": [
+  "Marked1184.Q_symm",
+  "Marked1184.Q_congr"
+ ],
+ "W6Rows0": [
+  "Fast1184.directMat0"
+ ],
+ "W6Rows1": [
+  "Fast1184.directMat1"
+ ],
+ "W6Rows10": [
+  "Fast1184.directMat10"
+ ],
+ "W6Rows2": [
+  "Fast1184.directMat2"
+ ],
+ "W6Rows3": [
+  "Fast1184.directMat3"
+ ],
+ "W6Rows4": [
+  "Fast1184.directMat4"
+ ],
+ "W6Rows5": [
+  "Fast1184.directMat5"
+ ],
+ "W6Rows6": [
+  "Fast1184.directMat6"
+ ],
+ "W6Rows7": [
+  "Fast1184.directMat7"
+ ],
+ "W6Rows8": [
+  "Fast1184.directMat8"
+ ],
+ "W6Rows9": [
+  "Fast1184.directMat9"
+ ],
+ "W6Seed": [
+  "Packed1184.stripe_sum"
+ ],
+ "W6Separated": [
+  "Marked1184.stable"
+ ],
+ "W6SharedB1": [
+  "Fast1184.cacheB1_eq"
+ ],
+ "W6SharedB10": [
+  "Fast1184.cacheB10_eq"
+ ],
+ "W6SharedB2": [
+  "Fast1184.cacheB2_eq"
+ ],
+ "W6SharedB3": [
+  "Fast1184.cacheB3_eq"
+ ],
+ "W6SharedB4": [
+  "Fast1184.cacheB4_eq"
+ ],
+ "W6SharedB5": [
+  "Fast1184.cacheB5_eq"
+ ],
+ "W6SharedB6": [
+  "Fast1184.cacheB6_eq"
+ ],
+ "W6SharedB7": [
+  "Fast1184.cacheB7_eq"
+ ],
+ "W6SharedB8": [
+  "Fast1184.cacheB8_eq"
+ ],
+ "W6SharedB9": [
+  "Fast1184.cacheB9_eq"
+ ],
+ "W6Shift10_7": [
+  "Fast1184.activeShift10_7_eq"
+ ],
+ "W6Shift11_7": [
+  "Fast1184.activeShift11_7_eq"
+ ],
+ "W6Shift12_7": [
+  "Fast1184.activeShift12_7_eq"
+ ],
+ "W6Shift13_7": [
+  "Fast1184.activeShift13_7_eq"
+ ],
+ "W6Shift14_7": [
+  "Fast1184.activeShift14_7_eq"
+ ],
+ "W6Shift15_7": [
+  "Fast1184.activeShift15_7_eq"
+ ],
+ "W6Shift16_7": [
+  "Fast1184.activeShift16_7_eq"
+ ],
+ "W6Shift17_7": [
+  "Fast1184.activeShift17_7_eq"
+ ],
+ "W6Shift18_7": [
+  "Fast1184.activeShift18_7_eq"
+ ],
+ "W6Shift19_7": [
+  "Fast1184.activeShift19_7_eq"
+ ],
+ "W6Shift1_0": [
+  "Fast1184.activeShift1_0_eq"
+ ],
+ "W6Shift1_10": [
+  "Fast1184.activeShift1_10_eq"
+ ],
+ "W6Shift1_2": [
+  "Fast1184.activeShift1_2_eq"
+ ],
+ "W6Shift1_4": [
+  "Fast1184.activeShift1_4_eq"
+ ],
+ "W6Shift1_6": [
+  "Fast1184.activeShift1_6_eq"
+ ],
+ "W6Shift1_8": [
+  "Fast1184.activeShift1_8_eq"
+ ],
+ "W6Shift1_9": [
+  "Fast1184.activeShift1_9_eq"
+ ],
+ "W6Shift20_7": [
+  "Fast1184.activeShift20_7_eq"
+ ],
+ "W6Shift2_1": [
+  "Fast1184.activeShift2_1_eq"
+ ],
+ "W6Shift2_5": [
+  "Fast1184.activeShift2_5_eq"
+ ],
+ "W6Shift3_3": [
+  "Fast1184.activeShift3_3_eq"
+ ],
+ "W6Shift4_7": [
+  "Fast1184.activeShift4_7_eq"
+ ],
+ "W6Shift5_7": [
+  "Fast1184.activeShift5_7_eq"
+ ],
+ "W6Shift6_7": [
+  "Fast1184.activeShift6_7_eq"
+ ],
+ "W6Shift7_7": [
+  "Fast1184.activeShift7_7_eq"
+ ],
+ "W6Shift8_7": [
+  "Fast1184.activeShift8_7_eq"
+ ],
+ "W6Shift9_7": [
+  "Fast1184.activeShift9_7_eq"
+ ],
+ "W6SideCast": [
+  "Marked1184.Matches.contract",
+  "Marked1184.side_cast"
+ ],
+ "W6Sides": [
+  "Marked1184.virtual_high",
+  "Marked1184.virtual_low"
+ ],
+ "W6SiteLaws": [
+  "Marked1184.K_change"
+ ],
+ "W6Sites": [
+  "Marked1184.K_symm",
+  "Marked1184.Z_skew"
+ ],
+ "W6Sparse": [
+  "Fast1184.encoded_right",
+  "Fast1184.checkRow_sound",
+  "Fast1184.full_band"
+ ],
+ "W6Speed": [
+  "Fast1184.edge_eq",
+  "Fast1184.blended_eq"
+ ],
+ "W6States": [
+  "Marked1184.advance_bound",
+  "Marked1184.front"
+ ],
+ "W6Strata": [
+  "Packed1184.pack_incoming",
+  "Packed1184.pack_original"
+ ],
+ "W6Symmetric": [
+  "FPP.U1184.Engine.avg_step",
+  "FPP.U1184.Engine.avg_end"
+ ],
+ "W6Trace": [
+  "Marked1184.Trace.cost",
+  "Marked1184.Trace.fee",
+  "Marked1184.Equivalent.left"
+ ],
+ "W6Uncharged": [
+  "Marked1184.base_cuts",
+  "Marked1184.drift_base",
+  "Marked1184.upper_of_base"
+ ],
+ "W6Updates": [
+  "Marked1184.growth_rate",
+  "Marked1184.update_record"
+ ],
+ "W6WalkMatrix": [
+  "Marked1184.P_transpose"
+ ],
+ "W6WordSize": [
+  "Signed1184.abs_c"
+ ]
+}

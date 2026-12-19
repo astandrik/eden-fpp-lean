@@ -1,0 +1,11 @@
+V6LowerAudit.exact_value : 401430268786 / 10 ^ 12 ≤ EdenAxis.mu
+V6LowerAudit.requested : 401401002706 / 10 ^ 12 < EdenAxis.mu
+V6LowerAudit.field :
+  ∃! c,
+    401430268786 / 10 ^ 12 ≤ c ∧
+      (∀ᵐ (w : IndependentAxis.Field) ∂law, Tendsto (fun n => passage n w / ↑n) atTop (𝓝 c)) ∧
+        (∀ (n : ℕ), Integrable (fun w => passage n w / ↑n) law) ∧
+          Tendsto (fun n => ∫ (w : IndependentAxis.Field), |passage n w / ↑n - c| ∂law) atTop (𝓝 0)
+'V6LowerAudit.exact_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6LowerAudit.requested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6LowerAudit.field' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1344 @@
+{
+ "axioms": [
+  [
+   "EdenSix.lower",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact0",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.upper",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact1",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.bounds",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact2",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.strict",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact3",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.original_request",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact4",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.axial",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact5",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.million",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact6",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.previous_windows",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact7",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.marginals",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact8",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.previous_marginals",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact9",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.tails",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact10",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.effective",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact11",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.converges",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact12",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.common",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact13",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.lower_requested",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact14",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.lower_strict",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Audit.exact15",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "check_types": {
+  "EdenSix.axial": "27d9e7e8a7e8695c554b9f081e9a79cfd8efc80861a4417b65916a017feec868",
+  "EdenSix.bounds": "ebaa85c9b2f16a5a2b8d6a56d957660b2281bb0d4868aee268ed33c79b521861",
+  "EdenSix.common": "58e2d4ba11128a7a9d93e477a6bff0ce439289337fdf084e2e2de825240d76c9",
+  "EdenSix.converges": "6e8a612e33954e940a6e542c8e7cbd0255df738c09c08defe3f0fcee2ca7b330",
+  "EdenSix.effective": "61313a4eb1b1bd71d5ec677513a5000604c680838d7c839eb79b8b645c6fd0cb",
+  "EdenSix.lower": "db0d8950261260ae9cae78c9fdc8cae52e2e211850c79a2cd82062f178e66f71",
+  "EdenSix.lower_requested": "749402e7af366456ecfc35d5a79e8e1c301fb9d3a7a0b7ec71d40e22893f2271",
+  "EdenSix.lower_strict": "ebdafab3b16c8851dddd13a7c5499029e3087aef4627a1bd194c52caae4af3ad",
+  "EdenSix.marginals": "b2ef7781b478a7c69866ae5809bb91f2dd0ac1dc345e887d07288329a2740ba4",
+  "EdenSix.million": "2faf64061aa990a64f2564417cc9b74c35c663b367c77cdf97038945335a84d1",
+  "EdenSix.original_request": "6fee55653f94c654bc96bbca3fc8fe4bdcb614dbefd19e1b25db3cf2088f92e3",
+  "EdenSix.previous_marginals": "a3aa0f207d93ac8a29c0d4ff5b4938e237ff0c1115dfa6a5e0da7d3f1189e6c9",
+  "EdenSix.previous_windows": "22c1418da5b604cf17f1ee0e0bf87bdde371905c2918cf204d2f71b541b2874b",
+  "EdenSix.strict": "e1f864023b19e0ce5d4b800bd27e6af7a692a14dcb12dadad40f1f6d02588911",
+  "EdenSix.tails": "ae4bb98842faee69de7909068b236e1106035edb96671ce87fdb84765148be8a",
+  "EdenSix.upper": "c5fa33d53b5282fbefb05fd2380e629abb0d4e98ffa65f1e8ddec68561d5cfcb"
+ },
+ "corruptions": {
+  "basic": 8,
+  "swaps": 1431
+ },
+ "cuts": [
+  [
+   "V6CutAudit.centre",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6CutAudit.strict_cash",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6CutAudit.below",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6CutAudit.weight_lt",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6CutAudit.one",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6CutAudit.omission",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "display_rejections": 23,
+ "exterior": [
+  [
+   "V6Exterior.extracted",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Exterior.numeric",
+   [
+    "propext"
+   ]
+  ],
+  [
+   "V6Exterior.raw",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Exterior.prefix_price",
+   [
+    "propext"
+   ]
+  ]
+ ],
+ "finite_routes": {
+  "direct": 17,
+  "rejected": 16
+ },
+ "graph": {
+  "axis": 222530,
+  "bindings": {
+   "lower": {
+    "centres": 144,
+    "leaves": 3511,
+    "rectangles": 147,
+    "rows": 45084
+   },
+   "upper": {
+    "dense_checks": 418,
+    "dense_classes": 162,
+    "direct_checks": 33,
+    "direct_classes": 9,
+    "grid_keys": 2486
+   }
+  },
+  "common": 222863,
+  "coverage": {
+   "centres": 144,
+   "classes": 171,
+   "contacts": 2486,
+   "rectangles": 147,
+   "tokens": 144
+  },
+  "declarations": 223011,
+  "edges": 771155,
+  "finite": 222741,
+  "full_lower": 168448,
+  "full_upper": 54389,
+  "input": "266416caba04c5a7fad4488c2d8dbdf267397d468417c133e03694dd2cef439e",
+  "kinds": {
+   "B": 138792,
+   "S": 140,
+   "T": 71354,
+   "V": 560869
+  },
+  "lower": 168447,
+  "modules": 3524,
+  "upper": 54382
+ },
+ "inputs": "281c6b96a844834e8534717540b4f8c02878471840f42c9a646ee22105d153d1",
+ "interpretation": [
+  [
+   "V6Interpretation.mean_limit",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Interpretation.infimum",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Interpretation.finite",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Interpretation.maximum",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Interpretation.inverse",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6Interpretation.growth",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "lower_isolated": [
+  [
+   "V6LowerAudit.exact_value",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6LowerAudit.requested",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V6LowerAudit.field",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "meaning": [
+  [
+   "TestMeaning.pair",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "TestMeaning.not_unique",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "TestMeaning.unique_value",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "TestMeaning.impossible",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "negative_cases": [
+  "lower digit",
+  "lower strictness",
+  "upper denominator",
+  "upper unit",
+  "upper strictness",
+  "lower simplification",
+  "upper decimal",
+  "original lower",
+  "two simultaneous estimates",
+  "unique deterministic limit",
+  "reciprocal endpoint",
+  "time versus speed",
+  "velocity numerator",
+  "almost sure measure",
+  "passage observable",
+  "point denominator",
+  "integrability scope",
+  "L1 denominator",
+  "L1 target",
+  "integrability law",
+  "mean scale",
+  "mean upper digit",
+  "mean upper strictness",
+  "first confidence",
+  "second confidence",
+  "joint order",
+  "probability measure",
+  "mean observable",
+  "first lower cut",
+  "first upper cut",
+  "second lower cut",
+  "second upper cut",
+  "incorrect rescaling of reduced fraction",
+  "historical confidence",
+  "historical lower cut",
+  "historical upper cut",
+  "marginal endpoint",
+  "marginal observable",
+  "coupled index",
+  "segment count",
+  "first exponential",
+  "second exponential",
+  "historical count",
+  "tail shift",
+  "early threshold",
+  "late event boundary",
+  "early event observable",
+  "limit constant",
+  "rectangle threshold",
+  "requested accuracy",
+  "joint target",
+  "common approximation constant",
+  "sixty-five surplus hypotheses",
+  "bundled surplus hypothesis"
+ ],
+ "ownership": {
+  "equations": {
+   "Arithmetic1184.curve.eq_1": {
+    "base": "Arithmetic1184.curve",
+    "base_owner": "W6Data",
+    "calls": [
+     [
+      "W6AxisRay",
+      "Packed1184.poly_ray",
+      "V"
+     ]
+    ],
+    "reported": "W6Atoms"
+   },
+   "Carry.packed.eq_1": {
+    "base": "Carry.packed",
+    "base_owner": "Carry",
+    "calls": [
+     [
+      "W6Columns",
+      "Aligned1184.bias_eq",
+      "V"
+     ],
+     [
+      "W6Columns",
+      "Aligned1184.widenColumn_eq",
+      "V"
+     ],
+     [
+      "X6Digits",
+      "Signed1184.Digits.as_plane",
+      "V"
+     ],
+     [
+      "X6Digits",
+      "Signed1184.Digits.place_digit",
+      "V"
+     ]
+    ],
+    "reported": "SepDigits"
+   },
+   "EdenAxis.line.eq_1": {
+    "base": "EdenAxis.line",
+    "base_owner": "AxisBridge",
+    "calls": [
+     [
+      "AxisBounds",
+      "IndependentAxis.pair",
+      "V"
+     ]
+    ],
+    "reported": "GammaStatic"
+   },
+   "EdenSix.pack.eq_2": {
+    "base": "EdenSix.pack",
+    "base_owner": "S6Numeric",
+    "calls": [
+     [
+      "SepHead",
+      "EdenTri.GridFee.fuse_head",
+      "V"
+     ]
+    ],
+    "reported": "SepMark"
+   },
+   "EdenTri.GridFee.signal.eq_1": {
+    "base": "EdenTri.GridFee.signal",
+    "base_owner": "SepChannel",
+    "calls": [
+     [
+      "SepSupply",
+      "EdenTri.GridFee.fund_ok",
+      "V"
+     ]
+    ],
+    "reported": "SepPad"
+   },
+   "EdenTri.Paid.incInt01.eq_1": {
+    "base": "EdenTri.Paid.incInt01",
+    "base_owner": "TrInteger",
+    "calls": [
+     [
+      "TriEndCore",
+      "EdenTri.EndPrice.cold_eq",
+      "V"
+     ],
+     [
+      "TriRawCanonical",
+      "EdenTri.Raw.incInt_high_right",
+      "V"
+     ],
+     [
+      "TriRawJump",
+      "EdenTri.Raw.localA",
+      "V"
+     ]
+    ],
+    "reported": "TriClipSixteen"
+   },
+   "EdenTri.allowance.eq_1": {
+    "base": "EdenTri.allowance",
+    "base_owner": "TriLocal",
+    "calls": [
+     [
+      "TriClipCover",
+      "EdenTri.Clip.Fit.allowance",
+      "V"
+     ],
+     [
+      "TriClipShift",
+      "EdenTri.Clip.allowance_flip",
+      "V"
+     ]
+    ],
+    "reported": "TrAllowance"
+   },
+   "EdenTri.backPay.eq_1": {
+    "base": "EdenTri.backPay",
+    "base_owner": "TriMachine",
+    "calls": [
+     [
+      "TriDegree",
+      "EdenTri.count",
+      "V"
+     ],
+     [
+      "TriDegree",
+      "EdenTri.directed_idle",
+      "V"
+     ],
+     [
+      "TriDegree",
+      "EdenTri.front_count",
+      "V"
+     ]
+    ],
+    "reported": "TrInteger"
+   },
+   "EdenTri.frontPay.eq_1": {
+    "base": "EdenTri.frontPay",
+    "base_owner": "TriMachine",
+    "calls": [
+     [
+      "TriDegree",
+      "EdenTri.count",
+      "V"
+     ],
+     [
+      "TriDegree",
+      "EdenTri.directed_idle",
+      "V"
+     ],
+     [
+      "TriDegree",
+      "EdenTri.front_count",
+      "V"
+     ]
+    ],
+    "reported": "TrInteger"
+   },
+   "EdenTri.ht.eq_2": {
+    "base": "EdenTri.ht",
+    "base_owner": "TriMachine",
+    "calls": [
+     [
+      "TriLazyPhysical",
+      "EdenTri.LazyHeat.evaluate",
+      "V"
+     ],
+     [
+      "TriLazyPhysical",
+      "EdenTri.LazyHeat.point",
+      "V"
+     ],
+     [
+      "TriMoment",
+      "EdenTri.clip_done",
+      "V"
+     ]
+    ],
+    "reported": "TrGrowth"
+   },
+   "EdenTri.pass.eq_2": {
+    "base": "EdenTri.pass",
+    "base_owner": "TriLocal",
+    "calls": [
+     [
+      "TriClipCover",
+      "EdenTri.Clip.Replace.fit",
+      "V"
+     ],
+     [
+      "TriClipCover",
+      "EdenTri.Clip.zero_high",
+      "V"
+     ],
+     [
+      "TriEndFinal",
+      "EdenTri.EndPrice.average",
+      "V"
+     ]
+    ],
+    "reported": "TrAllowance"
+   },
+   "Marked1184.side.eq_1": {
+    "base": "Marked1184.side",
+    "base_owner": "W6Contact",
+    "calls": [
+     [
+      "W6Sides",
+      "Marked1184.virtual_high",
+      "V"
+     ],
+     [
+      "W6Sides",
+      "Marked1184.virtual_low",
+      "V"
+     ]
+    ],
+    "reported": "W6Trace"
+   },
+   "Signed1184.Layout.peak.eq_2": {
+    "base": "Signed1184.Layout.peak",
+    "base_owner": "X6Layout",
+    "calls": [
+     [
+      "W6Recode",
+      "Aligned1184.peakNat_eq",
+      "V"
+     ]
+    ],
+    "reported": "X6Lift"
+   },
+   "Signed1184.comm.eq_1": {
+    "base": "Signed1184.comm",
+    "base_owner": "W6Core",
+    "calls": [
+     [
+      "W6Calc",
+      "Marked1184.Matches.norm",
+      "V"
+     ]
+    ],
+    "reported": "W6Magnitude"
+   },
+   "Signed1184.delta.eq_1": {
+    "base": "Signed1184.delta",
+    "base_owner": "W6Core",
+    "calls": [
+     [
+      "W6Calc",
+      "Marked1184.Matches.advance",
+      "V"
+     ]
+    ],
+    "reported": "W6Magnitude"
+   },
+   "Signed1184.lid.eq_1": {
+    "base": "Signed1184.lid",
+    "base_owner": "W6Core",
+    "calls": [
+     [
+      "W6Codes",
+      "Marked1184.encode_bounds",
+      "V"
+     ]
+    ],
+    "reported": "X6Scan"
+   },
+   "Signed1184.mark.eq_1": {
+    "base": "Signed1184.mark",
+    "base_owner": "W6Core",
+    "calls": [
+     [
+      "W6Codes",
+      "Marked1184.encode_bounds",
+      "V"
+     ]
+    ],
+    "reported": "X6Scan"
+   },
+   "Signed1184.pairComm.eq_1": {
+    "base": "Signed1184.pairComm",
+    "base_owner": "W6Core",
+    "calls": [
+     [
+      "W6Calc",
+      "Marked1184.Matches.long",
+      "V"
+     ]
+    ],
+    "reported": "W6Magnitude"
+   },
+   "Signed1184.scalar.eq_1": {
+    "base": "Signed1184.scalar",
+    "base_owner": "W6Core",
+    "calls": [
+     [
+      "W6Calc",
+      "Marked1184.Matches.scalar",
+      "V"
+     ]
+    ],
+    "reported": "W6Magnitude"
+   },
+   "Signed1184.shape.eq_1": {
+    "base": "Signed1184.shape",
+    "base_owner": "W6Core",
+    "calls": [
+     [
+      "W6Codes",
+      "Marked1184.encode_bounds",
+      "V"
+     ]
+    ],
+    "reported": "X6Scan"
+   },
+   "Signed1184.threshold.eq_1": {
+    "base": "Signed1184.threshold",
+    "base_owner": "W6Core",
+    "calls": [
+     [
+      "W6Codes",
+      "Marked1184.encode_bounds",
+      "V"
+     ]
+    ],
+    "reported": "X6Scan"
+   },
+   "Signed1184.weight.eq_1": {
+    "base": "Signed1184.weight",
+    "base_owner": "W6Core",
+    "calls": [
+     [
+      "W6Projection",
+      "Marked1184.proj_blank",
+      "V"
+     ],
+     [
+      "W6Projection",
+      "Marked1184.weight_recover",
+      "V"
+     ]
+    ],
+    "reported": "X6Projection"
+   }
+  },
+  "imports": 3575,
+  "owners": 3524,
+  "references": 38,
+  "unrepresented": [
+   "AnchorBridge",
+   "Applied",
+   "Barrier",
+   "Block",
+   "Cascade",
+   "Cesaro",
+   "ClockBridge",
+   "EdenEntropy",
+   "Final13",
+   "FiniteBridge",
+   "FiniteComparison",
+   "FitWInitial",
+   "FitWSignal",
+   "FitWallInt",
+   "IntegerTransfer",
+   "Internal",
+   "LongWindows",
+   "LowerResult",
+   "Markov",
+   "MirrorDefs",
+   "MirrorGeometry",
+   "MirrorTail",
+   "Mixed",
+   "PaperStatement",
+   "Policy",
+   "PriceLimit",
+   "RaceBox",
+   "RaceModel",
+   "RationalLimit",
+   "Reflection",
+   "RoundedScanner",
+   "S6Expand",
+   "S6Fast",
+   "S6Literals",
+   "SignedGap",
+   "Symmetric",
+   "Tilt",
+   "TiltPlan",
+   "TrLower",
+   "TriRawSeries",
+   "W6Axial",
+   "W6BondCast",
+   "W6Linear",
+   "WallBaseAddress",
+   "WallBaseTableBridge",
+   "WallDrift",
+   "WallLower",
+   "WallSum",
+   "WindowPotential",
+   "X6Lex",
+   "X6Patterns"
+  ]
+ },
+ "projections": {
+  "classes": 171,
+  "column_indices": 42135,
+  "column_leaves": 3234,
+  "graph": {
+   "projection_leaves_BV": 3724,
+   "reachable_BV": 54382,
+   "rejected_edge_relabels": 2
+  },
+  "interval_sha256": "4a310ea23ea5fb86567772566d72ef9e310b652537795cc464f675f57cbd4fe4",
+  "local_theorems": 7457,
+  "owners_sha256": "db7d8a53bfe30876f3199582ecc5206aeceaf7c2dda41ff23ed0a0cd4251adbd",
+  "panel_joins": 94,
+  "panels": 180,
+  "range_joins": 3288,
+  "ray_indices": 1666,
+  "ray_leaves": 490,
+  "rejected_rewirings": 8,
+  "sliced": 86,
+  "source_files": 764,
+  "sources_sha256": "58e9c091c8f0fc3b7a339826d2e8f82176dea10626fba2819e07eb86cd057a42",
+  "whole": 85
+ },
+ "statement_pins": "e9f7ac8a8f4a4e01234b68f014fb1adc5d8beeab50236b781986d45bbac00154",
+ "trace": [
+  [
+   "EdenSix.lower",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.upper",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.bounds",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.strict",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.original_request",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.axial",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.million",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.previous_windows",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.marginals",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.previous_marginals",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.tails",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.effective",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.converges",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.common",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.lower_requested",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.lower_strict",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenTri.LazyHeat.fixed_start",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenTri.GridFee.all_checked",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenUpper1184.upper",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenUpper1184.all_signs",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Marked1184.upper_of_base",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.limits",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.identify",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.raw_mean",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.pair",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.measurable_window",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenRect.correct",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenRect.effective",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenRect.converges",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.price",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.short_time",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.Local.unit_price",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.Spot.negative_interval",
+   []
+  ],
+  [
+   "EdenSix.Spot.donors",
+   [
+    "propext"
+   ]
+  ],
+  [
+   "EdenSix.Spot.required",
+   [
+    "propext",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenSix.Spot.paid_literals",
+   []
+  ],
+  [
+   "Serial1184.Negative.wrong_table",
+   [
+    "propext"
+   ]
+  ],
+  [
+   "Marked1184.MaskExample.allMasks",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Marked1184.RimReal.reached",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Marked1184.RimReal.signs",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Marked1184.RimExample.signs",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Raw1184.Controls.bad_ray",
+   [
+    "propext"
+   ]
+  ]
+ ],
+ "upper_isolated": [
+  [
+   "EdenUpperReview.exact_price",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenUpperReview.exact_limit",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ]
+}

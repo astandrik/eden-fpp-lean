@@ -1,0 +1,33 @@
+begin compile-price
+compile-price exit 0 s 1.466 last 
+begin compile-forest
+compile-forest exit 0 s 0.614 last 
+begin compile-proof_check
+compile-proof_check exit 0 s 0.52 last 
+begin buffers
+buffers exit 0 s 0.047 last PASS liveness, shared storage, resize lock, zero length and type controls
+begin control
+control exit 0 s 4.323 last failed controls 1054 [(-2, 27, -3, 18), (-2, 28, -3, 18)]
+begin small
+small exit 0 s 6.856 last done lane 0 9 6.474
+begin signs
+signs exit 0 s 1239.309 last done lane 0 2486 1238.906
+begin combine
+combine exit 0 s 0.482 last PASS all finite signs on specified scope {'input': 'fae335a368808f791c8a8f0ffd27eb33996a6da1922fa771c369c7b86a40d0f9', 'block_digest': '9c8a4a3151aa325758b01b498cfa93c25044e265ca77a90fc8bb457e5e4091c6', 'counts': {'blocks': 2486, 'windowPairs': 11732599498334, 'raw': 74969136, 'rawNegative': 768837, 'right': 3744284, 'rAccepted': 1969096, 'left': 189656607, 'lAccepted': 108277366, 'exact': 0}, 'wo
+portable full 2486 b30e28946fc707471e6ef3a80f05bbb9a9822f8c42827e3c3f81e24d6395a358
+begin regression
+regression exit 0 s 1.499 last PASS two zero-charge paths and forced collection (6, 7, 1) [1758, 918, 51779, 30551, 0, 0, 64584, 0] 6b57118c4c79e1fcaf371d89778dea378f1c2cb52d26524c9a67df08dd1ab763
+begin surveyA
+surveyA exit 0 s 1103.339 last survey complete 1103.17
+begin collect
+collect exit 0 s 5.704 last PASS zero-gauge finite sweep {'method': 'zero MJ, original upper input, unchanged shift and PP coefficients', 'root': '90c4758c3f1626a42e1cc93339a717d6355d0172ff818c45fc558f47757e3d20', 'blocks': 2486, 'windowPairs': 11732599498334, 'different': 308, 'raw': 74969136, 'rawNegative': 768837, 'blocksWithNegative': 2031, 'right': 3734306, 'left': 181759569, 'unresolved': 0, 'upper': '10000000000000000
+portable survey 2486 90c4758c3f1626a42e1cc93339a717d6355d0172ff818c45fc558f47757e3d20
+begin assemble
+assemble exit 0 s 2.883 last PASS 171 shared lower matrices reconstructed.
+begin rays
+rays exit 0 s 14.346 last PASS 74853857bfaad253e6968d49d5aae7868ad99c8cabbc441cd7bf496048d7b9b2 [38725560, 68871384, 181072926, 1685225826, 3708205] classes 171 rays 1666 elapsed 13.19
+portable full 2486 b30e28946fc707471e6ef3a80f05bbb9a9822f8c42827e3c3f81e24d6395a358
+portable survey 2486 90c4758c3f1626a42e1cc93339a717d6355d0172ff818c45fc558f47757e3d20
+PASS: all 2,486 original blocks, all 2,486 zero-bond blocks and the 171 shared classes.
+The numerical price is 100000000000000000 / 244506386786418781.
+This does not run Lean or establish the separate physical comparison.

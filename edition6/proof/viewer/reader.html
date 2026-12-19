@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Eden · v6 · Proof map</title>
+<style>
+:root{--ink:#122b38;--faint:#526773;--green:#006555;--accent:#ad581c;--sea:#0f7777;--edge:#d6e1df;--tint:#e8f3ee;--page:#f5f6f1;--panel:#fff;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--page);font:16px/1.48 system-ui,sans-serif;color:var(--ink)}
+h1,h2,h3,p{margin:0}header{background:#102f3c;color:#fff}
+main,.wrap{width:min(1280px,94vw);margin:auto}
+.wrap{padding:22px 0 28px}.top,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between}
+.top{letter-spacing:.15em;font-size:.72rem;font-weight:700;color:#aedcd3}
+header button{background:transparent;border-color:#587a82;color:#f5fffb;font-size:.85rem}
+button,select,input{font:inherit;line-height:1.25;color:inherit;border:1px solid #bfcfce;border-radius:6px;background:white;padding:9px 12px;max-width:100%}
+button,select,summary{cursor:pointer}
+button:hover{background:#f7f9f7;border-color:var(--sea)}button[aria-current=true]{background:var(--tint);border-color:var(--green);color:#004435}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #efaf42;outline-offset:3px}
+#language{color:white;background:#1b424e}#language:hover{border-color:#aedcd3}
+main{padding:22px 0 40px}h1{font:normal clamp(30px,3vw,41px)/1.15 Georgia,serif;margin:12px 0}
+.lead{max-width:66ch;color:#cfe0e2;font-size:.97rem}
+.heading{display:grid;grid-template-columns:1fr minmax(360px,45%);gap:32px;align-items:center}
+#bounds{display:flex;align-items:center;justify-content:center;gap:18px;font-family:Georgia,serif;font-size:clamp(16px,1.65vw,24px);background:#173c47;padding:18px 12px;border-radius:8px;color:#edfff8}
+.ratio{display:inline-grid;grid-template-rows:1fr 1fr;text-align:center;font-variant-numeric:tabular-nums;font-size:.93em}
+.ratio span:first-child{border-bottom:1.5px solid #9abcb4}
+#mu{white-space:nowrap;font-style:italic;color:#fbd994}#stats{display:flex;gap:16px 36px;flex-wrap:wrap;padding-top:17px;margin-top:20px;border-top:1px solid #42626b;font-size:.86rem;color:#c5dcdb}#stats b{color:white;font-size:1.24rem;padding-right:6px}
+#preview{padding:10px 0;color:#ffe6b1;font-weight:700}
+.anchorbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-bottom:18px}
+.branch{border-top:4px solid var(--sea);padding:14px 16px;border-radius:6px 6px 10px 10px;text-align:left;white-space:normal;display:flex;flex-direction:column;gap:7px}
+.branch small{color:var(--green);font-weight:650}.branch strong{font-size:1.11rem}.branch span{font-size:.88rem;color:var(--faint);line-height:1.42}
+.branch:nth-child(2){border-top-color:#b7772c}.branch:nth-child(3){border-top-color:#56659c}.branch:nth-child(4){border-top-color:#537747}
+.two{display:grid;grid-template-columns:310px minmax(0,1fr);gap:18px;align-items:start}
+section,.paper,footer{background:var(--panel);border:1px solid var(--edge);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h2{font-size:1.15rem;line-height:1.35;margin-bottom:10px}h3,.caption,label{font-size:.83rem;font-weight:650;color:var(--green)}.small{font-size:.87rem;color:var(--faint);line-height:1.5}
+#query,#roots{width:100%;margin:6px 0 8px}#roots{font-size:.92rem}#choices{margin:6px 0 18px}
+#results,#goto{overflow:auto;max-height:285px;display:grid;gap:4px;min-width:0}
+#results button,#goto button{font:12px/1.45 var(--mono);text-align:left;overflow-wrap:anywhere;min-width:0}
+#results:not(:empty),#goto:not(:empty){margin-top:12px}#hint{font-size:.8rem}
+#form{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}#form label{flex:1;min-width:66px}#form select{width:100%;margin-top:4px}#side{width:100%;margin-top:4px}
+#proof h2{font:600 clamp(17px,2vw,23px)/1.4 var(--mono);letter-spacing:-.03em;overflow-wrap:anywhere;margin:7px 0}
+#proof{border-top:4px solid var(--green)}#loc,code{overflow-wrap:anywhere;font-family:var(--mono);font-size:.82rem}
+#loc{color:var(--faint)}#path{display:flex;align-items:center;flex-wrap:wrap;gap:4px;margin:10px 0;max-height:220px;overflow:auto}
+#path button{font:12px/1.38 var(--mono);overflow-wrap:anywhere;text-align:left;background:#f4f8f5;padding:6px 8px}
+#path span{color:var(--faint);font-size:.82rem}#path button[aria-current=true]{background:var(--green);color:white}#path button:hover{border-color:var(--accent)}
+details{margin-top:14px}summary{color:var(--green);font-weight:650}
+pre{font:13px/1.5 var(--mono);padding:15px 17px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;margin-bottom:0;overflow:auto;border-radius:8px;background:#102f3c;color:#effdf9}
+code.tag{font-weight:650;color:var(--accent)}.traverse{border-top:1px solid var(--edge);margin-top:16px;padding-top:14px}
+#mode{display:inline-flex;align-items:center;gap:8px;cursor:pointer}input[type=checkbox]{width:18px;height:18px;accent-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.edgeList{max-height:434px;overflow:auto;display:grid;align-content:start;gap:3px;min-width:0}
+.edgeList button{font:12.4px/1.45 var(--mono);display:flex;gap:10px;justify-content:space-between;align-items:start;overflow-wrap:anywhere;min-width:0;text-align:left;border:0;border-bottom:1px solid var(--edge);border-radius:0;padding:9px 6px}
+.edgeList button span{overflow-wrap:anywhere;min-width:0}.ref{color:var(--accent);font:600 11px/1.5 var(--mono)}
+.paneltitle{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+#result-source{padding-top:4px}#source{margin-top:10px}#hash,#digest{font:12px/1.5 var(--mono);overflow-wrap:anywhere}
+#facts{background:#f5f7f2;border-radius:7px;padding:12px 14px;margin-top:13px}
+#facts strong{display:block;margin-bottom:6px}#facts p{line-height:1.6}
+footer{margin:0;line-height:1.6}footer p{max-width:105ch;margin-bottom:8px}
+#notice{color:#7c3807;font-size:.85rem}#notice:not(:empty){padding:4px 0 12px}
+#branchinfo{margin-top:6px}button[disabled]{opacity:.57;cursor:default}
+[hidden]{display:none!important}
+@media(max-width:920px){.heading{grid-template-columns:1fr;gap:16px}#bounds{justify-content:start;padding-left:22px}.anchorbar{grid-template-columns:1fr 1fr}.two{grid-template-columns:254px minmax(0,1fr)}.grid{grid-template-columns:1fr}.edgeList{max-height:270px}.branch{min-height:105px}}
+@media(max-width:720px){.two{grid-template-columns:minmax(0,1fr);gap:0}.grid{gap:0}.top{letter-spacing:.08em}#bounds{font-size:clamp(14px,4vw,18px);gap:9px;padding:12px;justify-content:space-around}section,.paper,footer{padding:15px}#stats{gap:7px 16px}.branch{padding:11px;gap:4px}.branch small,.branch span{font-size:.8rem}.branch strong{font-size:1rem}.anchorbar{gap:8px}#proof{scroll-margin-top:10px}.edgeList button{font-size:12px}}
+@media(max-width:340px){.anchorbar{grid-template-columns:1fr}#bounds{font-size:12px}}
+@media print{header,.wrap,#stats,.lead,.top,#stats b,#bounds,#mu{color:#132f3d!important;background:white}button{background:white}aside,#language,.traverse,.grid{display:none}.two{display:block}.anchorbar{break-inside:avoid}.edgeList,pre,#path{max-height:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><span>EDEN FPP · V6 &nbsp; / &nbsp; LEAN 4.33.1</span><button id="language" type="button">Русский</button></div>
+<div id="preview" hidden></div>
+<div class="heading">
+<div><h1 id="title">Axial first-passage time</h1><p id="subtitle" class="lead"></p></div>
+<div id="bounds" aria-label="401430268786/10^12 ≤ μ(e₁) ≤ 10^17/244506386786418781">
+<span class="ratio"><span>401430268786</span><span>10¹²</span></span><span id="mu">≤ μ(e₁) ≤</span><span class="ratio"><span>10¹⁷</span><span>244506386786418781</span></span>
+</div></div>
+<div id="stats"></div></div></header>
+<main>
+<noscript>Enable JavaScript to explore the offline graph. The plain trace is included with the proof.</noscript>
+<nav id="branches" class="anchorbar" aria-label="Results"></nav>
+<div class="two">
+<aside>
+<section>
+<h2 id="navTitle"></h2>
+<div id="choices"><label for="roots" id="rootsLabel"></label><select id="roots"></select></div>
+<label for="query" id="queryLabel"></label>
+<input type="search" spellcheck="false" autocomplete="off" id="query" placeholder="EdenSix.common">
+<p id="hint" class="small" aria-live="polite"></p>
+<div id="results"></div>
+</section>
+<section>
+<h2 id="numTitle"></h2>
+<p id="numbers" class="small"></p>
+<div id="form">
+<select id="side" aria-label="Certificate"></select>
+<label><span id="gapLabel"></span><select id="gap"></select></label>
+<label><span id="leftLabel"></span><select id="left"></select></label>
+<label><span id="rightLabel"></span><select id="right"></select></label>
+</div>
+<p id="notice" aria-live="polite"></p>
+<div id="goto"></div>
+<p class="small" id="branchinfo"></p></section>
+</aside>
+<div>
+<section id="proof">
+<div class="row"><span id="kind" class="caption"></span><button id="home" type="button"></button></div>
+<h2 id="symbol"></h2>
+<p id="loc"></p>
+<div id="facts" hidden></div>
+<div class="traverse">
+<div class="row"><h3 id="pathTitle"></h3><label id="mode"><input id="proofOnly" type="checkbox" checked><span id="modeName"></span></label></div>
+<div id="path"></div><p id="pathHint" class="small"></p>
+</div>
+<details id="printed" hidden><summary id="typeTitle"></summary><p id="dependenciesOf" class="small"></p><pre id="type"></pre></details>
+<details id="details"><summary id="read"></summary>
+<div id="result-source"><p id="hash"></p><pre id="source"></pre></div>
+</details>
+</section>
+<div class="grid">
+<section>
+<div class="paneltitle"><h2 id="dependencies"></h2><span id="numOut" class="caption"></span></div>
+<div id="uses" class="edgeList"></div>
+</section>
+<section>
+<div class="paneltitle"><h2 id="dependents"></h2><span id="numIn" class="caption"></span></div>
+<div id="users" class="edgeList"></div>
+</section>
+</div>
+<section><h2 id="how"></h2><p id="key" class="small"></p>
+<p id="model" class="small"></p></section>
+</div>
+</div>
+<footer class="small"><h2 id="origin"></h2>
+<p id="meaning"></p><p id="rebuild"></p><div id="digest"></div></footer>
+</main>
+<script type="application/json" id="graph">@PAYLOAD@</script>
+<script>
+"use strict";
+const db=JSON.parse(document.getElementById("graph").textContent);
+const $=id=>document.getElementById(id);
+const rows=db.terms, mods=db.owners, n=rows.length;
+const idOf=new Map(rows.map((r,i)=>[r[0],i]));
+const lang=(en,ru)=>russian?ru:en;
+const fmt=q=>q.toLocaleString(russian?"ru-RU":"en-US");
+const outgoing=i=>rows[i][3];
+const tag=code=>"BVTS"[code%4], to=code=>Math.floor(code/4);
+const incoming=Array.from({length:n},()=>[]);
+for(let a=0;a<n;a++)for(const edge of outgoing(a))incoming[to(edge)].push(4*a+edge%4);
+const norm=rows.map(r=>r[0].toLowerCase());
+const moduleNames=mods.map(r=>r[0].toLowerCase());
+const home=idOf.get("EdenSix.common")??db.anchors[0];
+let russian=false,current=home,cache=null,queryTimer=null;
+const present=x=>Number.isInteger(x)&&x>=0&&x<n;
+const typed=q=>q%4<2;
+const passes=q=>!$("proofOnly").checked||typed(q);
+const ui=(name,text,css)=>{
+  const node=document.createElement(name);
+  if(text!==undefined)node.textContent=text;
+  if(css)node.className=css;
+  return node;
+};
+function put(key,value){$(key).textContent=value}
+function btn(label,fn){
+  const t=ui("button",label);t.type="button";t.addEventListener("click",fn);return t;
+}
+function fill(s,choices,pick) {
+  s.replaceChildren();
+  for(const [value,label]of choices){
+    const a=ui("option",label);a.value=String(value);s.append(a);
+  }
+  if(choices.some(x=>String(x[0])===String(pick)))s.value=String(pick);
+}
+function pathTree(only) {
+  const prev=new Int32Array(n);prev.fill(-1);
+  const queue=new Int32Array(n);
+  let end=0;
+  function add(seed) {
+    if(prev[seed]!==-1)return;
+    let p=end;prev[seed]=seed;queue[end++]=seed;
+    while(p<end) {
+      const i=queue[p++];
+      for(const q of outgoing(i)){
+        const j=to(q);
+        if((only&&!typed(q))||prev[j]!==-1)continue;
+        prev[j]=i;queue[end++]=j;
+      }
+    }
+  }
+  add(home);
+  const common=end;
+  for(const k of db.anchors)add(k);
+  return {prev,common,end};
+}
+function route(i){
+  const out=[];
+  let x=i;
+  while(cache.prev[x]!==-1){out.push(x);if(cache.prev[x]===x)break;x=cache.prev[x]}
+  return out.reverse();
+}
+function jump(id,scroll=true) {
+  if(!present(id))return;
+  current=id;
+  const hash="#"+(russian?"ru/":"en/")+encodeURIComponent(rows[id][0]);
+  if(location.hash!==hash)location.hash=hash;
+  draw();
+  if(scroll&&window.innerWidth<721)$("proof").scrollIntoView({block:"start"});
+}
+function address(){
+  const parts=location.hash.slice(1).split("/");
+  let name;
+  try{name=decodeURIComponent(parts.length===2?parts[1]:parts[0])}catch(e){name=""}
+  if(parts.length===2&&(parts[0]==="ru"||parts[0]==="en")){
+    const v=parts[0]==="ru";
+    if(russian!==v){russian=v;labels()}
+  }
+  current=idOf.get(name)??home;
+  draw();
+}
+function symbolButton(id,caption){
+  const t=btn(caption??rows[id][0],()=>jump(id));
+  t.setAttribute("aria-current",String(id===current));
+  return t;
+}
+function showEdges(slot,number,indices){
+  const filtered=indices.filter(passes);
+  const box=$(slot);
+  const titles=[lang("Type and value","Тип и тело"),lang("Value only","Только тело"),
+                lang("Type only","Только тип"),lang("Structure","Структура")];
+  put(number,fmt(filtered.length));
+  box.replaceChildren();
+  if(!filtered.length){box.append(ui("p",lang("No links in this view.","В этом режиме ссылок нет."),"small"));return}
+  let cursor=0;
+  function more(){
+    const group=document.createDocumentFragment();
+    const finish=Math.min(cursor+60,filtered.length);
+    for(;cursor<finish;cursor++){
+      const c=filtered[cursor];
+      const b=symbolButton(to(c),"");
+      b.append(ui("span",rows[to(c)][0]),ui("b",tag(c),"ref"));
+      b.title=titles[c%4];
+      group.append(b);
+    }
+    box.append(group);
+    if(cursor<filtered.length){
+      const next=btn(lang("Show more","Ещё связи"),()=>{next.remove();more()});box.append(next);
+    }
+  }
+  more();box.scrollTop=0;
+}
+const panels=[
+ ["EdenSix.lower","§§ 5–8","Lower bound","Нижняя граница","144 cases · 147 rectangles","144 случая · 147 прямоугольников"],
+ ["EdenSix.upper","§§ 9–14","Upper bound","Верхняя граница","2,486 triples · 171 shared matrices","2 486 троек · 171 общая матрица"],
+ ["EdenSix.million","§§ 15–16","One million steps","Миллион шагов","Two joint windows on one field","Два совместных окна на одном поле"],
+ ["EdenSix.effective","§ 17","Convergence","Сходимость","An explicit accuracy guarantee","Явная оценка точности"]
+];
+function branches(){
+  const box=$("branches");box.replaceChildren();
+  for(const [sym,section,en,ru,a,b]of panels) {
+    const id=idOf.get(sym);
+    const choice=symbolButton(id,"");choice.className="branch";choice.disabled=!present(id);
+    choice.append(ui("small",section),ui("strong",lang(en,ru)),ui("span",lang(a,b)));
+    box.append(choice);
+  }
+}
+function noteFor(sym) {
+  const p=lang("Rate-one exponential passage times, one independent draw per undirected edge.",
+    "По одному независимому весу Exp(1) на каждое неориентированное ребро.");
+  const messages={
+    "EdenSix.common":[lang("One deterministic constant","Одна детерминированная константа"),
+      p+" "+lang("This result combines the two bounds, almost sure and L¹ convergence, the finite windows and the rational approximation procedure.",
+      "Здесь объединены обе границы, сходимость почти наверное и в L¹, конечные окна и рациональное приближение.")],
+    "EdenSix.bounds":[lang("Two exact endpoints","Две точные границы"),lang("The lower endpoint and the reciprocal rate in the header are both inclusive.","Обе границы в заголовке включены в интервал.")],
+    "EdenSix.strict":[lang("A strict interval","Строгий интервал"),lang("0.40143 < μ(e₁) < 0.408987271516. Use the exact fractions above for the tighter statement.","0,40143 < μ(e₁) < 0,408987271516. Более точные границы даны дробями вверху.")],
+    "EdenSix.original_request":[lang("The starting goal","Исходная цель"),lang("The stronger lower bound implies 0.401401002706 < μ(e₁). The upper number is unchanged.","Более сильная нижняя оценка даёт 0,401401002706 < μ(e₁). Верхняя граница остаётся той же.")],
+    "EdenSix.axial":[lang("Theorem 1","Теорема 1"),p+" "+lang("The reciprocal is the axial growth speed.","Обратная величина задаёт скорость роста вдоль оси.")],
+    "EdenSix.lower":[lang("Wall with two gaps","Стена с двумя пробелами"),
+      lang("A four-mark row law and 172 lazy steps give μ ≥ 401430268786/10¹². The local tests enter through EdenSix.covered.",
+      "Четыре метки и 172 шага ленивого блуждания дают μ ≥ 401430268786/10¹². Все локальные проверки входят через EdenSix.covered.")],
+    "EdenSix.upper":[lang("Eleven masks, witness by s-d-h","Одиннадцать масок, данные s-d-h"),
+      lang("The proof uses the rate from #1184. It sets the three oriented payments to zero, keeps both rim terms and verifies the signs anew.",
+      "Использована скорость из №1184. Три ориентированные поправки обнулены, обе краевые сохранены, знаки доказаны заново.")],
+    "EdenSix.million":[lang("Theorem 2","Теорема 2"),
+      lang("401430.268786 ≤ E Tₙ < 413032.55. Both line and point are in [397200, 416200] with failure at most 10⁻⁵ and in [391000, 423400] with failure at most 10⁻⁵⁵.",
+      "401430,268786 ≤ E Tₙ < 413032,55. Прямая и точка вместе лежат в [397200, 416200] с вероятностью неудачи ≤ 10⁻⁵ и в [391000, 423400] с вероятностью неудачи ≤ 10⁻⁵⁵.")],
+    "EdenSix.effective":[lang("Theorem 3","Теорема 3"),
+      lang("When L ≥ 16(r + 1)4ʳ the exact finite rectangle price is at most 2⁻ʳ above μ. This is a separate family of computations.",
+      "При L ≥ 16(r + 1)4ʳ точная цена конечного прямоугольника превосходит μ не более чем на 2⁻ʳ. Это отдельное семейство вычислений.")],
+    "EdenSix.converges":[lang("Deterministic limit","Детерминированный предел"),
+      lang("The full rectangle prices converge. The two row certificates are finite witnesses.","К μ сходятся цены полных прямоугольников. Два сертификата на строках дают конечные оценки.")],
+    "EdenTri.LazyHeat.fixed_start":[lang("Equation (15)","Формула (15)"),
+      lang("For a wall of 31,496,581,531 rows the initial price is at most 187887.","Для стены из 31 496 581 531 строки начальная цена не превосходит 187887.")],
+    "EdenBands.Local.unit_price":[lang("Vertical steps","Вертикальные шаги"),
+      lang("Compare three routes on seven distinct edges to obtain a mean cost at most 65/81.","Сравнение трёх маршрутов на семи разных рёбрах даёт среднюю цену не выше 65/81.")]
+  };
+  return messages[sym];
+}
+function draw(){
+  if(!cache)cache=pathTree($("proofOnly").checked);
+  const [sym,m,k]=rows[current], [module,hash,length,foreign,checks]=mods[m];
+  document.title="Eden · v6 · "+sym;
+  put("symbol",sym);
+  put("kind",db.labels[k].toUpperCase()+"  /  "+module);
+  put("loc","src/"+module.replaceAll(".","/")+".lean · "+fmt(length)+" "+lang("bytes","байт")+" · "+fmt(checks)+" × #print axioms");
+  const base=sym.replace(/\.eq_[0-9]+$/,"");
+  if(base!==sym&&idOf.has(base)&&rows[idOf.get(base)][1]!==m){
+    const line=ui("div",lang("Equation theorem. Base definition in ","Теорема уравнения. Определение в ")+mods[rows[idOf.get(base)][1]][0]+"  ");
+    line.append(symbolButton(idOf.get(base),base));$("loc").append(line);
+  }
+  const hits=noteFor(sym);
+  $("facts").hidden=!hits;
+  if(hits)$("facts").replaceChildren(ui("strong",hits[0]),ui("p",hits[1],"small"));
+  const steps=route(current);
+  const where=$("path");where.replaceChildren();
+  for(const [i,node]of steps.entries()){
+    if(i)where.append(ui("span","→"));
+    const full=rows[node][0], label=full.length>30?full.split(".").slice(-2).join("."):full;
+    const b=symbolButton(node,label);b.title=full;
+    where.append(b);
+  }
+  put("pathHint",steps.length===1?lang("This is a starting declaration of the trace.","Это одна из начальных деклараций трассы."):!steps.length?lang("Only referenced outside the selected edge types. Clear the filter to see the full route.",
+    "При этом фильтре пути нет. Снимите фильтр для полного маршрута."):
+    (steps[0]===home?lang("Path from the joint theorem","Путь от общей теоремы"):
+    lang("Path from another inspected root","Путь от другого проверенного корня"))+" · "+fmt(steps.length-1)+" "+lang("links","связей"));
+  const exact=db.printed[current];
+  $("printed").hidden=!exact;
+  put("type",exact?exact[0]:"");
+  put("dependenciesOf",exact?lang("Axioms used","Использованные аксиомы")+" · "+exact[1].join(", "):"");
+  put("hash","SHA-256  "+hash);
+  let code=db.sources[m];
+  if(code===undefined)code=foreign?lang("Read this file after source reconstruction. See rebuild/ATTRIBUTION.md.",
+      "Откройте этот файл после восстановления исходников. См. rebuild/ATTRIBUTION.md."):
+      lang("Read the source in the proof archive at the path above.","Откройте файл по указанному пути в архиве доказательства.");
+  put("source",code);
+  showEdges("uses","numOut",outgoing(current));
+  showEdges("users","numIn",incoming[current]);
+  $("roots").value=String(current);
+  if($("roots").selectedIndex<0)$("roots").value="";
+  branches();
+  for(const t of $("results").children)t.setAttribute("aria-current",String(t.textContent===sym));
+  for(const t of $("goto").children)t.setAttribute("aria-current",String(t.textContent===sym));
+}
+function search() {
+  clearTimeout(queryTimer);
+  const query=$("query").value.toLowerCase().trim(),box=$("results");
+  box.replaceChildren();
+  if(!query){put("hint",lang("Search all recorded local names.","Поиск по всем локальным именам."));return}
+  const found=[[],[],[],[]];
+  let count=0;
+  for(let i=0;i<n;i++){
+    let priority=-1;
+    if(norm[i]===query)priority=0;
+    else if(norm[i].startsWith(query))priority=1;
+    else if(norm[i].includes(query))priority=2;
+    else if(moduleNames[rows[i][1]].includes(query))priority=3;
+    if(priority<0)continue;
+    count++;
+    if(found[priority].length<36)found[priority].push(i);
+  }
+  const list=found.flat().slice(0,36);
+  for(const i of list)box.append(symbolButton(i));
+  put("hint",count?lang("Showing ","Показано ")+fmt(list.length)+lang(" of "," из ")+fmt(count):
+    lang("No match in the trace.","В трассе совпадений нет."));
+}
+function options(el,max,lo=0){
+  const current=Number(el.value)||0;
+  fill(el,Array.from({length:max-lo+1},(_,i)=>[i+lo,String(i+lo)]),Math.min(max,Math.max(current,lo)));
+}
+function numerical() {
+  const up=$("side").value==="upper";
+  options($("gap"),up?20:16);
+  const gap=Number($("gap").value);
+  options($("left"),up?10:(gap===16?0:2));
+  const u=Number($("left").value);
+  options($("right"),up?10:2,gap===0?u:0);
+  const v=Number($("right").value);
+  const test=(up?db.upper:db.lower).filter(r=>r[0]===gap&&r[1]===u&&r[2]===v);
+  const block=$("goto");block.replaceChildren();
+  if(!test.length){
+    put("notice",lang("Outside this sample.","Вне этой пробы."));put("branchinfo","");return;
+  }
+  const links=new Set();
+  if(up){
+    const [,,,key,k,e,proof]=test[0];
+    links.add(key);links.add(proof);
+    const masks=[8,9,10,11,12,13,14,15,0,4,6];
+    put("notice",lang("Vacancy masks ","Маски пропусков ")+masks[u]+" / "+masks[v]+
+      " · "+(k===171?lang("zero matrix","нулевая матрица"):lang("class ","класс ")+k+" · e = "+e));
+    put("branchinfo",lang("The first link is the physical comparison. The second is the projected matrix proof.",
+      "Первая ссылка ведёт к сравнению с физическим процессом, вторая — к доказательству для матрицы."));
+  }else{
+    let rays=0,total=0,blocks=0;
+    for(const r of test){
+      links.add(r[4]);links.add(r[5]);links.add(r[6]);
+      rays+=r[7];blocks+=r[9];
+      total+=(r[11]+r[13])*(r[12]+r[14]);
+    }
+    put("notice",fmt(test.length)+lang(" rectangle(s)"," прямоуг.")+" · "+fmt(rays)+lang(" vectors"," вект.")+" · "+fmt(blocks)+lang(" blocks"," блоков"));
+    put("branchinfo",lang("With repetitions, ","С повторами охвачено ")+fmt(total)+lang(" pairs. See the independent sign report for counts."," пар. Количество сверено с отчётом проверки знаков.")+
+      (test.length>1?lang(" Both exterior choices are needed."," Нужны оба выбора внешней строки."):""));
+  }
+  for(const i of links)block.append(symbolButton(i));
+}
+function labels(){
+  document.documentElement.lang=russian?"ru":"en";
+  put("language",lang("Русский","English"));
+  put("title",lang("Axial first-passage time","Время прохождения вдоль оси"));
+  put("subtitle",lang("Follow the proofs of the three theorems on the square lattice. Explore the same declarations used by the Lean kernel.",
+    "Три теоремы для квадратной решётки. Здесь можно проследить связи между декларациями, проверенными ядром Lean."));
+  $("preview").hidden=!db.partial;
+  put("preview",lang("PARTIAL TRACE · internal test only","НЕПОЛНАЯ ТРАССА · внутренний тест"));
+  $("stats").replaceChildren();
+  for(const [amount,label]of [[db.totalModules,lang("build inputs","исходных модулей")],
+    [mods.length,lang("modules in trace","модулей в трассе")],
+    [rows.length,lang("declarations","деклараций")],
+    [db.edges,lang("direct links","прямых связей")]]){
+    const div=ui("div");div.append(ui("b",fmt(amount)),label);$("stats").append(div);
+  }
+  const uiLabels={
+    navTitle:["Explore","Навигация"],rootsLabel:["Entry points","Отправные точки"],
+    queryLabel:["Declaration or module","Декларация или модуль"],numTitle:["Finite checks","Конечные проверки"],
+    numbers:["Choose the gap and the two row indices. At equal heights the smaller index comes first.",
+      "Выберите разность высот и два индекса строк. При равных высотах меньший индекс идёт первым."],
+    gapLabel:["Gap","Разность"],leftLabel:["Left","Слева"],rightLabel:["Right","Справа"],
+    home:["Joint theorem","Общая теорема"],pathTitle:["Dependency path","Путь зависимости"],
+    typeTitle:["Exact Lean type and axioms","Точный тип Lean и аксиомы"],
+    modeName:["Proof bodies only","Только тела"],read:["Source and checksum","Исходник и контрольная сумма"],
+    dependencies:["Uses","Использует"],dependents:["Used by","Где используется"],
+    how:["Reading the trace","Как читать трассу"],
+    key:["V marks a reference in the value, T in the type, B in both and S in structural information. The default view follows V and B. An edge records syntactic use, which can include an implicit argument. It does not establish logical necessity.",
+      "V означает ссылку в теле, T — в типе, B — в обоих, S — в структурных данных. По умолчанию показаны V и B. Ссылка может быть неявным аргументом. По ней нельзя судить о логической необходимости леммы."],
+    model:["The trace includes separate diagnostic roots. Embedded excerpts are complete selected source files. All other records give a path and the SHA-256 of the source used for compilation.",
+      "В трассу включены самостоятельные контрольные примеры. Для выбранных модулей встроены целые файлы. Для остальных указаны путь и SHA-256 именно того исходника, который компилировался."],
+    origin:["Scope and reproduction","Границы проверки и воспроизведение"],
+    meaning:["The upper rate and original witness are due to s-d-h in Left to Solve #1184. The lower construction and the verification of the adapted upper witness are part of Anton Standrik’s v6 work with OpenAI Codex and OpenResearch.",
+      "Скорость и исходное верхнее свидетельство принадлежат s-d-h, Left to Solve №1184. Нижнее построение и верификация изменённого верхнего свидетельства входят в v6 Антона Стандрика при участии OpenAI Codex и OpenResearch."],
+    rebuild:["Use the proof archive to verify the statements and replay ArticleV6. This offline reader displays the local trace. Mathlib and other external libraries are excluded from the counts.",
+      "Воспроизведение ArticleV6 и проверка формулировок описаны в архиве Lean. Карта показывает локальную трассу. Mathlib и другие внешние библиотеки в счётчики не входят."]
+  };
+  for(const [id,pair] of Object.entries(uiLabels))put(id,lang(...pair));
+  fill($("roots"),[["",lang("Select a result","Выберите результат")],
+    ...db.choices.map(([id,en,ru,section])=>[id,"§ "+section+"  ·  "+lang(en,ru)])],current);
+  fill($("side"),[["lower",lang("Lower bound","Нижняя граница")],["upper",lang("Upper bound","Верхняя граница")]],$("side").value||"lower");
+  put("digest","proof.tsv · SHA-256 "+db.digest);
+  numerical(); search();
+}
+$("roots").addEventListener("change",event=>{if(event.target.value!=="")jump(Number(event.target.value))});
+$("language").addEventListener("click",()=>{russian=!russian;labels();jump(current,false)});
+$("home").addEventListener("click",()=>jump(home,false));
+$("proofOnly").addEventListener("change",()=>{cache=null;draw()});
+for(const id of ["side","gap","left","right"])$(id).addEventListener("change",numerical);
+$("query").addEventListener("input",()=>{clearTimeout(queryTimer);queryTimer=setTimeout(search,130)});
+$("query").addEventListener("keydown",e=>{
+  if(e.key==="Enter"){e.preventDefault();search();$("results").firstElementChild?.click()}
+  if(e.key==="Escape"){$("query").value="";search()}
+});
+window.addEventListener("hashchange",address);
+labels();address();
+</script>
+</body></html>

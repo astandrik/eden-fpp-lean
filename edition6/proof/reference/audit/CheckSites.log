@@ -1,0 +1,13 @@
+V6Interpretation.infimum :
+  EdenAxis.mu = sInf {z | ∃ n, 0 < n ∧ z = (∫ (w : IndependentAxis.Field), passage n w ∂law) / ↑n}
+V6Interpretation.growth :
+  ∀ᵐ (w : IndependentAxis.Field) ∂law,
+    (∀ (t : ℝ), {n | passage n w ≤ t}.Finite) ∧
+      (∀ᶠ (t : ℝ) in atTop, IsGreatest {n | passage n w ≤ t} (V6Interpretation.lastSite (fun n => passage n w) t)) ∧
+        Tendsto (fun t => ↑(V6Interpretation.lastSite (fun n => passage n w) t) / t) atTop (𝓝 (1 / EdenAxis.mu))
+'V6Interpretation.mean_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6Interpretation.infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6Interpretation.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6Interpretation.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6Interpretation.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V6Interpretation.growth' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+EdenUpperReview.exact_price : EdenAxis.mu ≤ 100000000000000000 / 244506386786418781
+EdenUpperReview.exact_limit :
+  ∃! c,
+    c ≤ 100000000000000000 / 244506386786418781 ∧
+      c < 408987271516 / 1000000000000 ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+            Filter.Tendsto (fun n => IndependentAxis.passage n w / ↑n) Filter.atTop (nhds c)) ∧
+          (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.passage n w / ↑n) IndependentAxis.law) ∧
+            Filter.Tendsto
+              (fun n => ∫ (w : IndependentAxis.Field), |IndependentAxis.passage n w / ↑n - c| ∂IndependentAxis.law)
+              Filter.atTop (nhds 0)
+'EdenUpperReview.exact_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenUpperReview.exact_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

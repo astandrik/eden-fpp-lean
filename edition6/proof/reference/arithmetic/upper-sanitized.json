@@ -1,0 +1,129 @@
+{
+ "archive": "b9db5fa58717fc543185ca23cfa6010f7b5a56ef35e3040607f383d5f84b8737",
+ "compiler": "Apple clang version 17.0.0 (clang-1700.3.19.1)",
+ "flags": [
+  "-std=c++20",
+  "-fPIC",
+  "-shared",
+  "-O3",
+  "-Wall",
+  "-Wextra",
+  "-Werror",
+  "-fsanitize=undefined",
+  "-fno-sanitize-recover=all"
+ ],
+ "records": {
+  "assemble": {
+   "cpu": 2.114,
+   "exit": 0,
+   "log": "3f18a5afd9d2c3786723f1889a962b606e6e22eda299928e92404f1806b69b52",
+   "rss_bytes": 27099136,
+   "wall": 2.185
+  },
+  "buffers": {
+   "cpu": 0.029,
+   "exit": 0,
+   "log": "d415cd12f0b68e048a5d0832522d089a161352c8042c48bda45849cfe308c1aa",
+   "rss_bytes": 22003712,
+   "wall": 0.033
+  },
+  "collect": {
+   "cpu": 3.209,
+   "exit": 0,
+   "log": "57b0fb93d97cf46ae5e9094197593452c40ca8233af782797deb3605ef2bc0d3",
+   "rss_bytes": 26542080,
+   "wall": 4.047
+  },
+  "combine": {
+   "cpu": 0.207,
+   "exit": 0,
+   "log": "f8f26da5af491e4b8ea88146cdbeefb79eacfb096fd8b32a1b6e0b2f1f72f732",
+   "rss_bytes": 28950528,
+   "wall": 0.442
+  },
+  "compile-forest": {
+   "cpu": 0.596,
+   "exit": 0,
+   "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "rss_bytes": 138919936,
+   "wall": 0.586
+  },
+  "compile-price": {
+   "cpu": 0.48,
+   "exit": 0,
+   "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "rss_bytes": 125681664,
+   "wall": 0.548
+  },
+  "compile-proof_check": {
+   "cpu": 0.481,
+   "exit": 0,
+   "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "rss_bytes": 137150464,
+   "wall": 0.473
+  },
+  "control": {
+   "cpu": 2.919,
+   "exit": 0,
+   "log": "fd0a214e4a353f867e42a42fa1908a6e2df163f4854b64317237cf4bf0c11c3c",
+   "rss_bytes": 104071168,
+   "wall": 3.667
+  },
+  "initial": {
+   "cpu": 0.055,
+   "exit": 0,
+   "log": "ade7f797f209c920e590f6315ab8bcf372af3f7e73464ee1abc635c86dab3ee6",
+   "rss_bytes": 19988480,
+   "wall": 0.061
+  },
+  "inspection": {
+   "cpu": 0.288,
+   "exit": 0,
+   "log": "ee69404ea3a629abff57354587be4b067f3f0c7851922a15f018059fee53ebd0",
+   "rss_bytes": 24936448,
+   "wall": 0.474
+  },
+  "rays": {
+   "cpu": 21.233,
+   "exit": 0,
+   "log": "7207f90e812054bcf06db5cd16a6b983da34a1d3acc665b5a9d64ebb992c7038",
+   "rss_bytes": 47448064,
+   "wall": 22.485
+  },
+  "regression": {
+   "cpu": 1.608,
+   "exit": 0,
+   "log": "a636f5f3fec6421c20e2759d151adfce0931604dd16723e1da2965f9876d3c32",
+   "rss_bytes": 111575040,
+   "wall": 1.644
+  },
+  "signs": {
+   "cpu": 1522.183,
+   "exit": 0,
+   "log": "612a958fc15f54294a23b7560843f1b82db84a7c2c1c4741b7e3455f5207c195",
+   "rss_bytes": 311951360,
+   "wall": 1630.644
+  },
+  "small": {
+   "cpu": 6.798,
+   "exit": 0,
+   "log": "3646885b0172b29f666872194eeb3960ec561c463700c9540f3b8a8a524466dc",
+   "rss_bytes": 284999680,
+   "wall": 6.908
+  },
+  "surveyA": {
+   "cpu": 1111.371,
+   "exit": 0,
+   "log": "55d0e7e15a4454f507feacb6b4505a595104a3bb7bda58f78e90d0cfef820aff",
+   "rss_bytes": 230686720,
+   "wall": 1142.769
+  }
+ },
+ "summary": [
+  "portable full 2486 b30e28946fc707471e6ef3a80f05bbb9a9822f8c42827e3c3f81e24d6395a358",
+  "portable survey 2486 90c4758c3f1626a42e1cc93339a717d6355d0172ff818c45fc558f47757e3d20",
+  "PASS: all 2,486 original blocks, all 2,486 zero-bond blocks and the 171 shared classes.",
+  "The numerical price is 100000000000000000 / 244506386786418781.",
+  "This does not run Lean or establish the separate physical comparison."
+ ]
+}
