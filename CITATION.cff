@@ -2,10 +2,12 @@ cff-version: 1.2.0
 message: >-
   Cite this software for the version 6 proof and numerical checks.
   Cite the associated preprint for the mathematical results.
-  The Zenodo reference below is for version 3 only.
+  The software DOI identifies version 6. The older release is listed under references.
 type: software
 title: "Certified bounds for exponential first-passage percolation - Lean 4 proofs and numerical certificates"
 version: "eden-kernel-v6"
+doi: "10.5281/zenodo.25464297"
+date-released: "2026-12-19"
 authors:
   - family-names: Standrik
     given-names: Anton

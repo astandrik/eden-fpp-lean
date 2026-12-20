@@ -4,6 +4,8 @@ Anton Standrik · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.eden-fpp
 
 ## Version 6
 
+[Software archive on Zenodo](https://doi.org/10.5281/zenodo.25464297) · DOI `10.5281/zenodo.25464297`
+
 Give each undirected nearest-neighbor edge of the square lattice an independent rate-one exponential weight. The limiting time per unit distance along a coordinate axis satisfies
 
 $$
