@@ -1,17 +1,17 @@
 cff-version: 1.2.0
 message: >-
-  Cite this software for the version 5 proof and numerical checks.
+  Cite this software for the version 6 proof and numerical checks.
   Cite the associated preprint for the mathematical results.
   The Zenodo reference below is for version 3 only.
 type: software
 title: "Certified bounds for exponential first-passage percolation - Lean 4 proofs and numerical certificates"
-version: "eden-kernel-v5"
+version: "eden-kernel-v6"
 authors:
   - family-names: Standrik
     given-names: Anton
     orcid: "https://orcid.org/0009-0004-3091-4951"
 repository-code: "https://github.com/astandrik/eden-fpp-lean"
-url: "https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v5"
+url: "https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v6"
 abstract: >-
   Lean 4 proof of the axial time constant bounds and finite-distance estimates
   for exponential first-passage percolation on the undirected square lattice.
@@ -27,10 +27,10 @@ references:
         given-names: Anton
         orcid: "https://orcid.org/0009-0004-3091-4951"
     journal: "alphaXiv (AI Track preprint)"
-    version: "5"
+    version: "6"
     year: 2026
     doi: "10.83249/7p4k-9p26"
-    url: "https://www.alphaxiv.org/abs/2612.eden-fpp-leanv5"
+    url: "https://www.alphaxiv.org/abs/2612.eden-fpp-leanv6"
   - type: software
     title: "Certified bounds for exponential first-passage percolation — Lean 4 proofs and numerical certificates"
     authors:

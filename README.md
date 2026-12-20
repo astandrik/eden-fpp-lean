@@ -2,20 +2,23 @@
 
 Anton Standrik · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.eden-fpp-lean) · [Preprint DOI](https://doi.org/10.83249/7p4k-9p26)
 
-## Version 5
+## Version 6
 
-For independent rate-one exponential weights on undirected nearest-neighbor edges of the square lattice, the deterministic axial time constant satisfies
+Give each undirected nearest-neighbor edge of the square lattice an independent rate-one exponential weight. The limiting time per unit distance along a coordinate axis satisfies
 
 $$
-0.400234241705 < \mu(e_1) \le \frac{10^{28}}{24395186016480318590202839368} < 0.409916939894.
+0.401430268786 \le \mu(e_1) \le \frac{10^{17}}{244506386786418781} < 0.408987271516.
 $$
 
-[Download the paper and proof kits](https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v5) · [Version 5 guide](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v5/edition5/README.md) · [Lean statements](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v5/edition5/proof/src/ArticleV5.lean) · [Verification](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v5/edition5/proof/Verification.md)
+[Download the paper and proof kits](https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v6) · [Version 6 guide](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v6/edition6/README.md) · [Lean statements](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v6/edition6/proof/src/ArticleV6.lean) · [Verification](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v6/edition6/proof/reference/README.md)
 
-The lower bound formalizes and sharpens the G01 estimate from version 4. The new upper witness is due to lettuceclashroyale-dev. The proof includes almost-sure and mean convergence, two joint probability estimates and a rational approximation method. For the commands and external source archive, use the version 5 guide above.
+The lower bound accounts for two possible gaps behind the leader of each row. The upper bound is due to [s-d-h](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1184). The Lean proof verifies a modified witness that omits three auxiliary arrays. At a distance of one million steps, the passage times to the line and to the axial point both lie in $[397200, 416200]$ with probability at least $0.99999$.
+
+For the exact statements, reproduction steps and sources, see the [version 6 guide](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v6/edition6/README.md) and [credits](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v6/edition6/proof/SOURCES.md).
 
 ## Earlier releases
 
+- [Version 5](https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v5) proved $0.400234241705 < \mu(e_1) < 0.409916939894$ in Lean. The upper witness is due to lettuceclashroyale-dev. [Version 5 guide](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v5/edition5/README.md).
 - [Version 4](https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v4) proved $0.40<\mu(e_1)<0.41$ in Lean.
 - [Version 3 guide](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v3/edition3/README.md) and [its three proof packages on Zenodo](https://doi.org/10.5281/zenodo.25305549).
 
