@@ -1,0 +1,17 @@
+import W7BitsGoal
+
+set_option autoImplicit false
+set_option maxRecDepth 60000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 22000000
+namespace Serial1329.Grid
+open Signed1329.Layout
+
+theorem key03_02_08 : run 3 2 8 = true := by decide +kernel
+theorem key03_02_09 : run 3 2 9 = true := by decide +kernel
+theorem key03_02_10 : run 3 2 10 = true := by decide +kernel
+
+#print axioms Serial1329.Grid.key03_02_08
+#print axioms Serial1329.Grid.key03_02_09
+#print axioms Serial1329.Grid.key03_02_10
+end Serial1329.Grid

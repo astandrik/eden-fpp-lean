@@ -1,0 +1,18 @@
+{
+ "applied": 1363,
+ "body_controls": 5,
+ "declarations": 1366,
+ "edges": 7779,
+ "generic": 1267,
+ "modules": 66,
+ "roots": [
+  "Scheduled7.forty_one",
+  "Scheduled7.without_inputs",
+  "Scheduled7.twenty_three",
+  "Scheduled7.readings",
+  "Scheduled7.table_ok",
+  "Scheduled7.first_both",
+  "Scheduled7.one_probability"
+ ],
+ "standalone": 1268
+}

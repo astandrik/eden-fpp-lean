@@ -1,0 +1,66 @@
+{
+ "answers": [
+  [
+   "V7Front.inside",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Front.origin",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Front.price",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Front.inverse",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Front.spatial",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.104036,
+ "elapsed_ns": 4559780500,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "94edf0e0a9a38d9445a30fd9c223d11dbaef9c232de7c0abcad6076d26ec136c",
+ "name": "FrontRate7",
+ "outputs": {
+  "FrontRate7.olean": "9ab49fae1187b9ec3f0c2aab8918b7bea7d8cdecb748552ee21d0eff796f7a06"
+ },
+ "rss_bytes": 3112173568,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 4.5597805,
+ "source": "81c5394a545b6e5cba93ee0fcdb2c253a4e9733ffb54606e38090b025d839789",
+ "start": "2026-12-28T08:30:45+00:00",
+ "stop": "2026-12-28T08:30:50+00:00",
+ "uses": {
+  "DistanceTheorem": "2ee51dc1bf2ed8eaae842c67a35caa5e436c61d858d581dbb730315c6b01a946"
+ }
+}

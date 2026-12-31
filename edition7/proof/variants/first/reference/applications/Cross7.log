@@ -1,0 +1,6 @@
+V7Front.grid : ∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law, V7Front.Grid w
+'V7Front.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.strictly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.on_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

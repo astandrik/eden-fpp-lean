@@ -1,0 +1,101 @@
+{
+ "ContactSplit7": {
+  "expected": [
+   "Port7.Extend.small_ok",
+   "Port7.Extend.large_ok",
+   "Port7.Extend.split_optima",
+   "Port7.Extend.positive",
+   "Port7.Extend.dual_eq",
+   "Port7.Extend.mandatory",
+   "Port7.Extend.failure",
+   "Port7.Extend.unchanged_before"
+  ],
+  "imports": [
+   "ExtraBound7"
+  ],
+  "sha": "ec69dbd6820dade1f7c92b43fcdfefaef60f6420302ae99a1183550898483d5b"
+ },
+ "ExtraBound7": {
+  "expected": [
+   "Port7.Extend.Small.identity",
+   "Port7.Extend.Small.ceiling",
+   "Port7.Extend.Small.derive",
+   "Port7.Extend.Large.identity",
+   "Port7.Extend.Large.ceiling",
+   "Port7.Extend.Large.derive",
+   "Port7.Extend.lengths",
+   "Port7.Extend.low_cardinality",
+   "Port7.Extend.full_list",
+   "Port7.Extend.physical",
+   "Port7.Extend.speed",
+   "Port7.Extend.threshold",
+   "Port7.Extend.strictly_optimistic",
+   "Port7.Extend.one_failure"
+  ],
+  "imports": [
+   "ExtraCell17",
+   "ExtraCell18",
+   "ExtraCell19"
+  ],
+  "sha": "9451ec32d3d93a6746024520d1dbe64f24adf2b7017f0f0d98eae6871ed0c414"
+ },
+ "ExtraCell17": {
+  "expected": [
+   "Port7.Extend.window17",
+   "Port7.Extend.table17",
+   "Port7.Extend.use17"
+  ],
+  "imports": [
+   "ExtraGates7"
+  ],
+  "sha": "edc8a1392d8538cefff30adeeac83b59495ebccc58da3533e2372680569d7d25"
+ },
+ "ExtraCell18": {
+  "expected": [
+   "Port7.Extend.window18",
+   "Port7.Extend.table18",
+   "Port7.Extend.use18"
+  ],
+  "imports": [
+   "ExtraGates7"
+  ],
+  "sha": "d84c510ded64adaf373898b04a0f20274e240d9933e8f6de4b2bd5d014e7be62"
+ },
+ "ExtraCell19": {
+  "expected": [
+   "Port7.Extend.window19",
+   "Port7.Extend.table19",
+   "Port7.Extend.use19"
+  ],
+  "imports": [
+   "ExtraGates7"
+  ],
+  "sha": "0a435f07c7de25392b5703589faf3610335541028fb08f61ad66d598e854da98"
+ },
+ "ExtraGates7": {
+  "expected": [
+   "ExtraGates7.pass17",
+   "ExtraGates7.pass18",
+   "ExtraGates7.pass19"
+  ],
+  "imports": [
+   "FiveOptima7"
+  ],
+  "sha": "3387d2400146d59ce00676678ed6b3d5c8b7a38577ed7162b3a67208fb8a6f5e"
+ },
+ "ExtraStatement7": {
+  "expected": [
+   "ContactAudit7.geometry_only",
+   "ContactAudit7.unavoidable",
+   "ContactAudit7.contrast",
+   "Port7.Extend.unchanged_before",
+   "Port7.Extend.threshold",
+   "Port7.Extend.mandatory",
+   "Port7.Finite.same_five"
+  ],
+  "imports": [
+   "ContactSplit7"
+  ],
+  "sha": "3945dcc59cc44bb2cf4a9a802783d3cdb89b032941b5461525082a8530efa9c3"
+ }
+}

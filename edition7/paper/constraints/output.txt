@@ -1,0 +1,3 @@
+free integer maximum 80167004812 positive slacks 75 price at positive optimum 10000000000000000/24470911050578799
+box integer maximum 53463793713 positive slacks 99 price at positive optimum 100000000000000000/244709083802576891
+Restricted system checked, including all 199 nearest roundings at the target.

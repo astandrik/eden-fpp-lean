@@ -1,0 +1,80 @@
+ChangedTimes7.lean:5:195: error: Type mismatch
+  V7TimeRead.exact_reading
+has type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+but is expected to have type
+  V7TimeRead.claim (40169171120967 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+ChangedTimes7.lean:6:195: error: Type mismatch
+  V7TimeRead.exact_reading
+has type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+but is expected to have type
+  V7TimeRead.claim (40169170901641 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+ChangedTimes7.lean:7:195: error: Type mismatch
+  V7TimeRead.exact_reading
+has type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+but is expected to have type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903179) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+ChangedTimes7.lean:8:195: error: Type mismatch
+  V7TimeRead.exact_reading
+has type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+but is expected to have type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709069338783178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+ChangedTimes7.lean:9:195: error: Type mismatch
+  V7TimeRead.exact_reading
+has type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+but is expected to have type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709030338783178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+ChangedTimes7.lean:10:195: error: Type mismatch
+  V7TimeRead.exact_reading
+has type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+but is expected to have type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120965) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+ChangedTimes7.lean:11:195: error: Type mismatch
+  V7TimeRead.exact_reading
+has type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+but is expected to have type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) passage line V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+ChangedTimes7.lean:12:195: error: Type mismatch
+  V7TimeRead.exact_reading
+has type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+but is expected to have type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.anyHeight V7TimeRead.axial fun δ => 1 - δ
+ChangedTimes7.lean:13:197: error: Type mismatch
+  V7TimeRead.exact_reading
+has type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+but is expected to have type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ / 2
+ChangedTimes7.lean:14:191: error: Type mismatch
+  V7TimeRead.exact_reading
+has type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.anyHeight fun δ => 1 - δ
+but is expected to have type
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) line passage V7TimeRead.axial V7TimeRead.axial fun δ => 1 - δ

@@ -1,0 +1,3 @@
+'EdenDistance.uniform_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenDistance.varying' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenDistance.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+IntendedFailures.lean:5:2: error: Type mismatch
+  limit j x y z t a h
+has type
+  gain j x y z t ≤ 50223535814
+but is expected to have type
+  gain j x y z t ≤ 50223535813
+IntendedFailures.lean:8:2: error: Type mismatch
+  TrialThree.upper x y z h
+has type
+  x + 2 * y + 4 * z ≤ 42490472687
+but is expected to have type
+  x + 2 * y + 4 * z ≤ 42490472686
+IntendedFailures.lean:11:2: error: Type mismatch
+  CurrentTests.required k
+has type
+  10 ^ 7 * 10 ^ 17 ≤ 4086485 * (244709030338783178 + k) ↔ 53384759182 ≤ k
+but is expected to have type
+  10 ^ 7 * 10 ^ 17 ≤ 4086485 * (244709030338783178 + k) ↔ 53384759181 ≤ k

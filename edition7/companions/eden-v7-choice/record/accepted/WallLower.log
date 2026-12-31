@@ -1,0 +1,20 @@
+EdenWall.scaled_bound {L : ℕ} {F : List ℤ → ℝ} {B : ℝ} (hl : 0 < L) {v eps : ℝ} (hr : 0 < v + (2 * ↑L + 2) * eps / 4)
+  (initial : F (List.replicate (2 * L + 1) 0) ≤ B)
+  (lower : ∀ (hs : List ℤ), hs.length = 2 * L + 1 → (∀ i ∈ hs, 0 ≤ i ∧ i ≤ 2 * ↑L) → ∀ j ∈ hs, ↑j ≤ F hs)
+  (speed :
+    ∀ (hs : List ℤ),
+      hs.length = 2 * L + 1 →
+        (∀ i ∈ hs, 0 ≤ i ∧ i < 2 * ↑L) → 4 * EdenWall.drift F hs ≤ 4 * v + (↑hs.length + 1) * eps) :
+  (2 * ↑L - B) / ((v + (2 * ↑L + 2) * eps / 4) * (2 * ↑L)) ≤ U L
+'EdenWall.progress_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWall.static_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWall.scaled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+EdenWall.proposal (F : List ℤ → ℝ) (initial : F (List.replicate 200000001 0) ≤ 40000)
+  (lower : ∀ (hs : List ℤ), hs.length = 200000001 → (∀ i ∈ hs, 0 ≤ i ∧ i ≤ 200000000) → ∀ j ∈ hs, ↑j ≤ F hs)
+  (speed :
+    ∀ (hs : List ℤ),
+      hs.length = 200000001 →
+        (∀ i ∈ hs, 0 ≤ i ∧ i < 200000000) →
+          4 * EdenWall.drift F hs ≤ 4 * (2558 / 1000) + (↑hs.length + 1) * (1 / 50000000000)) :
+  99980000000 / 255900000001 ≤ U 100000000
+'EdenWall.proposal' depends on axioms: [propext, Classical.choice, Quot.sound]

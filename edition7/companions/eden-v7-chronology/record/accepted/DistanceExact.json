@@ -1,0 +1,59 @@
+{
+ "answers": [
+  [
+   "EdenDistance.baseline",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenDistance.gap_bound",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenDistance.exact_band",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenDistance.explicit_band",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 6.765635,
+ "elapsed_ns": 17247329667,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "6a21904fd2472035ddcd6173bb5836eb82abdd165452fce3865ae8aec2a9de51",
+ "name": "DistanceExact",
+ "outputs": {
+  "DistanceExact.olean": "712e6d787aae25014924dcb05b4dba648c77ca30a9fad166bbfc11cbcb3f17ac"
+ },
+ "rss_bytes": 2899001344,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 17.247329667,
+ "source": "29deb7e64f7860e437546d3008495affe655677b8e5d36d42cb533292bc64fef",
+ "start": "2026-12-28T00:10:59+00:00",
+ "stop": "2026-12-28T00:11:16+00:00",
+ "uses": {
+  "DistanceLimit": "9e1d2bafa78aa400c8d8a44e6ec2858dfae3418fe120796c022afc4beedfe562",
+  "RectExact": "009ad0f4b1a70f74ba8f9a55a11032ee22e4e7b1424b607c5732acee1fc5ea38"
+ }
+}

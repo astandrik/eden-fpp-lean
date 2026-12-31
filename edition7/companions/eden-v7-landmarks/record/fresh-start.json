@@ -1,0 +1,22 @@
+{
+ "binding": {
+  "audit": {
+   "kernel": true,
+   "root": "Landmark7",
+   "source": "2ba16cb30dc354baee210e0cda2e03c6030f2d19e5995ea3175f5f03be34f0ee"
+  },
+  "files": 133,
+  "modules": 117,
+  "objects": "bb42123e82821f081d1e9a126f689c62460517a61fbd6f5ac34976da1eaf25fb",
+  "plan": "2ba16cb30dc354baee210e0cda2e03c6030f2d19e5995ea3175f5f03be34f0ee",
+  "records": "acc91421efcac37427848b1cad653bcefc41fcc800ca7f9ed4d8f42d66b2d01e",
+  "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c"
+ },
+ "command": [
+  "leanchecker",
+  "-v",
+  "--fresh",
+  "Landmark7"
+ ],
+ "when": "2026-12-28T08:32:05+00:00"
+}

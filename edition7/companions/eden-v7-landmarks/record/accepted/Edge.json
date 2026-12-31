@@ -1,0 +1,28 @@
+{
+ "answers": [],
+ "cpu": 4.480607,
+ "elapsed_ns": 5825903666,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "Edge",
+ "outputs": {
+  "Edge.olean": "4f4b952a51dd6e0913bcd8add034fddfa851a7eb61cf2c6db71583d7f714cfc6"
+ },
+ "rss_bytes": 2774548480,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 5.825903666,
+ "source": "224d897cf7c7bfee1eb1dfc6b0c826f954054681109c2f1e1a9efb768878db07",
+ "start": "2026-12-28T08:15:49+00:00",
+ "stop": "2026-12-28T08:15:54+00:00",
+ "uses": {
+  "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorization": "90b38fe0c43a4f4acc6af8e78ded5f022d6219394f26538d83c07a405d092f94",
+  "Gamma": "252bbcce78c71701de7bd4330f69cf41ecd3e11553ce90816c809a6ae56c3a1f"
+ }
+}

@@ -1,0 +1,20 @@
+LimitChanges.lean:5:13: error: Application type mismatch: The argument
+  hs
+has type
+  used x ≤ 5
+but is expected to have type
+  used x ≤ 4
+in the application
+  sparse x h hs
+LimitChanges.lean:8:2: error: Type mismatch
+  sparse x h hs
+has type
+  gain x < 53362391268
+but is expected to have type
+  gain x < 53362391267
+LimitChanges.lean:12:2: error: Type mismatch
+  scalar x h u v y z
+has type
+  gain x < 50354810893
+but is expected to have type
+  gain x < 50354810892

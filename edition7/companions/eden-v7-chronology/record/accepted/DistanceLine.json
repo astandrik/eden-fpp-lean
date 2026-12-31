@@ -1,0 +1,50 @@
+{
+ "answers": [
+  [
+   "EdenDistance.line_ae",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenDistance.line_L1",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenDistance.both_limits",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.65793,
+ "elapsed_ns": 10521130500,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e2ca02836ae951ae299d9a0f977fb55728e2bf6478476b4df07ebba473e12e90",
+ "name": "DistanceLine",
+ "outputs": {
+  "DistanceLine.olean": "c0a30eab739816c051090f5189a3d8cd44415b6a37facc0b148e5b94aae80325"
+ },
+ "rss_bytes": 2980315136,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 10.5211305,
+ "source": "c29e828fd9d59eee59ef7b241b2437d9309060fdb1e4b3a90e2c60a5f79a4db0",
+ "start": "2026-12-28T00:11:16+00:00",
+ "stop": "2026-12-28T00:11:27+00:00",
+ "uses": {
+  "DistanceExact": "fe41d9cad4e66e34d7a6c838cf2a50430e4341b852ea3ce5473e275df89cfe08"
+ }
+}

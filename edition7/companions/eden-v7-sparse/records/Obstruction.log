@@ -1,0 +1,24 @@
+CheckFamily.at_most_four (a b c d e f g h s t u v : Int)
+  (ok :
+    CurrentFamily.tests
+      { x1 := a, x2 := b, x3 := c, x4 := d, x5 := e, x6 := f, x7 := g, x8 := h, x9 := s, x10 := t, x11 := u, x12 := v })
+  (small :
+    CheckFamily.size a + CheckFamily.size b + CheckFamily.size c + CheckFamily.size d + CheckFamily.size e +
+                    CheckFamily.size f +
+                  CheckFamily.size g +
+                CheckFamily.size h +
+              CheckFamily.size s +
+            CheckFamily.size t +
+          CheckFamily.size u +
+        CheckFamily.size v ≤
+      4) :
+  have k := a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h + s + 2 * t + 3 * u + 4 * v;
+  k ≤ 53362391267 ∧ 4086485 * (244709030338783178 + k) < 10 ^ 7 * 10 ^ 17
+CheckFamily.eight (a b c d e f g h : Int)
+  (ok :
+    CurrentFamily.tests
+      { x1 := a, x2 := b, x3 := c, x4 := d, x5 := e, x6 := f, x7 := g, x8 := h, x9 := 0, x10 := 0, x11 := 0,
+        x12 := 0 }) :
+  a + 2 * b + 3 * c + 4 * d + 5 * e + 6 * f + 7 * g + 8 * h ≤ 50354810892
+'CheckFamily.at_most_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheckFamily.eight' depends on axioms: [propext, Classical.choice, Quot.sound]

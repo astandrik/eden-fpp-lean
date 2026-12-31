@@ -1,0 +1,6 @@
+V7Front.without_inputs {δ : ℝ} (hd : 0 < δ) (hd1 : δ ≤ 1) : V7Front.Joint (Real.log 2 / 20) 1 δ
+'V7Front.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.without_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]

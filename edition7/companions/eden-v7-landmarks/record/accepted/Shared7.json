@@ -1,0 +1,66 @@
+{
+ "answers": [
+  [
+   "V7Front.earlier",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Front.later",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Front.nested",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Front.shared",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Front.without_inputs",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 3.938802,
+ "elapsed_ns": 4581167917,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "c455a4e51990c1b31caa0371168d8dff34b5f7f359b2dd5bc967932212695056",
+ "name": "Shared7",
+ "outputs": {
+  "Shared7.olean": "1f4da22cbba85511f5dab9274d2523527eef7ddb1c183dc323096c1bdf0afa96"
+ },
+ "rss_bytes": 3102982144,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 4.581167917,
+ "source": "a6c21f09753007816ee841ba36abcf69a98eb9b6d40d32bd1eb0f969f2a86131",
+ "start": "2026-12-28T08:31:08+00:00",
+ "stop": "2026-12-28T08:31:13+00:00",
+ "uses": {
+  "Cross7": "bed84274095d366cf6bc2c5f4ff91c5b46f714b0aa665c8dddf8b39f1765c976"
+ }
+}

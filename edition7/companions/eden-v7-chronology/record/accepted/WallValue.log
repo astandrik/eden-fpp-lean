@@ -1,0 +1,3 @@
+EdenWall.wall_le_static (L : ℕ) : EdenWall.wallMean L ≤ ∫ (w : EdenAxis.Sample), trip L w ∂EdenAxis.law
+'EdenWall.wall_le_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenWall.stable' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2086 @@
+{
+ "columns": 78868,
+ "entries": {
+  "00000": {
+   "hash": "2570704828f42cd3e9d7846012f2cd137acd0a5c68d85be32e5b003bfebdb848",
+   "stamp": "Q7SStamp00000",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00010": {
+   "hash": "7ca8f26f467663ed2f39afd40be395981bc1968db7f90f1d885c74b27ff98dd7",
+   "stamp": "Q7SStampA00010",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00020": {
+   "hash": "f47df0034253260ab8b38e76272a0dcc76058f406c53bd7878b8f18da9c60bd8",
+   "stamp": "Q7SStampA00020",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00030": {
+   "hash": "3f7ba2490bddb5b199ae355a298b1d3edaf24ce598614c5d2fbba0123f0f5332",
+   "stamp": "Q7SStampA00030",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00110": {
+   "hash": "7e14d99d1a2509f7b464befe2ad8e64f3653497db8a28e9c29d2adb01c003106",
+   "stamp": "Q7SStampA00110",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00111": {
+   "hash": "ed42aacc87a047d04db8fe744b43b53d3106d8170cefffd5afdab57401c43d27",
+   "stamp": "Q7SStampA00111",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00120": {
+   "hash": "a8ef056c3e082ce729ab6895ef4f8ca1d4c9e834ea34b831cb59a9bcded55531",
+   "stamp": "Q7SStampA00120",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00121": {
+   "hash": "a1c11abbff1bd8dd015cb481867d56998ad068618bb63545e900c07a4b64eb11",
+   "stamp": "Q7SStampA00121",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00130": {
+   "hash": "00909bec20b63df913ad02c1f6f3745670a6d200c28436b73f18629ece5a2649",
+   "stamp": "Q7SStampA00130",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00220": {
+   "hash": "1bcfdd71380fbe73181d4acb4674b58cd169eed7db141543a9282b64ee9c68bf",
+   "stamp": "Q7SStampA00220",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00221": {
+   "hash": "b244b634ced12f6e156326f6b8a2f420dd44c62c5bacf4dfff6166b6dfe2fb99",
+   "stamp": "Q7SStampA00221",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00230": {
+   "hash": "f1ffaa123a6de3998310ed27d389e8c040d0a6911dc9bafee1b1ae7740c140eb",
+   "stamp": "Q7SStampA00230",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "00330": {
+   "hash": "cdba22168b3f82d7a229b250a2d642604ec3763f3ab19658bc28c8dbf2adae06",
+   "stamp": "Q7SStampA00330",
+   "widths": {
+    "2": 10,
+    "4": 64
+   }
+  },
+  "01000": {
+   "hash": "143ec8419d09f4310f9a5a6581aae3d8de5d3ac8dd029ab307358b20b21a85ab",
+   "stamp": "Q7SStampA01000",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01010": {
+   "hash": "f8ed03a54587d8393380c3f7528a6591f1ed800f374d22ae11ce5869fa92f750",
+   "stamp": "Q7SStampA01010",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01020": {
+   "hash": "ea61171fb371c8a4828ee7019813e3a9efa1e05dbadf06aa5848605162ac3f1c",
+   "stamp": "Q7SStampA01020",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01030": {
+   "hash": "1f512315f894d739fba470541de6d933a8ae906186cf1e45601b8909cf2c3352",
+   "stamp": "Q7SStampA01030",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01100": {
+   "hash": "bcab15cf9f95d0c665f02e26514669aa53cf937cc086a9b571a06a1fcd482963",
+   "stamp": "Q7SStampA01100",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01110": {
+   "hash": "c1180f933f03979225e2c11ac71d5119be8db4743264f89a00a8a777e0b08436",
+   "stamp": "Q7SStampA01110",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01120": {
+   "hash": "a60dedafe7232f7f7866b3f8220c06071d73502a62c5c501559bec4993240da3",
+   "stamp": "Q7SStampA01120",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01130": {
+   "hash": "d5766bc8a53cf8e8bd43e80b09b1e178ae29a90a3f8dec2697dedcfa49c96f7f",
+   "stamp": "Q7SStampA01130",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01200": {
+   "hash": "3668d8c7dd2a25d6fd5b976d577539485c61a964f1e4ce131276b0105d9274cb",
+   "stamp": "Q7SStampA01200",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01210": {
+   "hash": "2d909456a2055d5cb29133f10b4c78e05f5aca414c75315c1486c412037db9a3",
+   "stamp": "Q7SStampA01210",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01220": {
+   "hash": "6bebb3c42180f37899e571e8a5d72f2778fa2e1e1d698bf8ab7fc986367b84e1",
+   "stamp": "Q7SStampA01220",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01230": {
+   "hash": "7aa328d4d343763ea68a40a9acbc34b39a68715461ee12e04d30aca2f5b95920",
+   "stamp": "Q7SStampA01230",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01300": {
+   "hash": "e121f5315b224e3a77dffd8b7ff97c6560da4255a909a438ead27162ceda1464",
+   "stamp": "Q7SStampA01300",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01310": {
+   "hash": "3e67a56b9bf67404ba103ef7a7d911bb1ad8197ac0e383e9160885adbe24d5cc",
+   "stamp": "Q7SStampA01310",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01320": {
+   "hash": "521c89ecd40100463ad79639da1afec8038f0c017b3240bf45d7efb1dd58b585",
+   "stamp": "Q7SStampA01320",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "01330": {
+   "hash": "9d157e3a7e88183cd56304309167f55a7b0901432debb9f0df7fddf5efd9f166",
+   "stamp": "Q7SStampA01330",
+   "widths": {
+    "2": 12,
+    "4": 64
+   }
+  },
+  "02000": {
+   "hash": "35e13d611e6cb0ae70b3be844e02c64a36c2670adb7d36c6064f206588db7f4b",
+   "stamp": "Q7SStampA02000",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02010": {
+   "hash": "b5ac9b3f661e21b3b25a6e0bc58b481647a052f061fcb54b2f4749a9c3eb7998",
+   "stamp": "Q7SStampA02010",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02020": {
+   "hash": "26c1c14a8b06ab52ecabfbead4fe5c4b39cafaf482351d5237ba9a0ce6354f3b",
+   "stamp": "Q7SStampA02020",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02030": {
+   "hash": "a0b92f60ecc541b502f41d5db833783fcafb04b706eec8b4e17b9edd3667581e",
+   "stamp": "Q7SStampA02030",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02100": {
+   "hash": "7e01e26bce02acc7703eaa0adc0360ee657d2d7bf7514875910ebdc20ecba92a",
+   "stamp": "Q7SStampA02100",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02110": {
+   "hash": "f8a9cad4ac2a12543efe349bee81ea6e0aa8134d2e68a2ba6321ceab7a43a892",
+   "stamp": "Q7SStampA02110",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02120": {
+   "hash": "7044e546e33694c111e0eb69ccc47094808f7e8cd0a2723e0823262aea9c79ee",
+   "stamp": "Q7SStampA02120",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02130": {
+   "hash": "62fb993173ebc02ff85d3f789030ac8fdf691313c1a49e87020c22c7284e7d53",
+   "stamp": "Q7SStampA02130",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02200": {
+   "hash": "f690e446d698f61afa6175c5ed9a9e7b3b1a4109fec9f30d9ef5975a9b1d2696",
+   "stamp": "Q7SStampA02200",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02210": {
+   "hash": "2c3d2b7855d66655c2368932d7f37cb1ef8007c61d05a2ccb4ac9b0d5e0d1f24",
+   "stamp": "Q7SStampA02210",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02220": {
+   "hash": "78ba64c5a1856e046119bb2e6822e8f35e702524c711c873d916f650102f4780",
+   "stamp": "Q7SStampA02220",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02230": {
+   "hash": "90d2697de5b705439cbaf09b92883236c3a37f938d408b4be5e7269eb0b179ef",
+   "stamp": "Q7SStampA02230",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02300": {
+   "hash": "63414c9ce0059d13d08e9db86d355d60627fdf4d48c4267b4168887fe18fc3c9",
+   "stamp": "Q7SStampA02300",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02310": {
+   "hash": "bb055d805186805cf3c61d455b8e213e9abc309921d855de84e44b7e8683f22f",
+   "stamp": "Q7SStampA02310",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02320": {
+   "hash": "9a06b3c152ab7ca4428a04e5d8872539a0aa5a2d5ec43490db1ffab75e6048b3",
+   "stamp": "Q7SStampA02320",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "02330": {
+   "hash": "ad27d0bd93be785933a62b0978125993d0b0447e40af884a211602553921e220",
+   "stamp": "Q7SStampA02330",
+   "widths": {
+    "2": 14,
+    "4": 64
+   }
+  },
+  "03000": {
+   "hash": "8e09e7c5de87b2b6b3fdcd3e71e554ed1543488c0f23e0e69b001cf5854e3dba",
+   "stamp": "Q7SStampA03000",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03010": {
+   "hash": "e337ea58482ce17953bf47b7dc00dc357664b9a31803eb081097df2b55873ea9",
+   "stamp": "Q7SStampA03010",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03020": {
+   "hash": "a65e2fd7fb0107eba074de2ee1570d7eac7db003557dc9c2683ce3c13770e945",
+   "stamp": "Q7SStampA03020",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03030": {
+   "hash": "99a6ec858bce58fff5cbd162e6ee275872178c4fa5c3298954596bb86ad886ba",
+   "stamp": "Q7SStampA03030",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03100": {
+   "hash": "022f9138b7d54943a6ed7b5e284ec9a071166891a678f6a16135e2ee09c8fff0",
+   "stamp": "Q7SStampA03100",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03110": {
+   "hash": "3aa2e48a443b4a93ffea3dac0058a37b43334da6b6c5589da33f1a6f148c26c3",
+   "stamp": "Q7SStampA03110",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03120": {
+   "hash": "8fb746c5d071b323be318191eb21337af3e7441815b4a652b0b74679778288e8",
+   "stamp": "Q7SStampA03120",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03130": {
+   "hash": "10dbd2e4c38305ec2d03dbd4564ca78527061ccd9dd13276f261a2b44a5a4d0e",
+   "stamp": "Q7SStampA03130",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03200": {
+   "hash": "a040b6c4fb0805218afba69bebc648bcbde7b0ce309168788d5aa6a02b85148b",
+   "stamp": "Q7SStampA03200",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03210": {
+   "hash": "627c5a214d3d4327ec1078009fefcb8d8115a8d377e56fa81bb4ede3f3f8d7ee",
+   "stamp": "Q7SStampA03210",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03220": {
+   "hash": "8362c3bd9d8c976823edafaf0cb0edb697a8ce9f20e32b9f07eea4fefba751c6",
+   "stamp": "Q7SStampA03220",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03230": {
+   "hash": "4073a0d4ac8c15e52476362493942397267ef314e260d4f7d63f745bc93284e2",
+   "stamp": "Q7SStampA03230",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03300": {
+   "hash": "f4f2b6ab9329e43560fa173b6d5d1027ee632a26463c3f7f5bc29d464d260635",
+   "stamp": "Q7SStampA03300",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03310": {
+   "hash": "6574b2580322a4bedec696f6b14625719eb819deb34078ceba563000cf74e8e4",
+   "stamp": "Q7SStampA03310",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03320": {
+   "hash": "c83d02632bfc3051964207b57986a3bdf1697983f3e7aded6b187b53861cce1e",
+   "stamp": "Q7SStampA03320",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "03330": {
+   "hash": "90888ba6fcda0219c7d0eac044ca58f814f812c3f15735fc4f703169c5d5e5f8",
+   "stamp": "Q7SStampA03330",
+   "widths": {
+    "2": 16,
+    "4": 64
+   }
+  },
+  "04000": {
+   "hash": "f70e605cbeafcd52f4cc389fd5c17e6a4ea14e03b0a090e222b6db3afb682cea",
+   "stamp": "Q7SStampA04000",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04010": {
+   "hash": "ef3f4253f1b81bb4526ffe5c071abee08004497787eeed9bcbd71c15d002ca31",
+   "stamp": "Q7SStampA04010",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04020": {
+   "hash": "fac8a5f3ddcbd448e1acc036f950b982e8c1072806aa06ce8ffd6bc9f9fd6eb1",
+   "stamp": "Q7SStampA04020",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04030": {
+   "hash": "1d938dfa058fa697a7de285cbec64646a05ba2566b69da2be25d1c66307f52b0",
+   "stamp": "Q7SStampA04030",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04100": {
+   "hash": "de3d910d38aa0202a8ef17cd39d62cdc442621021e7ef98ae7122db597a3d6e5",
+   "stamp": "Q7SStampA04100",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04110": {
+   "hash": "de00fd0fd3097aa31d646ed4b4d0864e24fc7cd64bd261463b50bbb015bdbe03",
+   "stamp": "Q7SStampA04110",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04120": {
+   "hash": "d128a62b8b02715ad598f40653f9fd183af35414a4de0ac3b2d5094550c79435",
+   "stamp": "Q7SStampA04120",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04130": {
+   "hash": "b684abefad8133b48a96b4932743ddd64b55a90e169865296842ffb2fa29048d",
+   "stamp": "Q7SStampA04130",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04200": {
+   "hash": "542f0012c1e12d5166103348365e997a10dd6708d81f49380736f22368eb8fa9",
+   "stamp": "Q7SStampA04200",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04210": {
+   "hash": "23af8a837ffdb523bf4638f91c251cc7225260da51920d5f222f5c819582d213",
+   "stamp": "Q7SStampA04210",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04220": {
+   "hash": "995242d287a71ab3975be357beec8f4e4181e559c6cb9e6653969021dba21a10",
+   "stamp": "Q7SStampA04220",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04230": {
+   "hash": "175d40dbc9a1b8da57f2e8a3ce753230f474c365fb58cb260e40ecdbc7979178",
+   "stamp": "Q7SStampA04230",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04300": {
+   "hash": "2f89e20ba49120f013bfcadb46be30093f9577cc067ca1b39d019d08e46f144a",
+   "stamp": "Q7SStampA04300",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04310": {
+   "hash": "c490b8dd4555103d653052256f98a62fd3182eece97d2e1ecd7be97977e1c63c",
+   "stamp": "Q7SStampA04310",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04320": {
+   "hash": "d0a0fc83dcb74e844168f2ca56f2f5f320af450104f4199b417b267b5d0a8e26",
+   "stamp": "Q7SStampA04320",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "04330": {
+   "hash": "045f2904edb047e2ae5df70102bffb6d0136ca259df94433974e5605e38e739d",
+   "stamp": "Q7SStampA04330",
+   "widths": {
+    "2": 18,
+    "4": 64
+   }
+  },
+  "05000": {
+   "hash": "cfe671ee2d485d30a7ba93996540086fc22b059ccb9419862c897ceb2725205a",
+   "stamp": "Q7SStampA05000",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05010": {
+   "hash": "e6935698f01ea3be6fbf6e7322330d80dd0ed9d43f736e4573509f7a088f4721",
+   "stamp": "Q7SStampA05010",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05020": {
+   "hash": "339a220f6fc5fdc8dac5d219815744d90d1f4b8531ce5c44f402f710163e230f",
+   "stamp": "Q7SStampA05020",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05030": {
+   "hash": "01aa97c5576917854b0d0f425305e32e731432fdea19293dc5fc7998dab52b71",
+   "stamp": "Q7SStampA05030",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05100": {
+   "hash": "5fcd1d5645ce808b8fbb00f729e3583674e8c07dcc4c3340baacb71533e083dc",
+   "stamp": "Q7SStampA05100",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05110": {
+   "hash": "5fad2c55c180311ab0d7c214b76f418a6e08517b2f553b9867ba607d22c41142",
+   "stamp": "Q7SStampA05110",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05120": {
+   "hash": "f87702a5bbabb576b011b4c18353f7d0c096026815984929da48a2508706f260",
+   "stamp": "Q7SStampA05120",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05130": {
+   "hash": "7493b83497fccba1dade90030608cbb6dc4ba83ea65fe9857c209d3144bf9c28",
+   "stamp": "Q7SStampA05130",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05200": {
+   "hash": "81732640478d6017e3add68d2839ab8b64ff9d6a9e089127a6a175bbe5e535ef",
+   "stamp": "Q7SStampA05200",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05210": {
+   "hash": "34306ba976c6e34882144815ce69ae9513e264f0957b3de6eb286bf9b4f71fe7",
+   "stamp": "Q7SStampA05210",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05220": {
+   "hash": "2f4f245883e18d76b9228eb1f20c1b174a75a0f1432292faf7639ac14758abe3",
+   "stamp": "Q7SStampA05220",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05230": {
+   "hash": "c97781c3dd2d764622eda6e20a28d5e696fea61077f05371e35e20440fbf9ed5",
+   "stamp": "Q7SStampA05230",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05300": {
+   "hash": "6002adfa4962f550b134572e3378afb37fd666449dc7b0b0421f9f3d8ff35027",
+   "stamp": "Q7SStampA05300",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05310": {
+   "hash": "575da5b770899296422ca4ea7cc303ea81a4ff26494920d8e30fd121419d50d8",
+   "stamp": "Q7SStampA05310",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05320": {
+   "hash": "501aa4b439a9632b544f38286feebfbdb567aef4fb0ac468c8421a1bac5bad95",
+   "stamp": "Q7SStampA05320",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "05330": {
+   "hash": "79b9741a9fd547daa3acffd7915e1882c389e0dc5b9e20aaf5bc37b0859a2992",
+   "stamp": "Q7SStampA05330",
+   "widths": {
+    "2": 20,
+    "4": 64
+   }
+  },
+  "06000": {
+   "hash": "e0db41c923c350c7ef58b746e661e2c4aab19d9ea44b9ae9c0697da6f0eca57a",
+   "stamp": "Q7SStampA06000",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06010": {
+   "hash": "661fa56a42ea2538490ebce9f63e161b890ff1ee737c03029f1179ea70dce1eb",
+   "stamp": "Q7SStampA06010",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06020": {
+   "hash": "cb3438d28123213d3d4ac936b3c94888dcf6096a90246ee9c6f3e11471372ec4",
+   "stamp": "Q7SStampA06020",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06030": {
+   "hash": "62586adc042045c79d94b85f23d0a2116e9846fbae2b0d64ba9082167362e277",
+   "stamp": "Q7SStampA06030",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06100": {
+   "hash": "d341a3c2ed6d4628e10ee2afe95c7f8edc727d1f7b30ed6076ebf64073f12ced",
+   "stamp": "Q7SStampA06100",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06110": {
+   "hash": "5c6f42f5d4e9d71bfc77f0b901819b103bd096efe077927aa769fd5446006c16",
+   "stamp": "Q7SStampA06110",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06120": {
+   "hash": "ec14aab48094ba5d5c9cb9c595b20d8b524e784a4009802ef4d0e68df0df43d8",
+   "stamp": "Q7SStampA06120",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06130": {
+   "hash": "f6920f3ff17e0a2aa16081aa0421307c6280a9538d56f8e4ee7bf44542bc6163",
+   "stamp": "Q7SStampA06130",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06200": {
+   "hash": "34924a8aefb39d91cdc7bb7bcdeba27aa65206f9e55fc51f42a9442cbfa3821c",
+   "stamp": "Q7SStampA06200",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06210": {
+   "hash": "81f51d0c299562565d51f689f7cee4ae72b494b18e9d4c6c1831eafa0acdcbec",
+   "stamp": "Q7SStampA06210",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06220": {
+   "hash": "72494cf6e9573f01bb088865ee69f628199c8c70e77cde796a10117154fede7f",
+   "stamp": "Q7SStampA06220",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06230": {
+   "hash": "cfb8df3abb9bdd6ee0d09a949f8a4c2c9fbb2c040eb2ac4b8f4b572568523d09",
+   "stamp": "Q7SStampA06230",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06300": {
+   "hash": "ff09abcea968347968ef3b862ed3888b49a444f891f6aae6cb2b7213618355f6",
+   "stamp": "Q7SStampA06300",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06310": {
+   "hash": "61b3510601d0a3d4da806ba74adc980aa1600676f8749a31d060cf8ecca4c76a",
+   "stamp": "Q7SStampA06310",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06320": {
+   "hash": "97223bc4052b3bf6d1c4158c91f6c1b3496e5a3af7374fba9ba13deb90b47a76",
+   "stamp": "Q7SStampA06320",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "06330": {
+   "hash": "ee39910bcea2bdefb0400482cf0ade14227a5557d509888b69746cb388b97178",
+   "stamp": "Q7SStampA06330",
+   "widths": {
+    "2": 22,
+    "4": 64
+   }
+  },
+  "07000": {
+   "hash": "b5f7dcfa702b927ff135afca607637d124dadf5ba116d2401098f1b3d09520b0",
+   "stamp": "Q7SStampA07000",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07010": {
+   "hash": "9a3c33d19acb7b41f93efefc44942a31be14c962000055b87c8420a99726a20f",
+   "stamp": "Q7SStampA07010",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07020": {
+   "hash": "054aaf83a7e521baae67e7ef2a1ccb3106ed9813ea1ac97728755cc7f5bbc336",
+   "stamp": "Q7SStampA07020",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07030": {
+   "hash": "7d86e170f84a4672c3fc2281019fe39bd4e0562152d05b89467563bc5f0c8fc2",
+   "stamp": "Q7SStampA07030",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07100": {
+   "hash": "26dae76e3564635acc6ae0b601640168c20d9c39ac4646efbcb8cc9172faf9ad",
+   "stamp": "Q7SStampA07100",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07110": {
+   "hash": "ffbf990b4c4e49495c7dfa77c537b06595c92c2e84387e49a9cabdd34565a038",
+   "stamp": "Q7SStampA07110",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07120": {
+   "hash": "a1a4a0c66ff2616feaca05db62930c1ca3ca905de1d3e98c4b6bd1fa3134bef0",
+   "stamp": "Q7SStampA07120",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07130": {
+   "hash": "bac36d3825ccf90e39785ddc0b80b6e62e164e69ebaa85844c048dcc2a027cf6",
+   "stamp": "Q7SStampA07130",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07200": {
+   "hash": "c737a3fc528c1ca71dd5696c727bcc72e9a97f06c43cd0777a8c658b59343463",
+   "stamp": "Q7SStampA07200",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07210": {
+   "hash": "90f39fd693a2c8858820fb7fe0fdcf03a639c0b4d55716cc28ab9c840eb1adbd",
+   "stamp": "Q7SStampA07210",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07220": {
+   "hash": "a5350f558ce62784c2e07400bebd521f87d0eb00cb4605bafd112d18cc3bbecc",
+   "stamp": "Q7SStampA07220",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07230": {
+   "hash": "c8501485be0f9186b40b8f199a04a269c06435b9231c7acbad5492e6887f27e0",
+   "stamp": "Q7SStampA07230",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07300": {
+   "hash": "ba44a5e0edc24dff1ab11b6d24eb25ba93c4f5b438d818c5abdaa02e07b4e694",
+   "stamp": "Q7SStampA07300",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07310": {
+   "hash": "aff5847c2f7011c029639ad3f63f0a79ff2416553bcdb3e89e49b561c910ec29",
+   "stamp": "Q7SStampA07310",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07320": {
+   "hash": "401552d6afd85d09da2a2b554b3b63197b378bedcde898fc717eb5b1bbceef73",
+   "stamp": "Q7SStampA07320",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "07330": {
+   "hash": "4fa5e8807c7beeb192f5362b854a93c08df47f69cfe4f6ae27e1ab01cb71133d",
+   "stamp": "Q7SStampA07330",
+   "widths": {
+    "2": 24,
+    "4": 64
+   }
+  },
+  "08000": {
+   "hash": "bb1bf55dba18909fc8a68fbab78b4631973ebeeaded9e6d465fc593f852707ec",
+   "stamp": "Q7SStampA08000",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08010": {
+   "hash": "ed7335bb2cbef96dc23c8e9cfd43ee8c4eb4911db8541893b81500eef3472833",
+   "stamp": "Q7SStampA08010",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08020": {
+   "hash": "b2e9070388896a46611c9022238a6691dd54be6fbcba91d155685d49d40c3276",
+   "stamp": "Q7SStampA08020",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08030": {
+   "hash": "af2af53333aadd028203780a0b6b90bd20a06c70a7fb592b0f2e084e0b4b06da",
+   "stamp": "Q7SStampA08030",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08100": {
+   "hash": "13ace2802e9bec33f0ad3ff975da2b6031a74370c24eb0d4ce21d95753587fb7",
+   "stamp": "Q7SStampA08100",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08110": {
+   "hash": "44d7108efd30680fff1d5f767bab083645f715b531dc3622d222858846b658fe",
+   "stamp": "Q7SStampA08110",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08120": {
+   "hash": "00c7cf06265b5c5e8a5d1f49c15a0926fa5fb1f6c5a2e01b7ac3380ff41cfb4f",
+   "stamp": "Q7SStampA08120",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08130": {
+   "hash": "7927729fd835475953c9bc2bd5887cae32362f60e615af9435b4b7e888e91c1f",
+   "stamp": "Q7SStampA08130",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08200": {
+   "hash": "d3d86fc600bb93d8cd57e07a9953bcd569b5c7f521f041ab19aca21289749eef",
+   "stamp": "Q7SStampA08200",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08210": {
+   "hash": "ec0368512f6e01b5b8826de9b7036188f0ed7a3c2aff1b0a0ddc04ff017db4cb",
+   "stamp": "Q7SStampA08210",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08220": {
+   "hash": "6b1255747ba31194c3e40b2134158fa63923a181de5b90b3a30613d38e8a349f",
+   "stamp": "Q7SStampA08220",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08230": {
+   "hash": "b6afcbd80a4b6dfc1c608deae9099712b3ae3f4364c08bd9286b4e67adf3012b",
+   "stamp": "Q7SStampA08230",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08300": {
+   "hash": "dbd3286151bf662f68da237869bebb694f8f7864920c0d9acb5acc7fcbccd587",
+   "stamp": "Q7SStampA08300",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08310": {
+   "hash": "9ba3bf916f3a48ae447e12d94272ca02eb1307238181636376ed86eb51f351f8",
+   "stamp": "Q7SStampA08310",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08320": {
+   "hash": "9c5234e0f845f09415ffe1b0c4e7d2fa7278ea2b74f8604d248afb18708bbe9d",
+   "stamp": "Q7SStampA08320",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "08330": {
+   "hash": "43c3eeb39990e53414723f2948dbb7a4549d398850214eb7184a8faa4f98e37e",
+   "stamp": "Q7SStampA08330",
+   "widths": {
+    "2": 26,
+    "4": 64
+   }
+  },
+  "09000": {
+   "hash": "2a981565b476aff183ccba63c8b1188c4310e6326e520c05b8a82982546bd5a9",
+   "stamp": "Q7SStampA09000",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09010": {
+   "hash": "09323e23b659e5c20c29c6f302739596935520a1ee8756b88652dd346d6e2df8",
+   "stamp": "Q7SStampA09010",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09020": {
+   "hash": "f2bb73a0bba08297c4c747f1a06212a822d7b6cbd098ef1547c7cc3ef327c77e",
+   "stamp": "Q7SStampA09020",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09030": {
+   "hash": "822fdedc58707dd738e8ecf2c3d2266420b117557d6beea469b6c1910e24d2fb",
+   "stamp": "Q7SStampA09030",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09100": {
+   "hash": "92937e130aa8c6167d496026842d2e40a5828e7ff580b27c396a65a35f0e9fb7",
+   "stamp": "Q7SStampA09100",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09110": {
+   "hash": "c1d6bab294c552ec15ac12aea2ddc8cf96927b3ff1c21b196c7dc0e6db7aed8e",
+   "stamp": "Q7SStampA09110",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09120": {
+   "hash": "bc6e03426ea9f5dccc1d57e44fc7b818da403e011f524d0ff6d0e28a8b9ebb45",
+   "stamp": "Q7SStampA09120",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09130": {
+   "hash": "ce480b5c6351a7be607588ff2494f96aeaf37580f73011510623045ca7acfef5",
+   "stamp": "Q7SStampA09130",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09200": {
+   "hash": "3eacc0291e8e9493379e2a9fe0284f5c346e35c4e0d4cdc22708c09aff1518fc",
+   "stamp": "Q7SStampA09200",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09210": {
+   "hash": "4581f14b055a90639cdd1f822e01d0392f6368cac0343d16b166a5d046f8bc89",
+   "stamp": "Q7SStampA09210",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09220": {
+   "hash": "3b6857352af19b6e369e03758422f053aa9ef8eb8743ddb26da3e599b70874f2",
+   "stamp": "Q7SStampA09220",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09230": {
+   "hash": "2cc5c9c3ce6c6527dc16b585f0b9c45034443974ac28b6dab454715a5c9b13d2",
+   "stamp": "Q7SStampA09230",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09300": {
+   "hash": "028be17bd702192378bdcc24f44707a5ce3d67be1922bf6db76f0f364ea29928",
+   "stamp": "Q7SStampA09300",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09310": {
+   "hash": "b4cf25a9b80a8819ec6a9aedb145769467a40f2cb1d0859bb9c46f22e299618d",
+   "stamp": "Q7SStampA09310",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09320": {
+   "hash": "90d28297d3dcb72f12517a4835ce966dad570669544fe6d3d83071df21c5d7b0",
+   "stamp": "Q7SStampA09320",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "09330": {
+   "hash": "1296e167755d4a9ee7c0a802acfb4aafa41176cc2ee7f1c3d914cffd9f2ececd",
+   "stamp": "Q7SStampA09330",
+   "widths": {
+    "2": 28,
+    "4": 64
+   }
+  },
+  "10000": {
+   "hash": "0b951f18a667b26d15778954c32af511decfe9ff8897df6cdfa44e0f460d7fb4",
+   "stamp": "Q7SStampA10000",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10010": {
+   "hash": "849b41d4f76dba882cc7c94457595223263b2da83d9b9ae8d60492dd827ca435",
+   "stamp": "Q7SStampA10010",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10020": {
+   "hash": "6c261bdaaf91b023928a4b84295379e8cace680ed3ea0bd753d6c252d8051b43",
+   "stamp": "Q7SStampA10020",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10030": {
+   "hash": "41f03c721723f515a6748e37687e737a73f39f6ddd7a2bab98bafbf64ef5aa6b",
+   "stamp": "Q7SStampA10030",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10100": {
+   "hash": "aa1debfbb6be24aa85665c307325aa252376c8fc38b67109ca8c0df24b70f52b",
+   "stamp": "Q7SStampA10100",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10110": {
+   "hash": "e4926c964455784e7ab8ddf3b47121b71eeefd23ccc0eeb3a510a7c682c501c9",
+   "stamp": "Q7SStampA10110",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10120": {
+   "hash": "587a8b97198deef23909ca91e6ba8f45f0fb33b439eb38f9ca407acffc8e8a2d",
+   "stamp": "Q7SStampA10120",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10130": {
+   "hash": "d92758a373ce5b0a44b414b3338c43fcbf286fe7f846586604b89e0210c02fd0",
+   "stamp": "Q7SStampA10130",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10200": {
+   "hash": "7fbc7bcd41872e26c6d1cd13ccc393c6373d62ae2eed8161d335ece7a07023be",
+   "stamp": "Q7SStampA10200",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10210": {
+   "hash": "27df533662e5f46e755cadee326ada239a36e5c126f17848459dc5c6bf109587",
+   "stamp": "Q7SStampA10210",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10220": {
+   "hash": "3e66b008a4ea48a4fe667562ebdab7ded6392a7f1d3ac4e281d0dcf8c94fb973",
+   "stamp": "Q7SStampA10220",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10230": {
+   "hash": "1297df24d3384e55b9f3cd8729248716cde829e718d9b6d54ec4b6a46c166b56",
+   "stamp": "Q7SStampA10230",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10300": {
+   "hash": "3ef1e9ea50029dd8d2fc74e5c0e9e456ea0dad123de711264f0ebd65ae4dfb1a",
+   "stamp": "Q7SStampA10300",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10310": {
+   "hash": "e9d8b770c27f88f12d715da5a1357e158a1d2c86999f190ae878c045bef63d79",
+   "stamp": "Q7SStampA10310",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10320": {
+   "hash": "e7f81d6d6a4fc4a6f80dadef1651fce108de4161b7a7398b8a5e8cfd412a8741",
+   "stamp": "Q7SStampA10320",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "10330": {
+   "hash": "1f3875031d60886e69d9a15d5b0828f6847585ce307fe379ea5631a0fa32540f",
+   "stamp": "Q7SStampA10330",
+   "widths": {
+    "2": 30,
+    "4": 64
+   }
+  },
+  "11000": {
+   "hash": "731c340fa84b60d4b665617ad3dc0c489addd7ee6b0707e3715c1f35df227319",
+   "stamp": "Q7SStampA11000",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11010": {
+   "hash": "b4e213f5c0231a2f3b8282790de0aa63ceab5df6082b9224c50fdaf3cde4f23d",
+   "stamp": "Q7SStampA11010",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11020": {
+   "hash": "4695f200f633909314baa63ec6dc42b512f4288211339845b531aeb06dcc1e6b",
+   "stamp": "Q7SStampA11020",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11030": {
+   "hash": "a1494c261219c5ab33c897efc16a61900e66aa2b96b833e8aa909cdbe2feab21",
+   "stamp": "Q7SStampA11030",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11100": {
+   "hash": "1a1118f8ad57b1ee6be3d5c6af4eaba18f703db6d24382eb61ad03d3c1dbf995",
+   "stamp": "Q7SStampA11100",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11110": {
+   "hash": "4ac7fe690470600f137474bbb897bdb9f6d4c0080825e73fa6852ad70ba62cac",
+   "stamp": "Q7SStampA11110",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11120": {
+   "hash": "9a076999cd1b6714d0a22c519f3494cd58fe97f79523cbb955161e6f22a8cbd7",
+   "stamp": "Q7SStampA11120",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11130": {
+   "hash": "e8d1286fe6be01252035dc360c53290c91ef1ca7a46ff3772f38969ad64335cb",
+   "stamp": "Q7SStampA11130",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11200": {
+   "hash": "a964df8a723ba40001c4afd999ff9fdcdc9839fd99c9aa932dffcceccd3c93ab",
+   "stamp": "Q7SStampA11200",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11210": {
+   "hash": "aa248d5a5d819a3891c2afa1ffdafadaf62eced6905f484045c345f270d714b3",
+   "stamp": "Q7SStampA11210",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11220": {
+   "hash": "ae197677bb75c8529a0d71a166e2a543be7e62e8afb0fcef64dd2c970a17420f",
+   "stamp": "Q7SStampA11220",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11230": {
+   "hash": "d0ffeb245c989f40c6a2988173c45eb73caf884558b7017e819d37ba00851989",
+   "stamp": "Q7SStampA11230",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11300": {
+   "hash": "499e4027ce30fd302d70143f9b070c8d5ed3d98c13863c695ed7cb1ce8c2a7f0",
+   "stamp": "Q7SStampA11300",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11310": {
+   "hash": "eb988ec3874ab646655a0aea86dc1d5a75d4fb77710680d57a5d7efc964fd65a",
+   "stamp": "Q7SStampA11310",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11320": {
+   "hash": "e92daaeb755aa804d9c7e5a958cee171715892fa57642c32e29ab6c2b028c7dc",
+   "stamp": "Q7SStampA11320",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "11330": {
+   "hash": "2ff1ce6f049a605e4020a56245a3cdad6cac1bf9694a061a7a58be1e6e988a9a",
+   "stamp": "Q7SStampA11330",
+   "widths": {
+    "2": 32,
+    "4": 64
+   }
+  },
+  "12000": {
+   "hash": "422f43b792378d518e4928ea8135baaa003e082bff4d11d30b620307e16970a9",
+   "stamp": "Q7SStampA12000",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12010": {
+   "hash": "b6a21aebfc94954b5a494dff9233cb1af98fecc54406fc97eca45d9e2677be63",
+   "stamp": "Q7SStampA12010",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12020": {
+   "hash": "b41bcca0c4899912df2a9d5b456891914ca9dae3310b50d0cc26f7367d092b3f",
+   "stamp": "Q7SStampA12020",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12030": {
+   "hash": "1c8ec08eeee97d991a4c3e55446a926fc4513e272920cdaf3ffb0476405e583f",
+   "stamp": "Q7SStampA12030",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12100": {
+   "hash": "9ffeac686a90cd68b14031b098e45ce4bc43896ae9504e1746da253274cbb05d",
+   "stamp": "Q7SStampA12100",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12110": {
+   "hash": "079d087f0c3799ab52ca00ed1e26a1cf909e3996f332dcc60747a71be2830f4b",
+   "stamp": "Q7SStampA12110",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12120": {
+   "hash": "a7bd0814e5f31c527dbdf059371641ccca7b52a03dbc0e97e917480d505ab08b",
+   "stamp": "Q7SStampA12120",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12130": {
+   "hash": "ea88bb9daaa19ef12e6dbb8ccb2deca08573fc9e8d8ba560f0818e595fe55556",
+   "stamp": "Q7SStampA12130",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12200": {
+   "hash": "4a6ecea34e4906d713cca7fb9e31dd10cb35396cb00ee7d0e4f76c35f9bbf2fc",
+   "stamp": "Q7SStampA12200",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12210": {
+   "hash": "6cf2497bcf40ece5b702d77c4d894be41f6756edb82c4199795a154117155540",
+   "stamp": "Q7SStampA12210",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12220": {
+   "hash": "09ed40a846bc8fbd023fb3965b97e13e2d94360d46275b6b8a88fda16960e61d",
+   "stamp": "Q7SStampA12220",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12230": {
+   "hash": "ac0565acb842f4fb2c3f52c0498613ef5742d2a79a4e56bf6d8082ff9499a939",
+   "stamp": "Q7SStampA12230",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12300": {
+   "hash": "adca515eaa82eb8b6dc5a186ffb927e80000b3e7071f1c0bb237a7646bda946d",
+   "stamp": "Q7SStampA12300",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12310": {
+   "hash": "3d655db1c35a8c1df58fb71a3683c62c3f9e5c5afbfd9bd9e761908c21e9dc50",
+   "stamp": "Q7SStampA12310",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12320": {
+   "hash": "1342a136e123fe35287cffd81c9a30dfc6a0fe3b0a9480c7b26cb18f54ea507b",
+   "stamp": "Q7SStampA12320",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "12330": {
+   "hash": "9aa72d08c9da14bffc82965d43f9ad01288970836f42b4c13c77216d2dc2821d",
+   "stamp": "Q7SStampA12330",
+   "widths": {
+    "2": 34,
+    "4": 64
+   }
+  },
+  "13000": {
+   "hash": "5bb5636f217adab02e1113d692e1d6f076c002d7d25677f00ad8df89ad20822a",
+   "stamp": "Q7SStampA13000",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13010": {
+   "hash": "d6fa316bf37d8291679c65dcbc4c55a114d9c113c2098088c7c61f7659170a1b",
+   "stamp": "Q7SStampA13010",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13020": {
+   "hash": "1fb3cb5d48e5c72486f26ee499eaaf589fac622c66a325717b8aa33eb94dac0c",
+   "stamp": "Q7SStampA13020",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13030": {
+   "hash": "5a2c2ad057c5c0b5b0e5a4bdb1be99d472aed35677e82eb74a6c928493789025",
+   "stamp": "Q7SStampA13030",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13100": {
+   "hash": "1b49494e4b13156cd7468b6fd39f65c7ccd6c4bd838a3d5923fe31a736f590e8",
+   "stamp": "Q7SStampA13100",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13110": {
+   "hash": "c431c8eb2ca521f8fa92539d1027c23c1b65f83fe60070dfae708b1f74a07ac8",
+   "stamp": "Q7SStampA13110",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13120": {
+   "hash": "13243235053280e52faa1a627d181661b00a8b79a0b728d959405a2d55553bc0",
+   "stamp": "Q7SStampA13120",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13130": {
+   "hash": "2b271f79d8b1bac80e700579c8c9b80fc7b3f45cbbbbbfbd87e4c313bf9cde82",
+   "stamp": "Q7SStampA13130",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13200": {
+   "hash": "a8bafa3ef9582bc16fca230a039d36f47d0324217f77494bb2fac712eeb6035a",
+   "stamp": "Q7SStampA13200",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13210": {
+   "hash": "b1adc715c3ac29d0eb06fe2e78cb115a24d63f8407da172830feda37e491b95e",
+   "stamp": "Q7SStampA13210",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13220": {
+   "hash": "3123591c32c8b841c13a5a46c64d92c7420b8fb1bd2eed9b12092275b2f53ba6",
+   "stamp": "Q7SStampA13220",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13230": {
+   "hash": "bc12889b0c8d378374201829727562476df8a21ea190bc1cee76c6714136bcde",
+   "stamp": "Q7SStampA13230",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13300": {
+   "hash": "5f5dfe55a2402048b969631b268e80165bb0a6bedc5bf6be0a0b83c67da6c32a",
+   "stamp": "Q7SStampA13300",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13310": {
+   "hash": "0610cadda70421ba1ca01f306347314d75ce9a8fbcc2145a11e71c23a392a883",
+   "stamp": "Q7SStampA13310",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13320": {
+   "hash": "3a1ca3d638e7e5646137a811e3a25eeaaf41ba91087a5661a27f25517c922119",
+   "stamp": "Q7SStampA13320",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "13330": {
+   "hash": "b78e38d1f48c7fee8c0afa719492d6ccd4f0dfcfdfe36b3432ea13ff65cd9df4",
+   "stamp": "Q7SStampA13330",
+   "widths": {
+    "2": 36,
+    "4": 64
+   }
+  },
+  "14000": {
+   "hash": "704410afe7cddb1f8ff2e8710c8f3be5443c228aace295ca98695046d875e98c",
+   "stamp": "Q7SStampA14000",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14010": {
+   "hash": "5bfa91f4f7aafd1a5d5d14d4e95ed94a543e75e09fbe32635ddf8eb85e05d66e",
+   "stamp": "Q7SStampA14010",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14020": {
+   "hash": "2d1ef32c3c6a66c508dc273495998910c9426ab06de9ee026b3557c708fbf8ce",
+   "stamp": "Q7SStampA14020",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14030": {
+   "hash": "811d34d24d876e127d51132ed72536fd198a4b03d2ce3de0a7e69e187f8e9d49",
+   "stamp": "Q7SStampA14030",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14100": {
+   "hash": "ad004a6fa5df4d6d4bcf88ca3ef5054113b25e9a55ecfed12ec8b5cf6669aad2",
+   "stamp": "Q7SStampA14100",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14110": {
+   "hash": "1f285ffa485e5a1270ff2dd17e18a8ca6b03f3179a2cec1f65c663f1cee8676d",
+   "stamp": "Q7SStampA14110",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14120": {
+   "hash": "b707d755a2a80c4c1b01feb56d18be839849cbe97eefab5a2ba45533f69d42f0",
+   "stamp": "Q7SStampA14120",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14130": {
+   "hash": "3e7ec483a37d6756f16a5f588c5d2a28ca5330fc9e7c5b2bca978321fee71a90",
+   "stamp": "Q7SStampA14130",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14200": {
+   "hash": "bba9690d1366d9b5b91173dc058275e0689b155eea810572d070044d30df5a47",
+   "stamp": "Q7SStampA14200",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14210": {
+   "hash": "eb4314003b92a94af2ccd10d4fc444da89f66bb150148dea9659944ad94c9082",
+   "stamp": "Q7SStampA14210",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14220": {
+   "hash": "0a8f4f53c2b90c241a58bed7191c6ddcfa53efa6db0acd6116c84d481553e10f",
+   "stamp": "Q7SStampA14220",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14230": {
+   "hash": "72e1e69cd2fc9fe2717e2efae30512c62e8e3244514d2a1ce30c434f88c18eca",
+   "stamp": "Q7SStampA14230",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14300": {
+   "hash": "3acc44012ea319e4a6acb29ecb331cbb1cd450805217eeb0e6ffc84bcb03f2ca",
+   "stamp": "Q7SStampA14300",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14310": {
+   "hash": "bba1af429f20a955245678603e79f58681449503d40a3baf71bd881a2f64cfab",
+   "stamp": "Q7SStampA14310",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14320": {
+   "hash": "9034de8fe6730307c6aca900c046c894356999a6c157b871efc5ec3497138e5e",
+   "stamp": "Q7SStampA14320",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "14330": {
+   "hash": "16d6b201aa25d9cfe439fa87ed20da0cd5027ee598b6d34e79c52ae7a64a6be4",
+   "stamp": "Q7SStampA14330",
+   "widths": {
+    "2": 38,
+    "4": 64
+   }
+  },
+  "15000": {
+   "hash": "1ff826a44780baf3606af3bed4b3d73f8eba767da31609bd97cb669514e2bb93",
+   "stamp": "Q7SStampA15000",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15010": {
+   "hash": "fc6a4d5ae7f557c4239b9556934f7625b9ffdd1b906a01629c1439e1b42805e2",
+   "stamp": "Q7SStampA15010",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15020": {
+   "hash": "73ad7d4e1c24b3784aaf724f1756584392f6172ce27d082f70a34c0946117856",
+   "stamp": "Q7SStampA15020",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15030": {
+   "hash": "2e4f4339a7f934d555d88a946aa0394758f075f69accb8db9f200249b1b22608",
+   "stamp": "Q7SStampA15030",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15100": {
+   "hash": "a444c4d2baaad94bb0f36638fdfe665e2e66c4b7a09bbdf53e210fafbf9d4bc9",
+   "stamp": "Q7SStampA15100",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15110": {
+   "hash": "f9332c10936f04795a78dfd7e97895eb2e1c386310427d182ec7252dd959c04b",
+   "stamp": "Q7SStampA15110",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15120": {
+   "hash": "8e79383a6c728044f26b323b5696f5b999f024e6111ffce27d33c291971167b9",
+   "stamp": "Q7SStampA15120",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15130": {
+   "hash": "0ad5cecce6939b54c2f054a3998b620ad6c03956865321f335269ec5e7362496",
+   "stamp": "Q7SStampA15130",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15200": {
+   "hash": "b5cba12fb7f7050fab61d8f82efbc83ea293b457e0a4075854d597eb7dc9c27e",
+   "stamp": "Q7SStampA15200",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15210": {
+   "hash": "63d0c1d5034211f372317ccddf430a05875b02e8cf094541f64847270b316606",
+   "stamp": "Q7SStampA15210",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15220": {
+   "hash": "a8b71f46cb1d47102e3af080bb9bb6bbcf2ad7de3adc44147888c06385ea6670",
+   "stamp": "Q7SStampA15220",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15230": {
+   "hash": "9bb427d54a8a101215819daae5fbbb1c04b44e9d85d2b6de6e6de5adf78c0079",
+   "stamp": "Q7SStampA15230",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15300": {
+   "hash": "331b2c71adb8fb0226c32cd4cba4c2737e6859cab4d2d09217b5baf54b9e6ac3",
+   "stamp": "Q7SStampA15300",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15310": {
+   "hash": "fdf195f4b43cc81d42a85a7e7665334060f9d0298a7aab5352f492cc9f274bcd",
+   "stamp": "Q7SStampA15310",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15320": {
+   "hash": "ae624d4d7addabc2ece2eb17a7526e10c0835c9e947701377610ae50b999433f",
+   "stamp": "Q7SStampA15320",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "15330": {
+   "hash": "3e6349e9dfd28b2cd6e0fa383586f44a3ec045b841954d86f514f6619b9937e0",
+   "stamp": "Q7SStampA15330",
+   "widths": {
+    "2": 40,
+    "4": 64
+   }
+  },
+  "16000": {
+   "hash": "d7141100c5f88d8b34c4d24236c8812edcf00473e02ef3ddf17cde67769549af",
+   "stamp": "Q7SStampA16000",
+   "widths": {
+    "2": 42,
+    "4": 64
+   }
+  },
+  "16010": {
+   "hash": "c0d8ce2ee93cb58857853fbb9a39ae1954161df128bc7bf2c9813ee8c951cd9c",
+   "stamp": "Q7SStamp16010",
+   "widths": {
+    "2": 42,
+    "4": 64
+   }
+  },
+  "16020": {
+   "hash": "fdbd02beb868656ec68930ac910d8172571980e345b118530573d0961e75cfe1",
+   "stamp": "Q7SStampA16020",
+   "widths": {
+    "2": 42,
+    "4": 64
+   }
+  },
+  "16030": {
+   "hash": "5841286f9a94aad436c7259adf4e1b2b34eb2e0d4fb2ec10cf29addafdb1ba5c",
+   "stamp": "Q7SStampA16030",
+   "widths": {
+    "2": 42,
+    "4": 64
+   }
+  }
+ },
+ "joint": [
+  "00111",
+  "00121",
+  "00221"
+ ],
+ "matrices": 254,
+ "rectangles": 257,
+ "rejected": {
+  "empty_tail": "rejected",
+  "fitted": "rejected",
+  "gap": "rejected",
+  "last": "rejected",
+  "length": "rejected",
+  "lost_direction": "rejected",
+  "lost_guard": "rejected",
+  "other_mask": "rejected",
+  "other_table": "rejected",
+  "swap_side": "rejected",
+  "wrong_bill": "rejected"
+ },
+ "reviewer": "dbb2984702dbee9a829a755932122a572d31664cfe98f3a29f891278801024d6",
+ "widths": {
+  "2": 6538,
+  "4": 16448
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "answers": [
+  [
+   "EdenFitted.speed_exact",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.710537,
+ "elapsed_ns": 7484351500,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "2170ea9cdcdd1f3c2928d2bedf0071b72fa77cb7dd969561639d5e79f63d3d15",
+ "name": "FitWSignal",
+ "outputs": {
+  "FitWSignal.olean": "e71ced8f16dfd8bab8794d7eae2a097bc61b0d63617b7d2d5895cc7110388937"
+ },
+ "rss_bytes": 2981036032,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 7.4843515,
+ "source": "dcbb6083be515e19121f6032dd304094fc3dd114927c9702e2026c8e2e94935b",
+ "start": "2026-12-27T23:36:28+00:00",
+ "stop": "2026-12-27T23:36:35+00:00",
+ "uses": {
+  "FitWallInt": "b7c90759e65e8a726da040a8a9712d01c5fb5c361da6926b90e81abee270d355",
+  "WallDrift": "9b495f45af33922ba2563878400917d5aa5f7e9d70785e7d9f3781107379727d"
+ }
+}

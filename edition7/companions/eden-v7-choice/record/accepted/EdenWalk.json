@@ -1,0 +1,156 @@
+{
+ "answers": [
+  [
+   "EdenWalk.adjacent",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.coordinates",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.law_map",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.probability",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.time_eq",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.point_eq",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.line_eq",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.pair",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.mean",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.absolute",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.limit_iff",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.minima",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.point_integrable",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.line_measurable",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.line_integrable",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWalk.line_minima",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 6.2632259999999995,
+ "elapsed_ns": 15087431792,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "815b8971f61cd037b93c268fa9f6e2457264488304323c4aa9641af8f6cfa5c5",
+ "name": "EdenWalk",
+ "outputs": {
+  "EdenWalk.olean": "ef995299e2d227b46ddbc75e0b3bb4e1c1fc0a7bc8355f0e339be69d3f7eab8d"
+ },
+ "rss_bytes": 2929737728,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 15.087431792,
+ "source": "cd51b2570b85075d5355367ea2f9e8283836cdbd6d77dc369ac1d158c4c65a51",
+ "start": "2026-12-27T23:38:47+00:00",
+ "stop": "2026-12-27T23:39:02+00:00",
+ "uses": {
+  "EdenCommon": "d6bf04bf03d77dd93a89d7d75a6601fc5ad6d918117c7e1709239b7899a3c6a7"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "answers": [
+  [
+   "EdenDistance.uniform_budget",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenDistance.varying",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenDistance.uniform",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.468984,
+ "elapsed_ns": 8352061500,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "ec43d60834645d074ebf2558e6820af74f81c5f4ff189899f9efdcb81288c7b2",
+ "name": "DistanceUniform",
+ "outputs": {
+  "DistanceUniform.olean": "f7695f434fdd8b7f329d9e88952c9c39709644b81abab504deacf9f7c1a7fba1"
+ },
+ "rss_bytes": 2963275776,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 8.3520615,
+ "source": "6ea6d36c18720c0a78eca4495245675ec3f52e18e6e07c79d634f00ca2a007f6",
+ "start": "2026-12-27T23:39:35+00:00",
+ "stop": "2026-12-27T23:39:43+00:00",
+ "uses": {
+  "DistanceBounds": "d3defb680960651956c1e5cded92d7665a0458067642f9217d4144e1033855c6"
+ }
+}

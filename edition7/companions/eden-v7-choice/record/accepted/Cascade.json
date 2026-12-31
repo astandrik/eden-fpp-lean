@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 4.524824,
+ "elapsed_ns": 7700745000,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "Cascade",
+ "outputs": {
+  "Cascade.olean": "6a55191a197cc235737f1d940f99b3d56e6ee831c168dd120dc360bcfc87ca9c"
+ },
+ "rss_bytes": 2492334080,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 7.700745,
+ "source": "a6bff10581b947678da099e4bdd366644388aee838132730c2cf4bd739c672c8",
+ "start": "2026-12-27T23:30:44+00:00",
+ "stop": "2026-12-27T23:30:52+00:00",
+ "uses": {
+  "Mixed": "dd2583d2306a41a88d80f712146c419e3682f33d16cd18b93fa520e82b631ea5"
+ }
+}

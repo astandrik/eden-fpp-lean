@@ -1,0 +1,37 @@
+{
+ "answers": [
+  [
+   "V7Front.complete",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 6.6976890000000004,
+ "elapsed_ns": 18936695875,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "58416f2a71ca1628798e8c1f285403d9c2007e85507a37a6d6de67ac1e60dbeb",
+ "name": "Chronology7",
+ "outputs": {
+  "Chronology7.olean": "4905867b3733b92964b4a413bd528698a116c439d5a166a6a50a087957ea9fed"
+ },
+ "rss_bytes": 2757033984,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 18.936695875,
+ "source": "8b4ec346caacde77e9b16b2c0b6050594ab8396b460d528096a75a7a9cf343e0",
+ "start": "2026-12-28T00:13:46+00:00",
+ "stop": "2026-12-28T00:14:05+00:00",
+ "uses": {
+  "ChoiceTheorem7": "748342e4f6096b72f98ed1de9071ee1d25063606500694d2e1f1e986d8a2fbcd",
+  "Detour7": "93d3d62a333be88ced97cc857d3890cc06045b1f08b7cc50e5ba1c6d576dd719",
+  "Shared7": "e7ab47deef3186b9699f0d6db653919f3c5aa2e349c2ba6ac53bde528794c3a7",
+  "Velocity7": "4386981aef66edc1df3fb1fb7ebd80210e48cec4e2bd07c8719294c581b6781a"
+ }
+}

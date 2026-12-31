@@ -1,0 +1,55 @@
+{
+ "bytes": 292156894,
+ "exporter": "39b16cfa082a7661cbfd92ab6d43051a004a66a2b50675e28e9c66dbaad5df92",
+ "inventory": "e49653b3b929dee33358d506f08d0227d36fcbedc37d33f0dfe624f0221fa17e",
+ "plan": "7fa025e07c6fb8254dee9647fb960682129c820ada8bff95ee2c59cbb1a5db32",
+ "root": "ArticleRim7",
+ "roots": "128d9f3dc9548a634be51b7f61fc0b52e430aee489d17922f77fc742549f37ce",
+ "sha256": "5a1e9d746cba481ba069078d9def74fa7126a5fd6daa104a3675911a1fc33ea5",
+ "summary": {
+  "analysis": {
+   "body_deps": 1062377,
+   "body_modules": 5642,
+   "controls_outside": [
+    "Q7Controls",
+    "Q7TriControls",
+    "U7Controls",
+    "X7SignControls"
+   ],
+   "standalone_dependencies": 1181
+  },
+  "declarations": 1062631,
+  "edge_tags": {
+   "B": 1226100,
+   "S": 162,
+   "T": 673449,
+   "V": 6516493
+  },
+  "kinds": {
+   "ctor": 81,
+   "def": 783951,
+   "inductive": 64,
+   "nat": 661,
+   "rec": 15,
+   "thm": 277859
+  },
+  "lower": {
+   "columns": 78868,
+   "entries": 21539040,
+   "lag": 55,
+   "matrices": 254,
+   "rectangles": 257,
+   "regions": 22986,
+   "sectors": 17
+  },
+  "modules": 5652,
+  "roots": 76,
+  "type_only_rejected": 17,
+  "upper": {
+   "classes": 503,
+   "products": 515,
+   "projections": 550,
+   "triples": 2486
+  }
+ }
+}

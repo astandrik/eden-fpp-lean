@@ -1,0 +1,13 @@
+EdenFinal.policy_limit {σ S : Type} [Fintype σ] [Fintype S] (N : Network σ S) (start : S → σ) (V : S → ℝ) (W : σ → ℝ)
+  (rows :
+    ∀ (i : σ),
+      N.base (10 ^ 9) V i + ∑ j, N.r i j * W j ≤ N.d i * W i ∧
+        N.d i * W i ≤ N.base (10 ^ 9) V i + ∑ j, N.r i j * W j + N.a i * 33)
+  (extrema : ∀ (s : S), 434953262 ≤ W (start s) - V s ∧ W (start s) - V s ≤ 434953314) :
+  ∃ x,
+    (transition (N.P start)) x = x ∧
+      ∀ (s : S),
+        Tendsto (fun n => total (transition (N.P start)) (N.g start 1) s n / ↑n) atTop (𝓝 (x s)) ∧
+          434953229 / 10 ^ 9 ≤ x s ∧ x s ≤ 434953314 / 10 ^ 9
+'EdenFinal.policy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFinal.different_limits' depends on axioms: [propext, Classical.choice, Quot.sound]

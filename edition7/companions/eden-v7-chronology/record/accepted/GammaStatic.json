@@ -1,0 +1,28 @@
+{
+ "answers": [],
+ "cpu": 5.168411,
+ "elapsed_ns": 9816205708,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "GammaStatic",
+ "outputs": {
+  "GammaStatic.olean": "4b17da3faa76d9f1371098569cd02a5269bd76d44cefaff0f2d834abc5846e8e"
+ },
+ "rss_bytes": 2829402112,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 9.816205708,
+ "source": "beee3e9a0a0295ef9cb8cbbc1a69905ffd360467aefe33213d4d23bd7345622b",
+ "start": "2026-12-27T23:58:11+00:00",
+ "stop": "2026-12-27T23:58:21+00:00",
+ "uses": {
+  "GammaPaths": "aa3194c10f9d3e3d922a48b22ef528dcb2350541301cd1f9404f17af67a27322",
+  "GammaRoutes": "2ef72f5a823b7c35b34711914b64a2a9a544f7bdd48f13add5c2346bd1bb35c2"
+ }
+}

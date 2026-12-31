@@ -1,0 +1,60 @@
+{
+ "answers": [
+  [
+   "EdenBands.join",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.horizontal",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.vertical",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.floor",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.978202,
+ "elapsed_ns": 8573522417,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "2b889f044ed5467f6ca3690b7030d2943ca1866744fa43b113e63405605ef35b",
+ "name": "BandMetric",
+ "outputs": {
+  "BandMetric.olean": "484ef596f20d4d0b651b98ce2dbd08a3192adc7fd31bb1fed31eb8f5da1304bd"
+ },
+ "rss_bytes": 2935914496,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 8.573522417,
+ "source": "c83fddfae28eb0b25f55cb83409c5accce5b9abdfd34b86d3ca282e42eaeacba",
+ "start": "2026-12-28T00:00:29+00:00",
+ "stop": "2026-12-28T00:00:38+00:00",
+ "uses": {
+  "RectError": "1f35dd2183762314b4efbe77efee02315ce7222e3c48aece983a797c6f314519"
+ }
+}

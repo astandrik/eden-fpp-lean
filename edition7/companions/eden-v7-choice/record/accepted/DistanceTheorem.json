@@ -1,0 +1,50 @@
+{
+ "answers": [
+  [
+   "EdenDistance.uniform_theorem",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenDistance.centered",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenDistance.both_limits",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 6.398622,
+ "elapsed_ns": 15365185916,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e4718f896266ccfcfd44ec51b592affed53a5969ba57c87a00d109184ec9004c",
+ "name": "DistanceTheorem",
+ "outputs": {
+  "DistanceTheorem.olean": "7953a1d3a2211faf2ed5b1748760e3c6264eb35528f7885b920e1d86150c2d49"
+ },
+ "rss_bytes": 2864988160,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 15.365185916,
+ "source": "5b040b6fc30afc3ff0c0d21984a3a6b9033fd105aee1d0d685d83316c07335b7",
+ "start": "2026-12-27T23:40:46+00:00",
+ "stop": "2026-12-27T23:41:01+00:00",
+ "uses": {
+  "DistanceCentered": "b58d4ce41004473de6ec2674102fe151b8351d80d6c0922612e635368408c041"
+ }
+}

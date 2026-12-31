@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 4.260305,
+ "elapsed_ns": 7738543750,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "Internal",
+ "outputs": {
+  "Internal.olean": "3d7205f9acdb5a56c8b74f65769dcf2ecdb522fb32e6799532451749796771c3"
+ },
+ "rss_bytes": 2431090688,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 7.73854375,
+ "source": "d2c46e947a3ef00c38c18dd8a6eb52dc50343e96eb554b6a4e646ce15d5f1270",
+ "start": "2026-12-27T20:00:39+00:00",
+ "stop": "2026-12-27T20:00:46+00:00",
+ "uses": {
+  "Policy": "89f3a522fb80ea120e3eca636a0796cda96b3ce6ee1af75833acd51bd3343edd"
+ }
+}

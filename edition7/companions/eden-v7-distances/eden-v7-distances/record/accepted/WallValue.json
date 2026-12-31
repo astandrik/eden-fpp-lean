@@ -1,0 +1,44 @@
+{
+ "answers": [
+  [
+   "EdenWall.wall_le_static",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenWall.stable",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 3.856897,
+ "elapsed_ns": 4051691834,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "fbffbad2daceff7a51bafadbe36f5897aafd0aa2c05366ba13e1f1863c6b58c6",
+ "name": "WallValue",
+ "outputs": {
+  "WallValue.olean": "9deb80d9d0881ddc487451aa82383d7dfa4f9e78300656f21afebe97a41039c2"
+ },
+ "rss_bytes": 3040067584,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 4.051691834,
+ "source": "ecdf11cd1c52b1e84862fa221e5472e385f0fbbd5fa5b2755560f24eca30eb32",
+ "start": "2026-12-27T20:04:35+00:00",
+ "stop": "2026-12-27T20:04:39+00:00",
+ "uses": {
+  "WallSum": "0c98a9b80649a325826b5141c3ddbeca2490b0dbe526ad87e703c6c794e34803"
+ }
+}

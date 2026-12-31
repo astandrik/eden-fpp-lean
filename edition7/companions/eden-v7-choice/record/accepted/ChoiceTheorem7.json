@@ -1,0 +1,35 @@
+{
+ "answers": [
+  [
+   "V7Choice.all_distances",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.147807,
+ "elapsed_ns": 8969967209,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "d81fc68c10fbfe1d13095b7b1db55e6c7813558aaf0a9ac66ec237f899a1e86b",
+ "name": "ChoiceTheorem7",
+ "outputs": {
+  "ChoiceTheorem7.olean": "9983857ea21b1b1c9d66c52e6632dea395b5e650ba5a496dc213c06571111a91"
+ },
+ "rss_bytes": 2955788288,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 8.969967209,
+ "source": "8571b7c06b87304059b78e2b8ea2ffbd16fa4ed24c461075f3a16105ffe77190",
+ "start": "2026-12-27T23:42:27+00:00",
+ "stop": "2026-12-27T23:42:36+00:00",
+ "uses": {
+  "ChosenDistance7": "81a448542df42fae953cbfdee348778c9ce991932a4f1fc5149fe4f87e20cfbd",
+  "Meaning7": "1e5de3d8caeffe2388b580b6025a6af5590acde2611fa0632a777caf52642e0d"
+ }
+}

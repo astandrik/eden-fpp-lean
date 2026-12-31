@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 3.6132359999999997,
+ "elapsed_ns": 4328513125,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "Tilt",
+ "outputs": {
+  "Tilt.olean": "20fc68190b09e37c3caaa45286392b9f041edb6c713aef24d17f5cf340632ad0"
+ },
+ "rss_bytes": 2419179520,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 4.328513125,
+ "source": "c12472d06ff6fd7bebd3e54c25dbce2680675a5e7193e00ed8f199121633b6a8",
+ "start": "2026-12-27T19:55:01+00:00",
+ "stop": "2026-12-27T19:55:05+00:00",
+ "uses": {
+  "Mixed": "ac762064355d2c57cf4f291ffc612ddd2a652ff5fcff74405e18f4ac9edfcd6f"
+ }
+}

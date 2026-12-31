@@ -1,0 +1,9 @@
+V7Hole.hole {S : Set IndependentAxis.Field} (hs : MeasurableSet S) (hp : 1 - 1 / 10 ^ 5 ≤ IndependentAxis.law.real S) :
+  ∃ w ∈ S,
+    (∀ (e : ↑IndependentAxis.graph.edgeSet), 0 < w e) ∧
+      (StrictMono fun n => IndependentAxis.line n w) ∧
+        IndependentAxis.passage 2 w ≤ 1 ∧
+          1 < IndependentAxis.passage 1 w ∧
+            2 ∈ V7Front.axis w 1 ∧ 1 ∉ V7Front.axis w 1 ∧ 2 ≤ V7Front.extent (V7Front.axis w) 1 ∧ 1 ∈ V7Front.front w 1
+'V7Hole.hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Hole.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

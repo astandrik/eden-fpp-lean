@@ -1,0 +1,42 @@
+V7Choice.all_distances :
+  ∃! c,
+    0 < c ∧
+      c =
+          sInf
+            (Set.range fun n =>
+              (∫ (w : IndependentAxis.Field), IndependentAxis.passage (n + 1) w ∂IndependentAxis.law) / (↑n + 1)) ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+            Filter.Tendsto (fun n => IndependentAxis.line n w / ↑n) Filter.atTop (nhds c) ∧
+              Filter.Tendsto (fun n => IndependentAxis.passage n w / ↑n) Filter.atTop (nhds c)) ∧
+          (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.line n w / ↑n) IndependentAxis.law) ∧
+            (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.passage n w / ↑n) IndependentAxis.law) ∧
+              Filter.Tendsto
+                  (fun n => ∫ (w : IndependentAxis.Field), |IndependentAxis.line n w / ↑n - c| ∂IndependentAxis.law)
+                  Filter.atTop (nhds 0) ∧
+                Filter.Tendsto
+                    (fun n =>
+                      ∫ (w : IndependentAxis.Field), |IndependentAxis.passage n w / ↑n - c| ∂IndependentAxis.law)
+                    Filter.atTop (nhds 0) ∧
+                  (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+                      ∃ C,
+                        0 < C ∧
+                          ∀ (n : ℕ),
+                            0 < n →
+                              c * ↑n - C * √(↑n * Real.log (8 * ↑n)) ≤ IndependentAxis.line n w ∧
+                                IndependentAxis.line n w ≤ IndependentAxis.passage n w ∧
+                                  IndependentAxis.passage n w ≤ c * ↑n + C * √(↑n * Real.log (8 * ↑n))) ∧
+                    ∀ (δ : ℝ),
+                      0 < δ →
+                        (∀ (n : ℕ), 0 < n → 0 < V7Formula.A (Real.log 2 / 20) δ n) ∧
+                          Filter.Tendsto (fun n => V7Formula.A (Real.log 2 / 20) δ n / ↑n) Filter.atTop (nhds c) ∧
+                            Filter.Tendsto (fun n => V7Formula.B 1 δ n / ↑n) Filter.atTop (nhds c) ∧
+                              MeasurableSet
+                                  {w |
+                                    ∀ (N : IndependentAxis.Field → ℕ),
+                                      Measurable N → 0 < N w → V7Choice.good δ (N w) w} ∧
+                                1 - δ ≤
+                                  IndependentAxis.law.real
+                                    {w |
+                                      ∀ (N : IndependentAxis.Field → ℕ),
+                                        Measurable N → 0 < N w → V7Choice.good δ (N w) w}
+'V7Choice.all_distances' depends on axioms: [propext, Classical.choice, Quot.sound]

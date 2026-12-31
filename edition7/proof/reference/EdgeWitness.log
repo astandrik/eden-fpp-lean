@@ -1,0 +1,5 @@
+'EdenCutAudit.empty_tail' depends on axioms: [propext, Quot.sound]
+'EdenCutAudit.length_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenCutAudit.actual_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenCutAudit.separate_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenCutAudit.both_directions' depends on axioms: [propext, Classical.choice, Quot.sound]

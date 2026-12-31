@@ -1,0 +1,60 @@
+{
+ "added": "5e47344d5b2272531b0a22e5bba4978d63f0528b830d3eca836ec454c0ad811a",
+ "answers": [
+  [
+   "PhysicalResult7.interval_and_limit",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "PhysicalResult7.least_radius",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "PhysicalResult7.price_comparison",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "PhysicalResult7.actual_signs",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "PhysicalResult7.complete",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenArticle7.joint_rim",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "article": "fa13f03aa26d0f33ea3cec98cefe3a6d692eef6b04ed996a2acd6d1c4dd00b3b",
+ "authority": "05bdddb5d5ca844aed1850e1d19bddd1e54f0bc8ee364ce1770399063100829d",
+ "binding": "8ac59b41b7535d6ddff90ace2291d77ad484cddb197954d6482dec53cdb5b2d0",
+ "files": "3c51c27df5bd7433ec0283dac7e3345b24779de586b6204fc488180b3366de3b",
+ "joint": "7fa025e07c6fb8254dee9647fb960682129c820ada8bff95ee2c59cbb1a5db32",
+ "receipt": "e3ef38a565f92a46fc91a65ece9d4a0f20f720c8c24cbb8d0f92e1e49909e15b",
+ "shared": 58
+}

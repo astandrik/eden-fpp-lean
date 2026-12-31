@@ -1,0 +1,5 @@
+'EdenCommon.only_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenCommon.speeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenCommon.inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenCommon.one_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenCommon.opposite' depends on axioms: [propext]

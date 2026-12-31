@@ -1,0 +1,326 @@
+{
+ "articles": {
+  "files": 102,
+  "modules": 102,
+  "objects": "db1407cd3e0d703057ba08607a4491bc6eca15280130b097da7f471a70969f82",
+  "plan": "82f3f90c10cb0c8650b9bbe745965de1a2ec6139740b15eec5821fe52a25bb16",
+  "records": "9e078fc6b04af979922d4e15a7fba873374c6a785e52316a5d8640279718e199",
+  "runtime": "418086bc6d16c0ccf4effd6c38b3b79fa07269c66f4a54311ade0e24e2ff4486"
+ },
+ "count": 283,
+ "manifest": "89f5cd244049a2b261bb29f2b1d9db8e909705073ea02e804e31e26c7ac8733e",
+ "objects": {
+  "BorderRows7": {
+   "BorderRows7.olean": "59970d103b30b84cdad65b9e3ddcec728f87058832de4a1472b263bfeaf9ee28"
+  },
+  "Branch7": {
+   "Branch7.olean": "f98b3bc740d05931f497826eb1464a590158602c843e5ce8e3597b31afc04891"
+  },
+  "BudgetLimit7": {
+   "BudgetLimit7.olean": "e4c1d2a8583704d88f54ce72f8f1118c18814b9ea1aa31a943765e2033d23b37"
+  },
+  "Carry": {
+   "Carry.olean": "9f551beeb9e185925ec43b2108dffe2d5faaea7c01b6e86a84c487cb6dd6fa9f"
+  },
+  "ClipBill7": {
+   "ClipBill7.olean": "235eca9a6a90e17206fb2a3e41c5926abf2b4dd66b739e679616ede01010c98b"
+  },
+  "ClipSignals7": {
+   "ClipSignals7.olean": "1fd77aeb830aebbb56ff19a6e42a06902ab08b45acb1befac18d1327f8bf25c1"
+  },
+  "CurrentRadius7": {
+   "CurrentRadius7.olean": "1808d205d6274cecb4cb7fff2aa5db1a3f7c1dd02ebd82faba76b0bd2b25b150"
+  },
+  "DualFree7": {
+   "DualFree7.olean": "b97dbbe42c07944a1dea7d4e387e4ae32226410dcb54c75254e7c02b7664cf9a"
+  },
+  "FamilyCeiling7": {
+   "FamilyCeiling7.olean": "fcaab765502dcc1c07632adcc38ccbad53141f07bb588825850e924955d955cf"
+  },
+  "FiveOptima7": {
+   "FiveOptima7.olean": "b98993a553ce68e4af11dfaf17885ca7810e12ccc623464f4f1fb71abd27bb6e"
+  },
+  "FullGain7": {
+   "FullGain7.olean": "11cd6bacf1a0e087561aedaf7f2a97411ce82c3910463d2bd5d25886fe9add11"
+  },
+  "GainCuts7": {
+   "GainCuts7.olean": "27e289af4b90ff046ca2172574ef30a5da51ace2bb83093dc0f3032fa999f8ba"
+  },
+  "GainData7": {
+   "GainData7.olean": "be5119db51449a3f792175176006b133225279f275f107bcae0cf08b038c1c73"
+  },
+  "Linear7": {
+   "Linear7.olean": "ebd2a39906f2f26163d6ba4c74652222240e251660e4f19abbc8fad899412c8d"
+  },
+  "MoreRows7": {
+   "MoreRows7.olean": "1c50dd7c521fedc4d61c31398537597213891240a9ed3e7944e049e04b8126e2"
+  },
+  "Partition7": {
+   "Partition7.olean": "6a4afe9fd544d96e5f47c407db3a0b478ae222e0bd479a128a1cc24751488190"
+  },
+  "PhysicalRadii7": {
+   "PhysicalRadii7.olean": "0cf3b0d81be8ad21f72326284df3707d0b7118432e124fd64e38b991d65e42ec"
+  },
+  "Plane": {
+   "Plane.olean": "e20c784709b44188e1a38ea92d9f4579236feb99b3d97ee31ad8803ffbd8614f"
+  },
+  "PortAffine7": {
+   "PortAffine7.olean": "abc71e42d5501c125328059660dda13bb9f35b9f6410e547b4383855c6ea4382"
+  },
+  "PortCell0": {
+   "PortCell0.olean": "e3443f4cf61779800ec02b60efe1bd6cf572f43d10aad1b05be6d9ac33cd97a2"
+  },
+  "PortCell1": {
+   "PortCell1.olean": "78ccc23699a5a252ae4cbd878f32a89c0718f34f55504e4dc8c327777d8780eb"
+  },
+  "PortCell10": {
+   "PortCell10.olean": "feb7dd66bd78c4a657f39fbfbffeecb24b1a960de32047ffa5c5fb1fe5dcd10f"
+  },
+  "PortCell11": {
+   "PortCell11.olean": "f712fb0b012e4547b0cbec64b921af73be9b04d221e4adbd8bffb27e7e6ae7fb"
+  },
+  "PortCell12": {
+   "PortCell12.olean": "eac4b41f3624c77e6a06b6f8dfedbcb6f96797465bf169e4d89a5ecb1891da02"
+  },
+  "PortCell13": {
+   "PortCell13.olean": "69051c88bd8d1b5d9021c008c6267e4606c7db6bb80fbcbac0bfb456d3a7e4dc"
+  },
+  "PortCell14": {
+   "PortCell14.olean": "6ac2a9d2dce10b19cc0ca9618aac6ce3ca2ec3f8dbc7e5092c21e00dce516626"
+  },
+  "PortCell15": {
+   "PortCell15.olean": "71b53b0b7a4ea7a837470068ceeef1188fc8590c95d46784407d8b825612abef"
+  },
+  "PortCell16": {
+   "PortCell16.olean": "1a6370ff2ab1764bf0e97994fcbad6b901bf6f6a372b7058ac5a35de4a413472"
+  },
+  "PortCell2": {
+   "PortCell2.olean": "04458f60c9b37de58da533e4f4ab5dfd07b072ee478053befdc7cfd0e2d6a562"
+  },
+  "PortCell3": {
+   "PortCell3.olean": "431bb6d832d0509125011bad0cf9b5e2664095c33962825b3a11de30b52a57fb"
+  },
+  "PortCell4": {
+   "PortCell4.olean": "0ad737698d611da6de81f4771479f9f6c023874969e63f2ad1b92fed5a053b74"
+  },
+  "PortCell5": {
+   "PortCell5.olean": "b67f0f476bcb2d67d4ff1f39ded18f7f2981ba8b5251afc9b2e7a31562e57dbe"
+  },
+  "PortCell6": {
+   "PortCell6.olean": "04c93866ad9aa9c0bb236c5015443d08acfdb63c004613e9d1fce384f821f070"
+  },
+  "PortCell7": {
+   "PortCell7.olean": "7ded33bb419cdcfd0ee44d6591ba0efb32dcd684a28230b9a3832ea49652aebf"
+  },
+  "PortCell8": {
+   "PortCell8.olean": "2316c0991102e3239fc38f74b5cf8a50c0c6d7283f54b9a8ca791262e8baf95b"
+  },
+  "PortCell9": {
+   "PortCell9.olean": "fb5d5aea0624d5ee1f8bbf4022b1a65bfc20dbc93185b82920b2a3d60d3c9535"
+  },
+  "PortEval7": {
+   "PortEval7.olean": "8ec5690c6469ca69dc1bcd5e4701b93933b85410bf3773b0059a1f8f33eacfb7"
+  },
+  "PortMass7": {
+   "PortMass7.olean": "d7a82b67df42a2cdfa27e386a66126971834e6f2e774c70888986f844e7bd199"
+  },
+  "PortMix7": {
+   "PortMix7.olean": "fb732ed2e516956aa676009812f16c265d246893ae819695a215a78ab6e23745"
+  },
+  "PortRow7": {
+   "PortRow7.olean": "9a5c83917e0d5087abffba03184af05105a7f95afff84529a94e79afc3efc560"
+  },
+  "PortSide7": {
+   "PortSide7.olean": "cadb90265ba8490c1c75c850d2c8c67d1160f75224c370bbfcd6b47c108173df"
+  },
+  "PortTest7": {
+   "PortTest7.olean": "cfd00495091096b5c0529467fe8fee14043f488a768eac809db6c3de2049eb95"
+  },
+  "Radius7": {
+   "Radius7.olean": "f5393c9f24ac044de7dc9bcc470f41f5dcc53093773051cf6bb5d6f64394ab13"
+  },
+  "Series": {
+   "Series.olean": "f3901138df7e5e9d3608bf2cb39243aedbf12390343de7d4da7f4c76d3383577"
+  },
+  "Seven7": {
+   "Seven7.olean": "7816703bf2c37da4c75709844228aaacd6221b7810b58d44cee071be00469bc2"
+  },
+  "SevenGeometry7": {
+   "SevenGeometry7.olean": "1f8a6c452361bb277a48e0a5f5f83851bb4d8ce59e874c8edfa51507e57e5e57"
+  },
+  "StrictFamily7": {
+   "StrictFamily7.olean": "940668bb3cecfe51f1ed348e966339fb1d9a1dbe5f8fb72a167847d22bfd2fc8"
+  },
+  "W7Address": {
+   "W7Address.olean": "291dc75bb34214716bd595bd89f43a574701290a3ed840e2818c637b1db9ab37"
+  },
+  "W7Adjoint": {
+   "W7Adjoint.olean": "c770624038094aa3ef65cee3ea1546ad7af56f2dfb9a20113a6ebbc17d93a9b5"
+  },
+  "W7Atoms": {
+   "W7Atoms.olean": "32e17a3117323e971ab758d74b89d4eb0a5ae01fb532672192319dc31db0b7f3"
+  },
+  "W7AxisRay": {
+   "W7AxisRay.olean": "288f47a5b84af7afe70a09c3136cbd0dd706746bc32eb38442d40a35a22d22b3"
+  },
+  "W7BaseSheet": {
+   "W7BaseSheet.olean": "aeb4a242def488a30b0c5c98b73dbc2f5c5070d2c9a3cadeb6c6f1b22561a6a4"
+  },
+  "W7Bond": {
+   "W7Bond.olean": "e65a57b7a7839e43ad521bd1616562e6d0ea4e372df4453932d97fae4322997b"
+  },
+  "W7BondCast": {
+   "W7BondCast.olean": "bd756c08e13188f0a74c4080c6924c60ad49a9d27d1f1fcb2923a4f443d04440"
+  },
+  "W7Bounds": {
+   "W7Bounds.olean": "335fc263816fe06985194b6e556d7008c47d75276b9119c3b08307ac4721ffc2"
+  },
+  "W7Calc": {
+   "W7Calc.olean": "c4b9d404f28441732fbeb20004e7cb91610d5c08367344158e0f8c3f2c084242"
+  },
+  "W7Codes": {
+   "W7Codes.olean": "a428641c60e3d1d7445d1518fa1b8314f9d0e7578150f7327013d4a4261eb2e8"
+  },
+  "W7Commutation": {
+   "W7Commutation.olean": "91e4a1b0c66d49a5252b9c725bcf7d19251823ce6d00a064da729815ecac5a20"
+  },
+  "W7ConeTable": {
+   "W7ConeTable.olean": "f7113c8b9a90c7f42ba6df49550aa0ca2c8d4a1d293c14e465ef40730b2a0d0c"
+  },
+  "W7Contact": {
+   "W7Contact.olean": "0250ad47956c26cd7d30a7d8e892cf383c98f054af9dfa9fda2cc4d015097697"
+  },
+  "W7Core": {
+   "W7Core.olean": "72233a7b8e5dd49c90b874c65913a2ff0f1be10e427e24c85ad0392c8e03bc1b"
+  },
+  "W7Data": {
+   "W7Data.olean": "8857a01da0cf9edc10320b052e5c0ddae12fd01968355f2afd729b84f7ff65e0"
+  },
+  "W7Distribution": {
+   "W7Distribution.olean": "10148be5c8b133e9d623a37f9704c0974ab284f4dd833cdb2bd34ab971f3be5d"
+  },
+  "W7Endpoints": {
+   "W7Endpoints.olean": "d13dc61ea75141077d013dcb371edc399149725f05ad60d6f9f25bdaffb7d74a"
+  },
+  "W7Finish": {
+   "W7Finish.olean": "b4350871d3496dd7ed81f87d43e1b5db7f81d42729f2b7a6afa9fdd462fd8e61"
+  },
+  "W7Gauge": {
+   "W7Gauge.olean": "55319ef196af65498ec2358fa9163db85a275c503db8c4f0fdc2c20870d6599a"
+  },
+  "W7Labels": {
+   "W7Labels.olean": "838cd3b61a72e60cfe8f128dab8a085469cc319f90b164e8a9d97d3ddeb6888c"
+  },
+  "W7Layer": {
+   "W7Layer.olean": "d1f90a60fa888634af69af02832161b2038b8fded400987f69620ffd7c7282f9"
+  },
+  "W7Linear": {
+   "W7Linear.olean": "ae55c7b64a36e26f1e73c27e4774bf1d57de95985ec6bdde746bcc4bfa73788f"
+  },
+  "W7Magnitude": {
+   "W7Magnitude.olean": "c035c837a8f99ad2ff20a665be2f1b1d676c6dc4bb1c9e8fce2cff5b2b8c4841"
+  },
+  "W7Matching": {
+   "W7Matching.olean": "ab1fa690e361900bcd35ca60917040bd3c4d72f5e654b34beb9c544252c5b828"
+  },
+  "W7Mixtures": {
+   "W7Mixtures.olean": "1becd5c58e83212bc72131c306d1a527c69ab89837acd1d11d551cb9882220f7"
+  },
+  "W7Moments": {
+   "W7Moments.olean": "1438bfe1d8f8925a70bde7834b7cbaba9154ca72086896af6928a7096dbeae43"
+  },
+  "W7Operators": {
+   "W7Operators.olean": "4a816409f047ddbd5490e036a4eeeeef21459c6efa3edae8a5474b96144dd098"
+  },
+  "W7PP": {
+   "W7PP.olean": "85464bbe650e3c6ef270f4aab589c310fcb1c54b1656a39f01350517356bf7c5"
+  },
+  "W7PackTools": {
+   "W7PackTools.olean": "1940b5d5f6552057da8a1700213824dfb844342600bb021809b7898b96ce8715"
+  },
+  "W7PackedArm": {
+   "W7PackedArm.olean": "5f3db3ff6fc8c3f8aa521bdc2ac8a2beb07406800ee6aebfa0332df3aede9501"
+  },
+  "W7PackedInput": {
+   "W7PackedInput.olean": "dc3ad9d94ad239053e51495c3c967bfdcd120b153ff11327d38e47a55ffd2861"
+  },
+  "W7Padding": {
+   "W7Padding.olean": "5fa9a664c80ca1981fb15d654923078487e1fc965936eb08cc12e32f3fd05ff8"
+  },
+  "W7Paid": {
+   "W7Paid.olean": "2d4b4f5e9b11bb88fc7da2ccf4c050806966d5192fdb94b75def5e841d8947b7"
+  },
+  "W7Pairing": {
+   "W7Pairing.olean": "b70d2498b353c5d3a68191064cae38a3724735d0e8b8c4cf97542c0dbc82279d"
+  },
+  "W7Parameters": {
+   "W7Parameters.olean": "f4e195f6acb1f67437b730c8e381cf0bfd4fd76a5a5d8a497b14c8a3239e03c6"
+  },
+  "W7Potential": {
+   "W7Potential.olean": "322ecf119647a7d9eae245c5afeae80c2714f720c55e3136241165add951f76b"
+  },
+  "W7Preserve": {
+   "W7Preserve.olean": "58d4f4506665066187089a0b6f609c5dd7d79c28124ca2257aca6c0e66c5bd47"
+  },
+  "W7Profiles": {
+   "W7Profiles.olean": "7abbb75fd15afbc09db1068f96610701a47a9a5f1c5d02ead3b980cc93f6fed9"
+  },
+  "W7Projection": {
+   "W7Projection.olean": "fa2f9e78e6ff4da6482866bf56ac4db5ac5a76fd94d913026677dbec0edf9cbb"
+  },
+  "W7Raw": {
+   "W7Raw.olean": "615234e2fb1a74452d8351e829943841ebfcab9ef2306c4d5ca0b527f48bd848"
+  },
+  "W7Reconstruction": {
+   "W7Reconstruction.olean": "d78fe90acfda40772a3da6fe1116505a916494ec058e2fc7dbe0b61b5a2e9744"
+  },
+  "W7Records": {
+   "W7Records.olean": "e62c943d6b5a1d86cdc304a7873c61570b62c438f0e531cb908a06f8a8fcbc44"
+  },
+  "W7RowOps": {
+   "W7RowOps.olean": "014f246ab7238e006fb679860f34b1e68faebe44e352ba5727cc39413f05ef0a"
+  },
+  "W7Seed": {
+   "W7Seed.olean": "ca2819f66b7b698c474e9d963d2ac7667da0aa9b5c4b270c489fa55baad4bf08"
+  },
+  "W7Separated": {
+   "W7Separated.olean": "92b50c0af065d27272ea554949e385b4d4d7116338a6830b9510931c362559c9"
+  },
+  "W7Sheet": {
+   "W7Sheet.olean": "1021815bc06fa7e0437a43cd5fbae68660e1588ce52864ca68ca8c663fac48fa"
+  },
+  "W7SideCast": {
+   "W7SideCast.olean": "885cb1ba42273ccb02a645d9911dc9fcfc57e7b3fe6d371f5509850134fb4e4d"
+  },
+  "W7SiteLaws": {
+   "W7SiteLaws.olean": "91912978a8d820cf9d36991e5f2fcd2b1596ced237a301068968258f4b51207c"
+  },
+  "W7Sites": {
+   "W7Sites.olean": "975ca53abb2bf4e42b68bd9b886aceb93766ee9a32f8c78f5076f21c323a47ef"
+  },
+  "W7Strata": {
+   "W7Strata.olean": "58a7210cf3684c9efea7360f64b51c32c1b9c573c7d33a803c5446926dbb9fd4"
+  },
+  "W7Trace": {
+   "W7Trace.olean": "395474d569bc4f63b375b456950f014dddb1af683bb2eca7d7a5730bbd82a2bc"
+  },
+  "W7WalkMatrix": {
+   "W7WalkMatrix.olean": "04f9ef5f51d2803316a42f909908959c063e557427ffa4d0c202497e3e974ba1"
+  },
+  "W7WordSize": {
+   "W7WordSize.olean": "fb3f14a04ddc3452e3f51bbca70c1d851d8b06b6d1fc87a5eb11a77fa4d3b679"
+  },
+  "X7Allowed": {
+   "X7Allowed.olean": "1579b75c72c1a2eced47782fc6d3df696613409d82601faecd3e43efd8284841"
+  },
+  "X7Codes": {
+   "X7Codes.olean": "d29749df6c29d6b0c7fba9d47763d3742c7bd6edfd9199f7bfb558c444cf7c7b"
+  }
+ },
+ "start": {
+  "created": "2026-12-30T06:47:50+00:00",
+  "initial_objects": 0,
+  "plan": "82f3f90c10cb0c8650b9bbe745965de1a2ec6139740b15eec5821fe52a25bb16",
+  "runtime": "418086bc6d16c0ccf4effd6c38b3b79fa07269c66f4a54311ade0e24e2ff4486"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "Clock7.lean": {
+  "digest": "9dee2656a031cfedcf09b9129d9d79324ce0a78a979a5ffbd476aa32dcd0f5d0",
+  "imports": [
+   "Hit7",
+   "Equation21"
+  ],
+  "queries": [
+   "V7Front.clock_limit",
+   "V7Front.sandwich",
+   "V7Front.order",
+   "V7Front.invert",
+   "V7Front.from_rates",
+   "V7Front.anytime"
+  ]
+ },
+ "Cross7.lean": {
+  "digest": "4611aefce40ff57da1e7380c97fa6b0e32b10caabc439d8939e00bd048ece8ec",
+  "imports": [
+   "Clock7"
+  ],
+  "queries": [
+   "V7Front.cross",
+   "V7Front.strictly",
+   "V7Front.grid",
+   "V7Front.on_event",
+   "V7Front.bounds"
+  ]
+ },
+ "Equation21.lean": {
+  "digest": "f5e009989db9fc12694119993fdc3d4dc716f6b2201c9a276e31aaa0bf972ffb",
+  "imports": [
+   "DistanceTheorem"
+  ],
+  "queries": [
+   "V7Formula.shapeA",
+   "V7Formula.shapeM",
+   "V7Formula.shapeB",
+   "V7Formula.as_printed",
+   "V7Formula.printed_event"
+  ]
+ },
+ "FrontRate7.lean": {
+  "digest": "81c5394a545b6e5cba93ee0fcdb2c253a4e9733ffb54606e38090b025d839789",
+  "imports": [
+   "DistanceTheorem"
+  ],
+  "queries": [
+   "V7Front.inside",
+   "V7Front.origin",
+   "V7Front.price",
+   "V7Front.inverse",
+   "V7Front.spatial"
+  ]
+ },
+ "Hit7.lean": {
+  "digest": "cdd04e13d1c6d03553673521492ce84147581595aaa2e1546269bf2d39a7d33b",
+  "imports": [
+   "FrontRate7"
+  ],
+  "queries": [
+   "V7Front.proper",
+   "V7Front.nearest",
+   "V7Front.line_attained",
+   "V7Front.feasible"
+  ]
+ },
+ "RimRead7.lean": {
+  "digest": "bedb62e3547144d0e7ee717ec4d91dba492d1ec9cb4bfb766f20e3441338ef1a",
+  "imports": [
+   "RimTime7"
+  ],
+  "queries": [
+   "V7TimeRead.exact_reading"
+  ]
+ },
+ "RimTime7.lean": {
+  "digest": "123520205e5c77d996b9a3f351b9954e5bed7a96d5cec5deaeba081d4560ea70",
+  "imports": [
+   "Shared7",
+   "ArticleRim7"
+  ],
+  "queries": [
+   "V7Front.revised"
+  ]
+ },
+ "Shared7.lean": {
+  "digest": "a6c21f09753007816ee841ba36abcf69a98eb9b6d40d32bd1eb0f969f2a86131",
+  "imports": [
+   "Cross7"
+  ],
+  "queries": [
+   "V7Front.earlier",
+   "V7Front.later",
+   "V7Front.nested",
+   "V7Front.shared",
+   "V7Front.without_inputs"
+  ]
+ }
+}

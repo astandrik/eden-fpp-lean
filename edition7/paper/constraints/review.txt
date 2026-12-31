@@ -1,0 +1,25 @@
+raw rows 75 73 unique, sha 2793d00c81583d0481209389fe256730de3e127c049ac09f181d6f303d223c96
+omitted (id,code,count,nonzero) [(4, 66498, 27, 0), (15, 49008, 9, 0), (16, 64650, 63, 57)]
+first positive excluded mass 8317252835202180713425180751125730000000000000
+Seven7 common g 53359999572 radius 1000000000000 strict positive 75
+Seven7 hit g 53384759182 radius 1008067821833 strict positive 75
+GainData7 hit g 53393120000 radius 1010792161688 strict positive 75
+FiveOptima7 high g 80167004812 radius 157901392381118 strict positive 75
+FiveOptima7 budgeted g 53463793713 radius 1034999999913 strict positive 75
+local module closure 102 wrong pairs 28
+real optimum over seven for target 53384759182 floor, residual scaled 10^8 1008067821829 70850270
+real optimum over seven for target 53393120000 floor, residual scaled 10^8 1010792161683 77483346
+fixed radius 1033631834952 real LP floor 53461001019 zero dual indices [7]
+fixed radius 1035000000000 real LP floor 53463793713 zero dual indices [7]
+StrictFamily7 dual denominator decimal digits 1983 gain floor 80167004812
+DualFree7 dual denominator decimal digits 2030 gain floor 81601359391
+Partition7 bounds verified 414 nodes 188 leaves 66 depth 11
+GainCuts7 bounds verified 690 nodes 326 leaves 111 depth 11
+article prices 0.40864849998603797 0.4086484552753697 0.4086484998680174
+signature multiplicities {(0,): 1789, None: 991, (0, 1): 671, (0, 3): 488, (0, 7): 270, (0, 1, 4, 5): 127, (0, 4): 18, (0, 5): 2} allowed pairs 4341662341564
+perturbations 156 row swaps refused with fixed weights and accepted with matching dual 66 geometry rejections 12
+top-edge fold differences 2
+oriented nonzero counts 7 0
+rejected two wrong root intervals
+Verified the extra contact, 18/76 optima, 46229801 gap and mandatory violation of row 14.
+PASS: physical reconstruction of 75 rows, two trees and five optima, plus the extra contact. No Lean program executed.

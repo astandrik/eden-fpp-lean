@@ -1,0 +1,50 @@
+{
+ "answers": [
+  [
+   "EdenReflection.cancel",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenReflection.sq_sum",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenReflection.absolute_bound",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 3.16957,
+ "elapsed_ns": 4324244833,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "73a8471e99711cb3abb9314ac49bba4286d8603f83e51897e499a4e329fce43c",
+ "name": "Reflection",
+ "outputs": {
+  "Reflection.olean": "d050b7e848bd991961e6c1fda6f5fbc5c1e8f7ccb52c4c3603c99f5f0ab6bf4a"
+ },
+ "rss_bytes": 1542389760,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 4.324244833,
+ "source": "f5646bc0a92fe3c5e47fb1f16df02a4a3b6f9d87988eab8db663769d07601a6e",
+ "start": "2026-12-27T20:01:00+00:00",
+ "stop": "2026-12-27T20:01:04+00:00",
+ "uses": {}
+}

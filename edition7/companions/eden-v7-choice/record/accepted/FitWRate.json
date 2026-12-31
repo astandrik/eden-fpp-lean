@@ -1,0 +1,78 @@
+{
+ "answers": [
+  [
+   "EdenFitted.Rate.small_log",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFitted.Rate.shell_log",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFitted.Rate.flat",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFitted.Rate.wall",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFitted.Rate.transfer",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFitted.lower_of_drift",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 6.128643,
+ "elapsed_ns": 12455941708,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "9fa1e863045eaa2cbb1d4c789e78f0bcbc7fa10e0a9a99267434f984c04f28d0",
+ "name": "FitWRate",
+ "outputs": {
+  "FitWRate.olean": "511df7a6cd63629afdb084e5255e0cb6bcd3146d35e350e8f89e20a42bdcb213"
+ },
+ "rss_bytes": 2764931072,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 12.455941708,
+ "source": "5838e59f30ce23ee6e86a8b5914ffc7be5c0e5380e340154fd6dd5e9f08a8f04",
+ "start": "2026-12-27T23:37:53+00:00",
+ "stop": "2026-12-27T23:38:06+00:00",
+ "uses": {
+  "FitWInitial": "6894cbefa8734841188155a2c963edc9cd13741248a09ae4536c668ab3ef4cf8",
+  "RectLimit": "1d94b0296ccbc3b08a44f8b1ce70022b8be42db0f7980d880c4b44e98135dbab",
+  "WallLower": "29c2816388b6fef3ded4b2c2e6bab02e96bb1787a592eac71daea3458bf120c4"
+ }
+}

@@ -1,0 +1,15 @@
+V7Anytime.concrete :
+  1 - 1 / 10 ^ 5 ≤
+    law.real
+      {w |
+        (242 ≤ line 1000 w ∧ line 1000 w ≤ passage 1000 w ∧ passage 1000 w ≤ 733) ∧
+          (3440 ≤ line 10000 w ∧ line 10000 w ≤ passage 10000 w ∧ passage 10000 w ≤ 5085) ∧
+            (38190 ≤ line 100000 w ∧ line 100000 w ≤ passage 100000 w ∧ passage 100000 w ≤ 44133) ∧
+              (395000 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 419544) ∧
+                (3994484 ≤ line 10000000 w ∧ line 10000000 w ≤ passage 10000000 w ∧ passage 10000000 w ≤ 4122894) ∧
+                  40094422 ≤ line 100000000 w ∧ line 100000000 w ≤ passage 100000000 w ∧ passage 100000000 w ≤ 40986168}
+'V7Anytime.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+V7Anytime.observed (N : IndependentAxis.Field → ℕ) (hs : Measurable N) (pos : ∀ (w : IndependentAxis.Field), 0 < N w) :
+  MeasurableSet (V7Anytime.Selected N V7Anytime.low V7Anytime.high) ∧
+    1 - 1 / 10 ^ 5 ≤ law.real (V7Anytime.Selected N V7Anytime.low V7Anytime.high)
+'V7Anytime.observed' depends on axioms: [propext, Classical.choice, Quot.sound]

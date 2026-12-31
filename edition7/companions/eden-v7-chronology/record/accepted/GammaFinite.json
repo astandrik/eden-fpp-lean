@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 5.415608,
+ "elapsed_ns": 11722585458,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "GammaFinite",
+ "outputs": {
+  "GammaFinite.olean": "78a8106fd750d840b8143ac69820a42b260a1f344430a8b441aaa63eaabe798b"
+ },
+ "rss_bytes": 2872360960,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 11.722585458,
+ "source": "e628e3caaa1463678ffd025f436c2f93f55706ab864aea4975b3444ac6415b50",
+ "start": "2026-12-27T23:54:56+00:00",
+ "stop": "2026-12-27T23:55:08+00:00",
+ "uses": {
+  "Product": "133c505bdf377a98dc63cfdafcec7dcaa9364baf53502b8ba5e382d1dac1265f"
+ }
+}

@@ -1,0 +1,9 @@
+TrialFour.maximum :
+  (∃ j x y z t, TrialFour.allowed j ∧ TrialFour.feasible j x y z t ∧ TrialFour.gain j x y z t = 50223535814) ∧
+    ∀ (j : Nat) (x y z t : Int),
+      TrialFour.allowed j → TrialFour.feasible j x y z t → TrialFour.gain j x y z t ≤ 50223535814
+TrialFour.barrier (j : Nat) (x y z t : Int) (a : TrialFour.allowed j) (h : TrialFour.feasible j x y z t) :
+  4086485 * (244709030338783178 + TrialFour.gain j x y z t) < 10 ^ 7 * 10 ^ 17
+'TrialFour.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialFour.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialFour.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

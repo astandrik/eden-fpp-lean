@@ -1,0 +1,76 @@
+{
+ "answers": [
+  [
+   "EdenV4.first_exit",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenV4.line_exit",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenV4.line_laplace",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenV4.exp_tail",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenV4.fast",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenV4.slow",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.770748,
+ "elapsed_ns": 11387511041,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "ee3e27b84ae7a8c88b6cc0b9a7f1c649e9e76d7fe06aa4cf346bd65a4648c867",
+ "name": "SquareTails",
+ "outputs": {
+  "SquareTails.olean": "db28346f704edb395fc6396e8d73517ed6f740338088ce83c6162a8a0ac574a4"
+ },
+ "rss_bytes": 2865479680,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 11.387511041,
+ "source": "4ad5f8f992d01e1b7defad8b6b517d178eec80bc5f4faa95b3df60dc4bb124d5",
+ "start": "2026-12-28T00:07:39+00:00",
+ "stop": "2026-12-28T00:07:51+00:00",
+ "uses": {
+  "RectBound": "9288c27aa09d008605c98b12f23dffb5b1a33c5e7abefb45e55ee2b73c30edb9"
+ }
+}

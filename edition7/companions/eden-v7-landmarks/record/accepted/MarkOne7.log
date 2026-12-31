@@ -1,0 +1,3 @@
+'Scheduled7.initial_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.one_probability' depends on axioms: [propext, Classical.choice, Quot.sound]

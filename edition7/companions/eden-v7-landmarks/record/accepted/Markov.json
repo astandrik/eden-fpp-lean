@@ -1,0 +1,108 @@
+{
+ "answers": [
+  [
+   "EdenCesaro.total_succ",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenCesaro.total_decomp",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenCesaro.bias_bound",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenCesaro.tendsto_decomp",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenCesaro.finite_cesaro",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenCesaro.transition_apply",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenCesaro.monotone_transition",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenCesaro.fixes_constants",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenCesaro.nonexpansive",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenCesaro.stochastic_mean",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.60395,
+ "elapsed_ns": 6723539125,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "8fa34bc665003ecfb005cb076d9f07d19fda8fae8976d2f0249bd2fc0c85a066",
+ "name": "Markov",
+ "outputs": {
+  "Markov.olean": "52cd188485ba230a4ff5fd419d8285317331457e99257cd267a737ea6d5c29a1"
+ },
+ "rss_bytes": 2299314176,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 6.723539125,
+ "source": "0e20b971300309651c862c390cc486332b2f90ffc54ef465673a103a84c706f3",
+ "start": "2026-12-28T08:25:33+00:00",
+ "stop": "2026-12-28T08:25:40+00:00",
+ "uses": {
+  "Cesaro": "44b2b7d29d07e694981f166fba4381e785d4d534319130e5b5e6a3d918382e55"
+ }
+}

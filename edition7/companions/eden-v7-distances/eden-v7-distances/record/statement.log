@@ -1,0 +1,21 @@
+'DistanceStatement.audited' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 13.25
+user 1.84
+sys 3.91
+          2938044416  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              255326  page reclaims
+               23422  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 238  voluntary context switches
+               88566  involuntary context switches
+         22016941764  instructions retired
+         19448784652  cycles elapsed
+           487734384  peak memory footprint

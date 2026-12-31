@@ -1,0 +1,25 @@
+{
+ "answers": [],
+ "cpu": 2.93798,
+ "elapsed_ns": 4278705583,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "LongWindows",
+ "outputs": {
+  "LongWindows.olean": "57b3829130b3e70ff1c0a42b1ed7042ba76ee560b8359289bfa934fe9f341cdc"
+ },
+ "rss_bytes": 1539735552,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 4.278705583,
+ "source": "59f6199a3f449a3c6fedc6e5f2ef01dee768ff9dc39dd2b0fe4ec944d4c933ef",
+ "start": "2026-12-28T00:00:38+00:00",
+ "stop": "2026-12-28T00:00:42+00:00",
+ "uses": {}
+}

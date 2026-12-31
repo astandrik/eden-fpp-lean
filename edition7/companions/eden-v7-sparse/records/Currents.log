@@ -1,0 +1,10 @@
+CurrentFamily.scalar (x : CurrentFamily.Change) (h : CurrentFamily.tests x) (z9 : x.x9 = 0) (z10 : x.x10 = 0)
+  (z11 : x.x11 = 0) (z12 : x.x12 = 0) : CurrentFamily.gain x < 50354810893
+CurrentFamily.sparse (x : CurrentFamily.Change) (h : CurrentFamily.tests x) (hs : CurrentFamily.used x ≤ 4) :
+  CurrentFamily.gain x < 53362391268
+CurrentFamily.obstruction (x : CurrentFamily.Change) (h : CurrentFamily.tests x) (hs : CurrentFamily.used x ≤ 4) :
+  4086485 * (244709030338783178 + CurrentFamily.gain x) < 10 ^ 7 * 10 ^ 17
+'CurrentFamily.cover' does not depend on any axioms
+'CurrentFamily.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentFamily.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentFamily.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

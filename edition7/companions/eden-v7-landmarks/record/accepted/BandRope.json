@@ -1,0 +1,44 @@
+{
+ "answers": [
+  [
+   "EdenBands.toll_le",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.toll_mean",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.351724,
+ "elapsed_ns": 8118619250,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "b3fe981026e526cbba5eee22b8d5119805729bf735cea3b1dbc2c2b4182501a3",
+ "name": "BandRope",
+ "outputs": {
+  "BandRope.olean": "74e564d56bc825bf5cb5a35b391d026c52226e24b2c33256a7907e5160582fd5"
+ },
+ "rss_bytes": 2787459072,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 8.11861925,
+ "source": "abbb5814f3e71c88031b9cb560eaca343547cfb27b1759c22766702b6c69bf8e",
+ "start": "2026-12-28T08:27:16+00:00",
+ "stop": "2026-12-28T08:27:24+00:00",
+ "uses": {
+  "BandUnit": "8db617bc1e7a2ff4ad8d23695728ca5e401d0db502ab9044e381f139e71d9a05"
+ }
+}

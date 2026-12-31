@@ -1,0 +1,50 @@
+V7Front.revised :
+  ∃! c,
+    40169171120966 / 10 ^ 14 ≤ c ∧
+      c ≤ 10 ^ 17 / 244709083731903178 ∧
+        244709083731903178 / 10 ^ 17 ≤ 1 / c ∧
+          1 / c ≤ 10 ^ 14 / 40169171120966 ∧
+            (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+                Filter.Tendsto (fun n => IndependentAxis.line n w / ↑n) Filter.atTop (nhds c) ∧
+                  Filter.Tendsto (fun n => IndependentAxis.passage n w / ↑n) Filter.atTop (nhds c) ∧
+                    Filter.Tendsto (fun t => ↑(V7Front.extent (V7Front.axis w) t) / t) Filter.atTop (nhds (1 / c)) ∧
+                      Filter.Tendsto (fun t => ↑(V7Front.extent (V7Front.front w) t) / t) Filter.atTop (nhds (1 / c))) ∧
+              (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.line n w / ↑n) IndependentAxis.law) ∧
+                (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.passage n w / ↑n) IndependentAxis.law) ∧
+                  Filter.Tendsto
+                      (fun n => ∫ (w : IndependentAxis.Field), |IndependentAxis.line n w / ↑n - c| ∂IndependentAxis.law)
+                      Filter.atTop (nhds 0) ∧
+                    Filter.Tendsto
+                        (fun n =>
+                          ∫ (w : IndependentAxis.Field), |IndependentAxis.passage n w / ↑n - c| ∂IndependentAxis.law)
+                        Filter.atTop (nhds 0) ∧
+                      ∀ (δ : ℝ),
+                        0 < δ →
+                          δ ≤ 1 →
+                            have A := V7Formula.A (40169171120966 / 10 ^ 14) δ;
+                            have B := V7Formula.B (10 ^ 17 / 244709083731903178) δ;
+                            Filter.Tendsto (fun n => A n / ↑n) Filter.atTop (nhds c) ∧
+                              Filter.Tendsto (fun n => B n / ↑n) Filter.atTop (nhds c) ∧
+                                Filter.Tendsto (fun t => ↑(V7Front.cutoff B t) / t) Filter.atTop (nhds (1 / c)) ∧
+                                  Filter.Tendsto (fun t => ↑(V7Front.cutoff A t) / t) Filter.atTop (nhds (1 / c)) ∧
+                                    ∃ E,
+                                      MeasurableSet E ∧
+                                        1 - δ ≤ IndependentAxis.law.real E ∧
+                                          ∀ w ∈ E,
+                                            (∀ (n : ℕ),
+                                                0 < n →
+                                                  A n ≤ IndependentAxis.line n w ∧
+                                                    IndependentAxis.line n w ≤ IndependentAxis.passage n w ∧
+                                                      IndependentAxis.passage n w ≤ B n) ∧
+                                              ∀ (t : ℝ),
+                                                0 ≤ t →
+                                                  V7Front.cutoff B t ≤ V7Front.extent (V7Front.axis w) t ∧
+                                                    V7Front.extent (V7Front.axis w) t ≤
+                                                        V7Front.extent (V7Front.front w) t ∧
+                                                      V7Front.extent (V7Front.front w) t ≤ V7Front.cutoff A t ∧
+                                                        ∀ (n : ℕ),
+                                                          (n ∈ V7Front.axis w t ↔ IndependentAxis.passage n w ≤ t) ∧
+                                                            (n ∈ V7Front.front w t ↔ IndependentAxis.line n w ≤ t) ∧
+                                                              (n ≤ V7Front.extent (V7Front.front w) t ↔
+                                                                IndependentAxis.line n w ≤ t)
+'V7Front.revised' depends on axioms: [propext, Classical.choice, Quot.sound]

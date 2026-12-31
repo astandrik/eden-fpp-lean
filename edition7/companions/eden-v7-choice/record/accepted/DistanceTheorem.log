@@ -1,0 +1,38 @@
+EdenDistance.uniform_theorem :
+  ∃! c,
+    0 < c ∧
+      (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+          Filter.Tendsto (fun n => IndependentAxis.line n w / ↑n) Filter.atTop (nhds c) ∧
+            Filter.Tendsto (fun n => IndependentAxis.passage n w / ↑n) Filter.atTop (nhds c)) ∧
+        (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.line n w / ↑n) IndependentAxis.law) ∧
+          (∀ (n : ℕ), MeasureTheory.Integrable (fun w => IndependentAxis.passage n w / ↑n) IndependentAxis.law) ∧
+            Filter.Tendsto
+                (fun n => ∫ (w : IndependentAxis.Field), |IndependentAxis.line n w / ↑n - c| ∂IndependentAxis.law)
+                Filter.atTop (nhds 0) ∧
+              Filter.Tendsto
+                  (fun n => ∫ (w : IndependentAxis.Field), |IndependentAxis.passage n w / ↑n - c| ∂IndependentAxis.law)
+                  Filter.atTop (nhds 0) ∧
+                (∀ (δ : ℝ),
+                    0 < δ →
+                      (∀ (n : ℕ), 0 < n → 0 < EdenDistance.A δ n) ∧
+                        Filter.Tendsto (fun n => EdenDistance.A δ n / ↑n) Filter.atTop (nhds c) ∧
+                          Filter.Tendsto (fun n => EdenDistance.B δ n / ↑n) Filter.atTop (nhds c) ∧
+                            1 - δ ≤
+                              IndependentAxis.law.real
+                                {w |
+                                  ∀ (n : ℕ),
+                                    0 < n →
+                                      EdenDistance.A δ n ≤ IndependentAxis.line n w ∧
+                                        IndependentAxis.line n w ≤ IndependentAxis.passage n w ∧
+                                          IndependentAxis.passage n w ≤ EdenDistance.B δ n}) ∧
+                  ∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+                    ∃ C,
+                      0 < C ∧
+                        ∀ (n : ℕ),
+                          0 < n →
+                            c * ↑n - C * √(↑n * Real.log (8 * ↑n)) ≤ IndependentAxis.line n w ∧
+                              IndependentAxis.line n w ≤ IndependentAxis.passage n w ∧
+                                IndependentAxis.passage n w ≤ c * ↑n + C * √(↑n * Real.log (8 * ↑n))
+'EdenDistance.uniform_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenDistance.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenDistance.both_limits' depends on axioms: [propext, Classical.choice, Quot.sound]

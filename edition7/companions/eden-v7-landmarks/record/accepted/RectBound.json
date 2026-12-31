@@ -1,0 +1,44 @@
+{
+ "answers": [
+  [
+   "EdenRect.payment",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenRect.rectangle_bound",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.059457999999999,
+ "elapsed_ns": 5267693500,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "c27928ddd7e62017bac34ae365a55f94d6d157deb0db9d465be9491fb02297b4",
+ "name": "RectBound",
+ "outputs": {
+  "RectBound.olean": "2948fc38c179612eee4565c93cf1331dfe56bf5de267d44570f6471f40904e98"
+ },
+ "rss_bytes": 2996355072,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 5.2676935,
+ "source": "f985f7b5ca684e18bf1b9153c9bd6f256ba385143a614fd0d5b98075dd21a7e0",
+ "start": "2026-12-28T08:22:39+00:00",
+ "stop": "2026-12-28T08:22:44+00:00",
+ "uses": {
+  "RectCharge": "275ed83f488a29a52142c54a283388f1a9c9497bc486944ef88603e4cac7a82b"
+ }
+}

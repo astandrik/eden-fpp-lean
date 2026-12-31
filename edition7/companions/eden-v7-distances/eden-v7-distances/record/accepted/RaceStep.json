@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 3.715522,
+ "elapsed_ns": 4406749750,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "RaceStep",
+ "outputs": {
+  "RaceStep.olean": "e14f976e9c37a89aba5e4c7cabdf56579735c86fe25426465b75916373dd2e1e"
+ },
+ "rss_bytes": 2995961856,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 4.40674975,
+ "source": "f86b29ce600750ad6f9611d842442524e25da91f7157971f4480274110525069",
+ "start": "2026-12-27T19:59:52+00:00",
+ "stop": "2026-12-27T19:59:56+00:00",
+ "uses": {
+  "RaceTail": "81c648fa79791e4204069341445b95e8a1570dbf874965675891b065ee5c5a67"
+ }
+}

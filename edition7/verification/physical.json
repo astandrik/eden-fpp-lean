@@ -1,0 +1,29 @@
+{
+ "attempt": "fresh-v2yn_51a",
+ "binding": {
+  "audit": "fb54a78b91bdc617afb853a5b1b3d38bf9e0249c5642f5d6ee417603873af7e7",
+  "files": 102,
+  "modules": 102,
+  "objects": "db1407cd3e0d703057ba08607a4491bc6eca15280130b097da7f471a70969f82",
+  "plan": "82f3f90c10cb0c8650b9bbe745965de1a2ec6139740b15eec5821fe52a25bb16",
+  "records": "9e078fc6b04af979922d4e15a7fba873374c6a785e52316a5d8640279718e199",
+  "runtime": "418086bc6d16c0ccf4effd6c38b3b79fa07269c66f4a54311ade0e24e2ff4486"
+ },
+ "command": [
+  "leanchecker",
+  "-v",
+  "--fresh",
+  "FiveOptima7"
+ ],
+ "started": "3adef08cc8096095fda2721e53c9a921d4ea1532471f077054d2f1e66282c9c9",
+ "stats": {
+  "cpu": 562.446837,
+  "elapsed_ns": 622489899791,
+  "exit": 0,
+  "log": "8d27740d344e7c1b7dd5cd763fdfad9078cc7a3e12173aef8cd3785cb1d81b32",
+  "rss_bytes": 5133254656,
+  "seconds": 622.489899791,
+  "start": "2026-12-30T08:22:18+00:00",
+  "stop": "2026-12-30T08:32:40+00:00"
+ }
+}

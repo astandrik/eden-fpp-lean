@@ -1,0 +1,50 @@
+{
+ "answers": [
+  [
+   "EdenDistance.additive",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenDistance.centered",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenDistance.centered_ae",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.37082,
+ "elapsed_ns": 4553119166,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "09f66d137d739e247ab17e293a281d01366d3524877b82f976b360cb631f04d4",
+ "name": "DistanceCentered",
+ "outputs": {
+  "DistanceCentered.olean": "f18d2e41e203026938d8ac54515eee7ec83806efa34c22e1d8f3c9782e0d0db7"
+ },
+ "rss_bytes": 3196534784,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 4.553119166,
+ "source": "a883ae7943c1832ce2f1cc07dff1ef67fbd7f5effd4ab544402802a9d14038f4",
+ "start": "2026-12-27T20:05:35+00:00",
+ "stop": "2026-12-27T20:05:39+00:00",
+ "uses": {
+  "DistanceLine": "22dabd135f49fc67cf196ec361b729dd341c1056c97553fa63438d4d22e757c6"
+ }
+}

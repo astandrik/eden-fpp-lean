@@ -1,0 +1,150 @@
+{
+ "answers": [
+  [
+   "IndependentAxis.graph_eq",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.law_eq",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.probability",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.positive",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.cost_eq",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.passage_eq",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.attained",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.normalized",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.error_integrable",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.limits",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.identify",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.line_eq",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.measurable_window",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.raw_mean",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.pair",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.195857,
+ "elapsed_ns": 9038422709,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "da02efedda5ecae7fe4b205af1552eb23ad2d75acbe1f2ed0c8f0ce458bb26e2",
+ "name": "AxisBounds",
+ "outputs": {
+  "AxisBounds.olean": "3b43c904082ce0db9cc8de5f6d62b93fdb3ba53f0fba3f9c4286dbe91830be96"
+ },
+ "rss_bytes": 2911322112,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 9.038422709,
+ "source": "575a062fe5ea21927deeb4234ebe8c7efe5ae6faaace07952730d42357355a00",
+ "start": "2026-12-28T00:09:55+00:00",
+ "stop": "2026-12-28T00:10:04+00:00",
+ "uses": {
+  "AxisIndependent": "c954365784121f70c289b51a933740546884e427bb2ab0e131a3d03abab57abe",
+  "EdenWalk": "7a895fb2d4798500889892a44237c50e6ef743a9925a422dbb0978df17ba8068",
+  "InMean": "3ad8e1fe5ce4f3c5874f551c432c91414a391c49297b53203758cfd866f34e10"
+ }
+}

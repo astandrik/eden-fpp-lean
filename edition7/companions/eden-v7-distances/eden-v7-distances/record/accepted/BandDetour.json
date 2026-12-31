@@ -1,0 +1,51 @@
+{
+ "answers": [
+  [
+   "EdenBands.Local.injective",
+   [
+    "propext"
+   ]
+  ],
+  [
+   "EdenBands.Local.front",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.Local.answer",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 3.7195210000000003,
+ "elapsed_ns": 7767016500,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "133f2bc26da9e2920aea3eea4d33488efac274399a843420314cad73ef2a933c",
+ "name": "BandDetour",
+ "outputs": {
+  "BandDetour.olean": "4e06c3f67c9796036e0a935084f54e5a107e7e70ac49abe7eb856af5cf6a1730"
+ },
+ "rss_bytes": 2889482240,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 7.7670165,
+ "source": "7cd37a395886120725aee69f1f2c0ac534766b74831ce0e55715adc39e79c274",
+ "start": "2026-12-27T20:02:04+00:00",
+ "stop": "2026-12-27T20:02:12+00:00",
+ "uses": {
+  "BandMetric": "6ae03e380b930d90d9eb4e384c34cb0766a8d7475f5455efba880c145d5b6ec2",
+  "RectExact": "7ff26511dc58793bdc2af1ebcb6bed4e067c15fe4506fd0cfd9e1eb664539dc5"
+ }
+}

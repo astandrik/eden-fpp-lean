@@ -1,0 +1,42 @@
+{
+ "answers": [
+  [
+   "V7Choice.simultaneous_choices",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Choice.observed",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.473754,
+ "elapsed_ns": 10604378541,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "03accb2e7dd6b68275e52ef3e483f56cba0bd94c4b1ae4e16e9c9efe920f5bd2",
+ "name": "ChosenDistance7",
+ "outputs": {
+  "ChosenDistance7.olean": "86cac5b5d6fb634f282ba660f8d77d9f4bf618092010abf844f7e01d8f4e23d1"
+ },
+ "rss_bytes": 2875604992,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 10.604378541,
+ "source": "6ab68f4c225e22141d0aa3ba933c2fd43be57e66bf20d6a7f47af73684d15488",
+ "start": "2026-12-28T00:12:03+00:00",
+ "stop": "2026-12-28T00:12:13+00:00",
+ "uses": {
+  "Adaptive7": "59caa4499b0bc4035daa7b8dc02b5053fff219dad6fe570ec3fe71caf64e1a68"
+ }
+}

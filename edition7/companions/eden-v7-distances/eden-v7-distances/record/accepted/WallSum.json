@@ -1,0 +1,36 @@
+{
+ "answers": [
+  [
+   "EdenWall.drift_sum",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 2.744049,
+ "elapsed_ns": 3466971959,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "a9e4adae1f4d77f8d72d3385dd720175116c94b7e8730e2b4b28f299ef9abeeb",
+ "name": "WallSum",
+ "outputs": {
+  "WallSum.olean": "a6ccacdb3db8fd4b776718a44dc1d185b69b2de6176223a1942dabb51e91f8cf"
+ },
+ "rss_bytes": 3041034240,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 3.466971959,
+ "source": "8b158202116a13738a4ed710ee5b66e01aefbde12f27cf55b5fc163784e15896",
+ "start": "2026-12-27T20:04:31+00:00",
+ "stop": "2026-12-27T20:04:35+00:00",
+ "uses": {
+  "WallBonds": "447fdf7502ffb26e438672922b0b3458596c6bd1a62e31840d991fe227e68ad6"
+ }
+}

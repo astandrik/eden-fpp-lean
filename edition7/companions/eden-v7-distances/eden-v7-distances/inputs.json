@@ -1,0 +1,2595 @@
+{
+ "libraries": {
+  "Lean.Elab.Tactic.Omega": "280aa742e537120eb8e2f436fdc8417e2482b173262df6f88bddfbaea87c770c",
+  "Mathlib.Algebra.BigOperators.Field": "056418d9970121551ae93a79e6aa3284a03604114baadb7237b94253635cca71",
+  "Mathlib.Algebra.BigOperators.Finprod": "2c1ebc2a6013955392f9476767bcc1d1a2fbe5573035a75cf5e5e2e17e92b51a",
+  "Mathlib.Algebra.BigOperators.Group.List.Basic": "b1f2808cca1cec4a446a9c1602f4bf00582bfa897248bb07375f69b38b965497",
+  "Mathlib.Algebra.Group.Prod": "507cb71ccba089e48eb62cd4f6a29ca230ad758773df8a197b7e1811ff15d35c",
+  "Mathlib.Algebra.Module.LinearMap.End": "c10e49b3a54033c269147d6e90f9f6eed34008451bf3ed48dd1c8541f9813301",
+  "Mathlib.Algebra.Order.Algebra": "548cf144243a3a7bf4b7d17a89b114f117d11104a0af891c28e6e2e41f064202",
+  "Mathlib.Algebra.Order.Archimedean.Real.Basic": "d689792f6f28228195f1ddc4008aba9ab999620f49cd70c6db2a7ec3c304f9ec",
+  "Mathlib.Algebra.Order.BigOperators.Group.List": "2db71fae02f290419d70dd02fed9265543c01e59d1725c0de6dd7cf0de4abeef",
+  "Mathlib.Algebra.Order.BigOperators.Ring.Finset": "da60955e03f1e7fec7c14df0d701537a13b307d9f36d5f3f1187f8a66ff3e6cc",
+  "Mathlib.Analysis.Calculus.ContDiff.Defs": "adf0ca35132d16b50982b21a68a0ac1d3ccdc8146000b371171617b5c2542cad",
+  "Mathlib.Analysis.Calculus.Deriv.MeanValue": "00f6384bbac8151062ff23dbda101f48abf1885bc68533120d7587b57763e3a8",
+  "Mathlib.Analysis.Calculus.Deriv.Slope": "4f88cec28e8c9d982de0e2666930736ded9d16d0509ab194c6fdda7e92ce35fa",
+  "Mathlib.Analysis.Calculus.FDeriv.Basic": "67cd563dca6cb7e806907d5a7c61fca1fd5a2c617cf4fc16490f0d2ad2ecf23d",
+  "Mathlib.Analysis.Complex.ExponentialBounds": "42d800cbb58942eb9a648f8fe7b37ef2a3ca5a1d38fe1662ac816b8544cddb39",
+  "Mathlib.Analysis.Convex.Integral": "483721d7f699c983b3669a58a28dff9e9b6a9e98a817c42822f0d81454fdeceb",
+  "Mathlib.Analysis.Convex.SpecificFunctions.Basic": "a11a3d3e6660755c6140e93aceca40c738a82fe03a37046431f9d2355af32271",
+  "Mathlib.Analysis.InnerProductSpace.Dual": "27a4f8546fa361656076d905e4953c250181267734068a07707eaa9279102ec2",
+  "Mathlib.Analysis.InnerProductSpace.PiL2": "b91d760b8301aecd3c50e3427e182fb2abadac4c009acc9374284e5962df04c8",
+  "Mathlib.Analysis.LocallyConvex.WeakSpace": "cdc8cd5d1c52699436d62597f4248908708fb5d6d55064fa25a28c187ed35028",
+  "Mathlib.Analysis.Normed.Group.Basic": "adaa5efdece47a2c7485cf732e9cc95059081f133a1f3fb9d931b39c0ec4aa51",
+  "Mathlib.Analysis.Normed.Group.Constructions": "65122f2f20d718d496809d12b8ac7b2a6ea75d490d9904ab2a465a76bfee11cf",
+  "Mathlib.Analysis.Normed.Module.DoubleDual": "66f362d96b276bcf24cb520c342b0ecd4041aee2f86a544d29ef5277daea9c70",
+  "Mathlib.Analysis.Normed.Module.FiniteDimension": "ef8cb0917c66d938fa544640fbf96502fbab970d45f771cc257044435f2ea728",
+  "Mathlib.Analysis.PSeries": "fa31f537b0777fc18414e34aa03b83947d051835f30f7d02c8460d469d583d3b",
+  "Mathlib.Analysis.SpecialFunctions.Exp": "1a7b6980ff4f2eb0a965af8d9ce4f257e38e7ece149ae9db21651fb01db0be67",
+  "Mathlib.Analysis.SpecialFunctions.Gamma.Basic": "edcc6d3704e98392830a9ba19464b34d217bce662cd255f4f1982d7942f11129",
+  "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals": "d82f9a48fc98b4f3fe63b17f53f42f79e4a95a40d0f331918f17b9ca685fbe35",
+  "Mathlib.Analysis.SpecialFunctions.Log.Basic": "3573a8a7daf859eb549ebd0909338a38253b7e926cda30169945fe2ff2504c98",
+  "Mathlib.Analysis.SpecialFunctions.Log.Deriv": "ffb13dcfe9b5ccbe18a49ee4096bee5d8ebf4f830ee4c7959be2c7c1eb4414c1",
+  "Mathlib.Analysis.SpecificLimits.Basic": "a3c3bf680c6c0ccee739f2c9e63c929f8be8d0b23c395e4d0ae40fa370727989",
+  "Mathlib.Analysis.Subadditive": "f5fe920d186f944ecce6f932c6d1e797c1ab550aba1fc1b17e1bdbd6a1dc94e2",
+  "Mathlib.Combinatorics.SimpleGraph.Paths": "71d135c6a6a8d73a04f6d052c36c43b51b4521536def44ba7e70afc3388aa7fc",
+  "Mathlib.Combinatorics.SimpleGraph.Walk.Operations": "5decbf6e1d61e4b3ad21464fbe458c9abc713422b6cd54137273c3015b7ed787",
+  "Mathlib.Data.EReal.Operations": "ab0aadc5646c8afd9f4478f5a5cc416952671954e1f2f46bee94acde67cd6501",
+  "Mathlib.Data.Fintype.BigOperators": "b8e090b03ee21561d4a6b8467c161afac29ad8383d90926af40af15a95aa6105",
+  "Mathlib.Data.Fintype.Card": "486710e337f319d22837c09f3e565f22b5574a8d410251560c275c89bd8c5b40",
+  "Mathlib.Data.Fintype.Pi": "55c681afa836ac6f76616566ed7f46042648ecf6e7fb0b6813acc120b8e5f539",
+  "Mathlib.Data.Fintype.Prod": "bef38af97e89d7c55fed96860a30bbb07abb2f3e998a627a98a47b1b7f766096",
+  "Mathlib.Data.Int.Interval": "cf06763daae6fbb73e018ae3dec2f54993839746d802330b2e04807c31d0bbce",
+  "Mathlib.Data.List.GetD": "9bc639f3f3558eda1f8d79e2fc81142140dd331e9939e5065b867d85ee62bb79",
+  "Mathlib.Data.Real.Basic": "559efb0e853f55be8ae0de97c10d22f58e7ed4b71a5e2e4c92bdfe764636b724",
+  "Mathlib.Data.Set.Finite.Lemmas": "195f82be09f96bcd5d877405850e10774730be3029b7bbe9e5812f6620528e93",
+  "Mathlib.Data.Set.Finite.List": "84c56bd148f20010dbf19da0f0e6316e1732c949a65f21e67c955f61f5e21dc3",
+  "Mathlib.MeasureTheory.Constructions.Pi": "a242e8e9517f9ea02fb346dedf73f6b690458a8791ea00c209196590f8ae3f86",
+  "Mathlib.MeasureTheory.Function.L2Space": "77a29181aa4aced33f7fbcf1c5ce37e7d18be53a494365a3ba2ec67da100ca4e",
+  "Mathlib.MeasureTheory.Function.LpOrder": "2d57d09104293a189e6ddeb9954fef3aad247c7541a20a3faa1bc6ecccb9b11f",
+  "Mathlib.MeasureTheory.Integral.Bochner.Basic": "6eadcf04831de80b54538b86c4acd2a6c45c889eab1f663661d42afe76889061",
+  "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap": "be2541113169d71f8bf1975195c7f3da5eba5c912949ed1c4d89608bbde40688",
+  "Mathlib.MeasureTheory.Integral.DominatedConvergence": "bc2ae74dc87df3f34a4fb382b8233c8e8e267013da7126941acf3bcd659277e3",
+  "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus": "da8ef4c75b31e2d29e090171623eefe2b110a8c894e66257f2121982495869c0",
+  "Mathlib.MeasureTheory.Integral.Lebesgue.Markov": "3bce1089228dcc12c900ecfecf846cc1e516f812dab742b5c4cf910c2c128740",
+  "Mathlib.MeasureTheory.Integral.Pi": "88fb07b426809c3086950312fc89414a7a59dee9e4e7262415bb4862938f566f",
+  "Mathlib.MeasureTheory.Integral.Prod": "526f7f56532d2c1e85a1ab32ff210268923fc1043830d1f488445f5d4d4f6d52",
+  "Mathlib.MeasureTheory.Measure.Real": "f9511bdf6ff1c25ea909091c3af6821a5160c1ee9861edd180a54415ea549dbc",
+  "Mathlib.MeasureTheory.OuterMeasure.BorelCantelli": "d6d5e2c79ca0739d10adf62e1d92256f40c75e61d479d971ce02c77c30c84a89",
+  "Mathlib.Probability.Distributions.Exponential": "c98083bce096701dae4e1b47df70b25028ae2188385edc39f82270a14228dbc6",
+  "Mathlib.Probability.Independence.Basic": "30cab0bd5dae5d180b72b8aafb55b7028c3f2dd54c70dfc08d21e417669e2ba6",
+  "Mathlib.Probability.Independence.InfinitePi": "abcec58e1f0cf6db18b74b84d6be7a7a54b7e0da43633fac4ba46eb085414047",
+  "Mathlib.Probability.Independence.Integration": "b050f7043f8388aff8d4fe3ee4d91fe681a2b5c05e84b98a9bdc68c9ab49f83a",
+  "Mathlib.Probability.Moments.MGFAnalytic": "8a7c594d95b105ec3335a816eb520e08f7928f17234a57766e8342c4a2705178",
+  "Mathlib.Probability.Moments.Variance": "a814d26277f9781517dd4f2d5c5cd5668305c558d3a0649f645b387bc308951a",
+  "Mathlib.Probability.ProductMeasure": "98211028ac77208f949a7630a007a52f9bdc946d1b70073ab013bfb8802a7941",
+  "Mathlib.Tactic.Abel": "dfa3c7c7f93c5b78ee25b89d4e5360d6e0c51487291adbdaede73d8828f7ae00",
+  "Mathlib.Tactic.ByContra": "ff50608a35efa1bfde3a08fed670e284d4e7b354ce7af1244ae22553599424b8",
+  "Mathlib.Tactic.Convert": "a382d54165b5efe5d73a79a9843c94f2a487b6ab6e1d795cc83e32ea53338c0b",
+  "Mathlib.Tactic.FieldSimp": "70c6925cd9edb780a85b5bf695d5ecc45eb1bb650c57e2729c8dbfd8b8c902d4",
+  "Mathlib.Tactic.FinCases": "8f3dfc361bde73e4dfcb36faeb341849e935e7b4fd479776cdd79384bfaab469",
+  "Mathlib.Tactic.FunProp": "1b57198ec41c72cdc596f343b4b8f28335d0bc15ed2317bfdb90d2e09948bba9",
+  "Mathlib.Tactic.GCongr": "50e9b88eddc4fe6df36ea981a93cc9164daf90eb12a412047dec8f7b4ed815ab",
+  "Mathlib.Tactic.IntervalCases": "222cc1500a2a0b65b6e1cb2da0ff051a85e34b22993cd5881c218a2c993bc22e",
+  "Mathlib.Tactic.Linarith": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322",
+  "Mathlib.Tactic.Measurability": "0ffb720ae078348069ae3e0bfd02681e70e5d00e4d0f0c7faadb0ee2e931825d",
+  "Mathlib.Tactic.NormNum": "f6be00ff19229f44a6a58dff006a3896f6da3dee197d730fb566889c0c532843",
+  "Mathlib.Tactic.Positivity": "11440b335f1cd98c125aeae637daaf01c5c90386929d40a15db7bfeea47ace8a",
+  "Mathlib.Tactic.Push": "9a6a932a6a51b00f866e1894c7532a04bbf846bc517eb70771a5093f092b4a00",
+  "Mathlib.Tactic.Ring": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061",
+  "Mathlib.Tactic.SimpRw": "697974b01e660e1ee097b483a00eed17a3a4e028fee2e1c935e379ed34b06530",
+  "Mathlib.Topology.Algebra.InfiniteSum.Order": "583334edc755061d0e31480bc55d6a90957117a2e4627feeee409120ad6816ca",
+  "Mathlib.Topology.Instances.Int": "fe2a3a0b90f4d7275e3378354dd2b295c886141a17d803c5486674b6e769c2b3",
+  "Mathlib.Topology.MetricSpace.Bounded": "f5bf2b98e05c96e167ee7500228eeceab2f1f25af8f75b935648f8b14170ff89",
+  "Std": "588b5b6ddf35e57a5d542cfb86c8752ddfa5c100eb559e569e90e06a54184f67"
+ },
+ "modules": {
+  "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorization": {
+   "bytes": 2055,
+   "checks": [],
+   "deps": [
+    "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorizationAux"
+   ],
+   "external": [
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean",
+    ".olean.private",
+    ".olean.server",
+    ".ir",
+    ".ir.sig"
+   ],
+   "sha": "a652f7aef596437e2248b4b6f8734c00499755db94715801b9e822ad478e7a08"
+  },
+  "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorizationAux": {
+   "bytes": 7506,
+   "checks": [],
+   "deps": [
+    "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorizationAuxProduct"
+   ],
+   "external": [
+    "Mathlib.MeasureTheory.Integral.Pi"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean",
+    ".olean.private",
+    ".olean.server",
+    ".ir",
+    ".ir.sig"
+   ],
+   "sha": "c60296b2460b483e4f9289f23c7db58f1fdefa12b180c6eacfb6c9e56aad9cbb"
+  },
+  "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorizationAuxBasic": {
+   "bytes": 6801,
+   "checks": [],
+   "deps": [],
+   "external": [
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.SimpRw"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean",
+    ".olean.private",
+    ".olean.server",
+    ".ir",
+    ".ir.sig"
+   ],
+   "sha": "b53820fd9acb21f325a4b16bf761558cff71344a659982664abd9401bd5b36d7"
+  },
+  "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorizationAuxProduct": {
+   "bytes": 4077,
+   "checks": [],
+   "deps": [
+    "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorizationAuxBasic"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean",
+    ".olean.private",
+    ".olean.server",
+    ".ir",
+    ".ir.sig"
+   ],
+   "sha": "77320feaa44320e04d043bba6c19d264c92c40cd5df9974b5cdfdfafd17bdc67"
+  },
+  "AnchorBridge": {
+   "bytes": 4692,
+   "checks": [],
+   "deps": [
+    "FiniteComparison"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "67b385c26bb78ff36e9d1eab1554ccd2f61fa129b62363c68683572d71ad3112"
+  },
+  "Applied": {
+   "bytes": 1601,
+   "checks": [
+    "EdenFinal.policy_limit",
+    "EdenFinal.different_limits"
+   ],
+   "deps": [
+    "Internal",
+    "Markov"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "c169e2b1b795e2ba72367b005a94d6a368e703faa8864d43ddfc334dccb34ba4"
+  },
+  "AxialSource": {
+   "bytes": 326659,
+   "checks": [],
+   "deps": [],
+   "external": [
+    "Lean.Elab.Tactic.Omega",
+    "Mathlib.Algebra.BigOperators.Group.List.Basic",
+    "Mathlib.Algebra.Group.Prod",
+    "Mathlib.Algebra.Order.Algebra",
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "Mathlib.Algebra.Order.BigOperators.Group.List",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "Mathlib.Analysis.Calculus.ContDiff.Defs",
+    "Mathlib.Analysis.Calculus.Deriv.Slope",
+    "Mathlib.Analysis.Calculus.FDeriv.Basic",
+    "Mathlib.Analysis.InnerProductSpace.Dual",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Analysis.LocallyConvex.WeakSpace",
+    "Mathlib.Analysis.Normed.Group.Basic",
+    "Mathlib.Analysis.Normed.Module.DoubleDual",
+    "Mathlib.Analysis.Normed.Module.FiniteDimension",
+    "Mathlib.Analysis.PSeries",
+    "Mathlib.Analysis.SpecificLimits.Basic",
+    "Mathlib.Analysis.Subadditive",
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Combinatorics.SimpleGraph.Paths",
+    "Mathlib.Combinatorics.SimpleGraph.Walk.Operations",
+    "Mathlib.Data.EReal.Operations",
+    "Mathlib.Data.Int.Interval",
+    "Mathlib.Data.Set.Finite.Lemmas",
+    "Mathlib.MeasureTheory.Function.L2Space",
+    "Mathlib.MeasureTheory.Function.LpOrder",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+    "Mathlib.MeasureTheory.Integral.Lebesgue.Markov",
+    "Mathlib.MeasureTheory.Integral.Pi",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.MeasureTheory.OuterMeasure.BorelCantelli",
+    "Mathlib.Probability.Distributions.Exponential",
+    "Mathlib.Probability.Independence.Basic",
+    "Mathlib.Probability.Independence.InfinitePi",
+    "Mathlib.Probability.Independence.Integration",
+    "Mathlib.Probability.Moments.MGFAnalytic",
+    "Mathlib.Probability.Moments.Variance",
+    "Mathlib.Probability.ProductMeasure",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Topology.Algebra.InfiniteSum.Order",
+    "Mathlib.Topology.Instances.Int",
+    "Mathlib.Topology.MetricSpace.Bounded"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "aedd3ff585c766a5e60fb76b0c9b268b5fa1806204552da2aeefdb8874c859cd"
+  },
+  "AxisBounds": {
+   "bytes": 5248,
+   "checks": [
+    "IndependentAxis.graph_eq",
+    "IndependentAxis.law_eq",
+    "IndependentAxis.probability",
+    "IndependentAxis.positive",
+    "IndependentAxis.cost_eq",
+    "IndependentAxis.passage_eq",
+    "IndependentAxis.attained",
+    "IndependentAxis.normalized",
+    "IndependentAxis.error_integrable",
+    "IndependentAxis.limits",
+    "IndependentAxis.identify",
+    "IndependentAxis.line_eq",
+    "IndependentAxis.measurable_window",
+    "IndependentAxis.raw_mean",
+    "IndependentAxis.pair"
+   ],
+   "deps": [
+    "AxisIndependent",
+    "InMean",
+    "EdenWalk"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "575a062fe5ea21927deeb4234ebe8c7efe5ae6faaace07952730d42357355a00"
+  },
+  "AxisBridge": {
+   "bytes": 8336,
+   "checks": [],
+   "deps": [
+    "RationalLimit",
+    "AxialSource"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "54aa81b4626721bf7ba0864dc163b7fa0e44829f019f504f8be96b20914630ee"
+  },
+  "AxisIndependent": {
+   "bytes": 1554,
+   "checks": [
+    "IndependentAxis.graph",
+    "IndependentAxis.cost",
+    "IndependentAxis.law",
+    "IndependentAxis.passage",
+    "IndependentAxis.line"
+   ],
+   "deps": [],
+   "external": [
+    "Mathlib.Combinatorics.SimpleGraph.Walk.Operations",
+    "Mathlib.Probability.Distributions.Exponential",
+    "Mathlib.Probability.ProductMeasure",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "195a1f7b5a8347bfd87402c381733b092592c683f85993a5bb95ea42e3ad8335"
+  },
+  "BandCharge": {
+   "bytes": 5133,
+   "checks": [
+    "EdenBands.ticket_bound",
+    "EdenBands.budget",
+    "EdenBands.any_point"
+   ],
+   "deps": [
+    "BandFade",
+    "BandSup"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "f1a1f838021fe180a6bcabb4bd4d62377b4eef9e0f4fca81276d628882b8b5f4"
+  },
+  "BandDetour": {
+   "bytes": 3107,
+   "checks": [
+    "EdenBands.Local.injective",
+    "EdenBands.Local.front",
+    "EdenBands.Local.answer"
+   ],
+   "deps": [
+    "BandMetric",
+    "RectExact"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "7cd37a395886120725aee69f1f2c0ac534766b74831ce0e55715adc39e79c274"
+  },
+  "BandFade": {
+   "bytes": 3559,
+   "checks": [
+    "EdenBands.outside",
+    "EdenBands.fade_bound",
+    "EdenBands.all_bound"
+   ],
+   "deps": [
+    "BandRoute"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "a25858766a60827e5e1090e6a90d8c42583051889b074bd56607cc4843cbb128"
+  },
+  "BandFirst": {
+   "bytes": 3883,
+   "checks": [
+    "EdenBands.extent",
+    "EdenBands.one_endpoint",
+    "EdenBands.first_invoice"
+   ],
+   "deps": [
+    "BandRoute"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "000e8d6abdf498bc8321bffdcbc23c99adbe8f8c1c67f5298981f8f4b408caae"
+  },
+  "BandJoint": {
+   "bytes": 3445,
+   "checks": [
+    "EdenBands.window",
+    "EdenBands.marginals",
+    "EdenBands.mean"
+   ],
+   "deps": [
+    "BandSummary",
+    "AxisBounds"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "465189f6bd215ee50f2f9b98934761fe015b2b2938d2d67a78270e8ff1a13fb6"
+  },
+  "BandLimit": {
+   "bytes": 3831,
+   "checks": [
+    "EdenBands.point_exp",
+    "EdenBands.line_exp",
+    "EdenBands.comparison",
+    "EdenBands.price"
+   ],
+   "deps": [
+    "BandCharge"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "d2fc2906e034332469d55b0953382de81a459126ae3c3f809fb25c211529d69b"
+  },
+  "BandMetric": {
+   "bytes": 3831,
+   "checks": [
+    "EdenBands.join",
+    "EdenBands.horizontal",
+    "EdenBands.vertical",
+    "EdenBands.floor"
+   ],
+   "deps": [
+    "RectError"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "c83fddfae28eb0b25f55cb83409c5accce5b9abdfd34b86d3ca282e42eaeacba"
+  },
+  "BandRope": {
+   "bytes": 4424,
+   "checks": [
+    "EdenBands.toll_le",
+    "EdenBands.toll_mean"
+   ],
+   "deps": [
+    "BandUnit"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "abbb5814f3e71c88031b9cb560eaca343547cfb27b1759c22766702b6c69bf8e"
+  },
+  "BandRoute": {
+   "bytes": 4458,
+   "checks": [
+    "EdenBands.existence",
+    "EdenBands.invoice_lower",
+    "EdenBands.mgf",
+    "EdenBands.estimated"
+   ],
+   "deps": [
+    "BandStep"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "22a6b99b2a5bc3581b9c24a689c8192279b236a298b03e22e2b58f3ba8e42059"
+  },
+  "BandStep": {
+   "bytes": 3067,
+   "checks": [
+    "EdenBands.sent",
+    "EdenBands.charge_pair",
+    "EdenBands.toll_low",
+    "EdenBands.cut_x"
+   ],
+   "deps": [
+    "BandRope"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "7af870f06bf830e34afff5906f5641d21e06198555bd55d69103f34ab8c2862d"
+  },
+  "BandSummary": {
+   "bytes": 2705,
+   "checks": [
+    "EdenBands.mean_top",
+    "EdenBands.short_time"
+   ],
+   "deps": [
+    "BandLimit",
+    "BandFirst",
+    "SquareTails",
+    "FitWRate"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "c0d1eac559e6d7b249753c8bf8944691b92a7aedf5ae3294c3b2b9646d219327"
+  },
+  "BandSup": {
+   "bytes": 2004,
+   "checks": [
+    "EdenBands.domination"
+   ],
+   "deps": [
+    "RectError"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "87e902faabdd18a2cbde6fac8341861598da6622a07d336eeb682a1ddffef322"
+  },
+  "BandUnit": {
+   "bytes": 4479,
+   "checks": [
+    "EdenBands.Local.recursion",
+    "EdenBands.Local.cost_bound",
+    "EdenBands.Local.unit_price"
+   ],
+   "deps": [
+    "BandDetour"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "ad84fc9205c36349c611e512204ea551c8b4b580f961177eebfa5fb7a87f3acb"
+  },
+  "Block": {
+   "bytes": 4061,
+   "checks": [
+    "EdenFinal.repair_le",
+    "EdenFinal.point_bound",
+    "EdenFinal.upper_of_blocks",
+    "EdenFinal.upper13"
+   ],
+   "deps": [
+    "Applied",
+    "Reflection",
+    "FiniteBridge"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "04d059cbcbcc0e8d55e1cf911eda5d3a8d3dff20ed7b4da3722c5dd404ac75de"
+  },
+  "Cascade": {
+   "bytes": 2498,
+   "checks": [],
+   "deps": [
+    "Mixed"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "a6bff10581b947678da099e4bdd366644388aee838132730c2cf4bd739c672c8"
+  },
+  "Cesaro": {
+   "bytes": 3727,
+   "checks": [],
+   "deps": [
+    "Policy"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "8b86f2a8a9f07a8ac22af275b5a9982d5ec48ceca0a1641617705316297c53b5"
+  },
+  "DistanceBounds": {
+   "bytes": 4434,
+   "checks": [
+    "EdenDistance.early",
+    "EdenDistance.late",
+    "EdenDistance.one_window"
+   ],
+   "deps": [
+    "DistanceMean"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "d33d66e8aa7eafd59420f63dd9d9c6ebc019d598afd5e5a0a9cd38d7a98bf2dd"
+  },
+  "DistanceCentered": {
+   "bytes": 8585,
+   "checks": [
+    "EdenDistance.additive",
+    "EdenDistance.centered",
+    "EdenDistance.centered_ae"
+   ],
+   "deps": [
+    "DistanceLine"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "a883ae7943c1832ce2f1cc07dff1ef67fbd7f5effd4ab544402802a9d14038f4"
+  },
+  "DistanceExact": {
+   "bytes": 4716,
+   "checks": [
+    "EdenDistance.baseline",
+    "EdenDistance.gap_bound",
+    "EdenDistance.exact_band",
+    "EdenDistance.explicit_band"
+   ],
+   "deps": [
+    "DistanceLimit",
+    "RectExact"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "29deb7e64f7860e437546d3008495affe655677b8e5d36d42cb533292bc64fef"
+  },
+  "DistanceLimit": {
+   "bytes": 5221,
+   "checks": [
+    "EdenDistance.lower_limit",
+    "EdenDistance.upper_limit",
+    "EdenDistance.all_distances"
+   ],
+   "deps": [
+    "DistanceUniform"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "e0b66ebd56e22361870cafc17b3e75808c97285228e3ecd1d67064c43609c3ac"
+  },
+  "DistanceLine": {
+   "bytes": 6344,
+   "checks": [
+    "EdenDistance.line_ae",
+    "EdenDistance.line_L1",
+    "EdenDistance.both_limits"
+   ],
+   "deps": [
+    "DistanceExact"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "c29e828fd9d59eee59ef7b241b2437d9309060fdb1e4b3a90e2c60a5f79a4db0"
+  },
+  "DistanceMean": {
+   "bytes": 5100,
+   "checks": [
+    "EdenDistance.finite_mean"
+   ],
+   "deps": [
+    "BandJoint"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "1bbcb26741af65677d8da5b7d73ab77f16557370ef970b61cf0dfadfb5375356"
+  },
+  "DistanceTheorem": {
+   "bytes": 1919,
+   "checks": [
+    "EdenDistance.uniform_theorem",
+    "EdenDistance.centered",
+    "EdenDistance.both_limits"
+   ],
+   "deps": [
+    "DistanceCentered"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "5b040b6fc30afc3ff0c0d21984a3a6b9033fd105aee1d0d685d83316c07335b7"
+  },
+  "DistanceUniform": {
+   "bytes": 5496,
+   "checks": [
+    "EdenDistance.uniform_budget",
+    "EdenDistance.varying",
+    "EdenDistance.uniform"
+   ],
+   "deps": [
+    "DistanceBounds"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "6ea6d36c18720c0a78eca4495245675ec3f52e18e6e07c79d634f00ca2a007f6"
+  },
+  "EdenCommon": {
+   "bytes": 3159,
+   "checks": [
+    "EdenCommon.only_limit",
+    "EdenCommon.speeds",
+    "EdenCommon.inclusion",
+    "EdenCommon.one_law",
+    "EdenCommon.opposite"
+   ],
+   "deps": [
+    "AxialSource"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "5b30da371e30d02093c281292d5394db5a42b6ee36a766251fefbdb1e2b3c556"
+  },
+  "EdenWalk": {
+   "bytes": 6798,
+   "checks": [
+    "EdenWalk.adjacent",
+    "EdenWalk.coordinates",
+    "EdenWalk.law_map",
+    "EdenWalk.probability",
+    "EdenWalk.time_eq",
+    "EdenWalk.point_eq",
+    "EdenWalk.line_eq",
+    "EdenWalk.pair",
+    "EdenWalk.mean",
+    "EdenWalk.absolute",
+    "EdenWalk.limit_iff",
+    "EdenWalk.minima",
+    "EdenWalk.point_integrable",
+    "EdenWalk.line_measurable",
+    "EdenWalk.line_integrable",
+    "EdenWalk.line_minima"
+   ],
+   "deps": [
+    "EdenCommon"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "cd51b2570b85075d5355367ea2f9e8283836cdbd6d77dc369ac1d158c4c65a51"
+  },
+  "Edge": {
+   "bytes": 8453,
+   "checks": [],
+   "deps": [
+    "Gamma",
+    "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorization"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "224d897cf7c7bfee1eb1dfc6b0c826f954054681109c2f1e1a9efb768878db07"
+  },
+  "Final13": {
+   "bytes": 3089,
+   "checks": [
+    "EdenFinal.seed_address",
+    "EdenFinal.index_inj",
+    "EdenFinal.policy13",
+    "EdenFinal.checked_interval",
+    "EdenFinal.strict_interval"
+   ],
+   "deps": [
+    "PriceLimit",
+    "Block",
+    "LowerResult"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "8c4e52835f7ad66ed4db2e8c0c7fcac6f42954f1f8344f35f265900c5b060ad7"
+  },
+  "FiniteBridge": {
+   "bytes": 6998,
+   "checks": [],
+   "deps": [
+    "AxisBridge"
+   ],
+   "external": [
+    "Mathlib.Data.Set.Finite.List"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "a9b1f9633ba11f468bead3580c5932f15a2893147d32703452a71068d1f10fc7"
+  },
+  "FiniteComparison": {
+   "bytes": 6676,
+   "checks": [],
+   "deps": [
+    "WindowPotential",
+    "FiniteBridge"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "6fc3c68be99f5c6d19aebb02aaa14f53685192a93eebab6890a12e2bab2c69c3"
+  },
+  "FitWInitial": {
+   "bytes": 10352,
+   "checks": [
+    "EdenFitted.Initial.second",
+    "EdenFitted.Initial.Law.mass",
+    "EdenFitted.Initial.flat_sq",
+    "EdenFitted.dominates",
+    "EdenFitted.initial"
+   ],
+   "deps": [
+    "FitWSignal"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "b289e581efba21ffa8c8f88c4b015083a8fae0e7d713e197e19c0e0c55d160b5"
+  },
+  "FitWRate": {
+   "bytes": 4012,
+   "checks": [
+    "EdenFitted.Rate.small_log",
+    "EdenFitted.Rate.shell_log",
+    "EdenFitted.Rate.flat",
+    "EdenFitted.Rate.wall",
+    "EdenFitted.Rate.transfer",
+    "EdenFitted.lower_of_drift"
+   ],
+   "deps": [
+    "FitWInitial",
+    "WallLower",
+    "RectLimit"
+   ],
+   "external": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "5838e59f30ce23ee6e86a8b5914ffc7be5c0e5380e340154fd6dd5e9f08a8f04"
+  },
+  "FitWSignal": {
+   "bytes": 3197,
+   "checks": [
+    "EdenFitted.speed_exact"
+   ],
+   "deps": [
+    "FitWallInt",
+    "WallDrift"
+   ],
+   "external": [
+    "Mathlib.Algebra.BigOperators.Finprod"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "dcbb6083be515e19121f6032dd304094fc3dd114927c9702e2026c8e2e94935b"
+  },
+  "FitWallInt": {
+   "bytes": 3791,
+   "checks": [],
+   "deps": [],
+   "external": [
+    "Std"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "2ba14f1fb494a97527792597f6be606eeba0a7af20a8a42491cdde4eb3fcbd74"
+  },
+  "Gamma": {
+   "bytes": 9573,
+   "checks": [],
+   "deps": [],
+   "external": [
+    "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+    "Mathlib.Analysis.Calculus.Deriv.Slope",
+    "Mathlib.Analysis.Convex.SpecificFunctions.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+    "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+    "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap",
+    "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+    "Mathlib.Probability.Distributions.Exponential",
+    "Mathlib.Tactic.Convert",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FunProp",
+    "Mathlib.Tactic.GCongr",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Measurability",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Push",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.SimpRw"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "b76138787cf6ce20e7d0e7f6967bda29c93a77223fa8fa8f0ac2011954ca6efd"
+  },
+  "GammaFinite": {
+   "bytes": 6121,
+   "checks": [],
+   "deps": [
+    "Product"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "e628e3caaa1463678ffd025f436c2f93f55706ab864aea4975b3444ac6415b50"
+  },
+  "GammaLaw": {
+   "bytes": 5567,
+   "checks": [],
+   "deps": [
+    "GammaFinite",
+    "AxisBridge"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "9ec29d9d7d8ba67782f37dad5b2d84b279f327a7314c4df8e24d2ca4a77fa73a"
+  },
+  "GammaPaths": {
+   "bytes": 5085,
+   "checks": [],
+   "deps": [
+    "GammaLaw"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "8fc6c06e5cb9a2d82511678e0b735940b40074e6d827047a77575e39fc1f3e6d"
+  },
+  "GammaRoutes": {
+   "bytes": 5404,
+   "checks": [],
+   "deps": [
+    "AxisBridge"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "f439dc51e4e1831eedc46c44e06a879ba7ca9cc9f1f42623c016ed56efadd84c"
+  },
+  "GammaStatic": {
+   "bytes": 6812,
+   "checks": [],
+   "deps": [
+    "GammaPaths",
+    "GammaRoutes"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "beee3e9a0a0295ef9cb8cbbc1a69905ffd360467aefe33213d4d23bd7345622b"
+  },
+  "InMean": {
+   "bytes": 4013,
+   "checks": [
+    "EdenShared.rep",
+    "EdenShared.mean_times",
+    "EdenShared.L1"
+   ],
+   "deps": [
+    "EdenCommon",
+    "AxisBridge"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "292d6e1a6b9e15410e4dca15caa93557292f05ef0b77cfc2c7c6ed21232db40e"
+  },
+  "IntegerTransfer": {
+   "bytes": 3513,
+   "checks": [],
+   "deps": [
+    "Internal"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "1e2e3424d5339ff479b3b6e4d0cbd745e43a8b032aa554bbdb32a41b2973eff4"
+  },
+  "Internal": {
+   "bytes": 8459,
+   "checks": [],
+   "deps": [
+    "Policy"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "d2c46e947a3ef00c38c18dd8a6eb52dc50343e96eb554b6a4e646ce15d5f1270"
+  },
+  "LongWindows": {
+   "bytes": 5485,
+   "checks": [],
+   "deps": [],
+   "external": [
+    "Mathlib.Algebra.BigOperators.Field",
+    "Mathlib.Algebra.Order.Algebra",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Tactic.Abel",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Push",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.SimpRw"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "59f6199a3f449a3c6fedc6e5f2ef01dee768ff9dc39dd2b0fe4ec944d4c933ef"
+  },
+  "LowerResult": {
+   "bytes": 4817,
+   "checks": [],
+   "deps": [
+    "AnchorBridge"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "8bfdf9debed4f8f73118c3a61e4ea90ecc0d02dba8ee73c7b609b7c0eaad2b12"
+  },
+  "Markov": {
+   "bytes": 3832,
+   "checks": [
+    "EdenCesaro.total_succ",
+    "EdenCesaro.total_decomp",
+    "EdenCesaro.bias_bound",
+    "EdenCesaro.tendsto_decomp",
+    "EdenCesaro.finite_cesaro",
+    "EdenCesaro.transition_apply",
+    "EdenCesaro.monotone_transition",
+    "EdenCesaro.fixes_constants",
+    "EdenCesaro.nonexpansive",
+    "EdenCesaro.stochastic_mean"
+   ],
+   "deps": [
+    "Cesaro"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "0e20b971300309651c862c390cc486332b2f90ffc54ef465673a103a84c706f3"
+  },
+  "MirrorCompare": {
+   "bytes": 3939,
+   "checks": [],
+   "deps": [
+    "MirrorGeometry",
+    "MirrorTail"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "9a5dc78232c8c0fae935f60522528b902f1deca6b628b4be5c986283ae288a34"
+  },
+  "MirrorDefs": {
+   "bytes": 1082,
+   "checks": [],
+   "deps": [
+    "GammaRoutes"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "32a756fd163e85e065d616c6518c9e611f66d2608aa2cbad05854e7e7b6e881e"
+  },
+  "MirrorGeometry": {
+   "bytes": 5107,
+   "checks": [],
+   "deps": [
+    "MirrorReach"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "fddfc897916b0eb6f0892bb8d5118bd3d347798da57fc0e18f98ddfef2e6a7b3"
+  },
+  "MirrorReach": {
+   "bytes": 4410,
+   "checks": [],
+   "deps": [
+    "MirrorDefs"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "840762f2b7f0911aac202e10a0ec849b6a5ccd7d74de7ca74df6b99242f62bc0"
+  },
+  "MirrorTail": {
+   "bytes": 298,
+   "checks": [],
+   "deps": [
+    "MirrorDefs"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "4e5d34f8809f6cf2a7abfb6864f3f8089fb27bceb4877eaafc11210847442489"
+  },
+  "Mixed": {
+   "bytes": 3168,
+   "checks": [],
+   "deps": [],
+   "external": [
+    "Mathlib.Algebra.BigOperators.Field",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "Mathlib.Analysis.PSeries",
+    "Mathlib.Analysis.SpecialFunctions.Exp",
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.MeasureTheory.Measure.Real",
+    "Mathlib.MeasureTheory.OuterMeasure.BorelCantelli",
+    "Mathlib.Tactic.ByContra",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Push",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.SimpRw"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "74dc477b31849f16e75c1ebf23c9c50eb6390fe0d82d5ef24da8d7090176e97d"
+  },
+  "Policy": {
+   "bytes": 5228,
+   "checks": [
+    "EdenPolicy.rounding_step",
+    "EdenPolicy.counterexample",
+    "EdenPolicy.policy_sandwich",
+    "EdenPolicy.telescope",
+    "EdenPolicy.effective_budget",
+    "EdenPolicy.average_squeeze",
+    "EdenPolicy.limit_between"
+   ],
+   "deps": [],
+   "external": [
+    "Mathlib.Algebra.BigOperators.Field",
+    "Mathlib.Algebra.Module.LinearMap.End",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "Mathlib.Analysis.Normed.Group.Constructions",
+    "Mathlib.Analysis.Normed.Module.FiniteDimension",
+    "Mathlib.Analysis.SpecificLimits.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Tactic.ByContra",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Push",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.SimpRw"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "f1e136a4b20b3231f98f36657471c7d26d4cb62b5bb0d57524086b0c8ea5c245"
+  },
+  "PriceLimit": {
+   "bytes": 1952,
+   "checks": [
+    "EdenFinal.integer_policy_mean"
+   ],
+   "deps": [
+    "Markov",
+    "IntegerTransfer"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "737f87f604a95d577b3d4bb4cb87a593a181cd4b4f32ce144bd498d3b34a273e"
+  },
+  "Product": {
+   "bytes": 8269,
+   "checks": [],
+   "deps": [
+    "Edge"
+   ],
+   "external": [
+    "Mathlib.Probability.Moments.MGFAnalytic"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "cefc8a92aa8487ef35f63e16ff22c5a0edb38bde374d67913d1b2af93b1a256e"
+  },
+  "RaceBox": {
+   "bytes": 1595,
+   "checks": [],
+   "deps": [
+    "RacePaths"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "c8238ff41459ba770f8daedcc773f03ab51a6323dba1b70c118698b273aa9d30"
+  },
+  "RaceBridge": {
+   "bytes": 5320,
+   "checks": [],
+   "deps": [
+    "RaceStep"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "b5fec4bf0772f22365f57728894effc5aa30ce8d2a3cecdb6c121a6ad7089412"
+  },
+  "RaceCost": {
+   "bytes": 4189,
+   "checks": [],
+   "deps": [
+    "RacePaths"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "1e6936fc30333c884d3fee83b24d32b660fa2d6b4ef2d6be8494e024d01031b0"
+  },
+  "RaceModel": {
+   "bytes": 2437,
+   "checks": [],
+   "deps": [
+    "RaceWalk"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "e78780a9e98a220072724fe9e290d8ab3697b8b59786eeef905d735709e06c2e"
+  },
+  "RacePaths": {
+   "bytes": 5081,
+   "checks": [],
+   "deps": [
+    "RaceBridge"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "75bacffc152b5bce26b929196fa1f68904839e555ae241badb2ef6c3576c764b"
+  },
+  "RaceStep": {
+   "bytes": 5088,
+   "checks": [],
+   "deps": [
+    "RaceTail"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "f86b29ce600750ad6f9611d842442524e25da91f7157971f4480274110525069"
+  },
+  "RaceTail": {
+   "bytes": 5672,
+   "checks": [],
+   "deps": [
+    "WallBaseTableBridge",
+    "Product"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "a473d63a650fb6e39d2ddcc4283661617c65c85a2a2993e5c59109c098f0aba3"
+  },
+  "RaceWalk": {
+   "bytes": 3153,
+   "checks": [],
+   "deps": [
+    "RaceBox",
+    "RaceCost"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "fab5d031295dcca319d080a8cdc5646508f217b3b06c7dc2a01fc2464fcce5b2"
+  },
+  "RationalLimit": {
+   "bytes": 4334,
+   "checks": [],
+   "deps": [
+    "Tilt"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "167c122380fb617bee9f36af831ac3bc052a225d83bc255714fb9ee8896f1d17"
+  },
+  "RectBound": {
+   "bytes": 2683,
+   "checks": [
+    "EdenRect.payment",
+    "EdenRect.rectangle_bound"
+   ],
+   "deps": [
+    "RectCharge"
+   ],
+   "external": [
+    "Mathlib.Analysis.Convex.Integral"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "f985f7b5ca684e18bf1b9153c9bd6f256ba385143a614fd0d5b98075dd21a7e0"
+  },
+  "RectCharge": {
+   "bytes": 3589,
+   "checks": [
+    "EdenRect.charge_bound",
+    "EdenRect.union_point"
+   ],
+   "deps": [
+    "RectRoute"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "a7691b0374436aa5c6e03c409736f287790da91a0128935d6f6f16ba44b4df31"
+  },
+  "RectCore": {
+   "bytes": 3886,
+   "checks": [
+    "EdenRect.upper",
+    "EdenRect.shell_size"
+   ],
+   "deps": [
+    "GammaStatic",
+    "MirrorCompare"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "538436eaf8fb00a3c649c70aa6e6cd959dd670c0bfa06c184948cd2f900f6a2a"
+  },
+  "RectCuts": {
+   "bytes": 3612,
+   "checks": [
+    "EdenRect.schedule_exists",
+    "EdenRect.schedule_count"
+   ],
+   "deps": [
+    "RectCore"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "353f6cf27ac473fc12c0ed08fe49fc036034fe26ee77890df7b5070dd7132113"
+  },
+  "RectError": {
+   "bytes": 3832,
+   "checks": [
+    "EdenRect.error_bound"
+   ],
+   "deps": [
+    "RectBound"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "6cbcae5fe5dd588c542d685f8e83b0142928a61146eaa0dcd82dc2b352438c46"
+  },
+  "RectExact": {
+   "bytes": 3322,
+   "checks": [
+    "EdenRect.mean_equation",
+    "EdenRect.correct"
+   ],
+   "deps": [
+    "RectTravel"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "c09430177fd1be5a91cf3c446d6cdcc5df2a3346678cf465d57c3b2c117ce778"
+  },
+  "RectFirst": {
+   "bytes": 2965,
+   "checks": [
+    "EdenRect.average_step",
+    "EdenRect.time_int"
+   ],
+   "deps": [
+    "RectHold"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "e8eb5d2b6e459b91c520dcbae2c6ecf289b30162619f9df919de4448d629c5f5"
+  },
+  "RectFrame": {
+   "bytes": 5164,
+   "checks": [
+    "EdenRect.Frame.preserves",
+    "EdenRect.Frame.cost_le"
+   ],
+   "deps": [
+    "RectCuts"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "51f68a65e19a7dc7ef899a2c101bb238cc560759260cf9fdf2a64af0d19e5b9f"
+  },
+  "RectGlue": {
+   "bytes": 3685,
+   "checks": [
+    "EdenRect.local_mean"
+   ],
+   "deps": [
+    "RectFrame"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "6bfa2dfbccdd4332b94d5ba8f4e7e193ec099cc85f431957eeef80cf572a1df4"
+  },
+  "RectGraph": {
+   "bytes": 4652,
+   "checks": [
+    "EdenRect.full_front",
+    "EdenRect.expanded",
+    "EdenRect.compute"
+   ],
+   "deps": [
+    "RectCore",
+    "RectFirst"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "1836e4e352a35f9cc33cd8dc2497d5fee4cac093291653662b447225a3026c06"
+  },
+  "RectHold": {
+   "bytes": 3335,
+   "checks": [
+    "EdenRect.hold_limit"
+   ],
+   "deps": [
+    "UpperHold"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "5952248345e852a70a2652cf8bc5b9471b712f299028e1eaac5f48b22a381de7"
+  },
+  "RectLimit": {
+   "bytes": 3910,
+   "checks": [
+    "EdenRect.effective",
+    "EdenRect.converges"
+   ],
+   "deps": [
+    "RectError"
+   ],
+   "external": [
+    "Mathlib.Analysis.Complex.ExponentialBounds"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "b89c3b9a149ea2adc29e784b39d571543fb42d51fa262b9bbe01b39191f88e26"
+  },
+  "RectRoute": {
+   "bytes": 3497,
+   "checks": [
+    "EdenRect.option_lower",
+    "EdenRect.option_upper",
+    "EdenRect.option_moments"
+   ],
+   "deps": [
+    "RectGlue"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "3a38adc4433a0f9ea7eb13bde77f62aa4460979391b636d2d5df2a48604d90e3"
+  },
+  "RectTravel": {
+   "bytes": 4290,
+   "checks": [
+    "EdenRect.trip_eq",
+    "EdenRect.mean_equiv"
+   ],
+   "deps": [
+    "RectGraph"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "03aab41e44aaddcd27bead410e472c313a5f9b719a529f1dcad5aaaf2ee8afac"
+  },
+  "Reflection": {
+   "bytes": 3628,
+   "checks": [
+    "EdenReflection.cancel",
+    "EdenReflection.sq_sum",
+    "EdenReflection.absolute_bound"
+   ],
+   "deps": [],
+   "external": [
+    "Mathlib.Algebra.BigOperators.Field",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Fintype.Pi",
+    "Mathlib.Data.Fintype.Prod",
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Push",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.SimpRw"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "f5646bc0a92fe3c5e47fb1f16df02a4a3b6f9d87988eab8db663769d07601a6e"
+  },
+  "RoundedScanner": {
+   "bytes": 5924,
+   "checks": [],
+   "deps": [
+    "SignedGap"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "172e7c5f5a075f6f428ec439cbb2e2bb3c21ef09369bef590569a6f20cd6a6a1"
+  },
+  "SignedGap": {
+   "bytes": 3848,
+   "checks": [],
+   "deps": [
+    "LowerResult",
+    "Cascade"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "4b4e08a127b9b122493c63456107bb7527bcbf3cfe5a69b431cef64c0c28ea09"
+  },
+  "SquareTails": {
+   "bytes": 5289,
+   "checks": [
+    "EdenV4.first_exit",
+    "EdenV4.line_exit",
+    "EdenV4.line_laplace",
+    "EdenV4.exp_tail",
+    "EdenV4.fast",
+    "EdenV4.slow"
+   ],
+   "deps": [
+    "RectBound"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "4ad5f8f992d01e1b7defad8b6b517d178eec80bc5f4faa95b3df60dc4bb124d5"
+  },
+  "Tilt": {
+   "bytes": 3909,
+   "checks": [],
+   "deps": [
+    "Mixed"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "c12472d06ff6fd7bebd3e54c25dbce2680675a5e7193e00ed8f199121633b6a8"
+  },
+  "UpperHold": {
+   "bytes": 3486,
+   "checks": [],
+   "deps": [
+    "RaceModel",
+    "Final13"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "3d24b2e21c6d9b623ba24f7766f435ffe8739786944c76a4869620670ebcad45"
+  },
+  "WallBaseAddress": {
+   "bytes": 4721,
+   "checks": [],
+   "deps": [
+    "RoundedScanner"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "49a66488d66715e180e724fe6be83a9681b3683b19146a97ef406629ab4b8bc0"
+  },
+  "WallBaseTableBridge": {
+   "bytes": 6117,
+   "checks": [],
+   "deps": [
+    "WallBaseAddress"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "408c2a5fe19ab2ed30fb54e12208c0a8de595d6effc241c4c5289ca9f5c00042"
+  },
+  "WallBonds": {
+   "bytes": 5341,
+   "checks": [
+    "EdenWall.bonds_iff",
+    "EdenWall.boundary_sum"
+   ],
+   "deps": [
+    "WallReach"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "c02da9994e13228dd8d422349ae57e2c494520aeb64f22791c0566e648422ea9"
+  },
+  "WallDrift": {
+   "bytes": 710,
+   "checks": [],
+   "deps": [
+    "RectExact"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "6821403442bf664b8dc612651116037dab8d578b97b560985035bb53e02076eb"
+  },
+  "WallLower": {
+   "bytes": 4356,
+   "checks": [
+    "EdenWall.progress_flat",
+    "EdenWall.static_bound",
+    "EdenWall.scaled_bound",
+    "EdenWall.proposal"
+   ],
+   "deps": [
+    "WallValue"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "fe26c997383ccecb286f443cf6d474cd603b4af7289a36046f6ebd3b119d9576"
+  },
+  "WallReach": {
+   "bytes": 5105,
+   "checks": [
+    "EdenWall.expected_antitone",
+    "EdenWall.step_ok"
+   ],
+   "deps": [
+    "WallDrift"
+   ],
+   "external": [
+    "Mathlib.Data.List.GetD"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "e1f4524a333acdf508c7c1b193fa12b771a840580839bd6640fbfbd3a793f505"
+  },
+  "WallSum": {
+   "bytes": 3654,
+   "checks": [
+    "EdenWall.drift_sum"
+   ],
+   "deps": [
+    "WallBonds"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "8b158202116a13738a4ed710ee5b66e01aefbde12f27cf55b5fc163784e15896"
+  },
+  "WallValue": {
+   "bytes": 3419,
+   "checks": [
+    "EdenWall.wall_le_static",
+    "EdenWall.stable"
+   ],
+   "deps": [
+    "WallSum"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "ecdf11cd1c52b1e84862fa221e5472e385f0fbbd5fa5b2755560f24eca30eb32"
+  },
+  "WindowPotential": {
+   "bytes": 6271,
+   "checks": [],
+   "deps": [
+    "LongWindows"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "9df4a1b408bb4feafdce10eb3eeae6cb01007eb282c43159257392dd56472adb"
+  }
+ },
+ "order": [
+  "Gamma",
+  "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorizationAuxBasic",
+  "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorizationAuxProduct",
+  "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorizationAux",
+  "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorization",
+  "Edge",
+  "Product",
+  "GammaFinite",
+  "Mixed",
+  "Tilt",
+  "RationalLimit",
+  "AxialSource",
+  "AxisBridge",
+  "GammaLaw",
+  "GammaPaths",
+  "GammaRoutes",
+  "GammaStatic",
+  "MirrorDefs",
+  "MirrorReach",
+  "MirrorGeometry",
+  "MirrorTail",
+  "MirrorCompare",
+  "RectCore",
+  "RectCuts",
+  "RectFrame",
+  "RectGlue",
+  "RectRoute",
+  "RectCharge",
+  "RectBound",
+  "RectError",
+  "BandMetric",
+  "LongWindows",
+  "WindowPotential",
+  "FiniteBridge",
+  "FiniteComparison",
+  "AnchorBridge",
+  "LowerResult",
+  "Cascade",
+  "SignedGap",
+  "RoundedScanner",
+  "WallBaseAddress",
+  "WallBaseTableBridge",
+  "RaceTail",
+  "RaceStep",
+  "RaceBridge",
+  "RacePaths",
+  "RaceBox",
+  "RaceCost",
+  "RaceWalk",
+  "RaceModel",
+  "Policy",
+  "Cesaro",
+  "Markov",
+  "Internal",
+  "IntegerTransfer",
+  "PriceLimit",
+  "Applied",
+  "Reflection",
+  "Block",
+  "Final13",
+  "UpperHold",
+  "RectHold",
+  "RectFirst",
+  "RectGraph",
+  "RectTravel",
+  "RectExact",
+  "BandDetour",
+  "BandUnit",
+  "BandRope",
+  "BandStep",
+  "BandRoute",
+  "BandFade",
+  "BandSup",
+  "BandCharge",
+  "BandLimit",
+  "BandFirst",
+  "SquareTails",
+  "FitWallInt",
+  "WallDrift",
+  "FitWSignal",
+  "FitWInitial",
+  "WallReach",
+  "WallBonds",
+  "WallSum",
+  "WallValue",
+  "WallLower",
+  "RectLimit",
+  "FitWRate",
+  "BandSummary",
+  "AxisIndependent",
+  "EdenCommon",
+  "InMean",
+  "EdenWalk",
+  "AxisBounds",
+  "BandJoint",
+  "DistanceMean",
+  "DistanceBounds",
+  "DistanceUniform",
+  "DistanceLimit",
+  "DistanceExact",
+  "DistanceLine",
+  "DistanceCentered",
+  "DistanceTheorem"
+ ],
+ "readers": {},
+ "root": "DistanceTheorem",
+ "setup": {
+  "lake-manifest.json": "ca43c682eeb15dd6c3e5d932575a27198bf92d48fc602d5561a7388f12e5a59d",
+  "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+ },
+ "toolchain": {
+  "checker": "9b9a22ecb11e8e5962ddfa09ed547851e599495e7eeb5eba2ee82ccf5ec930a1",
+  "lean": "1b370cfcbf44e80d1b004ab1b1ab9a4c73951f9f7c242140bcff9bc577576554",
+  "version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+ },
+ "version": 7
+}

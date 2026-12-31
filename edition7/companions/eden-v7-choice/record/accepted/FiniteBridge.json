@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 4.634516,
+ "elapsed_ns": 7141326208,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "FiniteBridge",
+ "outputs": {
+  "FiniteBridge.olean": "7650224548017e264ea92860b37f932697132abb2038f2c620fe02cab7fab020"
+ },
+ "rss_bytes": 2925658112,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 7.141326208,
+ "source": "a9b1f9633ba11f468bead3580c5932f15a2893147d32703452a71068d1f10fc7",
+ "start": "2026-12-27T23:30:11+00:00",
+ "stop": "2026-12-27T23:30:19+00:00",
+ "uses": {
+  "AxisBridge": "7cc5528498367c7dc438f14c9a5719f50daa664b7dfe6b28f35cb2d0d5a15018"
+ }
+}

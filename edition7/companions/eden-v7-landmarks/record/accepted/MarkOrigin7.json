@@ -1,0 +1,58 @@
+{
+ "answers": [
+  [
+   "Scheduled7.first_threshold",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Scheduled7.cylinder",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Scheduled7.front_one",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Scheduled7.first_both",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.885396,
+ "elapsed_ns": 5557219958,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "1b5264883cacd8c3a8bc1c83a272fe94b597a8df0b4d8feedba7398e5c79cacb",
+ "name": "MarkOrigin7",
+ "outputs": {
+  "MarkOrigin7.olean": "f5cfce32b188afb0b980f6449c73b56a89e69ab23b5a8f930fa73277814b7477"
+ },
+ "rss_bytes": 3146989568,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 5.557219958,
+ "source": "34049dcc62152f8a3433dbaf91685ae42c963c54b37a1f1c5904c7bc038d36f9",
+ "start": "2026-12-28T08:31:24+00:00",
+ "stop": "2026-12-28T08:31:30+00:00",
+ "uses": {
+  "MarkOne7": "1ebd220727e00cc91c5c6487acb1e91df1ac8ff0c438525c4b0fa84665d33b65"
+ }
+}

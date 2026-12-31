@@ -1,0 +1,29 @@
+{
+ "attempt": "fresh-bdzsrxyo",
+ "binding": {
+  "audit": "be07be140f52a589f085d0f7fe810f97799deaaf3260c1e4eedc6d87ef1bc2ee",
+  "files": 2384,
+  "modules": 2384,
+  "objects": "8629470434c7b936d91d94dfd72abb25cf67ad3108ff2c8d2ae1fb8adbed33dc",
+  "plan": "19fde2ca87e8835715c9afc3e667d62e9803cc1c162a82ff7e30815ffac936f0",
+  "records": "fe77037335ef07c73aee28f17f9a77ec5b650bd82898df5800b1dc249c54b094",
+  "runtime": "bf20c2b2db249f92abcc36ad67882fa52fcd77ac5354a43678c80fdee5994328"
+ },
+ "command": [
+  "leanchecker",
+  "-v",
+  "--fresh",
+  "UpperRim7"
+ ],
+ "started": "bbe94659e1e0cf27aecee25de4b2005136911f729e0df6215bf5af1ea9bba0e7",
+ "stats": {
+  "cpu": 16257.580397,
+  "elapsed_ns": 18752952344666,
+  "exit": 0,
+  "log": "971c1da2da72511363d9a09c9119a606353c93f8286ad4c0ff8bd74cfb92b0a6",
+  "rss_bytes": 4365860864,
+  "seconds": 18752.952344666,
+  "start": "2026-12-28T14:08:33+00:00",
+  "stop": "2026-12-28T20:18:55+00:00"
+ }
+}

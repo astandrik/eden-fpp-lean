@@ -1,0 +1,3765 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=23mm,right=23mm,top=21mm,bottom=22mm,headheight=14pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,tikz}
+\definecolor{ink}{RGB}{23,46,74}
+\definecolor{sea}{RGB}{0,99,94}
+\definecolor{gold}{RGB}{150,75,27}
+\definecolor{slate}{RGB}{76,93,110}
+\definecolor{mint}{RGB}{235,247,244}
+\definecolor{sand}{RGB}{250,240,229}
+\usepackage[unicode,colorlinks=true,urlcolor=sea,linkcolor=sea,citecolor=sea]{hyperref}
+\usepackage{attachfile2}
+\hypersetup{pdftitle={Improved Certified Bounds for the Axial Time Constant in Exponential First-Passage Percolation},
+ pdfauthor={Anton Standrik},pdfsubject={AI Track preprint, version 7},
+ pdfkeywords={Eden growth, Richardson model, exponential first-passage percolation, time constant, computational bounds, Lean 4}}
+\newcommand{\zipfile}{eden-fpp-v7-supplement.zip}
+\newcommand{\bundle}{\IfFileExists{\zipfile}{%
+ \textattachfile[mimetype=application/zip,description={Version 7 source and standalone rational checks},
+ color=0 0.37 0.35]{\zipfile}{\textcolor{sea}{\textbf{Open ZIP}}}}{}}
+
+\newcommand{\hdr}[2]{\pdfbookmark[1]{#1. #2}{sec#1}\par\addvspace{7pt}{\large\bfseries\color{ink}\textcolor{sea}{#1}\quad #2}\par\nobreak}
+\newcommand{\head}[1]{\par\addvspace{4pt}\textcolor{sea}{\bfseries #1.}\enspace}
+\newcommand{\bib}[2]{\par\hangindent=2.1em\hangafter=1\makebox[2.1em][l]{[#1]}#2}
+\newcommand{\pr}[1]{\href{https://github.com/lefttosolve-bio/left-to-solve-biology/pull/#1}{\##1}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\calL}{\mathcal L}
+\newcommand{\Ent}{\operatorname{Ent}}
+\newcommand{\expone}{\operatorname{Exp}(1)}
+\newcommand{\captext}[1]{\par{\small\color{slate}#1\par}}
+\newcommand{\tinyhead}[1]{{\footnotesize\color{slate}#1}}
+\makeatletter
+\def\ps@edstyle{%
+ \def\@oddhead{\tinyhead{ANTON STANDRIK\quad/\quad\editionlabel}\hfil\tinyhead{EXPONENTIAL FIRST-PASSAGE PERCOLATION}}%
+ \let\@evenhead\@oddhead
+ \def\@oddfoot{\tinyhead{EDEN FPP\quad / \quad VERSION 7\quad / \quad DECEMBER 2026}\hfill{\small\color{sea}\bfseries\thepage}}%
+ \let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{edstyle}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 0.3pt minus 0.2pt}
+\setlength{\emergencystretch}{14pt}
+\DeclareMathSizes{11.6}{11.6}{8}{8}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{9}{10}{8}{8}
+\linespread{1.095}
+\raggedbottom
+\newcommand{\loend}{\frac{40169171120966}{10^{14}}}
+\newcommand{\hiend}{\frac{10^{17}}{244709069338783178}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\rate}{\operatorname{Exp}(1)}
+\newcommand{\refmod}[1]{\textcolor{slate}{\small\texttt{#1}}}
+\newcommand{\subnote}[1]{\par\smallskip{\small\color{slate}#1\par}}
+\newcommand{\editionlabel}{PREPRINT}
+\newcommand{\mref}{\frac{40169095996119}{10^{14}}}
+\newcommand{\uref}{\frac{10^{17}}{244709030338783178}}
+\newcommand{\tg}{\tilde d}
+\newcommand{\mtex}[1]{\textcolor{sea}{\bfseries #1}}
+\newcommand{\chapter}[1]{\par{\footnotesize\sffamily\color{sea}\MakeUppercase{#1}}\par}
+\newcommand{\editiondate}{DECEMBER 2026}
+\newcommand{\Law}{\mathop{\rm Law}}
+\newcommand{\Prb}{\mathbb P}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\Y}{\mathcal Y}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\Rp}{\mathcal R}
+\newcommand{\proofline}[1]{\par\smallskip{\footnotesize\color{slate}\textbf{Lean.}\enspace #1\par}}
+\newcommand{\doneproof}{\hfill\ensuremath{\square}}
+\begin{document}
+\fontsize{11.6pt}{14.4pt}\selectfont
+\let\basecode\texttt
+\renewcommand{\texttt}[1]{{\small\basecode{#1}}}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{2pt}
+\setlength{\belowdisplayshortskip}{3pt}
+
+\thispagestyle{empty}
+\tinyhead{PROBABILITY\quad / \quad RANDOM GROWTH}\hfill\tinyhead{VERSION 7\quad / \quad DECEMBER 2026}
+\par\noindent\textcolor{sea}{\rule{\linewidth}{0.85pt}}\par
+{\fontsize{21.5}{25}\selectfont\bfseries\color{ink}Improved Certified Bounds for the Axial\\Time Constant in Exponential\\First-Passage Percolation\par}
+\vspace{2pt}
+{\large Anton Standrik}\hfill{\small AI Track\quad /\quad\editionlabel}\par
+\smallskip
+\textbf{Abstract.}
+In exponential first-passage percolation on the square lattice, the axial
+time constant satisfies \(0.40169171120966\le\mu<0.408648499987\).
+Our lower comparison separates payments at different heights. Our
+upper comparison uses connectivity across four rows. For each confidence
+level, one event controls line and point passage times at every positive
+integer distance and both fronts at every nonnegative real time.
+We formalize both results in Lean~4.
+
+\hdr{1}{Results}
+Give every undirected nearest-neighbor edge of \(\Z^2\) an independent
+exponential weight of mean one. Every traversal pays the original
+weight of its edge. Write \(T(x,y)\) for the infimum of the costs of
+finite walks from \(x\) to \(y\), and put
+\[
+ T_n=T(0,(n,0)),\qquad L_n=\inf_{j\in\Z}T(0,(n,j)),\qquad
+ \mu=\inf_{n\ge1}\frac{\E T_n}{n}.
+\]
+The normalized times to the line and to the specified point converge
+almost surely and in \(L^1\) to this unique deterministic \(\mu>0\).
+The corresponding growth speed is \(1/\mu\) [1,2].
+
+\head{Theorem 1}
+The first pair of certificates gives
+{\small
+\[
+ \loend\le \mu\le\hiend,
+ \quad
+ \frac{244709069338783178}{10^{17}}\le\frac1\mu
+       \le\frac{10^{14}}{40169171120966}.
+\]}
+
+\head{Sharper bound} Adjusting both currents in Section~18.2 gives
+\[
+ \boxed{\displaystyle \loend\le\mu\le\frac{10^{17}}{244709083731903178}<0.40864850.}
+\]
+
+\head{Theorem 2}
+On this same edge field, at \(n=10^6\),
+\[
+\begin{aligned}
+ 401691.71120966 &\le \E T_n <412691.96,\\
+ \Prb(397430\le L_n&\le T_n\le415830)\ge 1-10^{-5},\\
+ \Prb(391230\le L_n&\le T_n\le423020)\ge 1-10^{-55}.
+\end{aligned}
+\]
+Both times use the same edge weights in each probability statement.
+
+\head{All distances}
+Theorem~3 gives a rational stopping rule. Theorem~4 controls all
+distances at once. Section~18.5 tightens twelve simultaneous intervals.
+\newpage
+\fontsize{11.6pt}{14.7pt}\selectfont
+\setlength{\parskip}{5.8pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7.4pt}
+\setlength{\belowdisplayskip}{7.4pt}
+\hdr{2}{How the estimates fit together}
+Left to Solve [6] asks for time per unit distance. See Alm and
+Parviainen [7] and Cao [16] for earlier bounds and Alm and Deijfen [8]
+for simulations. Enlarging the infected set gives a lower time bound.
+For the upper bound we keep selected sites and still have to reach
+a prescribed point on the axis.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=.93cm,font=\small]
+\foreach \p/\lab in {0/0.400,2.8/0.402,5.6/0.404,8.4/0.406,11.2/0.408,14/0.410}{
+ \draw[slate!22] (\p,.22)--(\p,3.62);
+ \node[below,text=slate] at (\p,.14) {\footnotesize\lab};}
+\foreach \x/\y/\z/\version in {.32794/13.88372/3.02/v5,2.00238/12.58218/2.01/v6}{
+ \draw[slate!65,line width=2.0pt] (\x,\z)--(\y,\z);
+ \foreach \p in {\x,\y}\fill[slate] (\p,\z) circle (2pt);
+ \node[above,text=slate] at (7.35,\z){\version};}
+\draw[sea,line width=3.1pt] (2.36840,1)--(12.10790,1);
+\foreach \p in {2.36840,12.10790}\fill[sea] (\p,1) circle (2.65pt);
+\node[above right,text=sea] at (2.28,1){\bfseries 0.4016917};
+\node[above,text=sea] at (7.35,1){\bfseries v7};
+\node[above left,text=sea] at (12.20,1){\bfseries 0.4086485};
+\end{tikzpicture}
+\end{center}
+\captext{Figure 1. Axial time per unit distance. The v7 labels round the
+Section~18.2 endpoints outward. At this scale the last two
+refinements in Table~1 are too small to distinguish.}
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Comparison & Lower bound on time & Lower speed numerator\\
+\midrule
+Version 6 [20] & \(0.401430268786\)& \(244506386786418781\)\\
+Inputs [21,22] & \(0.40169095996119\)& \(244709030338783178\)\\
+Theorem 1 & \(0.40169171120966\)& \(244709069338783178\)\\
+Section 18.2 & \(0.40169171120966\)& \(244709083731903178\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captext{Table 1. Divide the last column by \(10^{17}\), then
+invert, to obtain the upper bound on time. The second row pairs
+two contributions to Left to Solve.}
+
+\head{The size of the change}
+Compared with version 6 the interval narrows by \(7.94\%\),
+mostly from [21,22]. Relative to those inputs our lower endpoint
+rises by \(7.5124847\cdot10^{-7}\). Our adjustments lower the upper
+endpoint by more than \(6.51\cdot10^{-8}\) in Theorem~1 and by
+\(8.9163\cdot10^{-8}\) to five significant digits in Section~18.2.
+A later proposal by
+\texttt{leoderuelle} in \pr{1423} gives \(0.40169096704265\).
+Our lower endpoint exceeds it by \(7.4416701\cdot10^{-7}\).
+The comparison in \refmod{Gains7} uses the stated number.
+
+\head{Limit of the means}
+Put \(a_n=\E T_n\). The triangle inequality and translation
+invariance give \(a_{j+k}\le a_j+a_k\). The straight path gives
+\(0\le a_n\le n\). Fekete's lemma now gives
+\(a_n/n\to\inf_{k\ge1}a_k/k=\mu\). This limit is used before
+we establish almost sure convergence in Section~17.3.
+
+\head{Attainment}
+The probability that some simple path of length \(k\) starting at
+the origin costs at most \(M\) is at most
+\(4\cdot3^{k-1}e^{5M}6^{-k}\), by counting paths and taking their
+Laplace transforms at 5. Almost surely, for every integer budget
+only finitely many such paths cost less than the budget. Erase loops
+and choose a budget above the straight route. This proves attainment
+at both the point and the line.
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{3}{A moment inequality for overlapping routes}
+\head{Lemma 1}
+Let \((X_e)_{e\in E}\) be one family of independent rate-one exponential
+variables. Let \(F=\inf_i(b_i+\sum_{e\in S_i}X_e)\) for a fixed
+nonempty countable family of finite sets \(S_i\) and constants
+\(b_i\ge0\). The sets may overlap. For \(v<1\),
+\[
+          \log\E e^{vF}\le -\log(1-v)\,\E F .                  \tag{1}
+\]
+This is the moment inequality of [5, Lemma 2]. Erasing loops preserves the
+endpoints and allowed bonds and cannot increase the cost. Every simple
+path uses each bond at most once. Any fixed option bounds the infimum.
+
+\head{Proof}
+First take finitely many options and include the constant option
+\(N>0\). Let \(Y\) be their minimum. For bounds on all real
+configurations replace input weights by their positive parts. This
+changes none of the random variables almost surely. Conditional on
+all but one weight \(x\), the section of \(Y\) is
+\(c_0+\min(x^+,a)\) with \(c_0=Y(0)\), \(a=Y(N)-Y(0)\).
+Indeed, the cheapest cost avoiding the edge is constant and the
+cheapest cost using it is affine of slope one in \(x^+\). If no option
+uses the edge then \(a=0\).
+
+\head{One edge}
+Write \(\Ent(f)=\E(f\log f)-(\E f)\log(\E f)\).
+For \(x\sim\expone\) put \(f=e^{v(x\wedge a)}\), \(r=1-v>0\),
+\(y=e^{-ra}\), \(M=1-y+yr\), \(C=v+r\log r\ge0\). Integration gives
+\[
+ Z=\E f=M/r,\qquad I=\int_0^a x e^{-rx}\,dx=(1-y-ray)/r^2,
+ \qquad \Ent(f)=v(I+ay)-Z\log Z.
+\]
+The difference \(r(CI-\Ent(f))\) is
+\[
+ M\log M-yr\log r+(1-r+\log r)y\log y .
+\]
+At fixed \(y\in(0,1]\) it vanishes at \(r=1\), and the derivative is
+\(y[\log(M/r)+(1/r-1)\log y]\). For \(r\le1\) this is nonpositive
+by \(\log u\le u-1\) applied to both logarithms. For \(r\ge1\)
+it is nonnegative by concavity of \(\log\), since
+\(M/r=(1-1/r)y+1/r\). Thus \(\Ent(f)\le CI\).
+
+\head{Combining edges}
+Restoring the factor \(e^{vc_0}\) multiplies both sides by it. An
+edge receiving a positive charge \(x_e^+\mathbb I_{\{x_e^+<a_e\}}\)
+belongs to every minimizing option. If the cap wins there are no
+charges. Otherwise their sum is at most \(Y\), since the tolls are
+nonnegative. The exponential is bounded between two positive constants,
+so entropy tensorization on the finite union of bonds [9, Prop.~2.7]
+applies. Writing \(\Ent_e\) for entropy conditional on the other
+bonds, we obtain
+\[
+  \Ent(e^{vY})\le\sum_e\E\Ent_e(e^{vY})
+   \le C\E\left[e^{vY}\sum_e x_e^+\mathbb I_{\{x_e^+<a_e\}}\right]
+   \le C\E[Y e^{vY}] .
+\]
+
+Boundedness of \(Y\) justifies differentiating \(g(v)=\log\E e^{vY}\).
+Then \(vg'(v)-g(v)\le Cg'(v)\).
+With \(h(u)=g(1-e^{-u})\) this becomes \(uh'(u)\le h(u)\).
+The ratio \(h(u)/u\) is nonincreasing on either side of zero with common
+limit \(\E Y\). Reversing the inequality when multiplying by negative
+\(u\) gives (1) for both signs.
+
+Enumerate the options with repetitions. For \(k\ge1\), the first \(k+1\)
+costs capped at \(k\) have minima tending to \(F\) pointwise.
+The first cost \(G\) dominates these minima, and \(1+e^{vG}\)
+dominates their exponentials. For this option, \(\E e^{vG}=e^{vb}(1-v)^{-|S|}<\infty\).
+Dominated convergence proves the lemma. \(\square\)
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{4}{Localizing a long walk}
+For an integer \(L\ge1\) let \(U_L\) be the mean distance from \(0\) to \((2L,0)\) in the
+induced rectangle \([-L,3L]\times[-L,L]\), divided by \(2L\). Then for any \(s>0\),
+\[
+ \boxed{\quad
+ \frac{\log(1+s)}{s}\,U_L-\frac{\log(8L)}{sL}\le\mu\le U_L .
+ \quad} \tag{2}
+\]
+Restriction can only raise cost, proving the right side by the definition of \(\mu\).
+
+\begin{center}
+\begin{tikzpicture}[x=2.5cm,y=1.75cm,font=\small]
+\fill[mint] (-1,-1) rectangle (1,1);
+\fill[sand] (1,-1) rectangle (3,1);
+\foreach \y in {-.75,-.5,...,.75}{\draw[slate!15](-1,\y)--(3,\y);}
+\foreach \x in {-.75,-.5,...,2.75}{\draw[slate!15](\x,-1)--(\x,1);}
+\draw[ink] (-1,-1) rectangle (3,1);
+\draw[ink,densely dashed] (1,-1)--(1,1);
+\draw[sea,very thick] (0,0)--(.25,0)--(.25,.25)--(.75,.25)--(.75,.5)--(1,.5);
+\draw[gold,very thick] (2,0)--(1.75,0)--(1.75,.25)--(1.25,.25)--(1.25,.5)--(1,.5);
+\fill[ink] (1,.5) circle (2.4pt) node[above] {\((L,j)\)};
+\fill[sea] (0,0) circle (2.6pt) node[below] {\(0\)};
+\fill[gold] (2,0) circle (2.6pt) node[below] {\((2L,0)\)};
+\node[below] at (-1,-1) {\(-L\)};
+\node[below] at (1,-1) {\(L\)};
+\node[below] at (3,-1) {\(3L\)};
+\end{tikzpicture}
+\end{center}
+\captext{Figure 2. Reflection of the geometry pairs two restricted distances to a fixed
+exit. Their expectations agree even when the two squares share bonds.}
+
+\head{A prescribed exit}
+A square of radius \(L\) in the sup norm has \(8L\) boundary vertices. By symmetry
+put any chosen exit on the right side. Concatenating two routes as in Figure~2
+bounds the mean rectangle cost by twice the mean cost to that exit inside the square.
+Hence the latter mean is at least \(LU_L\).
+
+\head{A prescribed list of exits}
+For a positive integer \(k\) take any walk to \((kL,0)\). First erase loops from the entire walk. Then record
+the first hit of the boundary of the square centered at the current start and restart
+there, \(k\) times. Each displacement has sup norm \(L\), so the endpoint forces
+at least \(k\) hits. These first hits select a schedule of boundary vertices.
+
+For each fixed schedule use a larger family. A candidate is a walk with no repeated
+bond. Each of its first \(k\) segments stays in its closed square and ends at the
+specified boundary vertex. It may touch the boundary earlier. Allow an arbitrary
+remainder at its actual cost, including the empty remainder. The final endpoint is
+unrestricted. For a feasible schedule \(\sigma\), let \(X_\sigma\) be the infimum
+over its candidates. Each pays at least the sum of the \(k\) restricted distances,
+so \(\E X_\sigma\ge kLU_L\). Every original walk gives a candidate after loop
+erasure. Taking infima, then exponentiating, gives the pointwise bound
+\[
+ e^{-sT_{kL}}\le\sum_{\sigma\ \mathrm{feasible}}e^{-sX_\sigma}.
+\]
+
+\head{Summation}
+Apply (1) at \(-s\) to each fixed family. There are at most \((8L)^k\)
+schedules. Taking expectations and using Jensen's inequality gives
+\[
+ e^{-s\E T_{kL}}\le \E e^{-sT_{kL}}\le (8L)^k e^{-kLU_L\log(1+s)}.
+\]
+The squares may overlap. Their expectations add without an independence
+assumption. Negate the logarithmic inequality, divide by \(skL>0\), and use
+convergence of normalized means to obtain (2). \doneproof
+\newpage
+\fontsize{11.6pt}{15.1pt}\selectfont
+\setlength{\parskip}{6.0pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\hdr{5}{Crossings with a movable center}
+For the lower bound we need a more efficient way of charging long paths.
+Let \(D(T,l)\) denote the mean passage time inside
+\([-T,3T]\times[-T,T]\) from the set of all vertices with first coordinate
+at most zero to the set with first coordinate at least \(l\).
+Here \(T,l\) are positive integers and \(l\le 2T\). Each bond of the
+induced rectangle is used with its original cost.
+Choose integers \(R>0\) and \(0\le a<4R\), and set
+\[
+ T=5R,\quad p=R+a,\quad X=4R-a=T-p,\quad Y=4R=T-R .
+\]
+We record a moving square of radius \(T\) about a center \(z\).
+At the start of each stage the walk lies in
+\(z+[-p,p]\times[-R,R]\). Initially \(z=(-p,0)\).
+
+\begin{center}
+\begin{tikzpicture}[x=.44cm,y=.44cm,font=\small,>=stealth]
+\fill[mint](-5,-5) rectangle (5,5);
+\draw[ink,thick](-5,-5) rectangle (5,5);
+\draw[slate!70,dashed](-1.65,-5)--(-1.65,5);
+\draw[slate!70,dashed](1.65,-5)--(1.65,5);
+\fill[sea!12](-1.65,-1) rectangle (1.65,1);
+\draw[sea,thick](-1.65,-1) rectangle (1.65,1);
+\fill[ink] (0,0) circle (2pt) node[below]{\(z\)};
+\draw[sea,very thick,->] (1,.55)--(2,.55)--(2,2.45)--(4,2.45)--(4,1.58)--(5,1.58);
+\foreach \y in {-4,-2,0,2,4}{
+  \draw[gold,very thick] (5.45,\y-0.9)--(5.45,\y+0.9);
+  \fill[gold] (3.35,\y) circle (1.7pt);}
+\draw[gold,dashed] (1.7,1) rectangle (5,3);
+\draw[gold,->] (6.1,2)--(9,3.5);
+\node[anchor=west,text=gold] at (9,3.5) {One of five eastern exits};
+\node[anchor=west,text=ink] at (9,1.3) {Horizontal progress \(X\)};
+\node[anchor=west,text=slate] at (9,-.25) {New center \((X,2R)+z\)};
+\node[anchor=west,text=slate] at (9,-1.8) {New half-width \(p\)};
+\node[anchor=west,text=slate] at (9,-3.35) {New half-height \(R\)};
+\end{tikzpicture}
+\end{center}
+\captext{Figure 3. Each side of the square gives five marks. The example
+enlarges \(a\) to make the starting rectangles visible.}
+
+\head{Quantizing an exit}
+Stop a stage when the boundary is first reached. Record a side and a
+tangential coordinate \(b\in\{-4R,-2R,0,2R,4R\}\) within \(R\) of the
+exit's tangential coordinate. The center moves by \((\pm X,b)\) at an
+east or west exit. At a north or south exit it moves by
+\((\max(-X,\min(X,b)),\pm4R)\). Clipping changes the horizontal
+coordinate by at most \(a\), preserving the starting condition.
+
+\head{Charging the stage}
+Turn the side of exit into the east side. Translate the old center to
+\((-p,0)\) for a horizontal exit and \((-R,0)\) otherwise. The walk
+starts at first coordinate at most zero and reaches \(X\) or \(Y\).
+The suffix from its last visit to column zero stays in the wall rectangle.
+Its cost dominates the corresponding crossing time. These costs are
+functions of one field, relabeled by deterministic lattice isometries
+once a sequence of marks is fixed.
+\newpage
+\fontsize{11.6pt}{15.1pt}\selectfont
+\setlength{\parskip}{6.0pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\hdr{5.1}{Counting stopped trajectories}
+For a mark \(j\), let \(d_j\) be the horizontal displacement of
+the center and \(D_j=D(T,X)\) or \(D(T,Y)\), according to the direction
+of exit. Put \(\ell=\log(1+s)\). For \(s>0\), define
+\[
+ A(\theta)=\sum_{j=1}^{20} \exp(\theta d_j-\ell D_j).
+\]
+We claim that, for \(\theta\ge0\),
+\[
+ A(\theta)\le1,\qquad A(0)\le e^{-\theta X/2}
+       \quad\Longrightarrow\quad \theta/s\le\mu .                \tag{3}
+\]
+To reach \((kX,0)\), erase loops first. Stop taking exits as soon as
+the target's first coordinate is at most \(z_1+T\), or after \(2k\)
+exits. Test the condition before the first exit as well.
+For fewer than \(2k\) exits the total displacement \(d\) of the center
+satisfies \(d\ge kX+p-T=(k-1)X\). Lists of length \(2k\) have weight
+one, including ties. Count distinct labels even if clipping makes
+their moves coincide.
+
+For a list \(\sigma\) of \(j\) marks, the frames are fixed. Write
+\(Z_{\sigma,i}(w)\) for the crossing time in frame \(i\).
+Take the infimum of costs over walks \(P\) from zero with no repeated
+bond satisfying
+\[
+ c_w(P)\ge\sum_{i=1}^j Z_{\sigma,i}(w)
+       \qquad\text{for every nonnegative field } w.
+\]
+This family is deterministic. The cuts of a loop-erased walk
+realizing the list witness this inequality for all such fields.
+For any nonempty family its infimum has expectation at least the sum
+of the \(D_i\) over the list. Give an empty family zero exponential weight.
+For \(j<2k\) weight each exponential by
+\(\exp(\theta(d-(k-1)X))\). The weight on the chosen list is at least one.
+Lemma~1 and multiplication of the deterministic weights give
+\[
+ \begin{aligned}
+ e^{-s\E T_{kX}} &\le
+ e^{-\theta(k-1)X}\sum_{j=0}^{2k-1} A(\theta)^j +A(0)^{2k}\\
+ &\le(2k+1)e^{-\theta(k-1)X}.
+ \end{aligned}
+\]
+Taking logarithms and using the limit of means proves (3).
+
+\head{Two scalar tests}
+Put \(c=1.609457914\) and \(b=11.95\). It is enough to have
+\[
+ \theta X\ge40,\qquad
+ \ell D(T,X)\ge\theta X+c,\qquad
+ \ell D(T,Y)\ge\theta X+c+b.                                    \tag{4}
+\]
+The five east terms are at most \(e^{-c}\) each. A west step loses
+\(2\theta X\ge b\), and the ten transverse terms have \(d_j\le X\).
+Thus \(A(\theta)\le 5e^{-c}+15e^{-c-b}\le1\), since
+\(c\ge\log5+1/50000\) and \(e^{-b}\le 1/150000\).
+Also \(A(0)\le20e^{-\theta X-c}\le e^{-\theta X/2}\).
+\proofline{\refmod{EdenSkew.four} applies these tests to the stopped
+walk. The terminal term in the sum is essential.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{6}{A wall with four row types}
+We use the lower comparison of [22--24], with a full starting wall,
+different local prices and the five-bin readout of Section~5.
+Fix \(l\le2T\) and work in the rectangle defining \(D(T,l)\).
+A physical row \(i\) has a leader \(h_i\) and a mask \(m_i\). It owns
+every column up to the leader, with the exceptions shown below.
+
+\begin{center}
+\begin{tikzpicture}[x=1.09cm,y=.75cm,font=\small]
+\foreach \u/\name in {0/Full,1/Front gap,2/Both gaps,3/Rear gap}{
+ \pgfmathsetmacro{\y}{3-\u}
+ \node[anchor=east] at (-.7,\y){\(\u\)\quad\name};
+ \draw[slate!25](-.48,\y)--(5.55,\y);
+ \foreach \j in {0,1,2,3,4,5}{
+   \pgfmathtruncatemacro{\hole}{((\j==1)&&((\u==1)||(\u==2)))||((\j==2)&&((\u==2)||(\u==3)))}
+   \ifnum\hole=1 \draw[gold,fill=sand,very thick](5-\j,\y) circle (3pt);
+   \else \fill[sea](5-\j,\y) circle (3pt);\fi
+ }
+}
+\foreach \x/\t in {0/{h-5},1/{h-4},2/{h-3},3/{h-2},4/{h-1},5/{h}}
+ \node[below,text=slate] at (\x,-.33){\(\t\)};
+\draw[gold,thick,->] (6.1,2.98)--(6.1,.1);
+\node[anchor=west,align=left,text=ink] at (6.5,1.5){A front gap can\\become a rear gap\\after one advance.};
+\end{tikzpicture}
+\end{center}
+\captext{Figure 4. Ownership is stored in the row. The reached set can
+also contain a hole whose column is covered by both adjacent leaders.}
+
+\head{Reached sites}
+At an omitted column \(x\) use the free filling rule if both neighboring
+leaders are at least \(x\). Place a full formal row of height \(-100\)
+at either end. All physical leaders are nonnegative and all possible holes
+are at positive columns. Thus an end hole cannot be filled for free.
+The artificial rows have no sites or clocks in the rectangle.
+
+\head{Updates}
+Start with every physical row full through zero. Stop when some
+leader reaches \(l\). A first hit at \(h_i+1\) advances the leader and
+sets the mask to 3 if the old row had a front gap, and to 0 otherwise.
+A jump by two gives mask 1. A larger jump gives mask 2. Repairing the
+front gap of mask 2 leaves mask 3. Repairing its rear gap leaves mask 1.
+A single repair of mask 1 or 3 leaves mask 0.
+
+Each update retains every owned site. Leaders never decrease, so each
+previous free fill persists as an owned or freely filled site. A real
+boundary hit adds a site. The comparison may acquire other sites at
+that instant. This is the source of the inequality for the lower bound.
+
+\proofline{\refmod{Q7Machine}, \refmod{Q7Geometry} and \refmod{Q7Arrows}.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{6.1}{Support and physical clocks}
+Two assertions hold for every nonempty selection of rows of the
+indicated type. In both, the witness is adjacent to a selected row
+and lies outside the selection.
+\begin{enumerate}
+\item Among rows with the same leader \(h\) and a front gap, some
+row has a neighbor owning \(h\). If this neighbor has mask 3, its
+other neighbor has leader at least the donor's leader minus one.
+\item Among rows with a hole at the same absolute coordinate \(x\),
+some row has a neighbor with leader strictly greater than \(x\).
+\end{enumerate}
+The assertions are vacuous at the start. A new front gap arises by
+a vertical jump, and the donor owns the arrival site. When the recipient
+belongs to a larger selection, first apply the old assertion to the other
+selected rows. The recipient was too low to be their witness. For a new
+singleton with a mask-3 donor of height \(H\), apply the previous
+second assertion to its hole at \(H-2\). The recipient was at most
+\(H-2\), so the opposite neighbor reaches \(H-1\).
+For a former
+selection with an unchanged witness use the same donor. If the donor
+now has only a rear gap, trace back the front gap that became the
+rear one. A witness at a higher column must be on the opposite side.
+At equal height one applies the old assertion to the selection enlarged
+by the former donor. If a previously missing front site becomes the rear gap, it retains its old location. A genuinely new hole lies below the leader of the row supplying the jump. Old holes use their former witnesses, or the
+smaller selection that excludes the changed row. These arguments use
+the assertions for arbitrary subsets, including adjacent rows.
+
+\head{Why the extra condition matters}
+The word
+\[
+       (0,0),\ (3,3),\ (3,1),\ (0,0),\ (0,0)
+\]
+passes the two tests with the condition on the donor's other neighbor
+omitted. At the middle front gap the only possible donor of height 3
+has a rear gap and an opposite neighbor of height zero. The stronger
+test rules out the word. Otherwise a later support test on messages
+could fail.
+
+\head{Multiplicity}
+Every genuine unfilled hole has one neighboring row with leader
+below it and a physical donor above it. If the donor also has a hole there, apply the second assertion to both rows. The next leader must cover the column, so the donor site is filled for free. Count the two horizontal neighbors and the
+available vertical donor. A single hole has three incoming bonds.
+With both holes, each has two when both remain unfilled. If the rear
+one has been filled for free, the remaining front hole has three.
+Charge the whole multiplicity to the low side. For an arrival
+strictly above a leader its vertical donor must own the arrival
+column. A free fill in the donor would require the receiving
+leader already to have reached that column. At a physical end
+the missing neighbor is the low side. The repair counts for masks 0 through 3 at such an end are
+\((0,0),(3,0),(2,2),(0,3)\), ordered by front and rear.
+
+\proofline{\refmod{Q7Support}, \refmod{Q7Allowed}, \refmod{Q7Degree}
+and \refmod{Q7Rate} verify the induction and count physical bonds.}
+\newpage
+\fontsize{11.6pt}{13.6pt}\selectfont
+\setlength{\parskip}{4pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\hdr{6.2}{A potential on words of rows}
+Before stopping let \(H(A)\) denote the expected crossing cost from
+\(A\), \(d\) the number of boundary bonds and \(A_e\) the source set
+with the new endpoint of \(e\) added. The minimum of their
+independent clocks has mean \(1/d\). The winning bond is uniform.
+Memorylessness gives
+\[
+ d H(A)=1+\sum_{e}H(A_e)\ \ge\ 1+\sum_e H(A(f^e)).
+\]
+Here \(f^e\) is the updated record. Its reached set contains \(A_e\).
+The construction and the counts include both open ends.
+
+To justify the clock identity, subtract the minimum from every boundary
+weight. In the resulting field the winning bond has weight zero. Any
+walk from \(A\) to the target must leave \(A\). Its suffix at the last
+departure pays the minimum and at least the remaining distance from the
+enlarged set. Conversely, take a residual walk starting in \(A_e\).
+If it revisits \(A\), start at the last visit. Otherwise prepend the
+winning bond when necessary. The original cost increases by at most the
+minimum. Since both ends of the winning bond are now sources, its
+weight can be restored independently. This gives the original product
+law for the remaining distance.
+
+\head{An upper bound on the rate}
+For a function \(F\) of the word of rows put
+\(\calL F(f)=\sum_e (F(f^e)-F(f))\).
+Suppose \(F\ge l\) at a stop and \(\calL F\le r\) beforehand, with
+\(r>0\). Then \(l-F(f)\le rH(A(f))\). Apply the clock identity separately to each deterministic reached
+set. Every successor strictly increases its size. At a stop the left
+side is nonpositive. Before a stop, induction gives
+\[
+\begin{aligned}
+ d(l-F(f))&=\sum_e(l-F(f^e))+\calL F(f)\\
+           &\le r\left(1+\sum_e H(A(f^e))\right)\le rdH(A(f)).
+\end{aligned}
+\]
+The last inequality uses \(A_e\subseteq A(f^e)\).
+If \(B\) bounds the initial \(F\), the conclusion is
+\[
+                          D(T,l)\ \ge\ (l-B)/r.                 \tag{5}
+\]
+
+\head{Row laws}
+An atom is a pair \((x,s)\in\Z\times\{0,1,2,3\}\), or the blank
+\(\varnothing\) with height zero. The four indices represent two pairs
+of opposite hidden marks. Let \(G_i a\) denote the finite output law
+at row \(i\) with input \(a\). For an observable \(f\), write
+\(G_i a[f]\) for the average. Operators act linearly on measures,
+from right to left in a product. In a list the head is inserted last.
+Reverse the left prefix to form its inward message. An empty word
+gives the point mass at \(\varnothing\).
+
+At leader zero the integers in \refmod{Q7TData} have denominator
+\(2\cdot10^{52}\). A nonblank input below \(-11\) uses the blank row.
+For \(-11\le x\le12\) there are explicit rows for each mark and mask.
+For \(x\ge13\) the output is a translate by \(x\) of one free row per
+mark. General leaders act by translation, keeping the blank fixed.
+
+A present row always outputs a nonblank atom, even on a blank input.
+All output laws have unit mass, nonnegative weights and support
+at height at least \(h_i-2\). The mean output height is at least the
+input height for every nonblank input. Starting from the blank, apply
+the rows in order. Define \(F\) to be the final mean height plus 2.
+At the first arrival at \(l\) the output mean is at least
+\(l-2\), and subsequent rows preserve this bound.
+\newpage
+\fontsize{11.6pt}{15.1pt}\selectfont
+\setlength{\parskip}{6.0pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\hdr{6.3}{From a whole word to a pair of rows}
+Two messages approaching a cut are combined by a symmetric function
+\(I\). It vanishes on two blanks and returns the height on a blank
+paired with a nonblank. On two nonblank atoms \(a=(x,s), b=(y,t)\),
+\[
+ I(a,b)=\max(x,y)+B_{st}(y-x)/10^{26},
+ \qquad B_{st}(d)=0\quad (|d|>8).
+\]
+We extend a function of two atoms bilinearly to two finite laws, so
+\(I(a,G_i b)\) means \(G_i b[I(a,\cdot)]\). The identity
+\[
+ I(a,G_i b)=I(b,G_i a)
+\]
+moves the cut by one row. It identifies the two-message value at every
+cut with the final mean height. The equality is verified first on a finite
+window and then extended using the two tails of the insertion law and
+the support of \(B\). For any replacement of a row \(i\) by \(k\), its
+increment between incoming messages \(a,b\) is
+\(\Delta_i^k(a,b)=I(a,G_k b)-I(a,G_i b)\).
+
+\head{A current and two oriented costs}
+Write
+\[
+ v=\frac{248941289575222360000000000}{10^{26}},\qquad
+ J(a,b)=v+j(a,b).
+\]
+Here \(j\) is antisymmetric, in units of \(10^{-52}\), with
+\(j(\varnothing,b)=v\) for nonblank \(b\). For two nonblank atoms it equals
+\(v\) if the second height is at least 27 above the first.
+In particular \(j(a,\varnothing)=-v\) for any nonblank \(a\),
+regardless of its height. The skew correction \(S_i\)
+is in units of \(10^{-78}\). In its two inputs heights below \(h_i-11\)
+use the blank slot and heights above \(h_i+13\) give zero. With
+\(i^+\) the actual east update of Section~6, set
+\[
+ E_i(a,b)=2\Delta_i^{i^+}(a,b)+S_i(a,b)
+       -j(a,G_i b)-j(b,G_i a).
+\]
+Adding the two orientations cancels \(S_i\). The two last terms together
+are the negative of the current difference \(J(a,G_i b)-J(G_i a,b)\).
+Hence summing the two orientations of every row contributes a boundary
+current of \(4v\) when the horizontal drift is recovered.
+
+\head{Data}
+The integer specifications are \refmod{Q7TData}, \refmod{Q7TJoinData},
+\refmod{Q7TFlux} and \refmod{Q7TSkew}. The support, unit mass and
+growth tests, the identity moving the cut and the antisymmetry tests
+can be checked independently of the contact table. The table entries are witnesses. None is
+a measured passage time.
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{6.4}{Putting the physical rates into a contact}
+For neighboring rows \(i,j\), form the linear expression \(V_{ij}\)
+on a function \(f\) of the replacement of \(i\). For each site
+\(x>h_i\) owned by \(j\), include \(f(i^x)\) with the jump rule of
+Section~6. Add repair terms only when \(j\) is the lower neighbor
+of the hole being considered. The following table gives their full
+coefficients. A missing entry means zero. Write \(h=h_i\).
+
+\begin{center}\small
+\begin{tabular}{@{}clcc@{}}
+\toprule
+Mask & Condition & Repair column & Coefficient\\
+\midrule
+1 & \(h_j<h-1\) & \(h-1\) & 3\\
+2 & \(h_j<h-2\) & \(h-1,\ h-2\) & 2 each\\
+2 & \(h_j=h-2\) & \(h-1\) & 3\\
+3 & \(h_j<h-2\) & \(h-2\) & 3\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Let \(a,b\) be the two messages immediately outside \(i,j\).
+For \(z\) sampled from \(G_j b\), put
+\(f_{a,z}(k)=\Delta_i^k(a,z)\) and define
+\[
+ C_{ij}^{\to}(a,b)=\E_z\big[E_i(a,z)+
+             4V_{ij}(f_{a,z})\big],
+ \qquad C_{ij}(a,b)=C_{ij}^{\to}(a,b)+C_{ji}^{\to}(b,a).
+\]
+Average over the inward messages on each side of the cut. These
+averages describe deterministic functions of a word. They do not
+impose extra randomness on the passage times.
+
+\head{The two extra contacts}
+Use a word of \(2T+3\) rows with one artificial row at each end.
+Inserting the low outside row at the far end of an incoming word
+preserves its mean height. Inserting it before the first physical
+row gives a blank-equivalent input because the supports are separated.
+Its outward horizontal term is zero by saturation of the current.
+The formal arrows received by the artificial row give nonnegative
+increments, by conditioning on the incoming message and using growth.
+Use a blank only beyond each formal row. Write \(\mathcal E\)
+for the sum of increments including formal updates. In the sum
+of the two oriented identities each horizontal update has weight
+four. Each vertical or repair update also has weight four at the
+cut to which it was assigned. The currents give \(4v\) and the
+two exposed terms vanish by separation. Hence
+\(4\mathcal E=4v+\sum_k C_k\). Discarding the nonnegative formal
+increments gives
+\[
+                  4\calL F\le 4v+\sum_{k=0}^{2T+1} C_k .       \tag{6}
+\]
+The sum includes exactly \(2T+2\) contacts. Counting \(2T\)
+would omit two allowances.
+
+\proofline{\refmod{Q7Split}, \refmod{Q7Potential}, \refmod{Q7Outer},
+\refmod{Q7Initial} and \refmod{Q7Phys}.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{7}{A signed correction with a finite horizon}
+Here we adapt the complementary prices of [23,24] and keep the
+signed part separate from the nonnegative terms used in the
+finite test. Let \(\rho=193/200,\ d(x)=\rho^{|x|}\), with value
+zero when the argument is blank. For nonblank \(a=(x,s),b=(y,t)\)
+put \(P(a,b)=P_{st}(y-x)\) and \(Q(a,b)=Q_{st}(y-x)\).
+Each is complementary, so \(P(a,b)+P(b,a)=1\), and likewise for
+\(Q\). The value at two blanks is \(1/2\). Against a nonblank second
+argument a blank first argument gives one.
+
+\head{Price tables}
+The rows \(P_{st},Q_{st}\) are rational tables on \([-72,72]\).
+They arise by averaging the function
+\[
+ p(x)=\tfrac12 d(x)\quad (x\le0),\qquad
+ p(x)=1-\tfrac12 d(x)\quad (x>0)
+\]
+over a difference of the two mark-dependent steps and one or two
+independent scalar steps, respectively. On the left tail multiply
+the last value by \(\rho\) at each step. On the right use
+complementarity. The geometric formulas agree with the tables
+already at absolute distances 27 and 36, respectively.
+
+\head{What is charged}
+Take \(c(6)=-50/10^9\), \(c(k)=300/10^{12}\) for
+\(7\le k\le12\), and \(c(k)=0\) elsewhere. Use
+\[
+ q_i(a,b)=d(x-h_i)c(y-h_i)
+\]
+with \(q_i=0\) when either input is blank. Define
+\[
+ w_i(a,b)=\E_{U\sim G_i b}P(a,U)-Q(a,b)+q_i(a,b).
+\]
+The two-message average is used in each orientation. The signed
+correction can be negative. The payment \(w_i\) is nonnegative
+by the one-row inequalities below.
+
+\head{Why one neighbor is skipped}
+Number the rows \(0,\ldots,n\). Let \(L_k\) denote the inward law
+from rows strictly before \(k\), and \(B_k\) the inward law from
+rows starting at \(k\). Use the full prefix at \(k=n+1\).
+For \(k\le0\) the left law is blank, and for \(k\ge n+1\)
+the right law is blank. Extend the prices by bilinear averaging and put
+\[
+ R_k=w_k(L_{k-1},B_{k+1}),\qquad S_k=w_k(B_{k+2},L_k).
+\]
+Write \(R_k(q),S_k(q)\) for the same averages of the corrections.
+Define
+\[
+ \Phi_k=P(L_{k-1},B_k)-Q(L_{k-1},B_{k+1})+P(L_k,B_{k+1}).
+\]
+Complementarity gives
+\(R_k+S_k-R_k(q)-S_k(q)=\Phi_k-\Phi_{k+1}\).
+In the sum the \(Q\) terms pair across one row and the \(P\)
+terms across two. For every nonempty word, \(\Phi_0=1\) and
+\(\Phi_{n+1}=0\), including a word of length one.
+
+\proofline{\refmod{Q7TCashLaw}, \refmod{Q7Wallet} and
+\refmod{Q7WalletBound}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{7.1}{Why the sum of payments is bounded}
+Extend the directed payments by zero outside the word.
+With \(\beta=10^{-24}\), we prove
+\[
+ R_k(q)\le\beta+\frac1{50000}
+          \left(S_{k-1}+\sum_{j=1}^{55}R_{k+j}\right).             \tag{7}
+\]
+This estimate is independent of the number of rows.
+
+\head{The auxiliary functions}
+Keep \(h=h_k\) fixed, let \(H_t=12+9t\) and put
+\(N_t(x)=\rho^{\operatorname{dist}(x,[h,h+H_t+2])}\).
+The signed functions \(A_t\) of height and mark have support in
+\([h+6,h+H_t]\). At a blank both functions vanish.
+Start with \(A_0(y)=c(y-h)\). The last table gives
+\(A_{55}\le\beta\). For each row \(j\) with \(h_j\le h+H_t+2\)
+the tests give, for \(0\le t<55\),
+\[
+\begin{aligned}
+ \rho N_t(a)&\le \E_{Y\sim G_j a}N_{t+1}(Y),\\
+ N_t(a)\left(\E_{U\sim G_j b} A_t(U)-A_{t+1}(b)\right)
+    &\le \rho^{t+1} w_j(a,b)/50000 .
+\end{aligned}                                                       \tag{8}
+\]
+At greater height the output floor puts the expectation of
+\(A_t\) at zero.
+
+\head{A charge to the preceding row}
+Condition on an atom of height \(x\) from \(L_{k-1}\). A blank
+gives zero correction, in particular when \(k=0\). For the preceding
+row \(l=k-1\), first suppose \(x<h_l\). Put \(h'=\min(h_l,x+12)\).
+An input strictly below its leader has gain at least \(1/100\).
+If \(h_l>x+12\), raising the leader from \(h'\) translates the
+saturated insertion upwards and its own correction stays zero.
+Thus \(w_l(y,x)\ge d(y-h')/100\). A positive correction at \(k\)
+requires \(7\le y-h\le12\), giving
+\(d(y-h')\ge\rho^{24}d(x-h)\). Since
+\(300/10^{12}\le\rho^{24}/(100\cdot50000)\), the reversed
+payment at \(l\) suffices.
+
+\head{The other case}
+For \(x\ge h_l\) put \(W=d(x-h)\) and \(F_0=G_l x\).
+Then \(F_0[N_0]\ge\rho W\). At step \(t\) let \(j=k+1+t\).
+Average (8) over \(F_t,B_{j+1}\). If
+\(B_j[A_t]-B_{j+1}[A_{t+1}]>0\), use
+\(F_t[N_t]\ge\rho^{t+1}W\). Otherwise nonnegativity of the
+payment suffices. The next prefix law is \(F_{t+1}=G_{k+t}F_t\).
+The skipped row \(k+t\) satisfies the required height limit,
+initially by definition and thereafter by the previous step.
+Telescope before averaging over \(x\). An empty suffix or an
+excessively high row ends the propagation. The last residual
+costs at most \(\beta\) since \(W\le1\). This proves (7).
+
+\proofline{\refmod{Q7LagLaw}, \refmod{Q7LagMove}, \refmod{Q7LagBound}
+and \refmod{Q7LagFinal}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{7.2}{Finite tests for the signed term}
+The test for \(N_t\) follows from the one-step support and the
+absolute first moment bound about the larger of incoming height and
+leader. The deterministic maximum moves the height toward the interval
+in Section~7.1 when the leader is below its right endpoint. The random
+displacement \(Z\) has \(\E|Z|\le1\). The elementary estimate
+\(\rho^{|Z|}\ge1-(1-\rho)|Z|\) supplies the factor \(\rho\).
+For the first step the maximum equals the incoming height whenever
+the preceding leader is no higher. Otherwise the direct charge in
+Section~7.1 uses the positive gain of the preceding row.
+
+\head{The numerical inequality}
+Let \(\alpha_j(b)\) denote the original one-row gain of the input,
+in units of \(2^{-60}\). Write \(k=h_j-h\). On the active part of
+the table the verified inequality is
+\[
+  \E_{U\sim G_j b} A_t(U)
+  \le A_{t+1}(b)+
+       \frac{\rho^{t+1+H_t+18}}{50000}\,\alpha_j(b),
+       \qquad -16\le k\le H_t+2 .
+\]
+The original one-row test gives
+\(d(x-h_j)\alpha_j(b)\le w_j(a,b)\). On this range
+\(N_t(a)\rho^{H_t+18}\le d(x-h_j)\).
+Both sides vanish at a blank first input. These observations prove
+the second inequality of (8) on the grid.
+
+There are four masks, four incoming marks and 26 levels from
+\(-12\) to 13 relative to the leader. For the low saturated row,
+a prefix minimum at the argument used by that cell accounts for all
+still lower inputs. The minimum includes zero for a blank. For \(y>h_j+13\), keep the absolute input height and mark fixed.
+Change only the leader, to \(y-13\). The free insertion is unchanged
+and the gain at relative level 13 is zero. For
+\(h-3\le y\le h+H_t+15\) the new leader lies in the tested range.
+Above that range both residuals vanish by the free support and
+the next support bound. On the low side, for \(k<-16\)
+and input below \(h-3\), the two terms in the difference vanish.
+The remaining low-side inputs use the same free law.
+There are \(416\sum_{t=0}^{54}(H_t+19)=6\,269\,120\) positions
+before unpacking the supporting bounds.
+
+\head{Cost over the word}
+The expected sum of the six terms at cut \((k,k+1)\) is
+\[
+ R_k+S_{k-1}+S_k+S_{k+1}+R_{k+2}+R_{k+1}.
+\]
+Thus the sum over contacts costs at most three times the sum over
+directed payments. Apply (7) also to the reversed word.
+A directed payment appears
+at most 56 times, and \(56/50000\le12/10000\).
+With \(n=2T+2\) contacts, telescoping yields
+\[
+       \sum_k(R_k+S_k)
+        \le \frac{1+2(n+1)\beta}{1-12/10000}.                    \tag{9}
+\]
+
+\proofline{\refmod{Q7LagCore}, \refmod{Q7LagRead}, \refmod{Q7LagWide}
+and \refmod{Q7LagTable} handle 56 tables and 55 transitions.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{7.3}{A height weight for each direction}
+The original gain \(\alpha_i(b)\) uses one lower bound for all
+relative heights of the other input. There is room to increase
+the height factor away from the origin if the gain is reduced at a
+few sensitive inputs. We make the trade before combining the three
+terms at a cut.
+
+Let \(\tg(x)=m(x)d(x)\), where \(m(0)=1\). The entries below
+are \(1000m(x)\), with the last column constant on the tail.
+\[
+ \begin{array}{c|rrrr}
+   |x|&1&2&3&4\ \text{or more}\\\hline
+    x<0&1036&1064&1073&1073\\
+    x>0&1017&1026&1031&1034
+ \end{array}
+\]
+These integers give, for all \(x,y\in\Z\),
+\[
+        0<\tg(x)\le1,\qquad \tg(x)d(y)\le\tg(x-y).              \tag{10}
+\]
+For opposite signs, \(|x-y|=|x|+|y|\) and \(m(x-y)\ge m(x)\).
+For equal nonzero signs, \(|x-y|+2\le|x|+|y|\) and
+\(\rho^2\max m\le1\). If either variable is zero the estimate
+is immediate. For the bound by one it suffices to inspect \(\pm1\)
+and use the same two-step inequality.
+
+\head{The reduced gains}
+Set the leader of \(i\) to zero. For \(a=(x,s),\, b=(y,t)\)
+choose \(0\le p_i(b)\le\alpha_i(b)\) to be a multiple of \(2^{-60}\)
+satisfying
+\[
+   \tg(x)p_i(b)\le
+     \E_{U\sim G_i b}P(a,U)-Q(a,b)+d(x)c(y).                     \tag{11}
+\]
+The certificate checks all \(4\cdot26\cdot4\cdot101\cdot4=168\,064\)
+inequalities at \(-12\le y\le13,\ -50\le x\le50\). For each triple
+of row mask, \(y\) and input mark, all 404 probes share one gain.
+Recomputing the rational minima reduces 330 of the 416 gains.
+Keeping the old gains with the new height factor would violate
+\(68\,230\) of the tests. The proof checks the chosen gains directly.
+The independent count is in \texttt{payments.py}.
+
+\head{Why 101 probes suffice}
+When \(x\ge50\), increasing \(x\) by one multiplies both uncorrected
+prices by \(\rho\). When \(x\le-50\), decreasing \(x\) by one
+sends each price \(z\) to \(1-\rho+\rho z\). The insertion law
+has unit mass. Its price difference, the correction and the tilted
+weight therefore scale by the same factor on either tail.
+
+\proofline{\refmod{Q7Shape}, \refmod{Q7TiltCode},
+\refmod{Q7TiltPay0}--\refmod{Q7TiltPay3} and \refmod{Q7TiltDec}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{7.4}{Three products on each side}
+When \(y<-12\), the insertion law saturates and monotonicity of
+\(Q\) permits the comparison at \(-12\). For \(y\ge13\) the gain
+vanishes. For a blank second argument use the saturated row and
+\(Q(a,\varnothing)=0\) when \(a\) is nonblank. A blank first input
+has zero height weight. Translation gives the two bounds
+\[
+ w_i(a,b)\ge \tg(x-h_i)p_i(b)\ge \tg(x)d(h_i)p_i(b).             \tag{12}
+\]
+The second estimate follows from (10). Here and below \(p_i(b)\)
+uses the level of \(b\) relative to \(h_i\).
+
+\head{Outside a pair}
+Use four rows \(l,i,j,r\) in this order and exterior atoms \(a,b\)
+before the outside rows. Put
+\[
+ Y\sim G_l a,\quad Z\sim G_iY,\qquad
+ X\sim G_r b,\quad U\sim G_jX
+\]
+with independent left and right draws. For an atom \(a\) write
+\(a_x\) for its height. The forward part of the allowance at the
+cut between \(i,j\) is
+\[
+       \E[w_i(a,U)+w_l(U,a)+w_i(X,Y)].
+\]
+Let \(S\) be this expression plus its reflection.
+The signed payment definition ensures that the formulas make
+sense before and after the end substitutions below. For absent
+outside rows the corresponding insertion is the identity and the
+absent row's own payment is zero.
+
+With both outside rows present, define
+\[
+\begin{aligned}
+ P_L&=(d(h_l)p_l(a),\ \E p_i(Y),\ \E p_j(Z)),\\
+ H_L&=(\E\tg(Z_x),\ \E\tg(Y_x-h_j),\ \tg(a_x-h_i)).
+\end{aligned}
+\]
+Obtain \(P_R,H_R\) by reflecting the rows and swapping the inputs.
+The two height differences in \(H_L\) refer to different leaders.
+From (12) we obtain
+\[
+                  P_L\cdot H_R+P_R\cdot H_L\le S.              \tag{13}
+\]
+Indeed the three forward terms dominate, respectively, the inner
+price from the right against the unmodified left input, the outer
+price from the left against two right insertions, and the middle
+left price against one right insertion. The reflected terms supply
+the other three products.
+
+Using a single height minimum for all three products loses part of
+this bound. Separating them permits the smaller multiplier
+\(\lambda=7778/10^8\) in the finite comparison.
+
+\proofline{\refmod{Q7TiltLaw} and \refmod{Q7TiltProjection}.}
+\newpage
+\fontsize{11.6pt}{13.6pt}\selectfont
+\setlength{\parskip}{4pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\hdr{7.5}{Which exterior messages must be tested?}
+The inequalities are checked for every pair of masks and every
+admissible input on the finite window. This includes formal
+configurations that the process might never visit. Translation
+and reflection put the central leaders at \(-d,0\) with \(d\ge0\).
+
+\head{Support at a cut}
+An outside row \(s\) is strong if it is full or its nonblank input
+height is at least \(h_s-2\). For mask 3 use \(h_s-3\).
+It is a donor at column \(x\) if it is strong and owns \(x\).
+For each side, impose the following conditions and their reflections.
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item The nearest exterior row is strong or its leader is owned by
+the adjacent central row. For mask 3, the second alternative is
+\(h_s\le h_i+1\).
+\item If \(i\) has a front gap, either \(j\) owns \(h_i\) or
+the nearest outside row is a donor at \(h_i\).
+If both central rows have front gaps at equal height, require
+a donor on at least one exterior side.
+\item When \(i\) has mask 3 and \(h_j\le h_i-2\), there must
+be an outside row \(s\) with \(h_s\ge h_i-1\).
+\end{itemize}
+For a singleton or a tied pair with a front gap, include in the
+selection every immediately adjacent outside row of that height
+with a front gap. Apply the first invariant to the enlarged set.
+A witness one row farther out makes the intervening row strong
+by the output floor. Otherwise the adjacent witness is full,
+has the required rear support, or is higher with a front gap.
+In the last case its own support must come from its far side.
+Testing subsets of size at most two would allow
+\((0,0),(3,1),(3,1),(3,1),(0,0)\). The three middle rows
+together have no outside witness.
+
+\head{Saturation}
+Normalize both sides first. Keep the mark of a low input and raise
+its relative height to \(-12\). At a present row \(l\) replace
+a blank by \((h_l-12,0)\). An absent row keeps a blank input and pays nothing.
+At 13 or more use the free law at relative
+height 13 with a full row translated to keep the input height fixed.
+The left variables can now be written as
+\[
+ z=\max(h_l,a_x),\quad \delta=a_x-h_l,\qquad
+ h_l=z-\max(\delta,0),\quad a_x=z+\min(\delta,0).
+\]
+In particular the choice \(\delta=13\) needs only mask zero.
+\head{Order matters}
+First combine the six payments. Without corrections their sum is
+\(\E[P(a,G_iU)+P(b,G_jZ)]-1\), using expectation against an insertion.
+Raising \(x=a_x\) to \(x'=h_l-12\) leaves \(Y\) and the contact
+unchanged. Only the correction in \(w_i(a,U)\) can change.
+When it is active, \(U_x-h_i\in[6,12]\). The output of \(G_iU\)
+is within 21 of \(h_i\). The price tables give
+\(P_{st}(k+1)-P_{st}(k)\ge d(k)/1000\) on \([-72,71]\)
+and thence on both geometric tails.
+For \(D=\max(d(x-h_i),d(x'-h_i))\), the first or last unit step
+therefore saves at least \(\rho^{22}D/1000>5\cdot10^{-8}D\),
+covering the correction. Use the endpoint giving \(D\). For a blank
+use the last step only, since \(P(\varnothing,V)=1\) at each
+nonblank output and the old correction is zero. If the correction
+vanishes, use monotonicity of \(P\). Reflect on the
+right. Thus \(S\) cannot grow. The order matters. For four full rows
+of height zero, fix \(b=(-12,0)\) and raise \(a\) from \((-13,0)\)
+to \((-12,0)\). The two insertion laws stay fixed. The left side of
+(13) increases by more than \(0.00014652\), while \(S\) decreases by
+more than \(0.011162\) (\texttt{payments.py}). Apply (13) last.
+
+\proofline{\refmod{Q7Allowed}, \refmod{Q7SlopeCredit} and \refmod{Q7ClipWindow}.
+The structural predicates are in \refmod{Q7Local}.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{7.6}{A large gap between the central rows}
+First normalize the two exterior inputs as in Section~7.5. Then
+reduce the central gap as follows. Only after this step will we
+cut off the exterior leaders. These comparisons use the actual
+payments \(w\) throughout.
+
+\head{The contact}
+When \(h_i\le-16\) and \(h_j=0\), replace \(i\) by the
+full row at \(-16\). It has no support requirements of its own.
+The low row could not have supplied the high row at height zero.
+Any support that the former low row provided is still available.
+
+The output law above level 4 relative to a leader agrees with the
+translated free law for a nonblank input. A blank output law lies
+between \(-2\) and 4 relative to the leader. The two free-law
+current averages cancel. For this last identity check input
+differences of absolute value below 36. Beyond that range use
+saturation at 27 and the free step bound 9.
+
+Consequently the low insertions agree on observables constant at
+and below \(-12\). After cancellation of the mixed currents, the
+only potentially different term is the jump to \(-14\). From a
+leader below \(-16\) the jump produces mask 2. The new leader
+gives mask 1. At incoming height \(-2\) this calls for a join
+comparison at relative height 12. It is checked for each mark
+and each left input, using saturation at the extremes. For every
+higher incoming level the free laws agree. In particular,
+\[
+                  C_{\rm old}\le C_{\rm new}.
+\]
+For example take both exterior inputs blank and both masks zero.
+On raising the low leader from \(-17\) to \(-16\), direct integer
+evaluation gives
+\[
+ 3.003\cdot10^{-15}<C_{\rm new}-C_{\rm old}<3.004\cdot10^{-15}.
+\]
+The audit file \refmod{GapWitness7} verifies the exact difference
+and proves strict increase on the same row laws.
+
+\head{The allowance}
+The uncorrected sum of payments stays fixed. Charge both possible
+increases to \(D_*=\E w_j(b,Z)\) with \(Z\) from the original low
+row. This is one of the six old terms. In the forward correction
+only \(q_i(X,Y)\) needs a budget. Its old negative part costs at
+most \(D_*/25000\) and its new positive part at most \(D_*/100000\).
+To see this, condition on nonblank \(X,Y\) and write
+\(D_Y=\E[w_j(b,Z)\mid Y]\). Normalization gives
+\(|X_x-b_x|\le21\). If \(Y_x=h_i+6\), then
+\(h_i-2\le Z_x\le h_i+15<0\). With the anchor of Section~7.1,
+\(D_Y\ge\rho^{48}d(X_x-h_i)/100\).
+For a new positive correction, \(-9\le Y_x\le-4\).
+Since \(\E[|Z_x-Y_x|\mid Y]\le1\), at least \(3/4\) of
+the mass lies below zero. Hence
+\(D_Y\ge d(b_x)/200\ge\rho^{37}d(X_x+16)/200\).
+Use the correction sizes in Section~7 and average over \(X,Y\).
+A blank contributes zero to this forward change.
+
+\proofline{\refmod{Q7ClipSixteen}, \refmod{Q7ClipBend},
+\refmod{Q7GapPrices} and \refmod{Q7GapSides}.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{7.7}{A common exterior window}
+For the reverse correction replace \(q_j(b,Z)+q_r(Z,b)\) at
+levels \(Z_x\le-12\) by \(d(b_x)/4000000\), with value zero
+at a blank \(b\) and zero payment for an absent \(r\).
+This modified observable has the same expectation under the old
+and new low insertions. It dominates the new sum and exceeds the
+old sum by at most \(D_*/20000\) in expectation. To check these
+comparisons, note that \(q_j(b,Z)=0\) on the low tail. The new
+low tail has \(Z_x\ge-18\). A positive outside term there is at
+most \(3\cdot10^{-10}\rho^{-30}d(b_x)\). The old low tail has
+\(w_j(b,Z)\ge d(b_x)/100\), covering the cap with \(1/40000\)
+of that payment. For \(b_x=h_r+6\), the anchor \(Z_x+12\)
+gives \(w_j(b,Z)\ge\rho^6 d(Z_x-h_r)/100\), covering
+the negative part with another \(1/40000\). Therefore
+\[
+ S_{\rm new}\le S_{\rm old}
+       +D_*(1/25000+1/100000+1/20000)
+       \le (1+10^{-4})S_{\rm old}.
+\]
+
+\head{The exterior substitutions}
+For \(z>53\) every output level is at least \(z-14\ge40\).
+The raw contact at that input vanishes. Nonnegative payments
+suffice in this case. For \(z<h_i-38\) or an absent exterior
+use the full row at height \(p=h_i-38\) with the input moved to
+\(p\), keeping its mark and taking mark zero for a blank.
+A row that low could supply neither a donor nor the special support
+for mask 3. The old and new low outputs are at most \(h_i-29\)
+or blank, giving the same constant tail of the contact.
+
+Condition on \(U\) from the other side. Since the central gap
+is now at most 16, \(U_x\ge h_i-18\). Combine the two orientations
+before comparing the payments. The price at the outer input
+together with its central correction decreases by at least
+\(d(U_x-p)/20000\), by the slope estimate in Section~7.5 and
+\(\rho^{27}/5000>1/20000\). For both old and new configurations
+the outside correction and the sum of middle corrections each
+have absolute value at most \(d(U_x-p)/10^6\). Here one uses
+\(5\cdot10^{-8}<\rho^{30}/10^6\). The saving covers all four
+terms. In detail, for \(V\sim G_i U\),
+\(0\le V_x-p\le U_x-p+27\). The last price step saves
+\(d(V_x-p)/1000\). Each active central correction is bounded
+by \(5\cdot10^{-8}\rho^{-21}d(V_x-p)\), leaving at least
+\(d(V_x-p)/5000\). Also \(Y_x\le p+9\) or \(Y\) is blank,
+so \(q_i(X,Y)=0\). A nonzero \(q_j(Y,X)\) requires
+\(U_x\le h_j+21\), giving \(U_x-p\le h_j-Y_x+30\).
+Reflect and repeat at the other end.
+
+\head{The test set}
+There are ten ordered-by-mask pairs at equal height, \(15\cdot16\)
+pairs at intermediate gaps, and four at gap 16. The three tied
+front-gap cases need separate choices of which side supplies the
+donor. This gives 254 matrices and 257 rectangles. Each exterior
+has four masks, 26 relative levels and four marks. At each of the
+416 labels only \(h_i-38\le z\le53\) need be kept. A common
+storage range \([-54,53]\) contains all of them.
+
+\proofline{\refmod{Q7Plateau}, \refmod{Q7SlopeCredit},
+\refmod{Q7Focused} and \refmod{Q7TiltBudget}.}
+\newpage
+\fontsize{11.6pt}{15.1pt}\selectfont
+\setlength{\parskip}{6.0pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\hdr{7.8}{Rounding signed contacts}
+Write \(A=2^{95}\), \(K=2^{94}\) and \(M=A\). Each central type
+has a signed matrix \(Z\) with \(4(69+d)\) rows and 276 columns.
+Its entry for two incoming atoms bounds the unaveraged contact
+times \(A\) from above and has absolute value at most \(M\).
+Indices below \(-29-d\) on the left, or below \(-29\) on the right,
+read the lowest entry of the corresponding mark. At height 40
+and above the entry is zero. Indeed a free step has support
+\([-9,9]\). At 31 above both leaders the current is constant
+on the part up to relative level 4. Free-current cancellation
+applies, and the skew and the increments vanish. An input at
+40 remains at least 31 after one free step. At \(h_i-29\) or
+lower, every output from \(i\) is at least 27 higher and the input
+acts as a blank.
+
+\head{How the entries are fixed}
+The two oriented faces have common denominator \(D_0=4(10^{26})^6\).
+For their combined integer numerator \(c\), set
+\[
+       Q=\lfloor 2^{695}/D_0\rfloor,\qquad
+       Z=\lfloor cQ/2^{600}\rfloor+2.
+\]
+On the stored window \(|c|\le46000D_0<2^{580}\).
+Replacing the reciprocal loses less than \(2^{-20}\) in scaled
+units if \(c>0\), and loses nothing for \(c\le0\). The floor
+costs less than one further unit. Thus the addition of 2 suffices.
+Each proposed row is compared to the four interleaved columns of
+the recomputed word, with a separate guard on the sign and length.
+
+\head{Lost mass}
+Let \(p,q\) denote the two exterior insertion laws and let
+\(R_p=\lfloor Kp\rfloor\), \(R_q=\lfloor Kq\rfloor\) entrywise.
+There are 96 slots, one per level in \([-14,9]\) and mark.
+A separate finite test bounds the missing mass by 31 units.
+For \(Z\) of either sign,
+\[
+ K^2 p^\top Zq\le R_p^\top ZR_q+62MK .
+\]
+Indeed insert \(R_p^\top Z(Kq)\) as the intermediate expression.
+Both differences have absolute value at most \(31MK\).
+
+\head{Price scales}
+Round the three price entries down at scale \(A\lambda\) and
+the three heights down at scale \(K\). In particular an integer
+gain \(g\) in units of \(2^{-60}\) gives the integer price
+\(\lfloor g\,2^{35}\cdot7778/10^8\rfloor\). Denote the integer vectors by
+\(\hat P_L,\hat H_L,\hat P_R,\hat H_R\).
+For an insertion, use the floored law, form its scalar product with
+the previous integer vector and divide down by \(K\).
+The input to the second insertion may be dropped above height 53.
+All terms on this side are nonnegative. The first price uses
+\(\lfloor Kd(h_l)\rfloor\), with the untilted decay of the outside
+leader. This is the last factor of (12).
+
+\proofline{\refmod{Q7RawSound}, \refmod{Q7RawFitBridge},
+\refmod{Q7SepScale} and \refmod{Q7TiltProjection}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{7.9}{The finite inequality}
+The integer test on the admitted rectangle is
+\[
+ R_p^\top ZR_q
+ \le 1024K^2+
+   K\big(\hat P_L\cdot\hat H_R+
+         \hat P_R\cdot\hat H_L\big).                      \tag{14}
+\]
+Since \(M/K=2\), the total allowance in raw grid units is at most
+\(1024+124=1148<1200\). Consequently, putting
+\(\epsilon=1200/A\), the true mean contact satisfies
+\[
+ C\le \epsilon+\lambda S
+\]
+on each normalized window. For an arbitrary cut the right hand
+side is \(\epsilon+\lambda(1+10^{-4})S\).
+
+\head{Sharing a projection}
+For a right input \(q\) form the column
+\(u_q=\lceil ZR_q/K\rceil-1024\,\vec{1}\).
+At a high padded coordinate the zero entry dominates \(-1024\).
+On stored rows, supplying a column \(v\) with \(u_q\le v\) is
+equivalent to checking \((ZR_q)_i\le K(1024+v_i)\) at every
+required entry. For every permitted left input the remaining test is
+\[
+ R_p^\top v
+    \le\hat P_L\cdot\hat H_R+
+             \hat H_L\cdot\hat P_R .
+\]
+Multiply the first inequalities by the nonnegative left weights,
+sum, and use \(1024\sum R_p\le1024K\). This proves (14).
+Several right inputs can share a column and six common prices.
+For a group of inputs use a lower bound on each of the six
+nonnegative right factors. A zero combination is allowed when
+zero itself dominates the required projection.
+
+\head{New prices on an old partition}
+The first partition came from a common-height comparison. Its
+dominance inequalities on the raw columns are still valid.
+Split a column's assignments among several price vectors if
+necessary, keeping the original upper vector. For each new part
+check all six right factors and the left inequalities again.
+The excess found for a shared vector need not persist for the
+actual right projection. In this case calculate the original
+column and its prices separately for that address. The omitted
+positions of the group test must then be exactly accounted for
+by the direct tests.
+
+\proofline{\refmod{Q7SSeal}, \refmod{Q7SepLedger},
+\refmod{Q7TriInputs}, \refmod{Q7TriLink} and \refmod{Q7TiltSigns}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{7.10}{What the projection tests cover}
+A right address is a rectangle, a label \(t\) and an anchor \(z\).
+The label encodes mask \(u\), relative input level \(e\) and mark
+\(a\) by \(t=104u+4(e+12)+a\). The packed slot is
+\(154t+23+(z+54)\). A label and anchor used in several rectangles
+count once per rectangle.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Right addresses & Required by geometry & Marked in the test\\
+\midrule
+Total & \(4\,922\,976\) & \(4\,982\,476\)\\
+With a nonzero assignment & \(3\,274\,381\) & \(3\,312\,101\)\\
+Individually rechecked & \(513\) & \(612\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captext{Table 2. Counts from the source expressions of the 257 rectangles.
+The last two rows are subsets of the first.}
+
+\head{Why the columns differ}
+The geometry uses only a full row at \(e=13\). The packed test
+for a forced donor with central mask 1 or 2 retains additional
+positions there. On the right these amount to 476 in each of
+125 rectangles. All required bits are present. We use the larger
+set in the arithmetic verification. Active assignments occupy
+only part of that set. Each unassigned marked column must pass
+the comparison with the zero combination.
+
+\head{One diagnostic}
+In the second rectangle at \(d=0\) with both masks 1, the address
+\(t=204,z=21\) occupies slot 31514. Its exterior has leader 8
+and mask 1. This input has \(e=13\) and the test marks it.
+An earlier assignment would have charged the third factor
+\(19\,318\,776\,593\) against only \(18\,395\,298\,317\).
+The final comparison treats this address and two others at the
+same height individually. This change keeps the full bit mask.
+
+\head{Two counts of the partition}
+There are \(82\,810\) original columns and \(216\,262\) leaves
+in their placement trees. Assigning the new prices yields
+\(86\,768\) column-price pairs and \(226\,148\) leaves.
+The proof checks that the new assignments still cover every
+position of the original trees. Each separately treated address
+is tested against its actual input, column and six prices.
+
+\proofline{\refmod{Q7SepReach}, \refmod{Q7TriOverlay},
+\refmod{Q7TriPatch} and \refmod{Q7TriAll}. The example is checked
+in \refmod{MaskBoundary7} and \refmod{Projected7}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{8}{A flat start and the lower endpoint}
+A finite second moment suffices for the initial price. Let \(X_n\)
+be the height after inserting \(n+1\) full rows at zero starting
+from the blank. The first output has height at most nine.
+Write \(\pi(z)=10^{-26}\operatorname{scalar}(z)\) for the nineteen
+entries of \refmod{Q7TData}, \(-9\le z\le9\), and zero elsewhere.
+This symmetric probability law satisfies, for \(t\ge9\),
+\[
+ \Prb(X_{n+1}>t)=\sum_{z=-9}^{9}\pi(z)\Prb(X_n>t-z).
+\]
+For incoming height at most 3 the required upper-tail identity
+holds at each mark. At height at least 4 the preceding insertion
+gives equal mass within each of the pairs \((0,1)\) and \((2,3)\).
+For either pair the two conditional tail probabilities sum to
+twice the scalar tail. This proves the identity after averaging. By symmetry the scalar step has
+mean zero, and its variance is
+\[
+         \sigma^2=\frac{87688809832696100242846573}{5\cdot10^{25}} .
+\]
+Multiply each tail at \(9+k\) by \(2k+1\) and sum. All supports
+at a fixed step are finite. For a centered step \(Z\) independent
+of \(X_n\), use
+\[
+ \pos{X_n+Z-9}^2\le\big(\pos{X_n-9}+Z\big)^2 .
+\]
+It follows that \(\E\pos{X_n-9}^2\le n\sigma^2\).
+The two outside rows do not change the initial price, so the full
+wall has \(F_0\le 11+\sqrt{2T\sigma^2}\).
+
+\head{Combining the rates}
+Every directed payment can appear in at most three contacts.
+By (6), (9) and (14), with \(n=2T+2\),
+\[
+  \calL F\le v+\frac14\left(n\epsilon+
+  3\lambda(1+10^{-4})\frac{1+2(n+1)10^{-24}}{1-12/10000}\right).
+                                                                  \tag{15}
+\]
+The row count \(n+1\) includes both exterior rows. Their exclusion
+from the physical clock count is consistent with their inclusion in
+the signed sum.
+
+This use of the full initial wall avoids a separate estimate on the
+remote part of a recessed source. A price is paid in the factor
+\(2T\) multiplying the variance. It is small enough on the grid used
+in Section~7.8.
+
+\proofline{\refmod{Q7Moment}, \refmod{Q7Initial},
+\refmod{Q7LagFinal} and \refmod{Q7TiltBudget}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{8.1}{Two tests in exact arithmetic}
+The following values specify the entire scalar readout. Take
+\[
+\begin{aligned}
+ R&=116700000000000000,&T&=5R,\\
+ a&=7180126311,&s^{-1}&=241355417,\\
+ X&=466799992819873689,&Y&=466800000000000000,\\
+ B&=1430614153,&r&=2.489471315652933131 .
+\end{aligned}
+\]
+Here \(X=4R-a\) and \(Y=4R\). The start test
+\((B-11)^2\ge 2T\sigma^2\) holds. The right hand side of (15)
+is at most \(r\). Section~6 thus gives (5) for the two crossings
+used in the square construction.
+
+Put \(m=\loend\) and \(\theta=sm\).
+For \(z=s/(2+s)\), let
+\(\ell_0=2(z+z^3/3+z^5/5)\).
+The odd expansion gives \(\ell_0\le\log(1+s)\).
+With \(b,c\) as in (4), direct rational comparisons give
+\[
+\begin{aligned}
+  \theta X&\ge40,\\
+  \ell_0(X-B)/r-\theta X-c&>0.00001257,\\
+  \ell_0(Y-B)/r-\theta X-c-b&>0.00001260 .
+\end{aligned}
+\]
+Thus (4) holds. Applying (3) gives \(m\le\mu\).
+
+\head{A separate finite check}
+For comparison we also implemented (10)--(13) on the grid of
+[22]. This calculation uses a narrower starting set, the square
+detour argument of [22] and six possible exits on each side,
+with a contact allowance of \(6/2^{80}\). It gives the distinct
+lower endpoint \(0.40169170901641\). The
+\href{https://github.com/astandrik/left-to-solve-biology/commit/9a2d336f77e93114e61a24384a3232f9976f8529}{program for Left to Solve candidate 22165}
+recomputes the raw arrays, projections and scalar tests. The program uses floating-point screens with
+one-sided margins followed by exact integer fallback. The proof
+above uses (1), five exits per side and integer inequalities
+throughout its large finite comparisons.
+
+\proofline{\refmod{Q7TiltScalar} and \refmod{Q7TiltConclusion}
+give the rational readout. The separate six-bin calculation has
+no role in those deductions.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{9}{A budget for retained sites}
+We turn to the upper estimate, using the eleven-mask construction
+of \texttt{s-d-h} [18], the connectivity refinement of [21] and the argument of [3,17]. All operators
+and scales in Sections~9--14 belong to this new comparison.
+
+\head{One edge}
+Fix a target \(z\) and a positive integer cap \(M\). For a finite nonempty source
+set \(A\) write \(D(A)=M\wedge\inf_{a\in A}T(a,z)\) and \(H(A)=\E D(A)\).
+Keep \(A,z\) deterministic. For a fixed bond \(e=\{u,v\}\) with \(u\in A\),
+condition on the sigma-algebra generated by all other weights. Give \(e\)
+the value \(M\).
+Write \(b\) and \(c\) for the resulting capped times from \(A\) and
+\(A\cup\{v\}\). These are measurable in the other weights by countability
+of finite walks. Then \(0\le c\le b\le M\). On restoring weight \(x\ge0\)
+the two times are \(\min(b,x+c)\) and \(c\). Indeed a route below the cap in
+the closed field avoids \(e\). A route using \(e\) has a suffix after its last
+crossing available to the enlarged set. Conversely every route from the
+enlarged set costs at most \(x\) extra to access. Infima suffice throughout.
+
+For \(X\sim\expone\), \(\E\min(X,b-c)=1-e^{-(b-c)}=\Pr(X<b-c)\).
+Thus the expected drop on adding \(v\) equals the probability that closing
+\(e\) strictly raises \(D(A)\). These strict events are disjoint over distinct
+directed arrows from \(A\). Take a route within less than both
+putative increases of the infimum and discard its prefix up to the last visit
+to \(A\). The suffix uses at most one of the two bonds. Opposite arrows along
+one bond have both endpoints in \(A\), so neither event occurs.
+Only the first bond of the suffix can touch \(A\). Sum over distinct ordered
+arrows, allowing repeated destinations and repeated successor sets.
+Each successor is fixed by the record and arrow before observing any weights.
+For nonempty \(A_p\subseteq A\cup\{v\}\), monotonicity gives
+\[
+ \boxed{\displaystyle\sum_{p=(u,v)}\big[H(A)-H(A_p)\big]\le1.} \tag{U1}
+\]
+Some individual drops can be negative.
+\newpage
+\fontsize{11.6pt}{15.1pt}\selectfont
+\setlength{\parskip}{6.0pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\hdr{9.1}{Eleven kinds of rows}
+A state consists of \(w\) consecutive nonempty rows spanning row zero.
+Initially there is a single site at the origin. A row \(r=(h_r,u)\)
+retains the leader \(h_r\). It also retains \(h_r-j\), \(1\le j\le4\),
+precisely when bit \(j-1\) in the vacancy mask numbered \(u\) is clear.
+Write \(J_r\) for the set of retained lags, including zero.
+
+\begin{center}
+\begin{tikzpicture}[x=1.04cm,y=.64cm,font=\small]
+\fill[mint](-.45,-.5) rectangle (7.45,4.5);
+\fill[sand](7.55,-.5) rectangle (10.45,4.5);
+\node[anchor=east,text=slate] at (-.6,5) {Index \(u\)};
+\node[anchor=east,text=slate] at (-.6,-1) {Mask};
+\foreach \y in {0,1,2,3,4}{
+ \node[anchor=east,text=ink] at (-.6,4-\y) {Lag \y};
+}
+\foreach \u/\m in {0/8,1/9,2/10,3/11,4/12,5/13,6/14,7/15,8/0,9/4,10/6}{
+ \node[text=ink] at (\u,5){\u};
+ \node[text=ink] at (\u,-1){\m};
+ \fill[sea] (\u,4) circle (3.7pt);
+ \foreach \j in {1,2,3,4}{
+  \pgfmathtruncatemacro{\gap}{mod(floor(\m/2^(\j-1)),2)}
+  \ifnum\gap=1 \draw[slate!58] (\u,4-\j) circle (2.25pt);
+  \else \fill[sea] (\u,4-\j) circle (3.7pt);\fi
+ }
+}
+\end{tikzpicture}
+\end{center}
+\captext{Figure 5. Each column describes one row. Solid dots are retained
+sites. Index 7 denotes a singleton, index 8 a row with all five sites.}
+
+\head{Successors}
+Use all four unit arrows out of each retained site. Insert the destination
+and discard sites more than four places behind the new leader of that row.
+If the resulting mask is absent from the list, discard lag four.
+An arrow outside the list of rows creates a singleton at that end.
+Every successor therefore satisfies the inclusion in (U1).
+An arrow with no net change contributes zero.
+
+\head{The first three arrows}
+The unrestricted arrow rule applies after the four-site segment is built. We first
+take three westward arrows, one at a time, from the current left end
+of the growing segment. This gives the interval from $-3$ to zero
+in row zero, with row index zero. Each arrow costs one unit of
+expected time. Section~9.2 explains this choice.
+    
+\head{Two bounds}
+Write \(X=\max_r h_r\), and \(\calL f=\sum_p(f(s_p)-f(s))\).
+Both \(X\) and \(w\) increase by zero or one. At most \(20w\) arrows
+are available. At most five per end increase the width, giving
+\(\calL w\le10\) even with one row. Some site is \((X,j)\)
+with \(|j|\le w\). These estimates hold also on unreachable records.
+\proofline{\refmod{W7Records}, \refmod{W7Arrows} and \refmod{U7Start}.}
+\newpage
+\fontsize{11.6pt}{15.1pt}\selectfont
+\setlength{\parskip}{6.0pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\hdr{9.2}{Connectivity of the completed rows}
+The four-row restriction U5a of [21,23] uses the following invariant.
+The restriction is valid along the process, although some arbitrary
+eleven-mask words fail it. To prove it, add a half-line
+\(x\le h_r-4\) to every retained row and write \(\bar A\)
+for the union of retained sites and those half-lines. Addition here
+is solely for the connectivity argument. The half-lines generate no
+arrows and no extra sources in (U1).
+
+\head{Invariant}
+Every retained site can be joined within \(\bar A\) to one of the
+half-lines by nearest-neighbor steps. Equivalently, any predicate
+true on the half-lines and stable under steps within \(\bar A\)
+holds at every retained site. The four-site segment from \(-3\)
+to zero has this property.
+
+On insertion all old half-lines remain. An old retained site that
+becomes lag four or greater lies in the new half-line. At smaller
+lags every old retained site survives, since the only final mask
+adjustment can drop lag four. The destination of the arrow belongs
+to the new completed set for the same reason. It is adjacent to its
+old source. A birth adds a singleton row with its own half-line. This
+proves the invariant by induction for every physical arrow.
+
+\head{Why one site is insufficient for this test}
+The singleton at the origin is separated from its half-line by
+three absent sites. To justify using the invariant, keep three
+preliminary states in the comparison. In them the only available
+arrow goes one step west from the segment. Let \(F_*\) be the
+price of the four-site segment assigned by Section~10. Use
+\[
+         F_*-3v,\qquad F_*-2v,\qquad F_*-v
+\]
+as the preceding prices, where \(v\) is the drift in (U9).
+Each preliminary state satisfies (U1), has drift \(v\), leader
+zero and width one. Only the starting additive constant has
+changed. Section~14 takes a limit in which it disappears.
+
+\head{A local consequence}
+No nonempty collection of sites at lags zero through two in a
+four-row window can be closed under every step within the completed
+set. Otherwise a path to a half-line could never leave the collection.
+A retained site at lag three already has a horizontal neighbor on a
+half-line. Section~13 makes the permitted exits explicit.
+
+\proofline{\refmod{U7Rays}, \refmod{U7Grounded},
+\refmod{U7Window}, \refmod{U7Start} and \refmod{U7Engine}.}
+\newpage
+\fontsize{11.6pt}{15.1pt}\selectfont
+\setlength{\parskip}{6.0pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\hdr{10}{Marked signals}
+Use \(A=10^{12}\), \(D=10^{16}\), \(B=10^{17}\) for the upper certificate. A signal \(f\) has
+three coordinates at every integer level \(t\), stored at \(3t+c\) for
+\(c=0,1,2\). Write \(e=(1,0,0)\) for the constant blank, \(\Pi\) for scalar
+projection and \(s_x(t)=\mathbb I_{\{t\ge x\}}e\). Set
+\[
+ (\ell_i)=(1,-1,0),\quad (m_i)=(1,1,-2),\quad
+ (\beta_1,\beta_2)=(-4284,-1999999839013)/A.
+\]
+An atom \(a(x,i)\) is \(s_x\) with auxiliary entries
+\((\ell_i-\beta_1,m_i-\beta_2)\) at \(x\). An exterior is the blank or a finite
+convex combination of atoms. Given \(d=f_0(t)-f_0(t-1)\), \(y=f_1(t)\)
+and \(z=f_2(t)\), recover the three masses
+\[
+ p_i(t)=\frac d3+\frac{\ell_i}2(y+\beta_1d)+\frac{m_i}6(z+\beta_2d). \tag{U2}
+\]
+Orthogonality gives \(\sum_i p_i(t)=d\) and recovers both auxiliary entries.
+With eventually zero left tail and eventually blank right tail, nonnegative masses give a mixture.
+
+\head{The insertion operators [21]}
+Define
+\[
+ (Pf)_c(t)=D^{-1}\sum_{j=0}^2\sum_{a=-7}^7 T_{cj}(a) f_j(t-a),\qquad G_r=K_rP .
+\]
+The stencil satisfies \(T_{cj}(a)=T_{jc}(-a)\). At both extreme
+lags only the scalar-scalar entry can be nonzero. The scalar law \(T_{00}/D\)
+is centered and \(\Pi Pe=e\). The symmetric block of \(K_r\), divided by \(B\),
+uses the scalar levels \([-3,6]\) and both auxiliary channels at \(2,3\), relative
+to \(h_r\). It is zero on other coordinates in and below the block, and acts
+as \(\Pi\) above. The full arrays are in \refmod{W7Data}.
+
+\head{Closure}
+Translate \(h_r\) to zero. The scalar jumps of \(Pa(x,i)\) are nonnegative by
+the 15-lag test. At levels \(-3,\ldots,7\), check (U2) for \(G_r a(x,i)\) on
+\(x=-10,\ldots,14\). For \(x\le -10\), \(Pa(x,i)\) agrees with \(Pe\) on the required reads.
+For \(x>14\) it vanishes there. Direct summation gives
+\[
+ Pe=\big(1,\ 1851194835248677/D,\ -488423505205811/D\big)
+\]
+so the projection in \(\Pi Pe=e\) matters.
+There are \(11\cdot25\cdot3\cdot11\cdot3=27\,225\) inequalities.
+Below the band the output vanishes. Above it consecutive levels
+are scalar, so \(p_i(1,0,0)\ge0\) suffices.
+
+
+
+\proofline{\refmod{W7ConeTable} and \refmod{W7Preserve} give closure.
+\refmod{W7Bond} checks \(Pe\).}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{10.1}{The price of width}
+Use the pairing \(\ip{f}{g}=\sum_{t,c} f_c(t)g_c(t)\) only when
+the product has finite support. For the messages after inserting at
+least one row the deviations from \(s_0\) have finite support.
+Define \(F(f)=\ip{Pe}{s_0-f}\) if \(s_0-f\) has finite support. The price of
+a state is \(F(f)\) for its nonempty chain \(f=G_1\cdots G_w e\).
+Let \(C_0=\sum_{i=0}^2 |F(a(0,i))|\). Translation by \(x\) adds \(x\) to the price, so each atom costs its level plus
+a bounded label offset. Fix \(H=X+14\) for all suffixes of this chain. For a jump at \(t>H\), both \(t\) and \(t-1\) use only scalar
+input levels above \(X+6\). Thus the scalar jumps there are the convolution
+of the previous jumps with the scalar law. Each additional row increases the second moment of \((x-H)_+\)
+under the recovered masses by at most 49. Indeed, for \(u=(x-H)_+\) and a
+centered shift \(\xi\) with law \(T_{00}/D\),
+\[
+ (x+\xi-H)_+^2\le (u+\xi)^2,\qquad \E(u+\xi)^2=u^2+\E\xi^2\le u^2+49.
+\]
+A first row applied to the blank has no threshold above \(X+7\).
+Cauchy--Schwarz now gives, for any \(b>0\),
+\[
+ F\le X+14+C_0+7\sqrt w\le X+C_b+bw/2,\quad C_b=14+C_0+49/(2b). \tag{U3}
+\]
+
+\head{What is averaged}
+For the first moment argument, translation of an atom by one changes
+the scalar step by a single point. The two translated auxiliary
+entries have unchanged sums, and all coordinates of \(Pe\) are constant
+in the level. This proves the price formula for each input mark.
+The price of a mixture is affine because its coefficients sum to one.
+The second moment uses just the scalar jumps. The mark terms therefore
+enter through the finite constant \(C_0\).
+
+The quantity \(F\) need not be the leader column of any realized
+walk. It is a deterministic function of the row record. The allowance
+for width in (U3) will be absorbed by subtracting \(bw\), and the
+remaining \(bw/2\) will exclude wide states from the maximum principle
+in Section~14.
+
+\proofline{\refmod{W7Potential}, \refmod{W7Moments} and
+\refmod{W7Profiles} prove the translation identities, moment estimate
+and price bound.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{11}{Moving a cut through the record}
+For an insertion at column \(x\) into a row \(r\), write
+\(\Delta_r(x)=K_r-K_{r'}\), with \(r'\) the resulting row.
+Use exterior chains \(a,b\), with the nearest operator on each side
+written first. For example, the price at \(r\) in the order from the
+first row to the last uses the tail \(G_r b\). When subtracting the
+prices before and after insertion, the common prefix can be transposed
+one row at a time. The symmetry of \(K\) and \(P\) gives
+\[
+          F(s_p)-F(s)=\ip{Pa}{\Delta_r(x)Pb}.                  \tag{U4}
+\]
+Indeed \(\Delta_r(x)\) has finite range in level for any fixed
+insertion. The transpose applies to a finitely supported difference.
+Both messages are deterministic and exclude \(r\).
+
+\head{Arrow operators}
+Let \(H_r\) sum these differences for
+\(x=h_r-j\pm1,\ j\in J_r\). Let \(D_{rt}\) sum them for
+\(x=h_t-j,\ j\in J_t\). Thus \(D_{rt}\) acts on the row \textbf{receiving}
+an arrow. Two local skew matrices are useful. The first, \(Y_r\),
+acts on \(Pf\). It uses scalar levels \(-4,\ldots,8\) and the
+auxiliary levels \(0,\ldots,6\), relative to \(h_r\). The second, \(Z_r\),
+acts on the raw signal \(f\), on scalar levels \(-6,\ldots,9\)
+and auxiliary levels \(1,\ldots,6\). Use the integer arrays
+\refmod{X} and \refmod{Z} in \refmod{W7Data}, divided by \(B\).
+
+Specifically, form \(\mathcal D f\) from \(f_0(-6)\) followed by
+\(f_0(j)-f_0(j-1)\) for \(j=-5,\ldots,9\) in the row frame.
+Writing the two raw skews of [21] in units of \(1/B\), the stored
+matrix is \(Z_r=4Z_r^{[21]}+\mathcal D^\top L_u\mathcal D\),
+where \(u\) is the row index. Its coefficient in \(E_r\) is one.
+
+\head{The current}
+Let \((U_k f)(x)=f(x+k)-f(x-k)\) on all three channels.
+Write \(c_k,w_k\) for \refmod{shifts}, \refmod{pp} divided by \(B\),
+counted from one. Use \refmod{W7Data} from the first pair for Theorem~1.
+The supplement includes the Section~18.2 version. To recover the
+first arrays, undo the twelve changes on page~53 and apply
+only the two changes in Section~12. In Lean, the scales \(A,D,B\)
+are called \texttt{D}, \texttt{stepUnit}, \texttt{b}, respectively.
+For the auxiliary channels let \(A_{dij}f\) read coordinate \(j\)
+at level \(x+d\) into coordinate \(i\) at \(x\), with all other
+outputs zero. Use the skew operator
+\[
+       V=\sum_{(d,i,j,z)}(z/B)(A_{dij}-A_{-dji}),
+\]
+with the 33 entries of \refmod{W7Gauge} (\(i,j\in\{1,2\}\)).
+The current across a cut with messages \(a,b\) is
+\[
+ \begin{split}
+ J(a,b)={}&\sum_{k=1}^8 c_k\ip{Pa}{U_k b}
+       +\sum_{k=1}^4 w_k\ip{Pa}{\Pi U_k P b}+\ip{a}{V b}.
+ \end{split}                                                    \tag{U5}
+\]
+The differences and auxiliary supports in this expression are finite.
+Write \(\nabla_r J(a,b)=J(a,G_r b)-J(G_r a,b)\).
+\newpage
+\fontsize{11.6pt}{15.1pt}\selectfont
+\setlength{\parskip}{6.0pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\hdr{11.1}{The sign at a cut}
+Define an oriented cost for a row and its two exterior messages by
+\[
+ E_r(a,b)=2\ip{Pa}{H_rPb}+4\ip{Pa}{Y_rPb}
+                +\ip{a}{Z_r b}-\nabla_r J(a,b).
+\]
+The three pieces of \(\nabla_r J\) can be evaluated locally. For the
+first use \(N_r=\sum_k c_k[U_k,K_r]\), and for the second put
+\[
+       B_r=\sum_{k=1}^4 w_k
+                \big(\Pi U_k P K_r-K_r P\Pi U_k\big).
+\]
+Moving the transposes gives
+\[
+ \nabla_r J(a,b)=\ip{Pa}{(N_r+B_r)Pb}
+              +\ip{a}{V G_r b}+\ip{b}{V G_r a}.                 \tag{U6}
+\]
+The first difference uses commutation of \(P\) with translations.
+In the second one, the positions of the projections matter.
+The last term uses skew symmetry of \(V\).
+
+Both \(N_r\) and \(B_r\) are symmetric. In particular
+\(\Pi U_k\) is skew and \(P,K_r\) are symmetric. To justify this on
+infinite inputs, first transpose with a finite argument. The outputs
+of \(B_r\) are supported on \([h_r-14,h_r+17]\). Below this range
+both products are zero. Above it, \(K_r\) acts as \(\Pi\) and the
+two products agree. Testing against unit vectors now shows that
+inputs outside that same range cannot affect the result. This proves
+symmetry for unrestricted inputs by cutting down both to the finite
+window. The same argument for \(N_r\) uses \([h_r-11,h_r+14]\).
+Thus \(\nabla_rJ\) is symmetric in the two messages.
+
+\head{Two adjacent rows}
+For \(a,b\) now outside the pair \((r,t)\) define
+\[
+ \begin{aligned}
+ L_{rt}(a,b)&=E_r(a,G_t b)+4\ip{Pa}{D_{rt}P G_t b},\\
+ C_{rt}(a,b)&=L_{rt}(a,b)+L_{tr}(b,a).
+ \end{aligned}                                                   \tag{U7}
+\]
+The argument in Section~13 tests (U7) on the messages left
+by the exterior rows. One has to impose the connectivity condition
+before splitting certain scalar inputs. An arbitrary pair of raw
+atoms need not pass the inequality.
+
+The matrix $Z_r$ already includes four times the input raw skew plus
+the skew on binned scalar masses, pulled back by taking differences.
+Accordingly its coefficient in $E_r$ is one. Both auxiliary terms in
+(U6) have plus signs. Both enter $E_r$ with a minus sign. In the executable
+formula of [21], two cross terms involving \(G_r a,G_t b\)
+have already canceled by skew symmetry. The auxiliary contributions
+agree after adding the two orientations.
+
+\proofline{\refmod{W7Commutation}, \refmod{W7PP}, \refmod{W7Raw},
+\refmod{W7Paid} and \refmod{W7Ledgers} give (U5)--(U7).}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{12}{Births and the total drift}
+At an exposed end put \(t\) for the end row, \(b\) for the message
+from inside, and \(r\) for a virtual singleton at \(h_t-40\).
+The same comparison (U7) gives
+\[
+ C_{rt}(e,b)=E_t(b,e)+4\sum_{j\in J_t}
+  \ip{Pe}{(\Pi-K_{\mathrm{single}(h_t-j)})P G_t b}.              \tag{U8}
+\]
+Each term of the sum is the increment on creating a row at the
+specified column. For insertion at the front use
+\(F(\Pi P f)=F(f)\) for a message \(f\) after at least one row.
+This holds for \(s_0\) by centering of the scalar convolution. On
+the finite difference \(s_0-f\) it follows by symmetry and
+\(\Pi Pe=e\). Compare the new row with this projected continuation.
+
+For insertion of \(n\) at the back use the same virtual \(r\).
+Since \(K_tP K_r=K_tP\Pi\) and \(\Pi Pe=e\), \(G_t e=G_tG_r e\).
+We can now compare two nonempty tails. Transposing the common prefix
+as in (U4) gives
+\[
+ \ip{Pe}{(K_r-K_n)P G_t b}=\ip{Pe}{(\Pi-K_n)P G_t b}.
+\]
+
+\head{The virtual row}
+The signal \(P G_t b\) vanishes below \(h_t-10\), so that
+\(K_rP G_t b=\Pi P G_t b\). The only surviving part on the low
+side of the contact consists of the arrows received from \(t\).
+Each of these replaces the low record by a singleton at the arrival
+column. The symmetric operators in (U6) on that side see only
+zero input. At the upper row \(G_r e\) agrees with \(e\)
+above \(h_r+6\), hence \(P G_r e\) agrees with \(Pe\)
+on all reads there. The term with \(V\) also uses these separated
+supports. In particular the part of (U6) evaluated on \(t,b,e\)
+must be kept. This proves (U8), including when the chain has one row.
+
+\head{Summing over the record}
+For each row the two orientations of \(E\) cancel \(Y_r,Z_r\) and
+subtract twice the same \(\nabla_r J\). The currents telescope. For
+a nonempty chain \(f\) we have \(J(f,e)=0\) and \(J(e,f)=2v\), where
+\[
+ v=\sum_{k=1}^8 k c_k+\sum_{k=1}^4 k w_k
+   =\frac{244717294466606890-8225127823712}{10^{17}}.
+\]
+Compared to [21] we subtract \(13\cdot10^9\) from the numerator of
+\(c_1\) and add \(26\cdot10^9\) to that of \(c_2\) on the
+\(10^{17}\) grid. This adds \(39\cdot10^9\) to the speed numerator.
+A shift difference of the scalar step has sum \(2k\) and
+the finite differences from that step have zero sum after applying
+\(U_k\). The \(V\) term vanishes at the outside of the chain.
+Every horizontal increment occurs twice with weight two, and every
+vertical increment once with weight four. Therefore
+\[
+            \sum_{\text{cuts including both ends}} C
+                         =4(\calL F-v).                         \tag{U9}
+\]
+The sign checks will imply \(\calL F\ge v\).
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{12.1}{What survives a large gap}
+Order the two leaders as \(h_r\le h_t\). If \(h_t-h_r\ge19\),
+then \(K_tP K_r=K_tP\Pi\). Indeed the input to \(P\) is needed
+only at levels at least \(h_t-10>h_r+6\). Also
+\(G_rG_t b=\Pi P G_t b\). For fixed absolute exterior signals,
+the contact (U7) is then independent of the lower row, as follows.
+
+The low horizontal and \(Y_r\) contributions after \(P\) end by
+\(h_r+15<h_t-3\), and \(Z_r\) ends at \(h_r+9\). On the high
+side these terms see only the projected output of the lower operator.
+No low arrival changes the high record. Every high arrival to the low
+record creates a singleton as in (U8), so the inserted part is fixed
+and the old part uses \(K_t P K_r\).
+
+Combine contributions from the two rows before using these statements
+on the currents. For the first commutator,
+\[
+ K_tP[U_k,K_r]+[U_k,K_t]P K_r=[U_k,K_t P K_r].
+\]
+For the second, with \(S=\Pi U_k\) and \(D_r=S P K_r-K_r P S\),
+the matching combination is
+\[
+ K_t P D_r+D_t P K_r=S P(K_t P K_r)-(K_t P K_r)P S .
+\]
+In both identities the right side is unchanged under the replacement
+of the lower operator by \(\Pi\).
+
+\head{A nonzero auxiliary term}
+The contribution to \(C\) from \(V\) is
+\[
+ -\ip{a}{V G_rG_t b}-\ip{b}{V G_tG_r a}
+                   =-\ip{b}{V G_t\Pi P a} .                    \tag{U10}
+\]
+The two central terms cancel by skew symmetry. The first remaining
+term is zero because \(V\Pi=0\). The second can have either sign.
+Here is a sign check that uses actual updates.
+From the four-site seed, move east once and then north at the new
+leader. The rows obtained are $t=(1,8)$ and $s=(1,7)$. At the
+exposed cut, put $b=G_s e$ and use the low virtual singleton.
+The four auxiliary coordinates with indices $10,11,13,14$ suffice
+to evaluate $\ip{b}{VG_t e}$. The exact integer numerator over
+$10^{83}$ is nonzero. Hence the alternative sign for the auxiliary
+part of the current gives a different answer even on a reachable
+record. Dropping that part also fails this check.
+
+\proofline{\refmod{W7Separated}, \refmod{W7PP} and \refmod{W7Paid}
+prove stability. \refmod{U7Sign} checks the example and the direction
+of the auxiliary current.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{13}{Restricting the four-row window}
+Translate the smaller leader to zero. If needed, reverse the row
+order and swap the exterior messages so that the leaders are
+\(0,d\) with \(d\ge0\). Put the smaller mask index first at equality.
+When \(d>20\) the algebra of Section~12.1 permits replacing the
+lower row by one 20 below its neighbor, keeping the two outside
+signals fixed. Use \textbf{index zero}, whose completed row contains
+every site through its new leader. It cannot contain a set of short
+lags closed under horizontal steps. From either adjacent row, a
+vertical step that formerly entered the lower row at an occupied
+site still meets its completed set. A closed subset avoiding all
+rays in the new system would therefore give one in the old system.
+We use this implication, without claiming physical reachability of
+the new record.
+
+\head{The four rows}
+Take the two central rows and at most one neighboring row on each
+side. A putative set with no exit is specified by four subsets of
+lags \(0,1,2\). Each selected lag has to be occupied. If the next
+horizontal site is retained, it must be selected too. For a step
+from a row of leader \(h\) at lag \(k\) to a neighboring row
+of leader \(h'\), the new lag is \(k+h'-h\). A lag of at least
+four hits a ray, excluding the set. At a smaller occupied lag
+one must include the new site. Make the test in both directions
+for every internal link. The subset of an absent row is empty.
+
+\head{The next exterior}
+Consider an outer row \(s\) whose neighbor beyond the window is
+\(q\). A candidate closed set on \(s\) may have no step into the
+completed set of \(q\). For an input atom at absolute height \(x\)
+put \(p=x-h_s\). The support floor implies \(h_q\le x+3\).
+Consequently a sufficient condition for a selected lag \(k\)
+to avoid the further row is
+\[
+                    -k>p+3.
+\]
+A test using this condition only discards pairs for which there
+really would be a closed subset. A component that cannot be ruled
+out in this way remains in the numerical comparison. Section~13.1
+strengthens the test when a genuine auxiliary label is present.
+
+\head{Exposed cuts}
+By Section~9.2 the actual end row and its possible inward neighbor
+admit no such closed subset, even in a one-row record. Apply (U8)
+at gap 40 and the stability of the full contact to insert a dense
+representative at gap 20. Its selected set is empty. Hence any
+obstruction would lie entirely on the original physical side.
+
+\proofline{\refmod{U7Window}, \refmod{U7Inherit} and \refmod{X7Allowed}.}
+\newpage
+\fontsize{11.6pt}{15.1pt}\selectfont
+\setlength{\parskip}{6.0pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\hdr{13.1}{When a scalar jump must stay intact}
+For a labeled input at \(x\) with a possible nonzero auxiliary
+coordinate we need \(x\ge h_q+2\), so \(h_q\le x-2\).
+Replace the sufficient condition at the outside of the window by
+\(-k>p-2\). This may exclude more pairs. If \(x<h_q+2\), both
+auxiliary coordinates vanish. Formula (U2) writes the scalar jump
+as a sum of three nonnegative terms. Applying the stronger test to
+each summand would use information which none of them implies.
+
+\head{Choosing the test}
+The two conditions agree for the purpose of ruling out a closed
+subset unless a terminal occupied lag \(k\in\{0,1,2\}\) has
+\(k+1\) absent and
+\[
+                         p-2<-k\le p+3.
+\]
+Indeed choose the greatest selected lag in the exterior subset.
+If the implication fails, that lag satisfies precisely the displayed
+condition. Its range confines \(p\) to \([-5,1]\).
+The certificate lists 47 pairs of mask and threshold covering these
+possibilities. When the pair is listed and \(x<h_q+2\), keep the
+complete scalar jump with its own code. Use \(-k>p+3\) for that
+code. In all other cases use the ordinary labels and the stronger
+test. This procedure is applied on both sides of a cut.
+
+\head{Expansion of a physical input}
+Fix the word. If \(q\) is present its output is \(G_q f\).
+Expand any mixture in \(f\) first. For each atom, or for a blank,
+recover the masses of the output by (U2), omitting zero jumps.
+At a scalar code retain \(s_x\) with both auxiliary entries zero.
+Apply \(G_s\) to the retained summand. Repeat on the other side.
+A closed set for a pair of codes so obtained would give a closed
+set in the completed physical window by the two side tests.
+Every pair in the expansion is thus permitted. Now apply
+bilinearity and nonnegativity of the mixing coefficients.
+
+\head{A reachable check}
+Starting with the four-site seed, take three upward arrows at
+column \(-3\), then one upward arrow at column zero from the
+first row. The resulting word of (height, index) pairs is
+\[
+            (0,0),\quad (0,3),\quad (-3,7),\quad (-3,7).
+\]
+At the last central pair the incoming jump at level \(-2\) is
+\[
+            6835365391914634429621352436761/10^{33}>0 .
+\]
+Its three recovered masses are all positive. The aggregate code
+41102 is admitted with the blank representative 13 on the right.
+Each ordinary code 40536 through 40538 is excluded at the same cut.
+Checking linear reconstruction alone would miss this error.
+
+\proofline{\refmod{U7Inputs}, \refmod{U7Messages} and
+\refmod{U7Controls} verify the 47 cases, the order of decomposition
+and the physical example.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{13.2}{The finite matrix test}
+On one side, write \(h\) for the central leader and \(H=h+\delta\)
+for the higher central leader. By (U6)--(U7) the contact reads its
+raw input on \([h-14,H+17]\) and its convolved input on
+\([h-14,H+24]\). The first convolution extends the necessary raw
+window to \([h-21,H+31]\). The scalar extreme tap makes the bottom
+threshold equivalent to the blank, including at equality.
+Higher thresholds than the top contribute zero.
+
+For the left and right sides take three labels per level on
+\([-21,31+d]\) and \([d-21,d+31]\) respectively. Let \(C^d\)
+be the contact matrix in this order with the central masks
+suppressed. Multiply by \(B^3 A^2D^4=10^{139}\) for integer entries.
+Its dimensions are \(n_d\times159\) where \(n_d=159+3d\).
+The entries can have either sign.
+
+\head{Exterior laws}
+Write \(r\) for the nearest outside row called \(s\) in
+Section~13.1. Its input \(g\) is \(e\) if \(q\) is absent and \(G_q f\)
+otherwise, with \(f\) as in that section. Apply \(G_r\) to each
+retained summand of \(g\). If \(q\) is absent or \(p=x-h_r\le-10\),
+keep \(r\) and use threshold \(-10\)
+and label zero. The convolved input agrees with \(Pe\) on every
+read of \(K_r\). In the low-threshold case the next row, if present,
+has leader at most \(h_r-7\).
+
+When \(p\ge15\), including equality, \(G_r a(x,i)=\Pi P a(x,i)\).
+Keep \(x,i\) and use index zero at height \(x-15\). This can only
+raise the leader. A closed set cannot meet the dense row and any
+old vertical contact with it is still available. An obstruction
+would therefore imply one before replacement. Compute
+\(z=h_r-h\) using the \textbf{resulting} leader.
+
+If \(r\) itself is absent, or \(z<-43\), use index zero at \(h-43\),
+threshold \(-10\) and label zero. This is code 13. The raw and convolved reads
+agree with \(e\) and \(Pe\), respectively. No new closed set is possible. For
+\(z>34+\delta\) the lowest output is above \(H+31\), giving zero.
+
+\head{Encoding}
+Number ordinary laws by \(33(p+10)+3u+i\) for \(-10\le p\le14\)
+and \(825+i\) for the dense case at 15. Append the 47 scalar laws
+in order of mask index and threshold, giving 875 laws. Code \(t\)
+at slide \(s=z+43\) by \(13+875s+t\), with \(0\le s<78+\delta\).
+Recover the 78 output masses at levels \(-3,\ldots,22\) relative
+to the new leader. Multiply by \(M=6BA^2D=6\cdot10^{57}\)
+to obtain integers of sum \(M\).
+
+The vector \(R_\delta(t,s)\) puts mass \(k\) at \(\max(0,3s+k-75)\).
+Discard indices at least \(n_\delta\) without renormalization.
+The left side below is \(10^{139}M^2\) times the coded contact.
+Test every permitted pair for
+\[
+                 R_d(t,s)^\top C^d R_0(t',s')\ge0 .             \tag{U11}
+\]
+\proofline{\refmod{W7Trace}, \refmod{W7BaseSheet},
+\refmod{U7Clip}, \refmod{W7Distribution} and \refmod{X7Band}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{13.3}{A common lower matrix for several gaps}
+There are \(66+20\cdot121=2486\) central triples.
+For each triple select \(e\in[d,20]\) and a signed integer
+matrix \(F\) with dimensions \(n_e\times159\). For \(a=3(e-d)\)
+and \(q=10^{139}/2^{58}\) check
+\[
+       |F_{ij}|\le2^{62},\qquad
+       qF_{ij}\le C^d_{\max(0,i-a),j}
+         \quad(0\le i<n_e,\ 0\le j<159).
+\]
+The comparison with the first entry in a column of \(C^d\) therefore
+uses the maximum over \(0\le i\le a\). A single representative
+at the clipping threshold would be insufficient.
+
+\head{Preserving the projected indices}
+Increase the left slide by \(e-d\). A mass that formerly reached
+position zero reaches the clipped prefix. A positive index increases
+by \(a\), and a position discarded at the top is still discarded
+since \(n_e=n_d+a\). The blank representative is treated by the same
+rule. Determine eligibility at the original gap \(d\). Transport
+the selected indices with the shift. A second physical test at
+\(e\) can reject an allowed pair. In class 218,
+\((d,u,v)=(6,0,5)\) accepts codes \(37659,37638\). Testing
+\(38534,37638\) at 7 rejects the pair, even though the first
+code was shifted correctly by 875. The product masks used with \(F\) must cover each allowed
+pair after this shift. We check inclusion by finite witnesses of
+closed subsets for the excluded cases. There is no converse
+reachability requirement on accepted pairs.
+
+\head{Size and precision}
+The arithmetic instance for the revised shifts has
+\(74\,969\,136\) raw entries and \(76\,753\,116\) aligned comparisons.
+It uses 483 lower matrices and 495 products of left and right
+selection masks. Several products can use the same matrix. The
+unmodified source [21] and the revised instance have different
+matrices and prices.
+
+Decode a zero column word as the zero column. For every other
+word, subtract \(2^{62}\) from each 63-bit digit. The actual contact calculation uses 512-bit fields.
+The magnitude bound on a face gives
+\[
+                 2\cdot10^{153} + q\,2^{62}<2^{511}.
+\]
+After subtraction and addition of the midpoint the high bit in
+each field tests the corresponding sign without a carry or borrow
+across a field boundary.
+
+\proofline{\refmod{W7Quick}, \refmod{W7Recode}, \refmod{W7GridChecks},
+\refmod{W7Canonical} and \refmod{X7Lift}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{13.4}{Separating the two exterior laws}
+Write \(\rho_t(k)\) for mass \(k\) of law \(t\), in the integer
+units of Section~13.2. For a signed column \(f\) of length
+\(n_\delta\), put \(g_i=f_{\max(0,i-75)}\), extending the top by
+zero. With \(x^\pm=\max(\pm x,0)\) define
+\[
+ V_f(t,s)=\sum_{k=0}^{77}
+ \left(\left\lfloor\frac{\rho_t(k)}{2^{143}}\right\rfloor
+                                      g^+_{3s+k}
+ -\left\lceil\frac{\rho_t(k)}{2^{143}}\right\rceil
+                                      g^-_{3s+k}\right).
+\]
+Rounding in these two directions gives
+\(2^{143} V_f(t,s)\le R_\delta(t,s)^\top f\).
+
+\head{Two families of tests}
+For one selected product of masks take signed vectors
+\(\beta_b\) of length 159 and nonnegative coefficients \(z_b(t,s)\).
+Verify
+\[
+ \begin{aligned}
+ V_{\beta_b}(t',s')&\ge0
+       &&\text{on the selected right inputs},\\
+ V_{F_{\cdot j}}(t,s)&\ge\sum_b z_b(t,s)\,\beta_{b,j}
+       &&\text{on the selected left inputs}.
+ \end{aligned}
+\]
+The first inequality gives nonnegative right averages for every
+\(\beta_b\). Multiply the second by the actual right weights
+and sum over \(j\). This proves the required sign for \(F\), hence
+(U11) for the whole product. The revised numerical instance uses
+\(17\,723\) vectors and \(14\,657\,018\) price assignments.
+
+\head{Simultaneous evaluation}
+Split each law by residue modulo three. Reverse the 26 entries in
+each channel and multiply by the 123 padded entries of a column.
+Each product has \(26+123-1=148\) positions. Position \(25+s\)
+reads slide \(s\). The projection has magnitude at most \(2^{120}\).
+For each product there are at most 2048 vectors, with entries bounded
+in magnitude by \(2^{62}\). The prices are unsigned 84-bit integers.
+The absolute deduction is bounded by
+\(2048(2^{84}-1)2^{62}<2^{157}\).
+Thus the sum of both magnitude bounds is strictly below \(2^{159}\).
+This permits the midpoint sign test in 160-bit fields. Neither
+the choice of a vector nor its optimality is assumed in the proof.
+
+\proofline{\refmod{X7Product}, \refmod{X7Segment}, \refmod{X7Transfer},
+\refmod{X7Coverage} and \refmod{X7Signs}.}
+\newpage
+\fontsize{11.6pt}{13.6pt}\selectfont
+\setlength{\parskip}{4pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\hdr{14}{From positive drift to the axial point}
+A front site in the target column can have a large vertical displacement.
+We use two reflected placements of the same source record. All expectations
+in this argument refer to the original static distances.
+
+\head{A maximum principle}
+Work on the three preliminary states and all records satisfying
+the invariant of Section~9.2. This domain is closed under every
+available arrow. Fix a positive integer block length \(n\), choose \(0<b<v/11\) and put \(q=v-11b\).
+Choose an integer \(N\ge1\) so that \(qn\le bN/2\).
+Suppose \(H\) is bounded above, satisfies (U1) and obeys
+\(H(s)\le z+n-X(s)\) for a scalar \(z\) on \(0\le X\le n,\ w\le N\).
+On that region \(\Psi=F-bw+qH\) is bounded above by (U3). If
+\(\Psi> n+C_b+qz\), then \(bw/2<(q-1)(n-X)\le q(n-X)\). In particular \(w<N\)
+and \(X<n\), so every successor stays in the region. At such a state,
+\[
+ \calL\Psi\ge v-10b-q=b .
+\]
+If the supremum exceeded the threshold, choose a state above the threshold and
+within strictly less than \(b/(20N)\) of the supremum. There are at most
+\(20N\) arrows, a contradiction. This argument allows arbitrarily low leaders
+in the other rows. The seed here is the singleton at the origin,
+with \(F(\mathrm{seed})=F_*-3v\) and \(w=1\). Thus
+\[
+ H(\mathrm{seed})\le z+\Lambda_n,\qquad
+ \Lambda_n=\frac{n+C_b+b-F(\mathrm{seed})}{q}. \tag{U12}
+\]
+
+\hdr{14.1}{Two reflected placements}
+Write \(H_M(x,y)=\E[M\wedge T(x,y)]\). For fixed target \(y\) take \(H\)
+to be the average of the capped mean times from the record placed by
+\(I_\pm(x,j)=(a+x,d\pm j)\). Both placements preserve (U1).
+For states with \(0\le X\le n,\ w\le N\), choose the same
+leader \((X,j)\) before reflecting. From that singleton
+the cost to reach column \(a+n\) horizontally is at most \(n-X\) in
+expectation. The triangle inequality, with the cap on the continuation, gives
+\[
+ H(s)\le n-X+
+ \tfrac12\big[H_M((a+n,d+j),y)+H_M((a+n,d-j),y)\big].
+\]
+At the seed both placements agree. The estimate holds with shared weights. It uses no conditional independence
+of the unexplored part of a random front.
+
+For \(\rho>0\) put \(Q_k(d)=(d^2+kN^2+\rho^2)/(2\rho)\). Then
+\(Q_0(d)\ge |d|\), and the average of \(Q_k(d+j)\) and \(Q_k(d-j)\)
+is at most \(Q_{k+1}(d)\) since \(|j|\le N\). Starting with the vertical route,
+the step from \(k\) to \(k+1\) uses \(y=(a+(k+1)n,0)\) and
+\(z=k\Lambda_n+Q_{k+1}(d)\) in (U12). Keep \(n,b,N,M,\rho\) fixed. Induction simultaneously
+for every \(a,d\in\Z\) uses the two shifts \((a+n,d\pm j)\) with the same
+target and gives
+\[
+ H_M((a,d),(a+kn,0))\le k\Lambda_n+Q_k(d).
+\]
+At \(a=d=0,\ k=N^2,\ \rho=N^2\), the last term equals \(N^2\).
+Let \(M\to\infty\) by monotone convergence. The definition of \(\mu\) gives
+\(\mu n\le \Lambda_n+1\). First let \(n\to\infty\) at fixed \(b\) and then
+let \(b\downarrow0\). We obtain \(\mu v\le1\), completing Theorem~1. \doneproof
+
+\proofline{\refmod{W7Barrier}, \refmod{W7Symmetric} and
+\refmod{W7ClockBridge} implement the reflected argument.
+\refmod{U7Engine} charges the three seed arrows and applies the
+finite premise to the rooted records.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{15}{Vertical intervals}
+For the numerical windows it suffices to take \(m=\mref,\ u=\uref\) and \(H(a,b)=\E T(0,(a,b))\).
+For \(L\ge1\), the triangle inequality and reflection yield
+\[
+ H(L,z)\ge\max\{H(2L,0)/2,\ m|z|\}.
+\]
+Continue from \((L,z)\) to \((2L,0)\) or \((0,2z)\).
+By reflection both continuations have mean \(H(L,z)\).
+Use \(H(2|z|,0)\ge 2m|z|\) and symmetry of the axes.
+The comparisons take place on a single field.
+
+\head{Unit steps}
+The mean unrestricted passage time between neighbors is at most
+\(c=65/81\). For an upper bound take the direct edge or either of the
+two three-edge detours on opposite sides of that edge, whichever is cheapest.
+These three options use disjoint edge sets, giving mean
+\[
+ \int_0^\infty e^{-3x}(1+x+x^2/2)^2\,dx=65/81 .
+\]
+For any vertical interval of \(g\ge1\) vertices the sum of the
+unrestricted distances between consecutive vertices thus has mean at
+most \(C_g=c(g-1)\).
+
+\begin{center}
+\begin{tikzpicture}[x=0.82cm,y=0.46cm,font=\small]
+\draw[slate!46,dashed](0,-.5)--(0,4.5) (9,-.5)--(9,4.5);
+\draw[gold,line width=1.2pt](0,0)--(0,1) (9,0)--(9,3);
+\draw[sea,line width=1.2pt](0,1)--(0,4) (9,3)--(9,4);
+\draw[slate!60,densely dotted] (0,0)--(9,0) (0,4)--(9,4);
+\draw[ink,very thick] (0,1)--(1,1)--(1,2)--(4,2)--(4,3)--(6,3)--(6,2)--(8,2)--(8,3)--(9,3);
+\foreach \k in {0,1,2,3,4} \fill[ink] (0,\k) circle (2pt) (9,\k) circle (2pt);
+\fill[ink] (0,1) circle (3.5pt) (9,3) circle (3.5pt);
+\node[above left,text=slate]at (0,3.5){\(V\)};
+\node[below right,text=slate]at (9,2.3){\(W\)};
+\node[right,text=gold]at (10.4,1){To the bottoms};
+\node[right,text=sea]at (10.4,4){To the tops};
+\end{tikzpicture}
+\end{center}
+\captext{Figure 6. Extending the same piece of walk in two ways
+uses each vertical step of the prescribed intervals once.
+The example has \(g=5\) and \(j=0\).}
+\head{A segment}
+On each line \(x=iL\), use the intervals \([gr,gr+g-1]\) for integer
+\(r\). Consider a piece of walk between consecutive lines with interval
+indices \(r,r+j\). For the two intervals let \(D_0,D_1\) be the
+bottom-to-bottom and top-to-top distances. Denote the two vertical sums
+just defined by \(V,W\). The piece costs at least
+\[
+                     \tfrac12(D_0+D_1-V-W).
+\]
+To see this, extend its endpoints first to the bottoms and then to
+the tops. In these two triangle inequalities each step of each vertical
+sum is used exactly once. The lower charge can have either sign.
+
+
+Let \(J\) be a nonnegative integer and suppose
+\(B\le H(2L,0)/2\), \(B\le mgJ\). Both prescribed displacements are
+\((L,gj)\). For \(|j|\le J\) use the horizontal lower bound, and for
+\(|j|>J\) the vertical one. The mean charge is at least
+\[
+                  B-C_g+mg(|j|-J)_+.                           \tag{F1}
+\]
+\proofline{\refmod{BandMetric} through \refmod{BandStep}. The local
+mean is checked by the exact recursion on the seven edges.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{15.1}{Summation over all heights}
+For a walk to \((kL,0)\) erase loops before cutting at successive
+lines. The resulting itinerary consists of \(k\) signed changes of
+interval index. It determines the intervals since the first index
+is zero. For a fixed itinerary \(\sigma\), allow all walks starting
+at zero with no repeated bond that admit such cuts, even if they visit
+the lines earlier. Keep the whole cost including any suffix.
+
+Let \(X_\sigma\) be the infimum over this family when it is nonempty.
+The charge for each piece depends only on the prescribed intervals and
+the field. Thus \(X_\sigma\) dominates their sum and its mean satisfies
+the sum of the bounds (F1). Apply Lemma~1 to \(X_\sigma\) itself. Assign an empty
+family zero exponential weight.
+
+For \(s>0\), put \(\ell=\log(1+s)\) and assume \(\ell mg\ge1/3\).
+Then \(e^{-\ell mg}\le3/4\), so
+\[
+ \sum_{j\in\Z} e^{-\ell mg(|j|-J)_+}
+          \le 2J+1+2\sum_{r=1}^\infty(3/4)^r=2J+7 .
+\]
+Every walk supplies an itinerary at no larger cost after erasure.
+Taking suprema of negative exponentials over walks, then using Jensen
+and summing over itineraries, gives
+\[
+ e^{-sH(kL,0)}
+ \le \E e^{-sT_{kL}}
+ \le\sum_\sigma \E e^{-sX_\sigma}
+ \le \left((2J+7)e^{-\ell(B-C_g)}\right)^k .
+\]
+Every finite subsum is bounded by expanding the product over the finite
+set of increments it uses. Monotone convergence gives the countable
+bound. Only deterministic factors are multiplied.
+Taking logarithms, dividing by \(k\) and passing to the limit yields
+\[
+                    \ell(B-C_g)\le sLu+\log(2J+7).              \tag{F2}
+\]
+
+If \(H(10^6,0)\ge M=412691.96\), choose \(L=500000,\ B=M/2,\ g=134\),
+\(J=3834,\ s=9372/10^6\). Here \(mgJ-B>25\) and \(\ell mg>1/2\).
+Using \(\ell\ge9328355288244/10^{15}\) and
+\(\log(7675)\le894572357559/10^{11}\), the left side of (F2) exceeds the right
+by more than \(0.00000102\). This proves the strict upper bound on
+the mean. For the lower mean use Theorem~1 itself,
+which gives \(\E T_{10^6}\ge10^6\mu\ge401691.71120966\).
+The weaker pair at the start of Section~15 suffices for the upper
+mean and both windows.
+
+\head{What the grouping saves}
+The bound depends on \(2J+7\), independent of the number of stages.
+A larger interval reduces the number of distinct displacements in
+the central part of the sum but increases the correction \(C_g\).
+Here \(C_g=8645/81\), while the cost of the count is bounded by
+\(\log(7675)\) per stage. The two terms are paid in different
+units until multiplication of the first by \(\ell\).
+This imposes no common strip constraint on the walks.
+\proofline{\refmod{BandRoute}, \refmod{BandFade}, \refmod{BandSup},
+\refmod{BandCharge}, \refmod{BandLimit} and \refmod{BandSummary}.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{16}{Two tails on the same sample}
+Take \(n=10^6\). For arrival anywhere on \(x=n\), the source is fixed,
+so only the terminal vertical sum is needed. An endpoint in interval
+\(j\) has height \(gj+v\), \(0\le v<g\). If \(gJ\ge n+g\) and
+\(|j|>J\),
+\[
+              |gj+v|\ge g|j|-v\ge n+g(|j|-J).
+\]
+The reserve \(g\) accounts for negative \(j\).
+For example, \(g=95,\ J=10527\) would give \(gJ\ge n\).
+Yet \(j=-10528,\ v=94\) gives \(|gj+v|=1000066<n+95\).
+We use the larger cutoff in Table~3. For \(|j|\le J\)
+use the horizontal mean bound \(mn\). For a fixed interval with bottom
+\(p\), top \(q\) and terminal vertical sum \(W\), each admissible
+piece costs at least \((T(0,p)+T(0,q)-W)/2\). Apply the estimates
+at \(v=0,g-1\) before taking any infimum over pieces. The mean
+charge is therefore at least \(mn-C_g/2+mg(|j|-J)_+\). Summing as above and
+using exponential Markov bounds, with \(s>0,\ \log(1+s)mg\ge1/3\) and
+\(0<t<1\), gives
+\[
+ \begin{aligned}
+ \Prb(L_n<A)&\le(2J+7)e^{sA-\log(1+s)(mn-C_g/2)},\\
+ \Prb(b<T_n)&\le e^{-tb-M\log(1-t)} .
+ \end{aligned}                                                   \tag{F3}
+\]
+The second line uses Lemma~1 at \(t\) directly. Since \(L_n\le T_n\)
+almost surely, the sum bounds failure of the joint window.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrrcc@{}}
+\toprule
+\(A\)&\(b\)&\(g\)&\(J\)&\(10^5s\)&\(10^5t\)&\((q_-,k_-)\)&\((q_+,k_+)\)\\
+\midrule
+397430&415830&238&4203&1048&755&15270,32&18339,18\\
+391230&423020&95&10528&2664&2442&13552,199&15232,184\\
+397200&416200&240&4168&1107&843&10340,35&15273,22\\
+391000&423400&95&10528&2725&2529&14122,208&19756,198\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captext{Table 3. Each exponential alone in (F3) is bounded by
+\(q_\pm/(10^4\,2^{k_\pm})\), with the minus sign for the first row
+of (F3). Multiply only that bound by \(2J+7\).}
+
+\head{Rational checks}
+In Table~3 every \(t\) satisfies \(0<t<1/2\), so that
+\(1-2t>0\). For \(x\ge0\) let
+\(P_r(x)=2\sum_{i=0}^{r-1}(x/(2+x))^{2i+1}/(2i+1)\)
+and \(C=0.6931471808>\log2\).
+Use \(P_3(s)\le\log(1+s)\),
+\(\log7675\le13C-P_3(517/7675)\) and
+\(P_9(1-2t)-C\le\log(1-t)\), rounding the last lower bound
+down to a multiple of \(10^{-13}\).
+Each resulting exponent is less than
+\(P_3(q_\pm/10^4-1)-k_\pm C\).
+Summing the two bounds with their factors gives at most
+\(10^{-5},10^{-55},616/10^9,773/10^{61}\), respectively.
+
+For instance the second sum is
+\[
+ 21063\,\frac{13552}{10^4\,2^{199}}+
+        \frac{15232}{10^4\,2^{184}}<9.765\cdot10^{-56}.
+\]
+Either marginal event contains the joint window. These estimates
+use the same measure for the two passage times. \doneproof
+
+\proofline{\refmod{BandFirst}, \refmod{BandJoint}, \refmod{Band7Million}
+and \refmod{Conclude7}. The last two rows retain the v6 windows.}
+\newpage
+\fontsize{11.6pt}{13.6pt}\selectfont
+\setlength{\parskip}{4pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\hdr{17}{Which approximations converge}
+Theorem~1 uses two finite witnesses. There is a separate question of
+whether increasing the size of a witness forces its two bounds to meet.
+For the rectangle in Section~4 we retain the result of [15,17].
+
+\head{Theorem 3}
+For integers \(r\ge0\) and \(L\ge16(r+1)4^r\), a finite rational computation
+gives \(U_L\) exactly and
+\[
+       U_L-2^{-r}\le\mu\le U_L. \tag{18}
+\]
+In particular \(U_L\to\mu\), and (18) is a stopping rule for absolute precision.
+
+\head{The rational computation}
+Let \(V\) be the vertex set of the rectangle. For each source set
+\(A\subseteq V\) containing \(0\), let \(D(A)\) be the mean time from \(A\) to
+\((2L,0)\). It is zero if the target belongs to \(A\). Otherwise let
+\(\partial A\) be the bonds of the induced rectangle with exactly one endpoint
+in \(A\). Count each bond separately even when its outside endpoint \(v_e\)
+is shared. The first clock has mean \(1/|\partial A|\) and a uniform
+winning bond. Given the time and the winner, surviving clocks have
+independent exponential residuals and newly exposed bonds have not
+been examined. Hence
+\[
+ D(A)=\frac{1+\sum_{e\in\partial A}D(A\cup\{v_e\})}{|\partial A|}.
+\]
+The denominator is positive, and every successor has strictly larger cardinality.
+This gives a rational recursion of depth at most \(|V|\).
+Then \(U_L=D(\{0\})/(2L)\). As a small check, for \(L=1\) the
+recursion on 15 vertices and 22 bonds visits 2055 distinct sets,
+including terminal states, and gives
+\[
+                  U_1=\frac{45836146215611861}{62731791360000000}.
+\]
+Counting each exposed vertex just once instead gives \(73/81\).
+The supplement checks both values.
+
+\head{Error bound}
+A straight route shows \(0\le U_L\le1\).
+For any \(s>0\) apply (2) with \(\log(1+s)\ge s-s^2/2\). Then
+\[
+ 0\le U_L-\mu\le \frac{s}{2}+\frac{\log(8L)}{sL}.
+\]
+Now take \(s=2^{-r}\). At \(L_0=16(r+1)4^r\), we have \(8L_0\le2^{3r+7}\), hence
+\(\log(8L_0)\le 8(r+1)=s^2L_0/2\).
+The function \(\log(8L)/L\) decreases for \(L\ge1\). This proves (18).
+\doneproof
+
+
+\head{Why the wall uses a fixed size}
+The recursion may visit exponentially many sets. Sections~5--8 use
+a less expensive family and its own stopping rule. In that argument
+the speed \(r\) bounding (15) is at least \(n\epsilon/4\),
+where \(n=2T+2\). For \(X>0\), (4) with the substitution (5) can give
+at most
+\[
+        \theta/s \le \frac{\log(1+s)}{s}\frac{X-B}{rX}
+                     \le 1/r\le 4/(n\epsilon),
+\]
+when \(B\ge0\). This tends to zero. Merely increasing the width
+with a fixed positive per-contact allowance therefore cannot yield
+convergence by this deduction. Theorem~3 concerns the full rectangle
+calculation. It makes no assumption about convergence of optimized
+row certificates.
+
+\proofline{\refmod{EdenRect.correct}, \refmod{EdenArticle7.effective}
+and \refmod{EdenArticle7.converges}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{17.1}{One event at every distance}
+\head{Theorem 4}
+For any \(\delta>0\) there are explicit deterministic thresholds
+\(A_n>0,B_n\) such that
+\[
+ \boxed{\Prb\!\left(\forall n\ge1,\quad A_n\le L_n\le T_n\le B_n\right)
+                         \ge 1-\delta.}                         \tag{19}
+\]
+Moreover \(A_n/n\) and \(B_n/n\) both tend to \(\mu\). With
+probability one a single finite \(C>0\), depending on the sample,
+satisfies
+\[
+ \mu n-C\sqrt{n\log(8n)}\le L_n\le T_n\le
+ \mu n+C\sqrt{n\log(8n)}\qquad(n\ge1).                           \tag{20}
+\]
+This result uses neither of the two large tables in Theorem~1.
+
+\head{The thresholds}
+Start with any \(0<m\le\mu\le u\). The initial choice
+\(m=\log(2)/20,\ u=1\) is available from elementary path
+counting and a straight route. For example the Laplace transform at
+5 bounds the probability of a simple path of length \(k\ge n\)
+and total time at most \(mn\) by
+\(4\cdot3^{k-1}e^{5mn}6^{-k}\) after summation over paths. The
+sum over \(k\) is summable in \(n\). Taking limits in
+\(\E T_n/n\ge m\,\Prb(T_n>mn)\) gives \(\mu\ge m\).
+Set
+\[
+\begin{aligned}
+ g_n&=\sqrt{2\log(8n)/n},&
+ m_n&=\max\{m,U_n-g_n\},& u_n&=\min\{u,U_n\},\\
+ d&=\min(\delta,1),&
+ y_n&=\log(2n(n+1)/d),&x_n&=y_n+\log(8n).
+\end{aligned}
+\]
+Use the rational computation of Section~17 for \(U_n\). With
+\(M_n=(\sqrt{nu_n}+\sqrt{\log(8n)})^2+(n\bmod2)\), take
+\[
+\begin{aligned}
+ A_n&=n m_n\exp\!\left(-\sqrt{2x_n/(n m_n)}-x_n/(n m_n)\right),\\
+ B_n&=M_n+\sqrt{2M_n y_n}+y_n.
+\end{aligned}                                                     \tag{21}
+\]
+The lower threshold remains positive even for \(n=1\).
+The error estimate of Section~17 at \(s=g_n\) gives
+\(U_n-g_n\le\mu\le U_n\). Both rates therefore tend to \(\mu\).
+One may instead retain \(m,u\) without computing \(U_n\).
+Then (19) still holds, with normalized thresholds tending to \(m,u\).
+
+\proofline{\refmod{DistanceExact}, \refmod{DistanceLimit} and
+\refmod{DistanceTheorem}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{17.2}{Proof of the uniform bound}
+Fix \(n\) and suppress subscripts on \(m_n,u_n,x_n,y_n,M_n\).
+
+\head{The mean}
+Take \(L=\lfloor n/2\rfloor\) and \(c=\sqrt{\log(8n)/(un)}\).
+For \(L\ge1\), apply (2) at \(s=2c\). The first term of the
+odd expansion gives \(\log(1+2c)\ge2c/(1+c)\), whence
+\[
+       \frac{2c}{1+c}\,L U_L\le 2cuL+c^2un .
+\]
+Since \(2L\le n\), this yields
+\(\E T_{2L}\le2L U_L\le un(1+c)^2\). The first and last terms
+also bound \(\E T_0=0\) when \(L=0\), without using \(U_0\).
+Append one edge in the odd case. Thus \(\E T_n\le M\).
+
+\head{The line}
+Every path reaching the line must first hit one of the \(8n\)
+boundary sites of the square of radius \(n\). Up to the first hit
+the path stays inside the square. For each prescribed boundary site
+the mean restricted cost is at least \(nU_n\ge mn\) by Section~4.
+Apply Lemma~1 at \(-s\), with \(s>0\), and sum over those sites.
+With \(z=\sqrt{2x/(mn)}\) and \(b=z+z^2/2\), choose
+\(s=e^b-1\). Then
+\[
+ \Prb(L_n<A_n)\le8n\,e^{sA_n-mn\log(1+s)}
+    =8n\exp\!\big(mn(1-e^{-b}-b)\big)\le8n e^{-x}.
+\]
+For \(0<z<1\), the inequality \(1-z\le e^{-b}\) follows
+from \(-\log(1-z)\ge z+z^2/2\). For \(z\ge1\) it is immediate.
+
+\head{The point}
+Now set \(z=\sqrt{2y/M}\) and \(t=1-e^{-z}\in(0,1)\).
+Since \(B_n=M(1+z+z^2/2)\) and \(1+z+z^2/2\le e^z\),
+\[
+       \Prb(T_n>B_n)\le\exp(-tB_n+zM)\le e^{-y}.
+\]
+
+\head{Summation}
+The failure probability at distance \(n\) is at most
+\(8n e^{-x}+e^{-y}=d/n-d/(n+1)\). Countable subadditivity
+and telescoping give (19). The order of the quantifiers is
+important. The distance \(n\) may be chosen after observing the field.
+The upper bound at that distance is for \((n,0)\). The lower bound
+holds for every point of the line \(x=n\).
+The event for all measurable selection rules is measurable. Indeed,
+the constant rules recover the countable intersection over distances.
+See \refmod{V7Choice.all\_distances}.
+
+\proofline{\refmod{DistanceMean}, \refmod{DistanceBounds} and
+\refmod{DistanceUniform}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{17.3}{The common limit and the size of deviations}
+With the rectangle rates, the normalized thresholds in (21)
+have the required limits since
+\(m_n,u_n\to\mu>0\) and \(x_n/n,y_n/n\to0\). In particular
+\(L_n/n\) and \(T_n/n\) both converge to \(\mu\) on the event
+in (19). For every positive \(\delta\) this event has probability
+at least \(1-\delta\). The event of simultaneous convergence
+therefore has probability one. Uniqueness follows already from
+the limit to the point.
+
+\head{Mean absolute deviations}
+Write \(Z_n=T_n/n\). We now have \(Z_n\to\mu\) almost surely
+and \(\E Z_n\to\mu\) by Section~2. Since
+\(0\le\min(Z_n,\mu)\le\mu\), dominated convergence gives
+\[
+       \E|Z_n-\mu|=\E Z_n+\mu-2\E\min(Z_n,\mu)\to0 .
+\]
+For the line, the positive part \((\mu-L_n/n)_+\) is bounded
+by \(\mu\) and tends to zero almost surely. Use dominated
+convergence and the comparison
+\[
+ \lvert L_n/n-\mu\rvert
+ \le \lvert T_n/n-\mu\rvert
+          + \left(\mu-\frac{L_n}{n}\right)_+ .
+\]
+Integrability follows from the straight walk and nonnegativity.
+This argument uses both observations on the original sample.
+
+\head{Centering the band}
+For the analytic statement (20) take the fixed rates
+\(m=u=\mu\), so that computing the thresholds would require
+knowledge of the time constant. The elementary bounds in
+(21) then give, with probability at least \(1-\delta\),
+\[
+     \mu n-2\sqrt{nx_n}\le L_n\le T_n\le
+         \mu n+4\sqrt{nx_n}+5x_n
+          \qquad\text{for every } n\ge1 .
+\]
+For the lower estimate use \(1-e^{-r}\le\min(r,1)\).
+For the upper estimate expand the square for \(M_n\), absorb the
+last edge using \(\log(8n)\ge1\), and use \(y_n\le x_n\)
+and \(\mu\le1\). Finally,
+\(x_n\le (3-\log d)\log(8n)\) and \(\log(8n)\le9n\).
+Consequently one possible constant on this event is
+\[
+                C_d=4\sqrt{3-\log d}+15(3-\log d).
+\]
+Allowing the constant to depend on the sample and letting
+\(\delta\) decrease proves (20). No estimate here asserts a
+sharp fluctuation exponent. \doneproof
+
+\proofline{\refmod{DistanceLine} and \refmod{DistanceCentered}. The
+standalone root \refmod{EdenDistance.uniform\_theorem} includes
+both almost sure limits and both \(L^1\) limits.}
+\newpage
+\fontsize{11.6pt}{15.1pt}\selectfont
+\setlength{\parskip}{6.0pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\hdr{17.4}{Integer bounds without computing the rectangles}
+Use Theorem~4 with the fixed rates \(m_n=m,\ u_n=u\) from
+Theorem~1 and \(\delta=10^{-5}\). A single event works for every
+row below. The probability guarantee is unconditional for any
+measurable positive integer distance chosen on this field.
+It need not hold conditionally on the value selected.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular*}{.88\linewidth}{@{\extracolsep{\fill}}rrr@{}}
+\toprule
+Distance \(n\) & Lower bound \(a\) on \(L_n\) &
+Upper bound \(b\) on \(T_n\)\\
+\midrule
+\(1\,000\)&\(242\)&\(733\)\\
+\(10\,000\)&\(3\,440\)&\(5\,085\)\\
+\(100\,000\)&\(38\,190\)&\(44\,133\)\\
+\(1\,000\,000\)&\(395\,000\)&\(419\,544\)\\
+\(10\,000\,000\)&\(3\,994\,484\)&\(4\,122\,894\)\\
+\(100\,000\,000\)&\(40\,094\,422\)&\(40\,986\,168\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\captext{Table 4. With probability at least \(0.99999\) all six
+inequalities \(a\le L_n\le T_n\le b\) hold together. For a single
+distance chosen in advance, Theorem~2 gives a tighter window at
+one million.}
+
+\head{Rational witnesses}
+To avoid numerical evaluation of logarithms, for \(1\le z\le2^k\)
+put \(J(z,k)=kC-P_3(2^k/z-1)\) with the constants of Section~16.
+Thus \(\log z\le J(z,k)\). Write \(\ell,y\) for these upper bounds
+at \(8n\) and \(2n(n+1)/\delta\), respectively, using the least
+possible exponents. Choose nonnegative rationals \(p,t,r\) with
+\[
+ nu\le p^2,\qquad \ell\le t^2,\qquad 2(\ell+y)\le nmr^2 .
+\]
+For \(0<a\le nm\) choose \(i\ge0\) integral with \(2^ia\le nm\).
+A sufficient test for \(a\le A_n\) is
+\[
+ r+r^2/2\le iP_3(1)+P_3(nm/(2^ia)-1)\le\log(nm/a).
+\]
+Use \(i=0\) in all six rows. Splitting off powers of two helps
+at smaller distances. For \(n=50\), the test admits \(a=1\)
+with \(i=4\) where the direct test with \(i=0\) fails.
+For \(a=0\), positivity suffices and the quotient is skipped.
+For the other endpoint put \(V=(p+t)^2+(n\bmod2)\) and test
+\[
+              b\ge V+y,\qquad (b-V-y)^2\ge2Vy .
+\]
+After clearing denominators the tests use only integers. They can
+give wider bounds than the nearest outward roundings of (21).
+
+\proofline{\refmod{Equation21} identifies the formulas. \refmod{Anytime7}
+and \refmod{LogSplit7} give the tests. See \refmod{Rows7} for the
+six witnesses and \refmod{Adaptive7} for measurable selection.
+For other distances \texttt{anytime.py -{}-lean} emits proof source.
+Each new file requires its own Lean check.}
+\newpage
+\fontsize{11.6pt}{15.1pt}\selectfont
+\setlength{\parskip}{6.0pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\hdr{17.5}{Two spatial speeds}
+For a nonnegative real time \(t\) consider the nonnegative
+abscissas of vertices reachable by a finite walk from zero of
+cost at most \(t\). Let \(D_t\) be the maximum when the endpoint
+is on the horizontal axis, and \(R_t\) the maximum when its
+other coordinate is unrestricted.
+
+\head{Corollary}
+Almost surely the maxima exist for every \(t\ge0\), they are
+nondecreasing in \(t\), and
+\[
+     \lim_{t\to\infty}\frac{D_t}{t}
+      =\lim_{t\to\infty}\frac{R_t}{t}=\frac1\mu .
+\]
+Theorem~1 therefore gives the stated reciprocal bounds for
+both spatial speeds.
+
+\head{A pitfall}
+One cannot assume \(T_n\) is nondecreasing in \(n\). For a
+deterministic example, give the four bonds at \((1,0)\) cost 5
+and every other bond cost 1.
+\begin{center}
+\begin{tikzpicture}[x=1.8cm,y=.80cm,font=\small]
+\draw[slate!20,step=1](-.25,-1.1) grid (2.25,1.1);
+\draw[gold,line width=1.8pt](0,0)--(2,0) (1,-1)--(1,1);
+\draw[sea,line width=2pt](0,0)--(0,1)--(2,1)--(2,0);
+\foreach \x/\y in {0/0,0/1,1/1,2/1,2/0,1/-1}
+ \fill[ink] (\x,\y) circle (2.4pt);
+\fill[gold] (1,0) circle (3pt);
+\node[below left,ink] at (0,0) {\((0,0)\)};
+\node[below right,ink] at (2,0) {\((2,0)\)};
+\draw[gold,line width=1.8pt](2.85,-.36)--(3.27,-.36);
+\node[right,ink] at (3.34,-.36) {Cost 5 per edge};
+\draw[sea,line width=1.8pt](2.85,.61)--(3.27,.61);
+\node[right,ink] at (3.34,.61) {Total cost 4};
+\end{tikzpicture}
+\end{center}
+\captext{Figure 7. Every arrival at the middle point must pay at
+least 5. A detour reaches the next point for 4.}
+
+\head{Holes occur with positive probability}
+Let all four incident edges at \((1,0)\) cost more than one and
+each of the four detour edges cost at most \(1/4\). These eight
+edges are distinct. Hence
+\[
+   \Prb(T_2\le1<T_1)\ \ge\ e^{-4}(1-e^{-1/4})^4
+       \ \ge\ (3/10)^4(1/5)^4\ >\ 10^{-5}.
+\]
+Indeed \(e^{-1}\ge(3/4)^4>3/10\) and \(e^{1/4}\ge5/4\).
+Every measurable event of probability at least \(0.99999\)
+therefore contains fields with a hole behind the axial maximum.
+
+\head{Inverting the two times}
+Work on the common event of positivity, pointwise attainment at
+all integer distances, and the two limits. Both reachable sets
+contain zero. The inequality \(L_n>\mu n/2\) for all sufficiently
+large \(n\) bounds each set at every finite time. Inclusion gives
+\(D_t\le R_t\), and enlarging \(t\) only adds walks.
+For either maximum \(z=z(t)\), we have \(z(t)\to\infty\)
+since every fixed point on the axis is eventually reached.
+The attained point time and the line lower bound give
+\[
+                   L_z\le t<T_{z+1}.
+\]
+For all sufficiently large \(t\),
+\[
+       \frac{z+1}{T_{z+1}}-\frac1t\le\frac zt\le\frac z{L_z}.
+\]
+The two outer terms tend to \(1/\mu\), proving the claim. \doneproof
+
+\proofline{\refmod{FrontRate7} and \refmod{Velocity7} give the limits.
+\refmod{HolesPersist7} checks the gap event.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{17.6}{One event for integer distances and real times}
+For \(H=A,B\) in (21) define
+\[
+ I(H,t)=\max\big(\{0\}\cup\{n\ge1:H_n\le t\}\big),\qquad t\ge0.
+\]
+Both maxima are finite because \(H_n/n\to\mu>0\).
+
+\head{Corollary}
+For each \(0<\delta\le1\) there is a measurable event of probability
+at least \(1-\delta\) on which
+\[
+ \begin{aligned}
+   A_n&\le L_n\le T_n\le B_n &&\text{for every integer } n\ge1,\\
+   I(B,t)&\le D_t\le R_t\le I(A,t) &&\text{for every real } t\ge0.
+ \end{aligned}
+\]
+Both \(I(B,t)/t\) and \(I(A,t)/t\) tend to \(1/\mu\).
+The observer can choose a distance and a time after seeing the same field.
+
+\head{Entrance at equality}
+Almost surely all cost balls are finite. Indeed, for every positive integer
+\(k\), the lengths of simple paths starting at the origin with cost at
+most \(k\) are bounded [10]. Take the simultaneous event for all \(k\).
+A walk can be shortened to a simple path without increasing its cost.
+Only finitely many such paths have bounded length.
+The same argument at an integer cost above the cost of one feasible walk
+gives a minimizer for every nonempty target set. In particular both
+\(L_n\) and \(T_n\) are attained. A minimizing path to line \(n+1\)
+first crosses line \(n\) at strictly smaller cost. Thus the line times
+increase strictly, even though the point times need not.
+
+The argument is needed at the endpoint. On the vertical ray from
+zero put cost \(2^{-j-1}\) on the step up from height \(j\ge0\)
+and cost \(2^{1-j}\) on the step right from the same vertex.
+All other costs are one. The first step to line one at height
+\(j\ge0\) gives total cost at least \(1+2^{-j}\), attained by
+ascending the ray first. A first crossing at negative height costs
+at least two. The infimum is one, but no walk reaches the line
+by that time. This deterministic field illustrates the distinction.
+
+\head{Proof of the corollary}
+Remove a measurable null set covering the exceptions above from the
+event of (19). If \(B_n\le t\), the axial point is reached. If some
+point of line \(n\) is reached, \(A_n\le t\). These implications give
+the second pair of bounds simultaneously, without summing probabilities
+over times. For \(z=I(H,t)\) and all sufficiently large \(t\) one has
+\(H_z\le t<H_{z+1}\). Apply the squeeze of Section~17.5 to this pair.
+\hfill\(\square\)
+
+\proofline{\refmod{Hit7}, \refmod{Clock7} and \refmod{Cross7} connect
+walks to both frontiers. \refmod{V7Front.shared} in \refmod{Shared7}
+accepts any proved rates. \refmod{V7Front.complete} in
+\refmod{Chronology7} uses \((\log 2)/20\) and \(1\).}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{17.7}{Reading the position of the front}
+For finite calculations keep the rates \(m,u\) from Theorem~1
+fixed as in Table~4. Denote the resulting thresholds by \(a_n,b_n\).
+Each upper bound below is one unit smaller than the abscissa of
+a line that has yet to be reached.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular*}{.88\linewidth}{@{\extracolsep{\fill}}rrr@{}}
+\toprule
+Time \(t\) & Lower bound on \(D_t\) & Upper bound on \(R_t\)\\
+\midrule
+\(1\,000\)&\(1\,490\)&\(3\,267\)\\
+\(10\,000\)&\(20\,912\)&\(27\,362\)\\
+\(100\,000\)&\(232\,294\)&\(257\,075\)\\
+\(1\,000\,000\)&\(2\,404\,860\)&\(2\,516\,544\)\\
+\(10\,000\,000\)&\(24\,329\,038\)&\(24\,984\,901\)\\
+\(100\,000\,000\)&\(244\,236\,126\)&\(249\,246\,645\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\captext{Table 5. One event of probability at least \(0.99999\)
+gives all twelve rows of Tables~4 and 5 on the same lattice.}
+
+\head{Two tests per time}
+Find positive integers \(p\) and \(q+1\) with
+\[
+              b_p\le t<a_{q+1}.
+\]
+Then \(p\le D_t\le R_t\le q\). Indeed, an axial walk has reached
+\((p,0)\). A walk to any point farther right than \(q\) would cross
+line \(q+1\) by time \(t\). This would contradict
+\(t<a_{q+1}\le L_{q+1}\). At equality the exclusion could fail.
+The tests use only the displayed pair of witnesses. The method
+used to locate them may skip distances.
+
+For example, at \(t=10^6\) the reached axial site in the calculation
+has abscissa \(2\,404\,860\). The excluded line has abscissa
+\(2\,516\,545\). Its lower time witness is
+\(1\,000\,000.01\). Rounding this down to a whole number
+before comparing with \(t\) would lose the strict inequality.
+
+\head{Why the two tables share one event}
+With the rates of Theorem~1 as starting values, (21) uses
+\(m_n\ge m\) and \(u_n\le u\). The expression for \(A_n\)
+increases with the lower rate since the prefactor increases and
+both penalties decrease. The expression for \(B_n\) increases
+with the upper rate through \(M_n\). Hence
+\(a_n\le A_n\) and \(B_n\le b_n\). The event of Section~17.6
+therefore suffices for both tables. The fixed-rate tests alone
+do not establish convergence to the exact speed.
+
+\proofline{\refmod{FrontRows7}, \refmod{BothRows7} and
+\refmod{V7Read.twelve}. Generate witnesses with
+\mbox{\texttt{fronts.py --lean}}.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{18}{Which constant has been bounded?}
+The reference observable is defined on the edge set of a simple
+graph on \(\Z^2\), with adjacency at \(\ell^1\)-distance one.
+Its edges are unordered pairs. The measure is the product of
+\(\expone\) laws. The recursive cost of a walk reads its first bond
+in the reverse order, which is valid precisely because the edge
+is undirected. The time to the line takes a further infimum over
+every integer height.
+
+\head{Identifying the auxiliary models}
+The indexed-path representation of [3] labels a bond by its
+coordinatewise lower endpoint and a vertical indicator. The
+coordinate bijection and its inverse are measurable and transport
+the product law. The raw sets of walk costs agree on real
+configurations after relabeling. Positive-part extensions used
+in the bounded entropy argument agree with the original weights
+almost surely. Two deterministic limits for the same sequence agree
+on the intersection of their full-measure sets. Applying
+\refmod{Match839.identify} to \refmod{SquareAudit.limit}
+identifies the upper comparison constant with \refmod{EdenAxis.mu}.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Statement & Lean declaration or module\\ \midrule
+Unordered edges and product measure & \refmod{IndependentAxis.law}\\
+Cost and the joint field & \refmod{IndependentAxis.pair}\\
+Lower comparison & \refmod{EdenQuad.Phys.crossing}\\
+Tilted payments & \refmod{EdenQuad.Tilt.budget\_of}\\
+Upper comparison & \refmod{Marked1329.WestGate.axis}\\
+Definition by normalized means & \refmod{V7Meaning.mean\_infimum}\\
+Theorem 1 and both limits & \refmod{EdenArticle7.joint}\\
+Mean and joint windows & \refmod{EdenArticle7.million}\\
+Marginal events and tails & \refmod{Band7Million}\\
+Rational stopping rule & \refmod{EdenArticle7.effective}\\
+All positive distances & \refmod{EdenDistance.uniform\_theorem}\\
+Two spatial speeds & \refmod{V7Front.spatial}\\
+Every distance and time & \refmod{V7Front.shared}\\
+Both integer tables on one event & \refmod{V7Read.twelve}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\captext{Table 6. The first pair of bounds and its companion results.
+The supplement's \texttt{lean-index.tsv} gives the source tree for each
+entry. Section~18.2 uses the revised upper proof.}
+
+\head{Uniqueness}
+Many real numbers satisfy the two numerical inequalities and their
+reciprocal versions. It is the almost sure limit on the specified
+product measure that selects a unique value. The line and point
+limits are asserted together on that measure.
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{18.1}{What the verification records establish}
+\head{All distances}
+The smaller companion \texttt{eden-v7-distances.zip} contains 103
+Lean modules. It uses a clean build from sources followed by the
+stock checker on \refmod{DistanceTheorem} with the \texttt{--fresh}
+option. The record includes 119 object-file digests and 194 axiom
+reports. A separate application checks the type with the graph, law,
+two distances and threshold functions spelled out. It does not load
+either numerical comparison. The selection result in
+\texttt{eden-v7-choice.zip} extends this to 109 modules, with a
+separate full replay of \refmod{ChoiceTheorem7}. Finally
+\texttt{eden-v7-chronology.zip} includes 117 modules and a full
+fresh replay of \refmod{Chronology7}. Its statement check
+defines the two reachable sets directly by finite walks.
+
+\head{Lower numerical check}
+The companion ending in \texttt{40169170901641.zip} contains
+\texttt{run.py}, the claim and the analytic argument for the
+six-bin variant. The program decodes the input integers locally.
+The official checker uses one CPU, two GiB and an offline Python
+container. It compares the returned fractions with the claim.
+A successful run establishes reproduction of the numerical checks.
+The accompanying argument covers the geometry, drift identities and
+square detour. The Lean lower bound in Sections~5--8 instead uses
+a full initial wall and five bins.
+
+\head{Upper numerical check}
+Each integer archive rebuilds the contact matrices from its own
+coefficients and verifies all signs. For Theorem~1 the file name
+contains \(244709069338783178\). For Section~18.2 the corresponding
+number is \(244709083731903178\). In the supplement,
+\texttt{compare\_currents.py} recovers both sets of coefficients and
+can count the vectors and price assignments in the two archives.
+
+\head{Lean}
+Both certificates apply to the original product law. The source
+package pins Lean 4.33.1 and nine dependencies. The only axioms
+reported for the joint result are \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound}. The first pair
+passed grouped checks. For the revised bound the audit compares
+14 statements with independent specifications and traces their
+dependencies to the finite data.
+
+\head{Reading the dependency map}
+The map starts from 76 declarations, including checks that are not
+premises of the joint theorem. It records \(1\,062\,631\) declarations
+defined in this project. Following only references in the bodies
+from the revised joint theorem reaches \(1\,062\,377\) declarations
+in \(5\,642\) modules. The lower branch uses the original convolution
+in all 17 sectors. The upper branch reaches the signs of all
+\(515\) products. External library declarations are excluded from the
+counts. The eight modules for the real-time application are checked
+separately against the revised graph.
+
+\head{Companion files}
+The attached \texttt{eden-fpp-v7-supplement.zip} contains the source,
+small checks and a reproduction guide. \bundle
+
+\subnote{\href{https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v7}{Proof sources, dependency map and integer certificates on GitHub}
+\quad\textbullet\quad
+\href{https://doi.org/10.83249/7p4k-9p26}{Article DOI}}
+\newpage
+\fontsize{11.6pt}{13.6pt}\selectfont
+\setlength{\parskip}{4pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\hdr{18.2}{Changing both currents}
+\head{Additional bound} On the same product field, changing all twelve coefficients gives
+\[
+ \boxed{\displaystyle
+ \loend\le \mu\le \frac{10^{17}}{244709083731903178}<0.40864850.}
+\]
+This lowers the price in Theorem~1 by about \(2.404\cdot10^{-8}\).
+\refmod{EdenArticle7.joint\_rim} uses the new price for every
+positive integer distance and retains the windows in Theorem~2.
+Tables~4, 5 and 7 use the original rates of Theorem~1.
+
+\head{Which numbers change}
+Start again from [21]. Add the entries below to the numerators of
+\(c_k,w_k\) in (U5), on the grid \(B=10^{17}\). These corrections
+replace the two increments of Section~12.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabular*}{.91\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+\(k\)& change to \(Bc_k\)& change to \(Bw_k\)& \(k\)& change to \(Bc_k\)\\
+\midrule
+1&\(-678543270769\)&\(1033631834952\)&5&\(335266368900\)\\
+2&\(-597025719377\)&\(1033631834952\)&6&\(-668669728912\)\\
+3&\(-1031102891772\)&\(1033631834952\)&7&\(84769556253\)\\
+4&\(-948065034860\)&\(1033631834952\)&8&\(27192241245\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Write \(x=(x_1,\ldots,x_{12})\) for the eight axial changes followed
+by the four rim changes. Summing over the record as in (U9) adds
+\[
+ g(x)=\sum_{k=1}^8 k x_k+\sum_{k=1}^4 k x_{8+k}
+      =53\,393\,120\,000
+\]
+to the original speed numerator \(244709030338783178\). Multiplying
+the new numerator by \(4086485\) gives \(10^{24}+34166358349330\).
+
+\head{Finding the changes}
+Each negative contact, confirmed before rounding, adds a linear
+inequality. We used 75 conditions, a box of radius
+\(1.035\cdot10^{12}\) and a small contraction towards the initial
+point before integer rounding.
+
+\head{Rechecking the comparison}
+The end values in (U9) remain \(2v\) and zero. We recompute both
+orientations of each contact without changing the admissibility
+test. The \(2\,486\) triples give \(74\,969\,136\) raw entries.
+Sections~13.3--13.4 now use \(503\) lower matrices, \(515\) products
+of masks, \(18\,542\) vectors and \(15\,435\,315\) price assignments.
+The filter acts before the height shift. This gives (U11), so
+Section~14 applies at the revised speed.
+
+The \(4\,356\) side inputs yield eight signatures and
+\(4\,341\,662\,341\,564\) allowed pairs, counting 828 ordinary and
+47 scalar slots. \href{https://github.com/astandrik/left-to-solve-biology/commit/ea7a125c0040b7586f3b02e620bf318d6b5acf57}{Left to Solve candidate 22239} checks the same
+upper endpoint on \(2\,601\) rectangles with one-sided binary64
+error bounds. It uses the published \(3/10\) at the lower end.
+
+\proofline{\refmod{UpperRim7} passed a fresh replay of 2\,384 modules. The revised joint proof \refmod{ArticleRim7} uses 5\,707 modules. \refmod{V7Front.revised} gives one event for all positive integer distances and all nonnegative real times at the new rates.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{18.3}{How large must the changes be?}
+Take integer changes \(x\in\Z^{12}\) from [21] as in Section~18.2.
+Keep the other data and the admissibility test fixed. We consider
+certificates that require (U11) for every allowed pair, whether
+or not the pair occurs in a realized record.
+
+\head{Seven necessary tests}
+The central indices are \(u,v\) at gap \(d\). The code
+\(13+875s+t\) uses the zero-based index \(t\) and slide \(s\)
+of Section~13.2. These pairs are admissible.
+\begin{center}
+\renewcommand{\arraystretch}{1.07}
+\begin{tabular*}{.83\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+\(d\)&\(u\)&\(v\)&Left code&Right code\\
+\midrule
+4&5&8&32541&37193\\
+12&10&6&35317&39385\\
+0&0&0&38059&38059\\
+6&9&8&34553&41988\\
+14&2&0&66498&45508\\
+1&8&8&38639&33413\\
+0&8&8&35754&38801\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The masses are fixed. Each unrounded contact is affine in \(x\)
+by (U5). Its values at zero and the twelve coordinate vectors give
+\(a_i+r_i x\ge0\). Divide the thirteen integer coefficients by their
+positive greatest common divisor to obtain \texttt{seven.json}.
+
+\head{Two exact minima}
+Set \(R=\max_j|x_j|\). For the seven inequalities alone,
+the maximum integer gain at \(R\le10^{12}\) is \(53\,359\,999\,572\).
+For a price strictly below \(0.40864850\) a positive speed requires
+\(g(x)\ge53\,384\,759\,182\). The second row uses the full gain of
+Section~18.2. Both rows impose the indicated lower bound on \(g\).
+\begin{center}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+Required gain & Ceiling of real minimum & Integer minimum \(R\) & Nodes\\
+\midrule
+\(53\,384\,759\,182\)& \(1\,008\,067\,821\,830\)& \(1\,008\,067\,821\,833\)&188\\
+\(53\,393\,120\,000\)& \(1\,010\,792\,161\,684\)& \(1\,010\,792\,161\,688\)&326\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\head{Verification}
+At one unit below each claimed integer minimum, use seven contact
+inequalities and five cube faces with the gain condition to confine
+the translated coordinates to \([-96,96]\). Round fourteen necessary
+inequalities outwards. Each node bounds an integer linear form and
+covers every integer in its interval. All branches close. A witness
+attains each minimum for the seven tests. Other contacts may fail.
+
+The actual radius \(1\,033\,631\,834\,952\) is less than \(1.02536\)
+times the first minimum and less than \(1.02260\) times the second.
+The next sections bound the gain from any choice of the
+twelve coefficients, even without a limit on their size.
+
+\proofline{\refmod{Box7.Full.both} checks both minima.
+\refmod{Port7.necessary\_radii} applies them to physical tests.
+See also \refmod{Box7.Full.cost\_ratio} for the second factor.}
+\newpage
+\fontsize{11.6pt}{14.4pt}\selectfont
+\setlength{\parskip}{5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\hdr{18.3.1}{Seventeen contacts suffice for five optima}
+Number the seven contacts on the preceding page from 0 to 6 in
+order. Add the following ten, with the same convention for the codes.
+The last column gives the zero-based row of the search file
+\texttt{input75.json}. The first seven rows have file indices
+\(24,43,0,28,56,22,5\) respectively.
+\begin{center}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}rrrrrrr@{}}
+\toprule
+Contact & \(d\)&\(u\)&\(v\)&Left code&Right code&File index\\
+\midrule
+7&0&0&0&38828&36287&1\\
+8&0&4&4&38086&38086&2\\
+9&0&8&8&36335&37162&6\\
+10&0&8&8&38059&38173&15\\
+11&6&2&7&37063&40632&27\\
+12&11&10&7&37031&38909&34\\
+13&19&1&1&42851&38151&57\\
+14&20&7&7&42401&41574&60\\
+15&0&9&9&49008&46373&19\\
+16&0&8&8&34598&64650&3\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\head{Recovery of the inequalities}
+Test admissibility on the two codes before taking weighted sums.
+Each of the two orientations of the contact is bilinear in the
+left and right input signals. The weights in (U11) factor, so we
+can sum the signals on each side first. For contacts 0 through 15
+the full raw signals are recovered with a factor \(6A^2\) on each
+side in the integer arithmetic of the proof. The windows at codes
+\(66498\) and \(49008\) omit 27 and 9 positions respectively,
+all with zero mass.
+
+Contact 16 requires a different calculation. The right code is
+\(64650=13+875\cdot73+762\). Its positions are \(144+k\).
+Exactly \(k=0,\ldots,14\) remain below \(159\). Of the 63 discarded
+positions, 57 have positive mass, including \(k=15\).
+We use the fifteen original weights for the raw
+and convolved signals, with no rescaling. This gives the same
+integer as the full double sum including its cutoffs.
+
+\head{Proposition}
+On the integer grid, the 17 inequalities have the same three
+maximum gains and the same two minimum radii as all 75 working
+constraints. Those 75 addresses give 73 distinct normalized forms.
+Rows 58 and 62 coincide, as do 59 and 63.
+
+For each maximum the upper bound uses only the 17 contacts.
+For each minimum the lower bound already follows from the first
+seven. In the other direction five separate integer witnesses pass
+all 75 tests. Thus all five values persist for every feasible set
+between the two. The remaining 58 rows are used here only to
+check the witnesses. We make no sufficiency claim for (U11).
+
+\proofline{\refmod{ClipSignals7}, \refmod{ClipBill7} and
+\refmod{Port7.Tight.row16} handle the boundary.
+\refmod{Port7.Finite.between} gives the comparison.}
+\newpage
+\fontsize{11.6pt}{16.2pt}\selectfont
+\setlength{\parskip}{7.6pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{9.1pt}
+\setlength{\belowdisplayskip}{9.1pt}
+\hdr{18.3.2}{Limits of the current adjustment}
+Write \(N=244709030338783178+g(x)\). The two radii are as in
+Section~18.3. The other three optima of the finite systems are
+\begin{center}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Radius restriction & Maximum \(g(x)\) & Maximum \(N\)\\
+\midrule
+\(R\le10^{12}\)& \(53\,359\,999\,572\)&\(244709083698782750\)\\
+\(R\le1.035\cdot10^{12}\)& \(53\,463\,793\,713\)&\(244709083802576891\)\\
+Unrestricted & \(80\,167\,004\,812\)&\(244709110505787990\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\head{Proof of the upper bounds}
+For the first row use Section~18.3. For the last row take contacts
+\(2,7,8,16,6,9,10,15,0,12,13,14\), in that order.
+Let \(a+Cx\ge0\) be the corresponding twelve inequalities.
+The file \texttt{StrictFamily7.lean} gives positive integer weights
+\(y\) and integers \(P,Q\), with \(Q>0\), satisfying
+\[
+ P-Qg(x)=y^\top(a+Cx),\qquad
+ 80\,167\,004\,812\,Q\le P<80\,167\,004\,813\,Q.
+\]
+Equality of affine forms uses thirteen integer comparisons.
+Since \(g(x)\) is integral the asserted bound follows.
+For the middle row use contacts 0 through 6 and 11, together
+with the four inequalities \(x_{8+k}\le1.035\cdot10^{12}\)
+for \(1\le k\le4\). The same calculation gives the second bound.
+Direct substitution of the three witnesses proves attainment
+for the finite systems.
+
+\head{Why the boundary can matter}
+Using contacts \(2,7,8,6,9,10,0,11,12,4,13,14\) alone gives an
+exact integer maximum of \(81\,601\,359\,391\). A maximizing point
+violates contact 16. The stronger bound proves that no point with
+that gain satisfies all the physical tests.
+
+\head{Consequence for the method}
+For any integer changes passing all the tests with \(N>0\),
+\[
+ \boxed{\displaystyle
+ \frac{10^{17}}N\ge\frac{10^{17}}{244709110505787990}
+ >0.40864845527536} .
+\]
+Thus the upper price in Section~18.2 can decrease by less than
+\(4.4711\cdot10^{-8}\) within this family, or by less than
+\(1.19\cdot10^{-10}\) within the radius used for the search.
+In particular a target price of \(0.40864845\) requires a change
+in the comparison beyond adjusting these twelve currents.
+This gives no lower bound on \(\mu\). In fact the unrestricted
+finite optimum cannot be attained in the full system, as we
+show next.
+
+\proofline{\refmod{Port7.Tight.limit}, \refmod{Port7.Tight.difference}
+and \refmod{Port7.Finite.same\_five} are in the closure of
+\refmod{FiveOptima7}.}
+\newpage
+\fontsize{11.6pt}{14.7pt}\selectfont
+\setlength{\parskip}{6.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{7.9pt}
+\setlength{\belowdisplayskip}{7.9pt}
+\hdr{18.3.3}{A single extra test separates the optima}
+The compression from 75 constraints to 17 preserves five exact
+answers. Does it also preserve the effect of adding a further test?
+Consider the same admissible contact in both systems,
+\[
+           (d,u,v,l,r)=(1,8,8,38673,35953).
+\]
+This is row 75 in \texttt{extension/input76.json}. Row numbers
+in this section are zero-based indices in that file. Row 14 differs
+from contact 14 on the preceding list.
+
+\head{Proposition}
+After this addition the unrestricted integer maxima of \(g\) differ
+by \(46\,229\,801\). The following table gives each maximum and
+the file indices in a certificate for it.
+\begin{center}
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}rrl@{}}
+\toprule
+Rows & Maximum & Rows carrying positive weights\\
+\midrule
+18&\(71\,854\,272\,726\)&\(0,3,5,15,19,22,24,27,43,57,60,75\)\\
+76&\(71\,808\,042\,925\)&\(0,3,5,14,15,19,20,22,24,43,57,75\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The integer certificates use the identity from Section~18.3.2.
+Separate witnesses attain the bounds on their respective lists.
+The first witness violates exactly row 14 of the larger list.
+
+\head{The missing condition}
+Every maximizer on the shorter list violates row 14.
+To see this, write \(s_i(x)=a_i+r_i x\) and let
+\(H=\max_j|r_{14,j}|>0\), \(K=71\,854\,272\,726\).
+For the first set \(I\) of twelve indices above, the proof supplies
+positive integers \(D_*,q_i\) with
+\[
+ \frac{s_{14}(x)}{H}+
+ \sum_{i\in I}\frac{q_i s_i(x)}{D_* H}+66\,(g(x)-K)
+ <-2\,809\,461\,700 .
+\]
+All coefficients of \(x\) cancel on the left. For a maximizing point
+of the short list the sum is nonnegative and the last term vanishes.
+It follows that \(s_{14}(x)<-2\,809\,461\,700\,H\), independently
+of the choice of maximizer.
+
+\head{The full test}
+Rows 14 and 20 use \((0,8,8,37807,37162)\)
+and \((1,1,2,39378,35314)\). Checking their physical origins
+as well as row 75 makes the second bound necessary for (U11).
+At positive speed this gives
+\[
+ \frac{10^{17}}{N}\ge\frac{10^{17}}{244709102146826103}
+     >0.40864846923429 .
+\]
+Within the fixed family the price of Section~18.2 can therefore
+fall by less than \(3.0752\cdot10^{-8}\), without a size restriction.
+This restricts the method. It gives no lower bound on \(\mu\).
+
+\proofline{\refmod{ContactSplit7} proves both maxima and the failure
+of row 14. The price bound follows from the full contact formula in
+\refmod{ContactAudit7.unavoidable} of \refmod{ExtraStatement7}.}
+\newpage
+\fontsize{11.6pt}{15.7pt}\selectfont
+\setlength{\parskip}{6.9pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8.3pt}
+\setlength{\belowdisplayskip}{8.3pt}
+\hdr{18.4}{A sharper guarantee at selected distances}
+\head{Refinement of Theorem 4}
+Fix \(\delta=10^{-5}\) and choose a set \(S\) of at most 41 positive
+integers before observing the weights. There is one measurable
+event of probability at least \(1-\delta\) on which the following
+bounds hold for every \(0<m\le\mu\le u\), every positive integer
+\(n\), and every real \(t\ge0\).
+\[
+ \begin{aligned}
+   A^S_n &\le L_n\le T_n\le B^S_n,\\
+   I(B^S,t)&\le D_t\le R_t\le I(A^S,t).
+ \end{aligned}
+\]
+To define these thresholds, keep (21) outside \(S\). Within \(S\),
+compute \(a'_n,b'_n\) by (21) with the fixed rates \(m,u\) in place
+of \(m_n,u_n\) and with
+\[
+ z=24\log 2,\qquad y'_n=z,\qquad x'_n=\log(8n)+z.
+\]
+Then take \(A^S_n=\max\{A_n,a'_n\}\) and
+\(B^S_n=\min\{B_n,b'_n\}\). Keeping both tests matters for small
+\(n\), where the original thresholds may be tighter. Finite changes
+preserve the two time limits and the two inverse limits of
+Section~17.6.
+
+\head{Recovering the first allowance}
+Set \(\varepsilon=2^{-24}\). Keep the original error allowances
+at \(n\ge2\), which sum to \(\delta/2\). At \(n=1\) we have
+\(x_1=\log(3200000)\ge21\log2\), \(m_1\le1\), and
+\(\sqrt{2x_1}\ge5\). Thus \(A_1\le2^{-27}\).
+Any path to the first line must leave the origin along one of four
+edges. The probability that one of them has weight at most
+\(2^{-27}\) is \(1-e^{-4\cdot2^{-27}}\le\varepsilon/2\).
+
+For the other tail, \(M_1\ge3\) and \(y_1\ge12\), so
+\(B_1\ge23.45\). Using \(\E T_1\le1\) and the point estimate
+of Section~17.2 gives a threshold \(1+\sqrt{2z}+z<23.45\)
+with error at most \(\varepsilon\). Each additional distance
+costs at most \(2\varepsilon\). The total is at most
+\[
+      \delta/2+(1/2+1+82)\varepsilon
+      =\delta/2+167/2^{25}<\delta.
+\]
+\head{One event for all rate brackets}
+First take \(m=u=\mu\) in this argument. The resulting event is
+measurable by countable intersection. In both lower expressions
+increasing the rate increases the prefactor and decreases the
+penalty. Both upper expressions increase with the rate through
+the mean bound. Thus every other admissible bracket works on this
+same event, with no union over brackets.
+
+After removing the null set of Section~17.6 the correspondence
+between reached sets and times holds at every real time. Hence
+inversion costs no further probability. The event may depend
+on \(S\). One may choose which entries to read after seeing the
+field. This does not assert coverage conditional on that choice.
+
+\proofline{\refmod{MarkOrigin7}, \refmod{MarkBudget7},
+\refmod{MarkClock7} and \refmod{AllRates7}.}
+\newpage
+\fontsize{11.6pt}{15.7pt}\selectfont
+\setlength{\parskip}{6.9pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{8.3pt}
+\setlength{\belowdisplayskip}{8.3pt}
+\hdr{18.5}{Twelve readings on the same event}
+Take the original rates in Theorem~1. The set \(S\) contains the
+six distances shown below. It also contains, for each of the six
+times, the two indices \(p\) and \(q+1\) from the right-hand
+columns. These 18 positive integers are distinct. An additional
+23 distances can be specified in advance.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.23}
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Distance \(n\)} &\multicolumn{2}{c}{Time \(t\)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+\(n\) or \(t\) & \(a\le L_n\) & \(T_n\le b\) &
+\(p\le D_t\) & \(R_t\le q\)\\
+\midrule
+\(1\,000\)&\(263\)&\(690\)&\(1\,594\)&\(3\,126\)\\
+\(10\,000\)&\(3\,545\)&\(4\,933\)&\(21\,440\)&\(26\,857\)\\
+\(100\,000\)&\(38\,611\)&\(43\,573\)&\(234\,452\)&\(255\,239\)\\
+\(1\,000\,000\)&\(396\,579\)&\(417\,489\)&\(2\,413\,028\)&\(2\,509\,916\)\\
+\(10\,000\,000\)&\(4\,000\,188\)&\(4\,115\,452\)&\(24\,358\,762\)&\(24\,961\,367\)\\
+\(100\,000\,000\)&\(40\,114\,550\)&\(40\,959\,676\)&\(244\,341\,664\)&\(249\,164\,393\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\captext{Table 7. With probability at least \(0.99999\) all twelve
+intervals hold simultaneously, together with the original envelopes
+at every distance and time.}
+
+\head{Checking the numbers}
+For each of the 18 distances use the exact rational procedure of
+Section~17.4, replacing the upper estimate for \(y_n\) by \(24C\).
+Here \(C=0.6931471808\) bounds \(\log2\) from above. The upper
+witness passes both the sign and the square test. For each spatial
+interval the calculation gives
+\[
+          b'_p\le t,\qquad t+1/100\le a'_{q+1}.
+\]
+At \(t=10^6\) the calculation gives \(p=2\,413\,028\) and
+\(q+1=2\,509\,917\). The first test ensures that the axial point
+\(p\) is reached. The
+second excludes the entire line \(q+1\), hence every point farther
+right. We use no implication from reaching \(p\) to reaching all
+smaller points on the axis.
+
+\head{What improves}
+At one million the interval for travel time has width \(20\,910\),
+a reduction of \(3\,634\) from Table~4. The spatial interval has
+width \(96\,888\), a reduction of \(14\,796\) from Table~5.
+Both endpoints improve in every displayed row. The individual
+window in Theorem~2 is still tighter at its one prescribed distance.
+
+\head{Reproduction}
+The supplement contains the exact fractions behind the table.
+The search for the indices is separate from their certification.
+The proof only needs the 18 pairs of valid inequalities and their
+membership in \(S\).
+
+\proofline{\refmod{MarkRead7} checks the rounding implications.
+\refmod{MarkRows7} checks the 18 witnesses.
+\refmod{Landmark7} gives the table under the two rates.
+\refmod{UseMarks} applies \refmod{EdenArticle7.lower} and
+\refmod{EdenArticle7.upper}.
+The smaller proof package is \texttt{eden-v7-landmarks.zip}.}
+\newpage
+\fontsize{11.6pt}{16.8pt}\selectfont
+\setlength{\parskip}{7.5pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{10.8pt}
+\setlength{\belowdisplayskip}{10.8pt}
+\hdr{19}{Attribution and scope}
+Anton Standrik selected the problem and directed this investigation.
+OpenAI Codex assisted with the mathematical arguments, search,
+formalization, software and writing. OpenResearch was used to test
+proposed improvements, identify counterexamples, develop intermediate
+lemmas and check numerical witnesses. The verification described
+here is internal. It confers no external review or endorsement.
+
+\head{Lower comparison}
+The earlier open-wall arguments [3,4,12,13] and the later constructions
+of \texttt{0thomas}, \texttt{tanaeem-moosa}, \texttt{justinehler},
+\texttt{Alex-Bouchet} and \texttt{mocca95} led to the four-mask
+comparison [22--24]. We retain the laws, the original signed
+correction and the outside-row construction. The present argument
+uses an additional support condition for a donor with a rear gap,
+a directional weight, a smaller gain table and three separate
+products on each side. It returns to the full-height starting set
+and the five-bin test. The distinct six-bin check uses the detour
+argument and program of [22] with our new prices and parameters.
+
+\head{Upper comparison}
+The marked-row framework and earlier Lean comparison are due to
+\texttt{s-d-h} [3,18]. The successive witnesses and transfer
+methods include contributions by \texttt{mrcoven94} and
+\texttt{lettuceclashroyale-dev} [4,14]. The eleven-mask data and
+the more restrictive four-row test used here follow [21,23].
+We changed two coefficients for Theorem~1 and all twelve for
+Section~18.2, with separate certificates. The induction with completed rows, the three initial
+arrows, the check of the exceptional scalar mixture and the new
+finite sign certificate are given in Sections~9--14. Earlier work
+on the exposed ends is described in [19,20].
+
+\head{Passage times}
+The finite-rectangle scheme and the earlier windows appear in
+[15,17,20]. The question of simultaneous control of line arrival
+also arose in a public check by \texttt{sturdy4days} [25].
+Theorem~4 treats both observables, the common deterministic limit
+and a probability statement quantified over all positive distances.
+The Lean development uses the probability and entropy work in
+[10,11]. Earlier credits include \texttt{TheBeems},
+\texttt{lucasfreund2-cmd}, \texttt{aaroncaoyiran258},
+\texttt{j-a-martins} and \texttt{bjquinn}.
+\newpage
+\fontsize{10.95pt}{13.6pt}\selectfont
+\setlength{\parskip}{4pt plus 0.25pt minus 0.2pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\hdr{19.1}{References and computational records}
+{\small\setlength{\parskip}{3.3pt}
+\bib{1}{A. Auffinger, M. Damron and J. Hanson. \href{https://arxiv.org/pdf/1511.03262\#page=8}{50 Years of First-Passage Percolation}, Thm.~2.1.}
+\bib{2}{O. H\"aggstr\"om and R. Pemantle. \href{https://sites.math.duke.edu/~rtd/FPP/Pemantle-Haggstrom.pdf\#page=3}{First Passage Percolation and a Model for Competing Spatial Growth}. \emph{J. Appl. Probab.} 35 (1998), 683--692, pp.~683--684.}
+\bib{3}{\texttt{s-d-h}. \href{https://github.com/s-d-h/axial-fpp-lean/releases/tag/v1.0.0}{An upper bound below 0.41 for exponential first-passage percolation}. Proof archive v1.0.0 and Left to Solve \pr{735}.}
+\bib{4}{\texttt{mrcoven94}. Left to Solve \pr{839}. \href{https://github.com/mrcoven94/left-to-solve-biology/tree/415df5e9bc17e1db34da6dcdf01e62db615f4f40/evidence/eden-fpp-time-constant-z2/mrcoven94-12}{Mass correction, numerical data and interval}, revision \texttt{415df5e9bc17}. Further inputs in \pr{854}, \pr{874}
+and \pr{897}. \href{https://github.com/mrcoven94/left-to-solve-biology/tree/01076768b5e1e09e7c9d20813cb58a8aff5c82ad/evidence/eden-fpp-time-constant-z2/mrcoven94-15}{Second witness}, revision \texttt{01076768b5e1}.}
+\bib{5}{A. Standrik. \href{https://www.alphaxiv.org/abs/2612.eden-fpp-leanv3}{Improved Certified Bounds for the Axial Time Constant in Exponential First-Passage Percolation}, version 3. \href{https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v3}{Archived Lean sources and audit}.}
+\bib{6}{Left to Solve. \href{https://lefttosolve.com/biology/p/eden-fpp-time-constant-z2}{Rigorous bounds on the time constant of exponential first-passage percolation on \(\Z^2\) (Eden/Richardson growth speed)}. Biology, certified computation.}
+\bib{7}{S. E. Alm and R. Parviainen. \href{https://doi.org/10.1017/S0963548302005266}{Lower and Upper Bounds for the Time Constant of First-Passage Percolation} (2002). \href{https://www2.math.uu.se/~robert/completelic.pdf\#page=30}{Author's copy, Paper II, Table 4}.}
+\bib{8}{S. E. Alm and M. Deijfen. \href{https://arxiv.org/pdf/1412.5924\#page=11}{First passage percolation on \(\Z^2\) -- a simulation study}, Table~2.}
+\bib{9}{M. Damron, J. Hanson and P. Sosoe. \href{https://arxiv.org/pdf/1401.0917\#page=10}{Subdiffusive concentration in first-passage percolation} (2014), Prop.~2.7.}
+\bib{10}{OpenAI. \href{https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1}{First-passage percolation in Lean}, \texttt{openai/math} revision \texttt{0a7d702ba75d}.}
+\bib{11}{S. Armstrong and A. Bou-Rabee. \href{https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorization.lean}{Entropy tensorization in Lean}, revision \texttt{9e730be7ed4d}.}
+}
+
+\hdr{19.2}{Earlier certificates and the v7 inputs}
+{\small\setlength{\parskip}{3.1pt}
+\bib{12}{A. Standrik. \href{https://github.com/astandrik/left-to-solve-biology/tree/a4a1e3d3669e5acc01351f36dc88705c0393cfa4/evidence/eden-fpp-time-constant-z2/astandrik-12}{Scalar open wall}, board \#10260, and \href{https://github.com/astandrik/left-to-solve-biology/tree/54f1ba9968341030b13b621426ee3b92e71c61fb/evidence/eden-fpp-time-constant-z2/astandrik-13}{two-mark certificate G01}, board \#11505. The description of \pr{1145} records the independent computational check by \texttt{keiichisince1986-bot}, board \#11656.}
+\bib{13}{\texttt{lettuceclashroyale-dev}. Left to Solve \pr{1077}, revision \texttt{33326418d263}, board \#11243.}
+\bib{14}{\texttt{lettuceclashroyale-dev}. \href{https://github.com/lettuceclashroyale-dev/left-to-solve-biology/tree/080b1a4ed69f8b1188de5890f33208090f38f597/evidence/eden-fpp-time-constant-z2/lettuceclashroyale-dev-3}{Two bounds for axial first-passage percolation on the square lattice}, candidate \#12926, revision \texttt{080b1a4ed69f}. Starting upper data from \texttt{mrcoven94}, \pr{1014}.}
+\bib{15}{A. Standrik. \href{https://www.alphaxiv.org/abs/2612.eden-fpp-leanv4}{Version 4 of this work}. \href{https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v4}{Archived Lean proof and verification records}.}
+\bib{16}{Yiran Cao. \href{https://www.preprints.org/manuscript/202612.1707}{Bounds for the Axial Time Constant in Exponential First-Passage Percolation}.\newline \emph{Preprints.org}, version 1, 16 December 2026.}\par
+\bib{17}{A. Standrik. \href{https://www.alphaxiv.org/abs/2612.eden-fpp-leanv5}{Version 5 of this work}. \href{https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v5}{Archived Lean proof and verification records}.}
+\bib{18}{\texttt{s-d-h}. Left to Solve \pr{1184}.
+\href{https://github.com/s-d-h/left-to-solve-biology/tree/44683b45e54f364924a109173fddf13a7e4244c9/evidence/eden-fpp-time-constant-z2/s-d-h-3}{Numerical witness for the eleven-mask upper bound}, revision \texttt{44683b45e54f}.}
+\bib{19}{\texttt{mettavector}. Independent notes on [18],
+\href{https://lefttosolve.com/biology/p/eden-fpp-time-constant-z2}{Left to Solve, Eden FPP board}, 19 December 2026.
+Notes \#14917, \#14921, \#14925, \#14929, \#14933, \#14937 and \#14941.
+\href{https://lefttosolve.com/api/desk/board?problem=eden-fpp-time-constant-z2\&since=14916}{Public board feed} (rotating window).}\par
+\bib{20}{A. Standrik. \href{https://www.alphaxiv.org/abs/2612.eden-fpp-leanv6}{Version 6 of this work}. \href{https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v6}{Proof archive and computational records}.}
+\bib{21}{\texttt{justinehler}. Left to Solve \pr{1329}. \href{https://github.com/justinehler/left-to-solve-biology/tree/75ea7c39549b0372af198cb8bdf449c31b3b4198/evidence/eden-fpp-time-constant-z2/justinehler-2}{Upper data and argument}, revision \texttt{75ea7c39549b}. See also the \href{https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1329\#issuecomment-8129025532}{numerical review by V-Moscarda} of that input.}
+\bib{22}{\texttt{mocca95}. \href{https://github.com/mocca95/left-to-solve-biology/tree/4deb054ed704114944e0cb2700e8db3b7fef70f5/evidence/eden-fpp-time-constant-z2/mocca95-1}{Lower data, six-bin argument and square detour}, board \#21554, revision \texttt{4deb054ed704}. Board \#21675 by \texttt{JustinFleenor} reports a computational check of that version.}
+\bib{23}{\texttt{0thomas}. Left to Solve, board \#18391. \texttt{tanaeem-moosa}. Left to Solve \pr{1277}, \pr{1285}. Signed propagation, row support and the earlier connectivity test.}
+\bib{24}{\texttt{justinehler}. Left to Solve \pr{1312} and \pr{1339}. \texttt{Alex-Bouchet}. \href{https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1361}{Fixed exterior rows}, revision \texttt{ca6036ab25c1}.}
+\bib{25}{\texttt{sturdy4days}. \href{https://github.com/sturdy4days/open-math-agents/blob/0aa0e274ad23d74ed0eae471d3c6fd60df753b9d/research/independent-checks-2026-12-25/arrival/README.md}{Checks on line arrival}, board \#20886, 25 December 2026.}
+}
+\end{document}

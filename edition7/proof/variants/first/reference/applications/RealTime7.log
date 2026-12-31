@@ -1,0 +1,21 @@
+V7Front.combined :
+  ∃ E,
+    MeasurableSet E ∧
+      1 - 1 / 10 ^ 5 ≤ IndependentAxis.law.real E ∧
+        ∀ w ∈ E,
+          (∀ (n : ℕ),
+              0 < n →
+                V7Anytime.low n ≤ IndependentAxis.line n w ∧
+                  IndependentAxis.line n w ≤ IndependentAxis.passage n w ∧
+                    IndependentAxis.passage n w ≤ V7Anytime.high n) ∧
+            V7Front.Twelve w ∧
+              ∀ (t : ℝ),
+                0 ≤ t →
+                  V7Front.cutoff (V7Formula.B (10 ^ 17 / 244709069338783178) (1 / 10 ^ 5)) t ≤
+                      V7Front.extent (V7Front.axis w) t ∧
+                    V7Front.extent (V7Front.axis w) t ≤ V7Front.extent (V7Front.front w) t ∧
+                      V7Front.extent (V7Front.front w) t ≤
+                          V7Front.cutoff (V7Formula.A (40169171120966 / 10 ^ 14) (1 / 10 ^ 5)) t ∧
+                        ∀ (n : ℕ), n ≤ V7Front.extent (V7Front.front w) t ↔ IndependentAxis.line n w ≤ t
+'V7Front.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.rates' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+Scheduled7.all_and_marked {m u : ℝ} (hp : 0 < m) (lo : m ≤ EdenAxis.mu) (hi : EdenAxis.mu ≤ u) (s : Finset ℕ)
+  (hs : ∀ n ∈ s, 0 < n) (lim : s.card ≤ 41) :
+  1 - budget ≤ law.real {w | band (V7Formula.A m budget) (V7Formula.B u budget) w ∧ w ∈ marks m u s}
+'Scheduled7.finite_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.scheduled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.all_and_marked' depends on axioms: [propext, Classical.choice, Quot.sound]

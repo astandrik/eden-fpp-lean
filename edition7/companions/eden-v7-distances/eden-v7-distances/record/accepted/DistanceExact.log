@@ -1,0 +1,16 @@
+'EdenDistance.baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenDistance.gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenDistance.exact_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+EdenDistance.explicit_band {δ : ℝ} (hδ : 0 < δ) :
+  (∀ (n : ℕ), 0 < n → 0 < EdenDistance.rectA (Real.log 2 / 20) δ n) ∧
+    Filter.Tendsto (fun n => EdenDistance.rectA (Real.log 2 / 20) δ n / ↑n) Filter.atTop (nhds EdenAxis.mu) ∧
+      Filter.Tendsto (fun n => EdenDistance.rectB 1 δ n / ↑n) Filter.atTop (nhds EdenAxis.mu) ∧
+        1 - δ ≤
+          IndependentAxis.law.real
+            {w |
+              ∀ (n : ℕ),
+                0 < n →
+                  EdenDistance.rectA (Real.log 2 / 20) δ n ≤ IndependentAxis.line n w ∧
+                    IndependentAxis.line n w ≤ IndependentAxis.passage n w ∧
+                      IndependentAxis.passage n w ≤ EdenDistance.rectB 1 δ n}
+'EdenDistance.explicit_band' depends on axioms: [propext, Classical.choice, Quot.sound]

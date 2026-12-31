@@ -1,0 +1,16 @@
+import Q7TriBill04020
+import Q7TriFix04020
+import Q7TriLaw04020
+
+namespace EdenSeven.Reprice.Bill04020
+set_option autoImplicit false
+set_option maxRecDepth 70000
+set_option maxHeartbeats 32000000
+set_option exponentiation.threshold 40000000
+open EdenSeven.R04020 EdenSeven.Reprice.V0402
+
+theorem checked : Completed 4 flagL flagR payL payR c0402 forest newforest fixes :=
+  ⟨⟨linkedforest,safe,paid⟩,repaired⟩
+
+end EdenSeven.Reprice.Bill04020
+#print axioms EdenSeven.Reprice.Bill04020.checked

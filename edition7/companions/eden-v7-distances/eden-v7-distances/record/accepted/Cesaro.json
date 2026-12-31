@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 2.682985,
+ "elapsed_ns": 2893851292,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "Cesaro",
+ "outputs": {
+  "Cesaro.olean": "f24453d2e8a1d0bfa9509b919c28f6ff018518e7700be48778acf923cd953d88"
+ },
+ "rss_bytes": 2471968768,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 2.893851292,
+ "source": "8b86f2a8a9f07a8ac22af275b5a9982d5ec48ceca0a1641617705316297c53b5",
+ "start": "2026-12-27T20:00:30+00:00",
+ "stop": "2026-12-27T20:00:33+00:00",
+ "uses": {
+  "Policy": "89f3a522fb80ea120e3eca636a0796cda96b3ce6ee1af75833acd51bd3343edd"
+ }
+}

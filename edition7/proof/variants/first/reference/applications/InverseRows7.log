@@ -1,0 +1,3 @@
+'V7Front.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.two_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.one_line' depends on axioms: [propext, Classical.choice, Quot.sound]

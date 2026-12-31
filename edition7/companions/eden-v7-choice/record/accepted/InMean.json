@@ -1,0 +1,53 @@
+{
+ "answers": [
+  [
+   "EdenShared.rep",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenShared.mean_times",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenShared.L1",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.799766,
+ "elapsed_ns": 12372804333,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "590aa454529307fa732321b757e34750ca576d666d34c248a4e6d78cb7112a88",
+ "name": "InMean",
+ "outputs": {
+  "InMean.olean": "449510906ea0bff2c971786e01b54b5a35d846aaf0247fb114d564f2018737ef"
+ },
+ "rss_bytes": 2658123776,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 12.372804333,
+ "source": "292d6e1a6b9e15410e4dca15caa93557292f05ef0b77cfc2c7c6ed21232db40e",
+ "start": "2026-12-27T23:38:34+00:00",
+ "stop": "2026-12-27T23:38:47+00:00",
+ "uses": {
+  "AxisBridge": "7cc5528498367c7dc438f14c9a5719f50daa664b7dfe6b28f35cb2d0d5a15018",
+  "EdenCommon": "d6bf04bf03d77dd93a89d7d75a6601fc5ad6d918117c7e1709239b7899a3c6a7"
+ }
+}

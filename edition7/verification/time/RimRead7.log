@@ -1,0 +1,5 @@
+V7TimeRead.exact_reading :
+  V7TimeRead.claim (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709083731903178) (244709083731903178 / 10 ^ 17)
+    (10 ^ 14 / 40169171120966) IndependentAxis.line IndependentAxis.passage V7TimeRead.axial V7TimeRead.anyHeight
+    fun δ => 1 - δ
+'V7TimeRead.exact_reading' depends on axioms: [propext, Classical.choice, Quot.sound]

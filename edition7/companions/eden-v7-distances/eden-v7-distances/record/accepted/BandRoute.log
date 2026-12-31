@@ -1,0 +1,4 @@
+'EdenBands.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenBands.invoice_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenBands.mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenBands.estimated' depends on axioms: [propext, Classical.choice, Quot.sound]

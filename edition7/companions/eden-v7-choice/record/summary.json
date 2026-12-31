@@ -1,0 +1,18 @@
+{
+ "declarations": 1208,
+ "edge_tags": {
+  "B": 2979,
+  "S": 26,
+  "T": 381,
+  "V": 3296
+ },
+ "kinds": {
+  "ctor": 13,
+  "def": 225,
+  "inductive": 9,
+  "rec": 3,
+  "thm": 958
+ },
+ "modules": 57,
+ "roots": 2
+}

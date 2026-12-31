@@ -1,0 +1,188 @@
+{
+  "accepted": 18,
+  "rejected": 66,
+  "distances": [
+    {
+      "index": 1000,
+      "previous": [
+        242,
+        733
+      ],
+      "current": [
+        263,
+        690
+      ],
+      "left_gain": 21,
+      "right_gain": 43,
+      "width_reduction": 64,
+      "width_fraction_saved": "64/491"
+    },
+    {
+      "index": 10000,
+      "previous": [
+        3440,
+        5085
+      ],
+      "current": [
+        3545,
+        4933
+      ],
+      "left_gain": 105,
+      "right_gain": 152,
+      "width_reduction": 257,
+      "width_fraction_saved": "257/1645"
+    },
+    {
+      "index": 100000,
+      "previous": [
+        38190,
+        44133
+      ],
+      "current": [
+        38611,
+        43573
+      ],
+      "left_gain": 421,
+      "right_gain": 560,
+      "width_reduction": 981,
+      "width_fraction_saved": "327/1981"
+    },
+    {
+      "index": 1000000,
+      "previous": [
+        395000,
+        419544
+      ],
+      "current": [
+        396579,
+        417489
+      ],
+      "left_gain": 1579,
+      "right_gain": 2055,
+      "width_reduction": 3634,
+      "width_fraction_saved": "1817/12272"
+    },
+    {
+      "index": 10000000,
+      "previous": [
+        3994484,
+        4122894
+      ],
+      "current": [
+        4000188,
+        4115452
+      ],
+      "left_gain": 5704,
+      "right_gain": 7442,
+      "width_reduction": 13146,
+      "width_fraction_saved": "6573/64205"
+    },
+    {
+      "index": 100000000,
+      "previous": [
+        40094422,
+        40986168
+      ],
+      "current": [
+        40114550,
+        40959676
+      ],
+      "left_gain": 20128,
+      "right_gain": 26492,
+      "width_reduction": 46620,
+      "width_fraction_saved": "23310/445873"
+    }
+  ],
+  "fronts": [
+    {
+      "index": 1000,
+      "previous": [
+        1490,
+        3267
+      ],
+      "current": [
+        1594,
+        3126
+      ],
+      "left_gain": 104,
+      "right_gain": 141,
+      "width_reduction": 245,
+      "width_fraction_saved": "245/1777"
+    },
+    {
+      "index": 10000,
+      "previous": [
+        20912,
+        27362
+      ],
+      "current": [
+        21440,
+        26857
+      ],
+      "left_gain": 528,
+      "right_gain": 505,
+      "width_reduction": 1033,
+      "width_fraction_saved": "1033/6450"
+    },
+    {
+      "index": 100000,
+      "previous": [
+        232294,
+        257075
+      ],
+      "current": [
+        234452,
+        255239
+      ],
+      "left_gain": 2158,
+      "right_gain": 1836,
+      "width_reduction": 3994,
+      "width_fraction_saved": "3994/24781"
+    },
+    {
+      "index": 1000000,
+      "previous": [
+        2404860,
+        2516544
+      ],
+      "current": [
+        2413028,
+        2509916
+      ],
+      "left_gain": 8168,
+      "right_gain": 6628,
+      "width_reduction": 14796,
+      "width_fraction_saved": "1233/9307"
+    },
+    {
+      "index": 10000000,
+      "previous": [
+        24329038,
+        24984901
+      ],
+      "current": [
+        24358762,
+        24961367
+      ],
+      "left_gain": 29724,
+      "right_gain": 23534,
+      "width_reduction": 53258,
+      "width_fraction_saved": "53258/655863"
+    },
+    {
+      "index": 100000000,
+      "previous": [
+        244236126,
+        249246645
+      ],
+      "current": [
+        244341664,
+        249164393
+      ],
+      "left_gain": 105538,
+      "right_gain": 82252,
+      "width_reduction": 187790,
+      "width_fraction_saved": "187790/5010519"
+    }
+  ]
+}

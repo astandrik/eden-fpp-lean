@@ -1,0 +1,4 @@
+'V7Front.Test.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.Test.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.Test.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.Test.no_monotonicity' depends on axioms: [propext, Classical.choice, Quot.sound]

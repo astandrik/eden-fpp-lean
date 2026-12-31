@@ -1,0 +1,82 @@
+{
+ "answers": [
+  [
+   "EdenPolicy.rounding_step",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenPolicy.counterexample",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenPolicy.policy_sandwich",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenPolicy.telescope",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenPolicy.effective_budget",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenPolicy.average_squeeze",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenPolicy.limit_between",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 3.7935600000000003,
+ "elapsed_ns": 5126789125,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "886bca3b04197d3af39f15da0f30bed53ceae315630bc0a3494602700f19c59f",
+ "name": "Policy",
+ "outputs": {
+  "Policy.olean": "fb86eab7be2eedc51cbeafaf5427d1b9b5a9a56b236360b980b2472db639bc54"
+ },
+ "rss_bytes": 2396258304,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 5.126789125,
+ "source": "f1e136a4b20b3231f98f36657471c7d26d4cb62b5bb0d57524086b0c8ea5c245",
+ "start": "2026-12-28T08:25:23+00:00",
+ "stop": "2026-12-28T08:25:28+00:00",
+ "uses": {}
+}

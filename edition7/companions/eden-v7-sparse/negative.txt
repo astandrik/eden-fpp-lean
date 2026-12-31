@@ -1,0 +1,12 @@
+import Currents
+open CurrentFamily
+example (x : Change) (h : tests x) (hs : used x ≤ 5) :
+    gain x < 53362391268 :=
+  sparse x h hs
+example (x : Change) (h : tests x) (hs : used x ≤ 4) :
+    gain x < 53362391267 :=
+  sparse x h hs
+example (x : Change) (h : tests x) (u : x.x9 = 0) (v : x.x10 = 0)
+    (y : x.x11 = 0) (z : x.x12 = 0) :
+    gain x < 50354810892 :=
+  scalar x h u v y z

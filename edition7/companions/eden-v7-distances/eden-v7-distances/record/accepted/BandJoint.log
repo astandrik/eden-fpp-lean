@@ -1,0 +1,3 @@
+'EdenBands.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenBands.marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenBands.mean' depends on axioms: [propext, Classical.choice, Quot.sound]

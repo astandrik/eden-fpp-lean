@@ -1,0 +1,6 @@
+Scheduled7.forty_one {m u : ℝ} (hp : 0 < m) (lo : m ≤ EdenAxis.mu) (hi : EdenAxis.mu ≤ u) (s : Finset ℕ)
+  (hs : ∀ n ∈ s, 0 < n) (lim : s.card ≤ 41) : simultaneous s m u
+Scheduled7.without_inputs (s : Finset ℕ) (hs : ∀ n ∈ s, 0 < n) (lim : s.card ≤ 41) : simultaneous s (log 2 / 20) 1
+'Scheduled7.refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.forty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.without_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]

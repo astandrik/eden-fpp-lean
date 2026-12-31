@@ -1,0 +1,28 @@
+{
+ "answers": [],
+ "cpu": 7.0303260000000005,
+ "elapsed_ns": 16379375042,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "FiniteComparison",
+ "outputs": {
+  "FiniteComparison.olean": "a66401583e1b351ce661b37741f3e3403c533b08c178655600ce48b66134df67"
+ },
+ "rss_bytes": 2821586944,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 16.379375042,
+ "source": "6fc3c68be99f5c6d19aebb02aaa14f53685192a93eebab6890a12e2bab2c69c3",
+ "start": "2026-12-28T00:00:56+00:00",
+ "stop": "2026-12-28T00:01:13+00:00",
+ "uses": {
+  "FiniteBridge": "b8d466fa6b7ccab30a79d53ee1e2794090194c0adca70457d1c38b23d46d57b3",
+  "WindowPotential": "7c8786afb88ad321219ecd468e3c2b765f13394a6bd47da4717ddfc03ce990ac"
+ }
+}

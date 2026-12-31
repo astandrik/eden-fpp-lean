@@ -1,0 +1,11 @@
+import Limits
+open TrialFour
+example (j : Nat) (x y z t : Int) (a : allowed j) (h : feasible j x y z t) :
+    gain j x y z t ≤ 50223535813 :=
+  TrialFour.limit j x y z t a h
+example (x y z : Int) (h : TrialThree.feasible x y z) :
+    x + 2*y + 4*z ≤ 42490472686 :=
+  TrialThree.upper x y z h
+example (k : Int) :
+    10^7 * 10^17 ≤ 4086485 * (244709030338783178 + k) ↔ 53384759181 ≤ k :=
+  CurrentTests.required k

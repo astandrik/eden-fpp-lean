@@ -1,0 +1,4 @@
+EdenShared.L1 : Tendsto (fun n => ∫ (w : EdenCommon.Field), |T n w / ↑n - EdenAxis.mu| ∂P) atTop (𝓝 0)
+'EdenShared.rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenShared.mean_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenShared.L1' depends on axioms: [propext, Classical.choice, Quot.sound]

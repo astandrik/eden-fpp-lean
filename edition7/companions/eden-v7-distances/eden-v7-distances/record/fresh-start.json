@@ -1,0 +1,22 @@
+{
+ "binding": {
+  "audit": {
+   "kernel": true,
+   "root": "DistanceTheorem",
+   "source": "5581d92c33512ae552b85171584a3b9c5041d76fbafda3f5ed9c2c710bfbb0f1"
+  },
+  "files": 119,
+  "modules": 103,
+  "objects": "e4ccbb5d5c1871c13741ddaea7b18083a1ee304f3f0463de538865892be49e70",
+  "plan": "5581d92c33512ae552b85171584a3b9c5041d76fbafda3f5ed9c2c710bfbb0f1",
+  "records": "455e03b6569548c27cc85312b7171d619cdd42dc103a5eb4384301e2c7035381",
+  "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba"
+ },
+ "command": [
+  "leanchecker",
+  "-v",
+  "--fresh",
+  "DistanceTheorem"
+ ],
+ "when": "2026-12-27T20:05:43+00:00"
+}

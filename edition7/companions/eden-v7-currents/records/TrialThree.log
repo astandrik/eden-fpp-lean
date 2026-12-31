@@ -1,0 +1,10 @@
+TrialThree.maximum :
+  (∃ x y z, TrialThree.feasible x y z ∧ x + 2 * y + 4 * z = 42490472687) ∧
+    ∀ (x y z : Int), TrialThree.feasible x y z → x + 2 * y + 4 * z ≤ 42490472687
+TrialThree.barrier (x y z : Int) (h : TrialThree.feasible x y z) :
+  4086485 * (244709030338783178 + (x + 2 * y + 4 * z)) < 10 ^ 7 * 10 ^ 17
+'TrialThree.dual_identity' depends on axioms: [propext, Quot.sound]
+'TrialThree.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialThree.attains' does not depend on any axioms
+'TrialThree.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialThree.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

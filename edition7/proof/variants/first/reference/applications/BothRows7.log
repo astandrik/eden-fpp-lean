@@ -1,0 +1,19 @@
+V7Front.both_tables (lo : V7Anytime.lowerRate ≤ EdenAxis.mu) (hi : EdenAxis.mu ≤ V7Anytime.upperRate) :
+  ∃ E,
+    MeasurableSet E ∧
+      1 - 1 / 10 ^ 5 ≤ IndependentAxis.law.real E ∧
+        ∀ w ∈ E,
+          V7Front.Twelve w ∧
+            V7Front.band V7Anytime.low V7Anytime.high w ∧
+              V7Front.Grid w ∧
+                V7Front.band (V7Formula.A V7Anytime.lowerRate V7Anytime.δ) (V7Formula.B V7Anytime.upperRate V7Anytime.δ)
+                    w ∧
+                  ∀ (t : ℝ),
+                    0 ≤ t →
+                      V7Front.cutoff (V7Formula.B V7Anytime.upperRate V7Anytime.δ) t ≤
+                          V7Front.extent (V7Front.axis w) t ∧
+                        V7Front.extent (V7Front.axis w) t ≤ V7Front.extent (V7Front.front w) t ∧
+                          V7Front.extent (V7Front.front w) t ≤
+                            V7Front.cutoff (V7Formula.A V7Anytime.lowerRate V7Anytime.δ) t
+'V7Front.twelve_of_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.both_tables' depends on axioms: [propext, Classical.choice, Quot.sound]

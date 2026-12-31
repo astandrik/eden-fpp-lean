@@ -1,0 +1,25 @@
+{
+ "answers": [],
+ "cpu": 60.357377,
+ "elapsed_ns": 93198963958,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "AxialSource",
+ "outputs": {
+  "AxialSource.olean": "c949e4b8854708598487da34eb757207f4ce059b60f8c2a760f6662d4d504175"
+ },
+ "rss_bytes": 2640003072,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 93.198963958,
+ "source": "aedd3ff585c766a5e60fb76b0c9b268b5fa1806204552da2aeefdb8874c859cd",
+ "start": "2026-12-27T23:25:05+00:00",
+ "stop": "2026-12-27T23:26:38+00:00",
+ "uses": {}
+}

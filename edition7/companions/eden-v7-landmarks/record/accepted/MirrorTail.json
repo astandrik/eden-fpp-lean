@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 8.745279,
+ "elapsed_ns": 29599981166,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "MirrorTail",
+ "outputs": {
+  "MirrorTail.olean": "13643fa2f9b64cb69e4f705b93a6d208caf7a34f49dcb645397a1334e78ad7d7"
+ },
+ "rss_bytes": 2315173888,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 29.599981166,
+ "source": "4e5d34f8809f6cf2a7abfb6864f3f8089fb27bceb4877eaafc11210847442489",
+ "start": "2026-12-28T08:19:36+00:00",
+ "stop": "2026-12-28T08:20:06+00:00",
+ "uses": {
+  "MirrorDefs": "e0d6af6f345bd66a6ccee36e4adb2bba4f926de5d0fcad4aa38ba6253c36814c"
+ }
+}

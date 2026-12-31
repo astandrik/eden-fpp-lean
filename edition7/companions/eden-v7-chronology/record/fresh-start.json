@@ -1,0 +1,22 @@
+{
+ "binding": {
+  "audit": {
+   "kernel": true,
+   "root": "Chronology7",
+   "source": "810bedcc7fffcc4c5b451ad8d7b548b827e8b261a3d5aef07fa1f8da720d6026"
+  },
+  "files": 133,
+  "modules": 117,
+  "objects": "102387b1dea9fdb4f1f6029cde0dc00dc8d1b2a2d57f077f596e3a4ec8641b1e",
+  "plan": "810bedcc7fffcc4c5b451ad8d7b548b827e8b261a3d5aef07fa1f8da720d6026",
+  "records": "c44454b49f839c4a61187556435febbf51297e03dd31d8f38c60ff942b82a6c8",
+  "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7"
+ },
+ "command": [
+  "leanchecker",
+  "-v",
+  "--fresh",
+  "Chronology7"
+ ],
+ "when": "2026-12-28T00:14:05+00:00"
+}

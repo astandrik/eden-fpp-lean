@@ -1,0 +1,33 @@
+{
+ "attempt": "fresh-jcg6lje4",
+ "binding": {
+  "audit": {
+   "kernel": true,
+   "root": "DistanceTheorem",
+   "source": "5581d92c33512ae552b85171584a3b9c5041d76fbafda3f5ed9c2c710bfbb0f1"
+  },
+  "files": 119,
+  "modules": 103,
+  "objects": "e4ccbb5d5c1871c13741ddaea7b18083a1ee304f3f0463de538865892be49e70",
+  "plan": "5581d92c33512ae552b85171584a3b9c5041d76fbafda3f5ed9c2c710bfbb0f1",
+  "records": "455e03b6569548c27cc85312b7171d619cdd42dc103a5eb4384301e2c7035381",
+  "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba"
+ },
+ "command": [
+  "leanchecker",
+  "-v",
+  "--fresh",
+  "DistanceTheorem"
+ ],
+ "started": "65c7a2e45695816415e23b5a20b5c41eee4c9ce96ea747c44979db521ca06755",
+ "stats": {
+  "cpu": 541.588396,
+  "elapsed_ns": 2972248539708,
+  "exit": 0,
+  "log": "1ecb832d80da949138e8bd4d715e9c200d71473f084ce6cdf917ac18e74f056c",
+  "rss_bytes": 2642247680,
+  "seconds": 2972.248539708,
+  "start": "2026-12-27T20:05:43+00:00",
+  "stop": "2026-12-27T20:55:16+00:00"
+ }
+}

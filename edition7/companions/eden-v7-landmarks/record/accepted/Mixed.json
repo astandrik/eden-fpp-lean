@@ -1,0 +1,25 @@
+{
+ "answers": [],
+ "cpu": 4.158268,
+ "elapsed_ns": 5519446500,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "Mixed",
+ "outputs": {
+  "Mixed.olean": "c5c31c02c0168a8f224fa2299211bc74429ecbe6c88fdfdfc79c4c453ce5322a"
+ },
+ "rss_bytes": 2560884736,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 5.5194465,
+ "source": "74dc477b31849f16e75c1ebf23c9c50eb6390fe0d82d5ef24da8d7090176e97d",
+ "start": "2026-12-28T08:16:07+00:00",
+ "stop": "2026-12-28T08:16:13+00:00",
+ "uses": {}
+}

@@ -1,0 +1,25 @@
+{
+ "adverse": 41,
+ "binding": "d715798859f0c88482c8c3750f251de5aa5a37210f4dc2d18a37c74bb58e2eb9",
+ "diagnostics": {
+  "Altered7.log": "31220c5751fa5329a1deb882ee339bfe3088c8fc1bd838f3b114fe34fa46f9bb",
+  "Assert7-kernel.log": "00146eb7ffedaa2fc6a29769b9174f5da6223a8a93296f27553f693d0ce787f9",
+  "Assert7.log": "3544b0247bd95bb45d6b50e65ad3682865c9bc1a0165c59cc8a6cf410fb37991",
+  "EdgeWitness-kernel.log": "1b3e95b62cf889a778ad4391a915779d7b88a5e5b6a4adc4b8971de5dca804cb",
+  "EdgeWitness.log": "1895e204e5b9ff5c0ac5969ffd3cb64ffc4658ae8108727022cb8a489a5583d3",
+  "Expected7.log": "99754e964368fb0314cad7d749153cabb2cfbc8cab08aaf064a2c48acfd9e44f",
+  "ExprAudit.log": "6133e5eea1d8eb9b1b1d0225cbd6a8448b1dea8a97cab76dcb85180bb00fed9e",
+  "Fixture7.log": "600d586e9167878be7340e67c71ef7d53a081a29b2dd85e78faa387c82d70467",
+  "Meaning-kernel.log": "39bcc69e8738c0d005a6569f625dbb3f06dee168f66b966e37b2f5034bdd7fa4",
+  "Meaning.log": "d875baa281ea809cc3e1358c94b5225672364a4d3e7a98ce973e8e594dcdadd0",
+  "Owners.log": "5276f6fd8ed3ad6323dc3d41f8b3ea1198323537eed83f7475e66e1d5cf0976f",
+  "Trace7.log": "f827e42b9803fc70c1706fea8f4024da45b86ca72e3eea18e4fab47ce5e4f5bd"
+ },
+ "exact_types": 14,
+ "objects_match_reference": true,
+ "owners": "e25dec1cb5ca2e6f13708f337c13ff62f7c6bec3f938b92a6cbd7b2b4466d9f7",
+ "roots": 76,
+ "same_trace_bytes": true,
+ "swaps": 820,
+ "trace": "5a1e9d746cba481ba069078d9def74fa7126a5fd6daa104a3675911a1fc33ea5"
+}

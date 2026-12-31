@@ -1,0 +1,7 @@
+V7Hole.persists {S : Set IndependentAxis.Field} (hs : MeasurableSet S)
+  (hp : 1 - 1 / 10 ^ 5 ≤ IndependentAxis.law.real S) :
+  ∃ w ∈ S, IndependentAxis.passage 2 w ≤ 1 ∧ 1 < IndependentAxis.passage 1 w
+'V7Hole.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Hole.sizeable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Hole.positive_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Hole.persists' depends on axioms: [propext, Classical.choice, Quot.sound]

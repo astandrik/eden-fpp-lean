@@ -1,0 +1,3 @@
+EdenRect.correct (L : ℕ) : ↑(EdenRect.compute L) = EdenRect.U L
+'EdenRect.mean_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRect.correct' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,42 @@
+{
+ "answers": [
+  [
+   "V7Anytime.measurable_selected",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Anytime.data_dependent",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.892435,
+ "elapsed_ns": 8003486291,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e8fe273ef8450a9119c0c31d2c2368be943c46c414a770c3b85df3b1928b593b",
+ "name": "Adaptive7",
+ "outputs": {
+  "Adaptive7.olean": "9bfa2e63e426b2057be27802ea44660c762e33212c647b438df32384c4700b5b"
+ },
+ "rss_bytes": 3028729856,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 8.003486291,
+ "source": "f204f8141502a2ae1c00cd37577b53f3926ee49fbc2e805ad23956cc5041aedf",
+ "start": "2026-12-28T00:11:55+00:00",
+ "stop": "2026-12-28T00:12:03+00:00",
+ "uses": {
+  "Anytime7": "211e888807b4588a4a92e8eb47e35deecd6dc68413b086f32e16cb048d6a5699"
+ }
+}

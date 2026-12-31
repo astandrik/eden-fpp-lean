@@ -1,0 +1,6 @@
+V7Gains.better_than_1423 : 8033819340853 / 20000000000000 < EdenAxis.mu
+'V7Gains.later_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Gains.better_than_1423' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Gains.earlier_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Gains.upper_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Gains.width' depends on axioms: [propext, Classical.choice, Quot.sound]

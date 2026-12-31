@@ -1,0 +1,38 @@
+{
+ "ArticleRim7": {
+  "cpu_seconds": 56033.061675000004,
+  "finished_utc": "2026-12-30T22:53:11+00:00",
+  "monotonic_seconds": 62077.246413833,
+  "pauses": [
+   {
+    "attempt_start_sha256": "c47aab30a6cb0013af4f23cab11a387bdd79d3356cdf15250028736aa10d9013",
+    "continued_utc": "2026-12-30T12:08:55.657354+00:00",
+    "stopped_utc": "2026-12-30T11:08:19.657727+00:00",
+    "utc_seconds": 3635.999627
+   }
+  ],
+  "peak_rss_bytes": 7755382784,
+  "replay_sha256": "05bdddb5d5ca844aed1850e1d19bddd1e54f0bc8ee364ce1770399063100829d",
+  "started_utc": "2026-12-30T05:38:34+00:00",
+  "utc_paused_seconds": 3635.999627,
+  "utc_span_seconds": 62077.0
+ },
+ "UpperRim7": {
+  "cpu_seconds": 16257.580397,
+  "finished_utc": "2026-12-28T20:18:55+00:00",
+  "monotonic_seconds": 18752.952344666,
+  "pauses": [
+   {
+    "attempt_start_sha256": "bbe94659e1e0cf27aecee25de4b2005136911f729e0df6215bf5af1ea9bba0e7",
+    "continued_utc": "2026-12-28T17:14:16.812+00:00",
+    "stopped_utc": "2026-12-28T15:53:46.173+00:00",
+    "utc_seconds": 4830.639
+   }
+  ],
+  "peak_rss_bytes": 4365860864,
+  "replay_sha256": "1b9d00ec7cd62a100408281db07a59adb80a26ab5daa351e098fa418a0748cb4",
+  "started_utc": "2026-12-28T14:08:33+00:00",
+  "utc_paused_seconds": 4830.639,
+  "utc_span_seconds": 22222.0
+ }
+}

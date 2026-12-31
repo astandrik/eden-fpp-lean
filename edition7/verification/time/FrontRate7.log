@@ -1,0 +1,16 @@
+V7Front.spatial :
+  ∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+    (∀ (t : ℝ),
+        0 ≤ t →
+          BddAbove (V7Front.axis w t) ∧
+            BddAbove (V7Front.front w t) ∧
+              V7Front.extent (V7Front.axis w) t ∈ V7Front.axis w t ∧
+                V7Front.extent (V7Front.front w) t ∈ V7Front.front w t ∧
+                  V7Front.extent (V7Front.axis w) t ≤ V7Front.extent (V7Front.front w) t) ∧
+      Filter.Tendsto (fun t => ↑(V7Front.extent (V7Front.axis w) t) / t) Filter.atTop (nhds (1 / EdenAxis.mu)) ∧
+        Filter.Tendsto (fun t => ↑(V7Front.extent (V7Front.front w) t) / t) Filter.atTop (nhds (1 / EdenAxis.mu))
+'V7Front.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.spatial' depends on axioms: [propext, Classical.choice, Quot.sound]

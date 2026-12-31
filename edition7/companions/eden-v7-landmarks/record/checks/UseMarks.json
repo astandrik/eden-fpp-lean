@@ -1,0 +1,12 @@
+{
+ "cpu": 13.341358,
+ "elapsed_ns": 36711539125,
+ "exit": 0,
+ "log": "45b4073408c0c629c0ac9bec02d05bcdb63e244f249ca1efaa5d2b3da35c2bc0",
+ "object": "aafd73d2f2b27634e0d457c41a41de41c9ebd1af24e001dac0d50f4afaccfde3",
+ "rss_bytes": 5484494848,
+ "seconds": 36.711539125,
+ "source": "75e7eabf433d336e531f2da7e0ce1cabcdd7313324c85d4b054fe9db1caba51f",
+ "start": "2026-12-28T08:42:35+00:00",
+ "stop": "2026-12-28T08:43:12+00:00"
+}

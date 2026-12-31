@@ -1,0 +1,91 @@
+{
+ "assertions": 9959,
+ "clean": {
+  "axioms": 9959,
+  "binding": {
+   "files": 6459,
+   "modules": 6443,
+   "objects": "27c90431b339944de94ba985bd7710f98b8f0ce69485a92e6ce100fa516c6ee3",
+   "plan": "2c2d33dcdda865ea803f4e766ae66a6f72c9577a996e150ca19e437f69ca01cd",
+   "records": "20908c32654840daf934af62fafd6e5a0da375f1850bd790e9fd945ef1c056aa",
+   "runtime": "fb6b547d68f1995f79ffc16d36e0eeaffb112056c10a8fb1201491429927e23a"
+  },
+  "cpu": 76054.17133499999,
+  "largest_rss_bytes": 5869830144,
+  "module_metadata": "e1ae4b06a9f1bf119028a1b5c28f8bc840e8a5c233cbf0ce42ce19de25e9aaa3",
+  "objects": "38e744595faf4442b1f4ebea517198534034a28ba8c2b1a52d4f5a48f771a466",
+  "sum_job_seconds": 84669.36198753893
+ },
+ "created": "2026-12-28T19:57:29+00:00",
+ "driver": "ac879157355537464e42d5c46c0a399e620ba49cc071c248d3bc5609b05a7a94",
+ "empty_start": "dba2d9e6e06e4bbf580529b1dfad1be5b3952f8f42884437b582b0bf27085403",
+ "input": "2c2d33dcdda865ea803f4e766ae66a6f72c9577a996e150ca19e437f69ca01cd",
+ "mode": "compositional",
+ "modules": 6443,
+ "object_files": 6459,
+ "objects": "38e744595faf4442b1f4ebea517198534034a28ba8c2b1a52d4f5a48f771a466",
+ "recipe": "ccb23c34c00e54ad3446fe9773802f133f3edd2a33232506b1aa4e0cce1746e9",
+ "records": "e1ae4b06a9f1bf119028a1b5c28f8bc840e8a5c233cbf0ce42ce19de25e9aaa3",
+ "replay": {
+  "covered": 6443,
+  "cpu": 89745.62415500007,
+  "fresh": 137,
+  "largest_rss_bytes": 6637338624,
+  "relative": 621,
+  "sum_job_seconds": 114757.91651208271
+ },
+ "sources": {
+  "core": 596,
+  "final": 3,
+  "grid": 1122,
+  "lower": 796,
+  "stamps": 762,
+  "supplement": 2086,
+  "upper": 1078
+ },
+ "trace": {
+  "analysis": {
+   "body_deps": 1199062,
+   "body_modules": 6382,
+   "controls_outside": [
+    "Q7Controls",
+    "Q7TriControls",
+    "U7Controls",
+    "X7SignControls"
+   ],
+   "standalone_dependencies": 1181
+  },
+  "declarations": 1199373,
+  "edge_tags": {
+   "B": 1903953,
+   "S": 172,
+   "T": 857757,
+   "V": 8163331
+  },
+  "kinds": {
+   "ctor": 86,
+   "def": 782806,
+   "inductive": 69,
+   "nat": 639,
+   "rec": 15,
+   "thm": 415758
+  },
+  "lower": {
+   "entries": 21539040,
+   "lag": 55,
+   "matrices": 254,
+   "rectangles": 257,
+   "sectors": 17
+  },
+  "modules": 6393,
+  "roots": 69,
+  "type_only_mutations_rejected": 15,
+  "upper": {
+   "classes": 483,
+   "products": 495,
+   "projections": 528,
+   "triples": 2486
+  }
+ },
+ "unique_reports": 9949
+}

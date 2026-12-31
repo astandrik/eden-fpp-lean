@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; img-src data:">
+<title>Время и положение фронта · Eden FPP</title>
+<style>
+:root{color-scheme:light;--ink:#102f3b;--muted:#46616a;--sea:#006a60;--light:#edf7f2;--paper:#f6f5f0;--line:#cfddda;--warm:#906428;--sun:#ffd485}
+*{box-sizing:border-box}body{margin:0;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+button,input,select,textarea{font:inherit;font-variant-numeric:tabular-nums;color:inherit}
+button,select{cursor:pointer}a{color:var(--sea)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d17b1d;outline-offset:3px}
+button{border:1px solid var(--line);border-radius:7px;background:white;padding:7px 13px}
+button:hover{border-color:var(--sea);color:var(--sea);background:#f2faf7}
+button.main,button[aria-pressed="true"]{color:white;border-color:var(--sea);background:var(--sea)}
+button.main:hover{background:#004d48}
+header{background:#10313d; color:white;padding:26px 0 34px}
+.wrap{max-width:1152px;margin:0 auto;padding:0 24px}
+.eyebrow,.over{font-size:12px;text-transform:uppercase;letter-spacing:.125em;font-weight:700}
+.eyebrow{color:#abd8ce;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.eyebrow button{letter-spacing:normal;font-size:14px;padding:5px 12px;color:white;background:#1a404c;border-color:#647d85}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.018em}
+h1{font-size:clamp(31px,4.45vw,49px);line-height:1.12;margin:15px 0 9px}
+header p{color:#d6e8ec;max-width:760px}
+.intro{display:grid;grid-template-columns:1fr auto;gap:38px;align-items:end}
+.risk{min-width:205px;border-left:1px solid #536d75;padding-left:28px;margin-bottom:1px}
+.risk b{display:block;color:var(--sun);font-size:33px;font-weight:650;line-height:1.3}.risk small{font-size:14px;color:#c6dddf}
+main.wrap{padding-top:24px;padding-bottom:48px}
+.panel{min-width:0;padding:22px 25px;border:1px solid var(--line);border-radius:13px;background:#fff}
+.layout{display:grid;grid-template-columns:minmax(280px,340px) minmax(0,1fr);gap:20px;align-items:stretch}
+.switch{display:grid;grid-template-columns:1fr 1fr;background:#eef4f2;padding:4px;border-radius:10px}
+.switch button{font-weight:600;border-color:transparent;background:transparent;font-size:15px;padding:8px 4px}
+.switch button[aria-pressed=true]{background:var(--sea)}
+label{display:block;font-weight:620;margin-top:18px;margin-bottom:6px}
+form{display:flex;gap:8px}input{min-width:0;border:1px solid #a8c1c3;border-radius:7px;width:100%;padding:8px 12px;font-size:19px;font-weight:570}
+.main{font-size:15px;font-weight:620}
+#presets{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:11px 0 14px}
+#presets button{padding:6px 2px;font-size:14px}
+#presets button[aria-current=true]{background:#eef8f5;border-color:#158074;font-weight:650;color:var(--sea)}
+small,.small{display:block;color:var(--muted);font-size:14px}
+#message{font-size:14px;font-weight:600;color:#a33019;margin-top:8px}
+#message:empty{display:none}
+#quota{padding-top:14px;border-top:1px solid #e1e9e7;margin-top:16px}
+#quota strong{color:var(--sea);font-size:16px;display:block;margin-bottom:4px}
+#result{border-top:4px solid var(--sea);padding-top:20px}
+.over{color:var(--sea);letter-spacing:.055em;overflow-wrap:anywhere}#rates{overflow-wrap:anywhere}
+.value{font-family:Georgia,"Times New Roman",serif;display:flex;align-items:baseline;flex-wrap:wrap;justify-content:center;gap:10px;font-size:clamp(26px,3.1vw,39px);font-weight:bold;line-height:1.3;text-align:center;padding:21px 3px 23px;overflow-wrap:anywhere}
+.value i{font-weight:400;color:var(--sea);font-size:.83em;white-space:nowrap}
+.value span{min-width:0;max-width:100%}.value.long{font-size:23px;display:grid;justify-items:center;line-height:1.14}
+#meaning{font-size:15px;color:var(--muted);padding-bottom:14px}
+#bars{padding-top:11px;border-top:1px solid var(--line);display:grid;gap:14px}
+.line{display:flex;align-items:baseline;justify-content:space-between;gap:5px 15px;flex-wrap:wrap;margin-bottom:6px}
+.line span{font-size:14px;font-weight:540}.line strong{font-weight:640;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.bar{height:10px;border-radius:5px;background:#edf2f1;overflow:hidden;position:relative}
+.bar>div{height:100%;border-radius:5px;margin:0;min-width:2px}
+#base {background:#7c94a0}#narrow{background:var(--sea)}
+#saved{color:var(--sea);background:var(--light);padding:9px 12px;margin-top:16px;border-radius:7px;font-weight:610;font-size:15px;overflow-wrap:anywhere}
+h2{font-size:26px;line-height:1.15;margin-bottom:10px}h3{font-size:16px;line-height:1.34;margin-bottom:7px}
+.ticks{display:flex;gap:3px;margin:8px 0 12px}.ticks span{flex:1;height:7px;background:#dce7e7;border-radius:2px}
+.ticks .taken{background:#208073}.ticks .new{background:#cc8439}
+.buttons button{font-size:14px}
+summary{cursor:pointer;font-weight:620;color:var(--sea)}
+details{margin-top:16px;padding:14px 20px;border-radius:10px;border:1px solid var(--line);background:#fff}
+details p{font-size:15px;margin-top:8px;max-width:94ch}
+#proof{overflow-wrap:anywhere}pre{padding:14px;background:#f0f5f4;overflow:auto;max-height:430px;font-size:13px;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere}
+.buttons{margin:12px 0 4px;display:flex;gap:9px;flex-wrap:wrap}
+.readings{margin-top:20px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(250px,1fr);gap:20px;align-items:start}
+.tableWrap{min-width:0;margin:0 -6px}table{border-collapse:collapse;width:100%;line-height:1.3;font-size:15px}
+th{text-align:right;font-size:13px;color:var(--muted);font-weight:600;vertical-align:bottom;padding:7px;line-height:1.3}
+td{text-align:right;border-top:1px solid #dfe7e6;padding:11px 7px}
+th:first-child,td:first-child{text-align:left}td button{font-weight:650;border:0;padding:0;color:var(--sea);background:transparent}
+tr.chosen td{background:#eaf6f1}tr.chosen td:first-child{box-shadow:inset 3px 0 0 var(--sea);padding-left:9px}
+td .pair{display:block;white-space:nowrap}
+.instruction p+p{margin-top:12px}.instruction{font-size:15px}.instruction b{color:var(--sea)}
+footer{font-size:13px;line-height:1.55;color:var(--muted);margin-top:20px;overflow-wrap:anywhere}
+#status{padding-top:12px;font-size:13px}code{font-size:.94em;color:var(--ink)}.thin{font-weight:400}#proven{margin-top:11px}
+@media(max-width:890px){.layout{grid-template-columns:minmax(260px,32%) minmax(0,1fr);gap:12px}.readings{grid-template-columns:1fr}.panel{padding:17px 18px}.wrap{padding:0 16px}.intro{gap:18px}.risk{min-width:161px;padding-left:16px}td{font-size:14px}.value{gap:7px;font-size:27px}.line strong{font-size:15px}}
+@media(max-width:720px){header{padding:16px 0 22px}.wrap{padding:0 12px}.layout,.intro{display:block}.intro{padding-top:0}.risk{display:flex;gap:8px;border:0;align-items:baseline;padding:0;margin-top:14px}.risk b{font-size:23px}.risk small{font-size:13px}.panel{padding:15px 14px}main.wrap{padding-top:12px}#result{margin-top:12px}#presets{display:flex;gap:6px;flex-wrap:wrap}#presets button{flex:1;min-width:34px}label{margin-top:13px}#quota{margin-top:9px;padding-top:10px}h2{font-size:23px}#meaning{font-size:14px}.value{padding:13px 0;font-size:clamp(19px,4.7vw,28px);gap:6px}.value.long{font-size:19px}.readings{gap:11px;margin-top:12px}td{padding:9px 4px;font-size:13px}th{padding:7px 4px;font-size:12px}td .pair{white-space:normal}td button{font-size:13px}.eyebrow{font-size:11px}.small,small{font-size:13px}.long span{overflow-wrap:anywhere}.tableWrap{margin:0 -5px}}
+@media(max-width:447px){.tableWrap td:nth-child(2),.tableWrap th:nth-child(2){display:none}td{font-size:13px}td .pair{display:flex;flex-wrap:wrap;gap:1px 5px;justify-content:end}.pair span{display:inline-block}.value{font-size:20px}.intro p{font-size:15px}h1{font-size:30px}.panel{padding:14px 12px}#saved{font-size:14px}}
+@media print{body{background:#fff}.eyebrow button,form,#presets,details,.switch{display:none}header{padding:8px;background:white;color:#143544}.risk b,.risk small,header p,.eyebrow{color:#143544}.panel{border-color:#ccd}#result{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow"><span>Eden FPP &nbsp; / &nbsp; v7 &nbsp; · &nbsp; ℤ²</span><button id="language" type="button">English</button></div>
+<div class="intro"><div><h1 id="title"></h1><p id="subtitle"></p></div>
+<div class="risk"><b id="confidence"></b><small id="prob"></small></div></div></div></header>
+<main class="wrap">
+<div class="layout">
+<section class="panel">
+<div class="switch"><button id="distance" type="button" aria-pressed="true"></button><button id="time" type="button" aria-pressed="false"></button></div>
+<label id="caption" for="number"></label>
+<form id="form"><input id="number" autocomplete="off" inputmode="decimal" maxlength="42" value="1000000" required><button class="main" type="submit" id="compute"></button></form>
+<div id="message" role="alert"></div><div id="presets"></div>
+<small id="range"></small>
+<div id="quota"><strong id="used"></strong><div id="ticks" class="ticks" aria-hidden="true"></div>
+<small id="limit"></small></div>
+</section>
+<section class="panel" id="result" aria-live="polite">
+<div class="over" id="at"></div>
+<div class="value" id="eq"><span id="lowResult"></span><i id="symbol"></i><span id="highResult"></span></div>
+<p id="meaning"></p>
+<div id="bars">
+<div><div class="line"><span id="original"></span><strong id="previous"></strong></div><div class="bar"><div id="base"></div></div></div>
+<div><div class="line"><span id="updated"></span><strong id="current"></strong></div><div class="bar"><div id="narrow"></div></div></div>
+</div>
+<div id="saved"></div>
+<small id="status"></small>
+</section>
+</div>
+<details id="certificate"><summary id="proofTitle"></summary>
+<p id="proof"></p><p id="rates"></p><p id="proofHint"></p>
+<div class="buttons"><button id="download" type="button"></button></div><pre id="raw"></pre>
+</details>
+<div class="readings">
+<section class="panel">
+<h2 id="tableTitle"></h2>
+<div class="tableWrap"><table><thead><tr><th id="index"></th><th id="usual"></th><th id="mark"></th><th id="reduction"></th></tr></thead>
+<tbody id="table"></tbody></table></div>
+<small id="proven"></small>
+</section>
+<section class="panel instruction">
+<h2 id="help"></h2>
+<p id="explain1"></p><p id="explain2"></p><p id="explain3"></p>
+</section>
+</div>
+<footer id="footer"></footer>
+</main>
+<script>/* Exact fractions for nonnegative observations. The page never uses floating-point
+   logarithms, exponentials or square roots in a certificate comparison. */
+const EdenMath = (() => {
+  "use strict";
+  function ensure(ok, why = 'Inconsistent integer witness') {
+    if (!ok) throw new RangeError(why);
+  }
+  function gcd(a,b) {
+    if (a < 0n) a = -a;
+    while (b) [a,b] = [b,a%b];
+    return a;
+  }
+  class Rational {
+    constructor(n, d = 1n) {
+      n=BigInt(n); d=BigInt(d);
+      ensure(d>0n);
+      const f=gcd(n,d);
+      this.n=n/f;
+      this.d=d/f;
+    }
+    plus(y) {return r(this.n*y.d+y.n*this.d,this.d*y.d);}
+    minus(y) {return r(this.n*y.d-y.n*this.d,this.d*y.d);}
+    times(y) {return r(this.n*y.n,this.d*y.d);}
+    over(y) {return r(this.n*y.d,this.d*y.n);}
+    square() {return r(this.n*this.n,this.d*this.d);}
+    le(y) {return this.n*y.d<=y.n*this.d;}
+    floor() {ensure(this.n>=0n);return this.n/this.d;}
+    ceil() {ensure(this.n>=0n);return (this.n+this.d-1n)/this.d;}
+    toString() {return this.n.toString()+(this.d===1n?'':'/'+this.d);}
+    toJSON() {return this.toString();}
+  }
+  const r = (n,d=1n) => new Rational(n,d);
+  const m=r(40169171120966n,10n**14n);
+  const u=r(10n**17n,244709069338783178n);
+  const C=r(6931471808n,10n**10n);
+  const Z=r(24n).times(C);
+  function read(value,kind) {
+    const t=String(value).trim().replace(/[\u00a0\u202f ]/g,'').replace(',','.');
+    ensure(t.length<=42 && /^(?:0|[1-9]\d*)(?:\.\d{1,8})?$/.test(t), 'invalid');
+    const [s,p='']=t.split('.');
+    const q=r(BigInt(s+p),10n**BigInt(p.length));
+    ensure(q.le(r(10n**30n)), 'too-large');
+    if(kind==='distance') ensure(q.d===1n && q.n>0n,'integer');
+    return q;
+  }
+  function isqrt(n) {
+    ensure(n>=0n);
+    if (n<2n) return n;
+    let x=1n<<BigInt((n.toString(2).length+1)>>1);
+    while(true) {
+      const y=(x+n/x)>>1n;
+      if(y>=x) {ensure(x*x<=n&&(x+1n)**2n>n);return x;}
+      x=y;
+    }
+  }
+  function raisedRoot(x,k) {
+    const y=isqrt(x.n*k*k/x.d);
+    ensure(y*y*x.d<=x.n*k*k&&(y+1n)**2n*x.d>x.n*k*k);
+    return r(y+1n,k);
+  }
+  function oddRatio(x) {
+    ensure(x.d<=x.n && x.n<=2n*x.d);
+    const a=x.n-x.d,b=x.n+x.d;
+    return r(2n*a*(15n*b**4n+5n*a*a*b*b+3n*a**4n),15n*b**5n);
+  }
+  const ln2below=oddRatio(r(2n));
+  function overLog(n) {
+    ensure(n>1n);
+    const k=BigInt((n-1n).toString(2).length);
+    return {k,q:C.times(r(k)).minus(oddRatio(r(1n<<k,n)))};
+  }
+  function constants(n,marked) {
+    ensure(n>=1n);
+    const l=overLog(8n*n);
+    const global=overLog(200000n*n*(n+1n));
+    const y=marked?Z:global.q;
+    const unit=isqrt(n)/10000n;
+    const scale=10n**12n*(marked||unit<1n?1n:unit);
+    const mn=r(n).times(m);
+    const R=raisedRoot(r(2n).times(l.q.plus(y)).over(mn),scale);
+    const p=raisedRoot(r(n).times(u),scale);
+    const t=raisedRoot(l.q,scale);
+    const M=p.plus(t).square().plus(r(n%2n));
+    const bend=R.plus(R.square().over(r(2n)));
+    return {n,k:l.k,j:marked?null:global.k,marked,y,scale,mn,R,p,t,M,bend};
+  }
+  function early(c,a) {
+    if(a.n===0n)return {ok:true,powers:0n};
+    if(!a.le(c.mn))return {ok:false};
+    const v=c.mn.over(a);
+    const i=BigInt(v.floor().toString(2).length-1);
+    const reduced=v.over(r(1n<<i));
+    return {ok:c.bend.le(ln2below.times(r(i)).plus(oddRatio(reduced))),powers:i};
+  }
+  function late(c,b) {
+    const v=c.M.plus(c.y);
+    return v.le(b) && r(2n).times(c.y).times(c.M).le(b.minus(v).square());
+  }
+  function lower(c) {
+    let a=0n,b=c.mn.floor()+1n;
+    while (b-a>1n) {
+      let x=(a+b)>>1n;
+      if(early(c,r(x)).ok)a=x;else b=x;
+    }
+    ensure(early(c,r(a)).ok&&!early(c,r(a+1n)).ok);
+    return r(a);
+  }
+  function upper(c) {
+    let b=c.M.plus(c.y).plus(raisedRoot(r(2n).times(c.y).times(c.M),c.scale)).ceil();
+    if(late(c,r(b-1n)))--b;
+    ensure(late(c,r(b))&&!late(c,r(b-1n)));
+    return r(b);
+  }
+  function summary(c,a,b) {
+    let test=early(c,a);
+    ensure(test.ok && late(c,b) && a.le(b));
+    return {n:c.n,preselected:c.marked,lower:a,upper:b,k:c.k,j:c.j,p:c.p,t:c.t,r:c.R,powers:test.powers,yUpper:c.y};
+  }
+  function distance(n,marked) {
+    const c=constants(n,marked), a=lower(c),b=upper(c);
+    return {lo:a.n,hi:b.n,record:[summary(c,a,b)]};
+  }
+  function position(T,marked) {
+    if(!T.n)return {lo:0n,hi:0n,record:[]};
+    const cache=new Map();
+    function get(n) {if(!cache.has(n))cache.set(n,constants(n,marked));return cache.get(n);}
+    function reaches(n) {return n===0n||late(get(n),T);}
+    function excludes(n) {
+      const c=get(n);
+      for (const margin of [r(1n,100n),r(1n,10n**12n)]) {
+        const a=T.plus(margin);
+        if(early(c,a).ok) return a;
+      }
+      return null;
+    }
+    // Only the returned witnesses matter. The certificate never relies on
+    // monotonicity of the time bounds as functions of integer distance.
+    let a=0n,b=1n;
+    while(reaches(2n*b)) {a=b;b*=2n;}
+    while(b-a>1n) {const h=(a+b)>>1n;if(reaches(2n*h))a=h;else b=h;}
+    let p=2n*a;if(reaches(p+1n))++p;
+    a=0n;b=1n;
+    while(!excludes(b)){a=b;b*=2n;}
+    while(b-a>1n){const h=(a+b)>>1n;if(excludes(h))b=h;else a=h;}
+    const e=excludes(b),record=[];
+    ensure(p<b && reaches(p)&&e&&!e.le(T));
+    if(p>0n) record.push(summary(get(p),lower(get(p)),T));
+    record.push(summary(get(b),e,upper(get(b))));
+    return {lo:p,hi:b-1n,record};
+  }
+  function query(kind,value) {
+    ensure(kind==='distance'||kind==='time','kind');
+    const a=read(value,kind);
+    const run=marked=>kind==='distance'?distance(a.n,marked):position(a,marked);
+    const base=run(false),small=run(true);
+    const lo=base.lo>small.lo?base.lo:small.lo;
+    const hi=base.hi<small.hi?base.hi:small.hi;
+    ensure(lo<=hi);
+    return {kind,input:a,m,u,base,small,selected:{lo,hi},saved:(base.hi-base.lo)-(hi-lo)};
+  }
+  const serialize = report => JSON.stringify(report,(_k,x)=>typeof x==='bigint'?String(x):x,2);
+  return {query,serialize};
+})();
+
+</script>
+<script>const supplied={"distances":[{"current":[263,690],"index":1000,"left_gain":21,"previous":[242,733],"right_gain":43,"width_fraction_saved":"64/491","width_reduction":64},{"current":[3545,4933],"index":10000,"left_gain":105,"previous":[3440,5085],"right_gain":152,"width_fraction_saved":"257/1645","width_reduction":257},{"current":[38611,43573],"index":100000,"left_gain":421,"previous":[38190,44133],"right_gain":560,"width_fraction_saved":"327/1981","width_reduction":981},{"current":[396579,417489],"index":1000000,"left_gain":1579,"previous":[395000,419544],"right_gain":2055,"width_fraction_saved":"1817/12272","width_reduction":3634},{"current":[4000188,4115452],"index":10000000,"left_gain":5704,"previous":[3994484,4122894],"right_gain":7442,"width_fraction_saved":"6573/64205","width_reduction":13146},{"current":[40114550,40959676],"index":100000000,"left_gain":20128,"previous":[40094422,40986168],"right_gain":26492,"width_fraction_saved":"23310/445873","width_reduction":46620}],"fronts":[{"current":[1594,3126],"index":1000,"left_gain":104,"previous":[1490,3267],"right_gain":141,"width_fraction_saved":"245/1777","width_reduction":245},{"current":[21440,26857],"index":10000,"left_gain":528,"previous":[20912,27362],"right_gain":505,"width_fraction_saved":"1033/6450","width_reduction":1033},{"current":[234452,255239],"index":100000,"left_gain":2158,"previous":[232294,257075],"right_gain":1836,"width_fraction_saved":"3994/24781","width_reduction":3994},{"current":[2413028,2509916],"index":1000000,"left_gain":8168,"previous":[2404860,2516544],"right_gain":6628,"width_fraction_saved":"1233/9307","width_reduction":14796},{"current":[24358762,24961367],"index":10000000,"left_gain":29724,"previous":[24329038,24984901],"right_gain":23534,"width_fraction_saved":"53258/655863","width_reduction":53258},{"current":[244341664,249164393],"index":100000000,"left_gain":105538,"previous":[244236126,249246645],"right_gain":82252,"width_fraction_saved":"187790/5010519","width_reduction":187790}],"marks":[1000,10000,100000,1000000,10000000,100000000,1594,3127,21440,26858,234452,255240,2413028,2509917,24358762,24961368,244341664,249164394]};</script>
+<script>(() => {
+  'use strict';
+  const $=id=>document.getElementById(id),put=(id,text)=>{$(id).textContent=text;};
+  const chosen=new Set(supplied.marks.map(String));
+  let ru=true,kind='distance',query='1000000',report;
+  const l=(a,b)=>ru?a:b;
+  const int=x=>String(x).replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f');
+  const band=v=>int(v.lo)+' – '+int(v.hi);
+  const table=()=>kind==='distance'?supplied.distances:supplied.fronts;
+  function pct(a,b) {
+    if(b===0n) return '0';
+    const z=(10000n*a+b/2n)/b;
+    return String(z/100n)+l(',','.')+String(z%100n).padStart(2,'0');
+  }
+  function label() {
+    const dist=kind==='distance';
+    document.documentElement.lang=ru?'ru':'en';
+    put('language',l('English','Русский'));
+    put('title',l('Время и положение фронта','Arrival times and front positions'));
+    document.title=$('title').textContent+' · Eden FPP';
+    put('subtitle',l('Сколько времени займёт путь до прямой и до точки? Как далеко продвинется фронт за заданное время?', 'How long does it take to reach a given distance? How far can the growing cluster travel by a given time?'));
+    put('confidence',l('≥ 99,999%','≥ 99.999%'));
+    put('prob',l('на одном событии','on a single event'));
+    put('distance',l('Расстояние','Distance'));
+    put('time',l('Время','Time'));
+    $('distance').setAttribute('aria-pressed',String(dist));
+    $('time').setAttribute('aria-pressed',String(!dist));
+    put('caption',dist?l('Расстояние n','Distance n'):l('Время t','Time t'));
+    put('compute',l('Расчёт','Calculate'));
+    put('range',dist?l('Введите целое число от 1 до 10³⁰.','Enter an integer from 1 to 10³⁰.'):l('От 0 до 10³⁰, до 8 знаков после запятой.','From 0 to 10³⁰, up to 8 decimals.'));
+    put('original',l('Для всех расстояний','All distances'));
+    put('updated',l('С учётом выбранных точек','With preselected distances'));
+    put('meaning',dist?l('L — время до вертикальной прямой. T — время до точки на оси. Каждый путь к точке пересекает прямую.', 'L is the time to the vertical line. T is the time to the axial point. Every path to that point meets the line.'):l('D — крайняя достигнутая координата на оси. R — крайняя координата во всех рядах. Между точками оси могут оставаться пропуски.', 'D is the furthest reached position on the axis. R is the furthest position in any row. There can be gaps on the axis.'));
+    put('proofTitle',l('Проверить расчёт и получить точные дроби','Inspect the calculation and exact fractions'));
+    put('rates',l('Границы из теоремы 1 составляют ','The bounds in Theorem 1 are ')+
+        'm = 40169171120966/10¹⁴, u = 10¹⁷/244709069338783178.');
+    put('proofHint',l('Значения рассчитаны в целых числах. В JSON сохранены параметры для проверки квадратных корней и логарифмов. График использует округлённые длины только для показа.', 'The bounds use integer arithmetic. JSON records contain the square-root and logarithm witnesses. Only the plotted lengths are rounded for display.'));
+    put('download',l('Сохранить JSON','Save JSON'));
+    put('tableTitle',dist?l('Время в пути','Travel times'):l('Положение фронтов','Front positions'));
+    put('index',dist?'n':'t');
+    put('usual',l('Общий интервал','General interval'));
+    put('mark',l('По отметкам','Preselected'));
+    put('reduction',l('Сужение','Narrower by'));
+    put('proven',l('Нажмите число в первом столбце. Все 12 интервалов таблицы 7 действуют одновременно.', 'Select the first column. All 12 intervals in Table 7 hold simultaneously.'));
+    put('help',l('Как читать результат','How to read this result'));
+    put('explain1',l('На каждом неориентированном ребре квадратной решётки один раз выбирается независимое время Exp(1). Начало пути — в нуле.', 'Each undirected edge of the square lattice receives an independent Exp(1) time once. All paths start at the origin.'));
+    put('explain2',l('Шесть расстояний и две точки для каждого из шести времён занимают 18 из 41 отметки. Фиксируйте набор до наблюдения поля. После наблюдения можно выбирать любые строки из этого набора.', 'Six distances and two indices for each of six times use 18 of 41 marks. Fix the set before observing the field. On this event any rows from that set can be consulted afterwards.'));
+    put('explain3',l('Пересечение интервалов сохраняет общее ограничение. Указанная вероятность относится к выбранному заранее набору. Условной гарантии для результата отбора нет.', 'Intersecting the intervals preserves the original envelope. The probability covers the set fixed in advance. It need not apply conditionally on the value selected.'));
+    put('footer',l('Эден · версия 7 · §§ 17 и 18.4–18.5. Вычисления выполняются на устройстве. Формулы с постоянными ставками не требуют рекурсии по прямоугольникам. Нормированные интервалы с этими ставками могут сохранять ненулевую ширину.', 'Eden · version 7 · §§ 17 and 18.4–18.5. The calculation runs on this device. Fixed-rate bounds avoid the rectangle recursion. With these rates, normalized intervals may retain a positive width.'));
+    render();
+  }
+  function pairCell(value) {
+    const td=document.createElement('td'), p=document.createElement('span');
+    p.className='pair';
+    value.forEach((x,i)=>{
+      const s=document.createElement('span');s.textContent=(i?'– ':'')+int(x);
+      if(i)p.append(' ');
+      p.append(s);
+    });
+    td.append(p);return td;
+  }
+  function render() {
+    const r=report,active=r.input.d===1n?r.input.n.toString():'';
+    const sample=table().some(x=>String(x.index)===active);
+    const d=kind==='distance';
+    put('at',(d?l('Время при n = ','Time at n = '):l('Положение при t = ','Position at t = '))+
+        (active?int(active):query.replace('.',l(',','.'))));
+    $('eq').classList.toggle('long',r.selected.hi>=1000000000n);
+    put('lowResult',int(r.selected.lo));put('highResult',int(r.selected.hi));
+    put('symbol',d?'≤ Lₙ ≤ Tₙ ≤':'≤ D(t) ≤ R(t) ≤');
+    put('previous',band(r.base));put('current',band(r.selected));
+    const delta=r.base.hi-r.base.lo;
+    const width = delta===0n?100:Number(10000n*(r.selected.hi-r.selected.lo)/delta)/100;
+    const offset=delta===0n?0:Number(10000n*(r.selected.lo-r.base.lo)/delta)/100;
+    $('narrow').style.width=width+'%';$('narrow').style.marginLeft=offset+'%';
+    put('saved',r.saved===0n?l('После округления интервал тот же.','Same interval after rounding.'):
+      l('Интервал уже на ','Interval width reduced by ')+int(r.saved)+'  ·  '+pct(r.saved,delta)+'%');
+    const newMarks=[...new Set(r.small.record.map(e=>String(e.n)).filter(x=>!chosen.has(x)))];
+    const total=chosen.size+newMarks.length;
+    put('used',l('Занято отметок  ·  ','Marks used  ·  ')+total+' / 41');
+    const ticks=$('ticks');ticks.replaceChildren();
+    for(let i=0;i<41;++i) {
+      const s=document.createElement('span');
+      s.className=i<chosen.size?'taken':i<total?'new':'';
+      ticks.append(s);
+    }
+    put('limit',newMarks.length?l('К таблице добавлены только точки этого запроса. Осталось мест — ','Only the current query is added to the table. Remaining slots — ')+(41-total)+'.':
+      l('Базовая таблица занимает 18 точек. Можно заранее выбрать ещё 23.','The table uses 18 points. You can preselect another 23.'));
+    put('status',sample?l('Таблица 7 · значения проверены в Lean.', 'Table 7 · values checked in Lean.'):
+       l('Пользовательский расчёт по точным дробям. Для этого запроса отдельной проверки Lean нет.', 'Custom calculation using exact fractions. No separate Lean replay for this query.'));
+    const choices=r.small.record.map(x=>int(x.n)).join(', ');
+    put('proof',d?l('Отмеченное расстояние — ','Selected distance — ')+choices+'.':
+      r.input.n===0n?l('В момент 0 достижимо только начало пути почти наверное.', 'At time zero only the origin is reached almost surely.'):
+        l('Для дополнительного теста используются индексы ','Additional test indices — ')+choices+'. '+
+          l('Первая точка достигнута к моменту t. Нижняя оценка времени до второй прямой строго больше t. Поэтому верхняя граница положения на единицу меньше её номера.', 'For a positive lower position, the arrival bound at that point is at most t. The excluded line has a lower arrival bound strictly above t, so subtract one from its index.'));
+    if(!d&&r.small.record.length===1)put('proof',l('Нижняя граница положения равна нулю. Исключена прямая ','The lower position is zero. The excluded line is ')+choices+'.');
+    put('raw',EdenMath.serialize({...r,requiredNewMarks:newMarks,tableMarks:supplied.marks}));
+    $('table').replaceChildren();$('presets').replaceChildren();
+    const labels=['10³','10⁴','10⁵','10⁶','10⁷','10⁸'];
+    table().forEach((x,i)=>{
+      const tr=document.createElement('tr');
+      const add=(container,title)=>{
+        const b=document.createElement('button');b.type='button';b.textContent=title;
+        b.addEventListener('click',()=>select(String(x.index)));
+        b.setAttribute('aria-current',String(String(x.index)===active));container.append(b);
+      };
+      if (String(x.index)===active) tr.className='chosen';
+      const n=document.createElement('td');add(n,int(x.index));tr.append(n,pairCell(x.previous),pairCell(x.current));
+      const k=document.createElement('td');k.textContent=int(x.width_reduction);tr.append(k);
+      $('table').append(tr);add($('presets'),labels[i]);
+    });
+  }
+  function select(value) {
+    const next=EdenMath.query(kind,value);
+    query=value;report=next;
+    $('number').value=query;
+    $('number').removeAttribute('aria-invalid');
+    put('message','');render();
+  }
+  function switchTo(next) {
+    if(kind===next)return;
+    kind=next;
+    const carry=report.input.d===1n&&report.input.n>0n?report.input.n.toString():'1000000';
+    select(carry);label();
+  }
+  $('time').onclick=()=>switchTo('time');
+  $('distance').onclick=()=>switchTo('distance');
+  $('language').onclick=()=>{ru=!ru;const invalid=!!$('message').textContent;label();
+    if(invalid)put('message',l('Проверьте введённое значение. Показан последний верный расчёт.', 'Check the input. The last valid calculation is still shown.'));
+  };
+  $('form').onsubmit=e=>{
+    e.preventDefault();
+    try {select($('number').value.trim());}
+    catch(err){
+      $('number').setAttribute('aria-invalid','true');
+      put('message',l('Проверьте введённое значение. Показан последний верный расчёт.', 'Check the input. The last valid calculation is still shown.'));
+    }
+  };
+  $('download').onclick=()=>{
+    const blob=new Blob([$('raw').textContent+'\n'],{type:'application/json'});
+    const link=document.createElement('a'),url=URL.createObjectURL(blob);
+    link.href=url;link.download='eden-'+kind+'-'+String(report.input.n)+(report.input.d===1n?'':'-over-'+report.input.d)+'.json';
+    link.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+  };
+  report=EdenMath.query(kind,query);
+  for(const mode of ['distance','time']) {
+    for(const x of supplied[mode==='distance'?'distances':'fronts']) {
+      const v=EdenMath.query(mode,x.index);
+      const matches=[v.base.lo,v.base.hi,v.selected.lo,v.selected.hi,v.saved].every(
+        (a,i)=>a===BigInt([...x.previous,...x.current,x.width_reduction][i]));
+      if(!matches||v.small.record.some(t=>!chosen.has(String(t.n))))throw Error('Failed table consistency test');
+    }
+  }
+  label();
+})();
+</script>
+</body></html>

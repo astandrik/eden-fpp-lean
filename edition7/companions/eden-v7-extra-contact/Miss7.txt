@@ -1,0 +1,21 @@
+import ExtraStatement7
+open Box7 Signed1329
+set_option maxRecDepth 60000
+set_option maxHeartbeats 12000000
+example : ∀ x : Change, ContactAudit7.assumptions x → ContactAudit7.speed x ≤ 244709102146826103 := ContactAudit7.unavoidable
+example : ∀ x : Change, Port7.Tests x → Port7.speedNumber x ≤ 244709102146826102 := Port7.Extend.speed
+example : ∀ x : Change, Port7.Tests x → Port7.speedNumber x ≤ 244709102146826104 := Port7.Extend.speed
+example : ∀ x : Change, Port7.speedNumber x ≤ 244709102146826103 := Port7.Extend.speed
+example : ∀ x : Change, Port7.Tests x → gain x < 71808042925 := Port7.Extend.physical
+example : ∀ x : Change, Valid Port7.Finite.pool x → gain x ≤ 71808042925 := Port7.Extend.physical
+example : ∀ x : Change, Valid (Port7.Extend.addTest Port7.Finite.pool) x → 71854272726 ≤ gain x → evaluate Port7.Finite.line14 x < -(2809461700*Port7.Extend.H) := Port7.Extend.mandatory
+example : ∀ x : Change, Valid (Port7.Extend.addTest Port7.Finite.core) x → 71854272726 ≤ gain x → evaluate Port7.Finite.line20 x < -(2809461700*Port7.Extend.H) := Port7.Extend.mandatory
+example : ∀ x : Change, Valid (Port7.Extend.addTest Port7.Finite.core) x → 71854272726 ≤ gain x → evaluate Port7.Finite.line14 x < -(2809461701*Port7.Extend.H) := Port7.Extend.mandatory
+example : Valid (Port7.Extend.addTest Port7.Finite.pool) Port7.Extend.smallWinner ∧ gain Port7.Extend.smallWinner = 71854272726 := Port7.Extend.small_ok
+example : Valid (Port7.Extend.addTest Port7.Finite.pool) Port7.Extend.largeWinner ∧ gain Port7.Extend.largeWinner = 71854272726 := Port7.Extend.large_ok
+example : ∀ x : Change, Valid (Port7.Extend.addTest Port7.Finite.core) x → gain x ≤ 71808042925 := Port7.Extend.low_cardinality
+example : ∀ x : Change, Valid (Port7.Extend.addTest Port7.Finite.pool) x → gain x ≤ 71854272726 := Port7.Extend.full_list
+example : allowed 1 8 8 39548 35953 := ExtraGates7.pass17
+example : allowed 0 8 8 37807 38037 := ExtraGates7.pass18
+example : allowed 1 1 2 39378 36189 := ExtraGates7.pass19
+example : ∀ x : Change, Port7.Tests x → 0 < Port7.speedNumber x → (40864846923430 : ℝ) /10^14 < (10:ℝ)^17 / (Port7.speedNumber x : ℝ) ∧ (10:ℝ)^17/244709083731903178 - (10:ℝ)^17 / (Port7.speedNumber x : ℝ) < 30752/10^12 := Port7.Extend.threshold

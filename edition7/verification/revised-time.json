@@ -1,0 +1,320 @@
+{
+ "binding": {
+  "check": "f7ffe53c82afdde524054d0080ff26ab41095dbc66d5b846b8cd48dbfb58b905",
+  "driver": "8e6d71878c1b909b5415bed1cd43c8b1d3c294c60664265c11c131774f508e65",
+  "flags": [
+   "-j1",
+   "-DElab.async=false",
+   "-DwarningAsError=true"
+  ],
+  "parent": "3c385f411c41c7c230a17d232b186348ebf9a2c9d4ebb74225c6160300b4488d",
+  "root": "7fa025e07c6fb8254dee9647fb960682129c820ada8bff95ee2c59cbb1a5db32",
+  "runtime": "a1c6d14e55e12373d085d7d1139d28df142061f3acbd26b86516e809581dcfcf",
+  "sources": "b97f4087fdbcf994d9af1548a306d1e7ab83b497c3c31d4eb01277609f235cf6"
+ },
+ "diagnostics": {
+  "exchanges": 45,
+  "goals_sha256": "81d561bcf9a06424771810c001c58830772342bfde76533576cc31d751593320",
+  "rejected": 10
+ },
+ "logs": {
+  "ChangedTimes7": "8ae2ba13c85c751be942a37be9fba7ceeb9a68c6f9259c25c5507ccf22d31cb0",
+  "Clock7": "c96d02b092488e4c80d0671f7c2acb4b73a0ed2346d3ebf8aa295c22cf7f32a1",
+  "Cross7": "80f7c38ae1987da5f9db4c8372995eb1f6a0faacf533980701ea58f54ed6eeb8",
+  "Equation21": "14642e09ffa9b540f568fd245358c6343e8cc28ccd2d05710542b92fd4d4744e",
+  "ExpectedTimes7": "9a976377b213023b418332241a6c8f4341ebb86eb4ae00ec34b497f708baa207",
+  "FrontRate7": "fa37c6e09bbd8af06bf93bccc7eca940423171c961d80854ddd380cffbd04b5b",
+  "Hit7": "bc48b690c6ceb7eeb181a7985c9331527274b62898076151d5d2f0b0d53539c9",
+  "RimRead7": "14aee671ef262e189f4480a457a4961a64a0d4498fab8add3100aa05829acfe2",
+  "RimTime7": "a1511a15c8410d3718f51edc6f7cc20c67936d6b6a969a4fd154059185412383",
+  "Shared7": "ce380f05d5ed264ba43c63d900f80ca95d025ef387c18011f00416058917f959",
+  "relative": "72c90fdc72c637e9e8b86a5c51972d987cd20bd14d17e138549b5cff704a611c"
+ },
+ "modules": {
+  "Clock7": "dafb4e46677b356b136390eeb7c1de7c7d37f416b5ea55dd6b646f95868046c6",
+  "Cross7": "c8a83026d7726147795a5491592a7bd48214af996fc2b537c20aee2a9b84a442",
+  "Equation21": "46ec47e82a40e2d9bf49f438c53488c320b5a4ec2ae38add3f09aec2b0a8a13b",
+  "FrontRate7": "9ab49fae1187b9ec3f0c2aab8918b7bea7d8cdecb748552ee21d0eff796f7a06",
+  "Hit7": "0694746be82552c22d5c44151b38aa3b59a02c3a023b80868f48a72c98bd1568",
+  "RimRead7": "cfb117d8a9b01809505589827b68798bbf27d163988632ebc68f0ae0720bb1b7",
+  "RimTime7": "dde7cb861228c2766a38a388a3c2932be409d812f1f19e8a1fd9791dae660331",
+  "Shared7": "1f4da22cbba85511f5dab9274d2523527eef7ddb1c183dc323096c1bdf0afa96"
+ },
+ "name": "V7Front.revised",
+ "parent_modules": 5707,
+ "reports": {
+  "Clock7": [
+   [
+    "V7Front.clock_limit",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.sandwich",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.order",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.invert",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.from_rates",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.anytime",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Cross7": [
+   [
+    "V7Front.cross",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.strictly",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.grid",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.on_event",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.bounds",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Equation21": [
+   [
+    "V7Formula.shapeA",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Formula.shapeM",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Formula.shapeB",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Formula.as_printed",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Formula.printed_event",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "FrontRate7": [
+   [
+    "V7Front.inside",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.origin",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.price",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.inverse",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.spatial",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Hit7": [
+   [
+    "V7Front.proper",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.nearest",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.line_attained",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.feasible",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "RimRead7": [
+   [
+    "V7TimeRead.exact_reading",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "RimTime7": [
+   [
+    "V7Front.revised",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Shared7": [
+   [
+    "V7Front.earlier",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.later",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.nested",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.shared",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "V7Front.without_inputs",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ]
+ },
+ "scope": "import-relative"
+}

@@ -1,0 +1,3 @@
+'EdenDistance.line_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenDistance.line_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenDistance.both_limits' depends on axioms: [propext, Classical.choice, Quot.sound]

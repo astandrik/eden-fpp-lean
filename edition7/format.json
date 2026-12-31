@@ -1,0 +1,213 @@
+{
+ "eden-fpp-v7-lean.zip": {
+  "count": 7649,
+  "date": [
+   2026,
+   12,
+   30,
+   0,
+   0,
+   0
+  ],
+  "from": "proof",
+  "level": 6,
+  "order": "directories"
+ },
+ "eden-fpp-v7-supplement.zip": {
+  "count": 155,
+  "date": [
+   2026,
+   12,
+   30,
+   0,
+   0,
+   0
+  ],
+  "from": "paper",
+  "level": 9,
+  "order": "directories"
+ },
+ "eden-lower-40169170901641.zip": {
+  "count": 3,
+  "date": [
+   2026,
+   12,
+   28,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-lower-40169170901641",
+  "level": 9,
+  "order": "lexical"
+ },
+ "eden-upper-244709069338783178-integer.zip": {
+  "count": 16,
+  "date": [
+   2026,
+   12,
+   27,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-upper-244709069338783178-integer",
+  "level": 6,
+  "order": "lexical"
+ },
+ "eden-upper-244709083731903178-integer.zip": {
+  "count": 17,
+  "date": [
+   2026,
+   12,
+   27,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-upper-244709083731903178-integer",
+  "level": 6,
+  "order": "lexical"
+ },
+ "eden-v7-choice.zip": {
+  "count": 351,
+  "date": [
+   2026,
+   12,
+   27,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-v7-choice",
+  "level": 9,
+  "order": "lexical"
+ },
+ "eden-v7-chronology.zip": {
+  "count": 375,
+  "date": [
+   2026,
+   12,
+   27,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-v7-chronology",
+  "level": 9,
+  "order": "lexical"
+ },
+ "eden-v7-currents.zip": {
+  "count": 38,
+  "date": [
+   2026,
+   12,
+   27,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-v7-currents",
+  "level": 9,
+  "order": "lexical"
+ },
+ "eden-v7-distances.zip": {
+  "count": 328,
+  "date": [
+   2026,
+   12,
+   27,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-v7-distances",
+  "last": "eden-v7-distances/SHA256SUMS",
+  "level": 9,
+  "order": "checksum-last"
+ },
+ "eden-v7-extra-contact.zip": {
+  "count": 19,
+  "date": [
+   2026,
+   12,
+   30,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-v7-extra-contact",
+  "level": 6,
+  "order": "directories"
+ },
+ "eden-v7-full-gain.zip": {
+  "count": 30,
+  "date": [
+   2026,
+   12,
+   27,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-v7-full-gain",
+  "level": 6,
+  "order": "lexical"
+ },
+ "eden-v7-landmarks.zip": {
+  "count": 402,
+  "date": [
+   2026,
+   12,
+   27,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-v7-landmarks",
+  "level": 9,
+  "order": "lexical"
+ },
+ "eden-v7-physical-radii.zip": {
+  "count": 58,
+  "date": [
+   2026,
+   12,
+   30,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-v7-physical-radii",
+  "level": 6,
+  "order": "lexical"
+ },
+ "eden-v7-radius.zip": {
+  "count": 25,
+  "date": [
+   2026,
+   12,
+   27,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-v7-radius",
+  "level": 6,
+  "order": "lexical"
+ },
+ "eden-v7-sparse.zip": {
+  "count": 24,
+  "date": [
+   2026,
+   12,
+   27,
+   0,
+   0,
+   0
+  ],
+  "from": "companions/eden-v7-sparse",
+  "level": 8,
+  "order": "lexical"
+ }
+}

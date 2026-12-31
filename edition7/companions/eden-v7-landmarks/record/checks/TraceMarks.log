@@ -1,0 +1,8 @@
+Checked local closure of 1366 declarations
+'Scheduled7.forty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.without_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.table_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.first_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scheduled7.one_probability' depends on axioms: [propext, Classical.choice, Quot.sound]

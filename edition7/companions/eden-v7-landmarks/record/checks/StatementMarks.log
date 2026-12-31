@@ -1,0 +1,8 @@
+MarkStatement.general {m u : ℝ} (hp : 0 < m) (lo : m ≤ EdenAxis.mu) (hi : EdenAxis.mu ≤ u) (s : Finset ℕ)
+  (hs : ∀ n ∈ s, 0 < n) (hc : s.card ≤ 41) : conclusion s m u
+MarkStatement.standalone (s : Finset ℕ) (hs : ∀ n ∈ s, 0 < n) (hc : s.card ≤ 41) : conclusion s (log 2 / 20) 1
+MarkStatement.at_rates (hl : 40169171120966 / 10 ^ 14 ≤ EdenAxis.mu) (hh : EdenAxis.mu ≤ 10 ^ 17 / 244709069338783178) :
+  1 - 1 / 10 ^ 5 ≤ law.real {w | table w}
+'MarkStatement.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkStatement.standalone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkStatement.at_rates' depends on axioms: [propext, Classical.choice, Quot.sound]

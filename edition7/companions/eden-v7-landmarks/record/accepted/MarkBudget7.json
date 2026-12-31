@@ -1,0 +1,50 @@
+{
+ "answers": [
+  [
+   "Scheduled7.finite_charge",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Scheduled7.scheduled",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Scheduled7.all_and_marked",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.3985199999999995,
+ "elapsed_ns": 5342405375,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "76d9c1ec10238de4f10dd4547b09a246f2282f279cecd6a14e1ccbd6ab426e0e",
+ "name": "MarkBudget7",
+ "outputs": {
+  "MarkBudget7.olean": "46b56559178cee482ed385234e35c2a859fd54d1dbefa47f7589c2b33d569311"
+ },
+ "rss_bytes": 3108110336,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 5.342405375,
+ "source": "f86320a84b2a62088e20373a054a8c172896aea37b4f2108657f6e629c37076b",
+ "start": "2026-12-28T08:31:30+00:00",
+ "stop": "2026-12-28T08:31:35+00:00",
+ "uses": {
+  "MarkOrigin7": "aec834ac447a1cd41f2f3d51fa033efd1d020be3880c5028f543ce7dcb66ec19"
+ }
+}

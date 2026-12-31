@@ -1,0 +1,66 @@
+{
+ "answers": [
+  [
+   "V7Formula.shapeA",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Formula.shapeM",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Formula.shapeB",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Formula.as_printed",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Formula.printed_event",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.167688,
+ "elapsed_ns": 5204628375,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "2027a179940160d908bf61247f58c85e7dcc4913ea491f30075b283df11dac79",
+ "name": "Equation21",
+ "outputs": {
+  "Equation21.olean": "46ec47e82a40e2d9bf49f438c53488c320b5a4ec2ae38add3f09aec2b0a8a13b"
+ },
+ "rss_bytes": 3116777472,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 5.204628375,
+ "source": "f5e009989db9fc12694119993fdc3d4dc716f6b2201c9a276e31aaa0bf972ffb",
+ "start": "2026-12-28T08:30:54+00:00",
+ "stop": "2026-12-28T08:31:00+00:00",
+ "uses": {
+  "DistanceTheorem": "2ee51dc1bf2ed8eaae842c67a35caa5e436c61d858d581dbb730315c6b01a946"
+ }
+}

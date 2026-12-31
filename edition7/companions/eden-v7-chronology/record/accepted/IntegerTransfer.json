@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 4.485027,
+ "elapsed_ns": 7596273459,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "IntegerTransfer",
+ "outputs": {
+  "IntegerTransfer.olean": "6d3262da8a5d115cedc9538c3240ddebbf43c62380e166ed2ee3486fbf659e75"
+ },
+ "rss_bytes": 2380578816,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 7.596273459,
+ "source": "1e2e3424d5339ff479b3b6e4d0cbd745e43a8b032aa554bbdb32a41b2973eff4",
+ "start": "2026-12-28T00:04:50+00:00",
+ "stop": "2026-12-28T00:04:58+00:00",
+ "uses": {
+  "Internal": "cd8ed6ab2a25ed0438b2d81b700f0eb8feff21ed42e848545a48c8f5ad72aac2"
+ }
+}

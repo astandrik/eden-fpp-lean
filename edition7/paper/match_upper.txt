@@ -1,0 +1,1 @@
+Matched 12 increments, 135 stencil entries, 33 auxiliary coefficients and 18799 matrix entries. Upper endpoint 50000000000000000/122354541865951589

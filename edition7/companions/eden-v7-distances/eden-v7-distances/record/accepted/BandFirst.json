@@ -1,0 +1,51 @@
+{
+ "answers": [
+  [
+   "EdenBands.extent",
+   [
+    "propext",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.one_endpoint",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.first_invoice",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 3.905037,
+ "elapsed_ns": 7647627667,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "9e7a89ad9b0786d4cc67099fbd8492d513c7404362c2fd8b712a034d26104a49",
+ "name": "BandFirst",
+ "outputs": {
+  "BandFirst.olean": "f87563a0165f258636b77c7ef000ca9d9e2c7eda2e0d6971ce2732cb0b1f05a5"
+ },
+ "rss_bytes": 3000254464,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 7.647627667,
+ "source": "000e8d6abdf498bc8321bffdcbc23c99adbe8f8c1c67f5298981f8f4b408caae",
+ "start": "2026-12-27T20:04:03+00:00",
+ "stop": "2026-12-27T20:04:11+00:00",
+ "uses": {
+  "BandRoute": "c4120671732fe00cca10288d54a14abfac1985656968a81b36a4b2e6e73e2a5d"
+ }
+}

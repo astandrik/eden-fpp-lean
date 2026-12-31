@@ -1,0 +1,28 @@
+{
+ "answers": [],
+ "cpu": 4.816668,
+ "elapsed_ns": 5743147667,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "SignedGap",
+ "outputs": {
+  "SignedGap.olean": "d83ba7251f3dfa7e0beda8bade1e4741e64da07f02befdea9d680c74a53c5996"
+ },
+ "rss_bytes": 3004039168,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 5.743147667,
+ "source": "4b4e08a127b9b122493c63456107bb7527bcbf3cfe5a69b431cef64c0c28ea09",
+ "start": "2026-12-28T08:23:45+00:00",
+ "stop": "2026-12-28T08:23:51+00:00",
+ "uses": {
+  "Cascade": "a6d5d8b74599cdb98e0c7adda7bc1da8ee660c29e262c9f019f5ffed7c0b7c1b",
+  "LowerResult": "17e208b13c3242e652fdccb2b6cbe6230a13b92b6581e48c27b99773a5f054e4"
+ }
+}

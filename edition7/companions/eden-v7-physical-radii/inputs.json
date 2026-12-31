@@ -1,0 +1,2303 @@
+{
+ "libraries": {
+  "Mathlib.Algebra.BigOperators.Finprod": "2c1ebc2a6013955392f9476767bcc1d1a2fbe5573035a75cf5e5e2e17e92b51a",
+  "Mathlib.Algebra.BigOperators.Ring.Finset": "5613bc8df4c5c18fae2618177b5c3019bc6d278c41fe8789bd7d721ab60be156",
+  "Mathlib.Algebra.Order.Archimedean.Real.Basic": "d689792f6f28228195f1ddc4008aba9ab999620f49cd70c6db2a7ec3c304f9ec",
+  "Mathlib.Algebra.Order.BigOperators.Group.Finset": "deef5869524e749a7fdc811e9a0860b9174a143f204eea0b345adf2dab511987",
+  "Mathlib.Data.Int.Interval": "cf06763daae6fbb73e018ae3dec2f54993839746d802330b2e04807c31d0bbce",
+  "Mathlib.LinearAlgebra.Basis.VectorSpace": "e6c42302b38456b4fbd68710b311b28ab2a5b0d0012f7271f4c76e258dcc58be",
+  "Mathlib.Tactic.Abel": "dfa3c7c7f93c5b78ee25b89d4e5360d6e0c51487291adbdaede73d8828f7ae00",
+  "Mathlib.Tactic.FieldSimp": "70c6925cd9edb780a85b5bf695d5ecc45eb1bb650c57e2729c8dbfd8b8c902d4",
+  "Mathlib.Tactic.Linarith": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322",
+  "Mathlib.Tactic.LinearCombination": "1d86ffa954ebec9523134d235223fb004c4b7a220ee1f13aac76bedbe986f74f",
+  "Mathlib.Tactic.Module": "69226fdae148254c26fd1aa76c27680634252d2eb9d45eaea8efd885f0d7fab3",
+  "Mathlib.Tactic.NormNum": "f6be00ff19229f44a6a58dff006a3896f6da3dee197d730fb566889c0c532843",
+  "Mathlib.Tactic.Positivity": "11440b335f1cd98c125aeae637daaf01c5c90386929d40a15db7bfeea47ace8a",
+  "Mathlib.Tactic.Push": "9a6a932a6a51b00f866e1894c7532a04bbf846bc517eb70771a5093f092b4a00",
+  "Mathlib.Tactic.Ring": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061",
+  "Std": "588b5b6ddf35e57a5d542cfb86c8752ddfa5c100eb559e569e90e06a54184f67"
+ },
+ "modules": {
+  "BorderRows7": {
+   "bytes": 6790,
+   "checks": [
+    "pass15",
+    "pass16"
+   ],
+   "deps": [
+    "X7Allowed",
+    "PortRow7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "99bb00c2bd7db4a02a35b2a10221bb490e48d469c6c299315cdc1edab56ce016"
+  },
+  "Branch7": {
+   "bytes": 2478,
+   "checks": [
+    "excluded"
+   ],
+   "deps": [
+    "Linear7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "4969daf84356d4d19f8b513441bafb0ceb08084fb78c1e132a87f0b91cd28c7f"
+  },
+  "BudgetLimit7": {
+   "bytes": 3455,
+   "checks": [
+    "at_trillion",
+    "at_actual",
+    "at_search",
+    "price_limit",
+    "least"
+   ],
+   "deps": [
+    "PhysicalRadii7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "ee5fe0a85e4106dfb04ab9deeabc8d7145067f1b3cbe31a2271820cc7669c8d1"
+  },
+  "Carry": {
+   "bytes": 3185,
+   "checks": [
+    "decode",
+    "nonnegative"
+   ],
+   "deps": [],
+   "external": [
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.NormNum"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "153aadab2dfbb435fa17de998ddc4e1c8cc965cf02769194dc222ec8b0a14ff2"
+  },
+  "ClipBill7": {
+   "bytes": 2223,
+   "checks": [
+    "part_eq",
+    "aff",
+    "left_checked",
+    "right_truncated",
+    "exact_bill"
+   ],
+   "deps": [
+    "ClipSignals7",
+    "BorderRows7",
+    "PortTest7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "d884a1eb749dfe50682ddee76d3fd8424844dbef00397dc2ea2f157e9aed00e8"
+  },
+  "ClipSignals7": {
+   "bytes": 3985,
+   "checks": [
+    "placement",
+    "derive",
+    "aggregate",
+    "agg_orig",
+    "agg_inc"
+   ],
+   "deps": [
+    "PortSide7",
+    "W7Projection"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "8580c33e62b0abf6bc101af89590ed7f541d8126d34ff72caa1748f73b9ec291"
+  },
+  "CurrentRadius7": {
+   "bytes": 1684,
+   "checks": [
+    "actual",
+    "size",
+    "necessary_scale",
+    "sharp_percentage"
+   ],
+   "deps": [
+    "Radius7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "bfee7f419dd8de66ba44c403cc8b754cda0dc7fed596110ecbcb9ac5bffe1ea7"
+  },
+  "DualFree7": {
+   "bytes": 49655,
+   "checks": [
+    "exact_dual",
+    "free_bound",
+    "chosen_bound",
+    "search_bound"
+   ],
+   "deps": [
+    "BudgetLimit7",
+    "MoreRows7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "4ea344a5b32039ce15f4f01d3180f6bff802153eb547cbf9af42a25505a39738"
+  },
+  "FamilyCeiling7": {
+   "bytes": 9061,
+   "checks": [
+    "free_valid",
+    "budget_valid",
+    "unrestricted",
+    "bound_actual",
+    "bound_search",
+    "price_floor",
+    "headroom",
+    "measured7",
+    "measured8",
+    "measured9",
+    "measured10",
+    "measured11",
+    "measured12",
+    "measured13",
+    "measured14"
+   ],
+   "deps": [
+    "DualFree7",
+    "PortCell7",
+    "PortCell8",
+    "PortCell9",
+    "PortCell10",
+    "PortCell11",
+    "PortCell12",
+    "PortCell13",
+    "PortCell14"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "f2a4478a7ef54b837abc797eb3c999e88bed59198d22c4aa02117b333f4f7cf3"
+  },
+  "FiveOptima7": {
+   "bytes": 137106,
+   "checks": [
+    "count",
+    "needed",
+    "straight",
+    "restricted",
+    "high_ok",
+    "budgeted_ok",
+    "small_ok",
+    "hit_ok",
+    "full_ok",
+    "between",
+    "same_five"
+   ],
+   "deps": [
+    "StrictFamily7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "69b934f716568f2358304e0fc25e6563b1244afe42aee903a6d22a76c04bc5db"
+  },
+  "FullGain7": {
+   "bytes": 2747,
+   "checks": [
+    "impossible",
+    "witness",
+    "minimum",
+    "both",
+    "cost_ratio",
+    "decimal_after_rounding"
+   ],
+   "deps": [
+    "GainCuts7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "6220b1e23d02d8d84c72d3987f72379e581338d0ea95cfeb90d9eb1aee418524"
+  },
+  "GainCuts7": {
+   "bytes": 211508,
+   "checks": [
+    "branch_receipt"
+   ],
+   "deps": [
+    "GainData7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "166f251b4454d7b198486b12b0a4ac5091a4596b246bed1487d1efb72f5c3e77"
+  },
+  "GainData7": {
+   "bytes": 52063,
+   "checks": [
+    "center_receipt",
+    "simplify_receipt"
+   ],
+   "deps": [
+    "CurrentRadius7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "328d5b297c6f837b5ff1ec771b22b98fcb5e92dc0165eca2e94235cb8c0f840e"
+  },
+  "Linear7": {
+   "bytes": 8052,
+   "checks": [
+    "verified",
+    "layer_ok",
+    "valid_box",
+    "translate_ok"
+   ],
+   "deps": [],
+   "external": [
+    "Std"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "bc2ec2687d20e54bcf0e9bea5131300eebafe22bc54f99c1b2a4a4b9f7d6c946"
+  },
+  "MoreRows7": {
+   "bytes": 32015,
+   "checks": [
+    "pass7",
+    "pass8",
+    "pass9",
+    "pass10",
+    "pass11",
+    "pass12",
+    "pass13",
+    "pass14"
+   ],
+   "deps": [
+    "X7Allowed",
+    "PortRow7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "21da8735785476fc2ec76557801d975091b11d0a086d3ac17dc8bea681ceb176"
+  },
+  "Partition7": {
+   "bytes": 119017,
+   "checks": [
+    "branch_receipt"
+   ],
+   "deps": [
+    "Seven7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "de3647bb2baada339005f7ca86e6a6a08cca57fa09a9b590f78a1313c63e4144"
+  },
+  "PhysicalRadii7": {
+   "bytes": 6688,
+   "checks": [
+    "actual_row0",
+    "actual_row1",
+    "actual_row2",
+    "actual_row3",
+    "actual_row4",
+    "actual_row5",
+    "actual_row6",
+    "necessary_radii",
+    "extract",
+    "present_signs",
+    "speed_revised"
+   ],
+   "deps": [
+    "PortTest7",
+    "FullGain7",
+    "PortCell0",
+    "PortCell1",
+    "PortCell2",
+    "PortCell3",
+    "PortCell4",
+    "PortCell5",
+    "PortCell6"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "8e2db0a4b4c0ddeb9f8f3719963d4224e710ba8e092b444af28762f0fdc5cfdd"
+  },
+  "Plane": {
+   "bytes": 1146,
+   "checks": [
+    "transfer"
+   ],
+   "deps": [
+    "Carry"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "d24ff605f35329945da9ea3fce4cef36f8e9057a8683b29b1b3fdfe39a38ec97"
+  },
+  "PortAffine7": {
+   "bytes": 6483,
+   "checks": [
+    "op_aff",
+    "price_aff"
+   ],
+   "deps": [
+    "PortEval7",
+    "Linear7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "f43dea8461272a2fe76cf16f32615de58559578fd7447fa132c1c9cd438a64b2"
+  },
+  "PortCell0": {
+   "bytes": 604,
+   "checks": [
+    "table0",
+    "value0"
+   ],
+   "deps": [
+    "PortRow7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "5e2fddf5a53a7191f90a061eacb4ed075c78a1fe92a9a01e656ae74024781afd"
+  },
+  "PortCell1": {
+   "bytes": 632,
+   "checks": [
+    "table1",
+    "value1"
+   ],
+   "deps": [
+    "PortRow7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "d8034af652c5d4bfdb6f547912d73808446419dd679c5317ddc2062aef487285"
+  },
+  "PortCell10": {
+   "bytes": 464,
+   "checks": [
+    "table10",
+    "value10"
+   ],
+   "deps": [
+    "MoreRows7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "98c1e60efbffe26b8625fbc7687fe3a39af9629706e5ab431b2888b0e1511072"
+  },
+  "PortCell11": {
+   "bytes": 464,
+   "checks": [
+    "table11",
+    "value11"
+   ],
+   "deps": [
+    "MoreRows7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "f8cb0dd0835c41f90d0d3ea07ce7e6d8e229aabbf2552c0bee4ff1154b45dd1e"
+  },
+  "PortCell12": {
+   "bytes": 468,
+   "checks": [
+    "table12",
+    "value12"
+   ],
+   "deps": [
+    "MoreRows7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "858f7d99e2101044c7ec026bd1b3660f689952ea1a2a2ecc631bcce53962e219"
+  },
+  "PortCell13": {
+   "bytes": 524,
+   "checks": [
+    "table13",
+    "value13"
+   ],
+   "deps": [
+    "MoreRows7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "4bde60701b8ee8bf0f6594779377b0c7fe3b3937faa9afc2b68d6e211a8b0f11"
+  },
+  "PortCell14": {
+   "bytes": 500,
+   "checks": [
+    "table14",
+    "value14"
+   ],
+   "deps": [
+    "MoreRows7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "86ab2a33ca9c0190fb75733bfa0df85478492adec5c5421abecece53ccf65bb0"
+  },
+  "PortCell15": {
+   "bytes": 514,
+   "checks": [
+    "table15",
+    "value15"
+   ],
+   "deps": [
+    "BorderRows7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "ec01ed148ce81be72d225907bd285203730d00c1e784d5a4ee399d0f52db177e"
+  },
+  "PortCell16": {
+   "bytes": 689,
+   "checks": [
+    "table16",
+    "value16"
+   ],
+   "deps": [
+    "ClipBill7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "2ed260ba03672135f22410500fc0421bcc6d5c59b7f26dcd5417abb2f54c4f51"
+  },
+  "PortCell2": {
+   "bytes": 604,
+   "checks": [
+    "table2",
+    "value2"
+   ],
+   "deps": [
+    "PortRow7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "8a358ab8c617cb5a60209de58650c288e85d8cf5fc5d331e9df28b9479a64264"
+  },
+  "PortCell3": {
+   "bytes": 628,
+   "checks": [
+    "table3",
+    "value3"
+   ],
+   "deps": [
+    "PortRow7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "5e4dc0e0e8e337676390c33e977d886a4d8978b17df4d8aed448cde390679a2e"
+  },
+  "PortCell4": {
+   "bytes": 688,
+   "checks": [
+    "table4",
+    "value4"
+   ],
+   "deps": [
+    "PortRow7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "9aa30a195577e92a12d5b20021d7469e1bcd2ce9c4db6b1a6eed04c96317eead"
+  },
+  "PortCell5": {
+   "bytes": 604,
+   "checks": [
+    "table5",
+    "value5"
+   ],
+   "deps": [
+    "PortRow7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "5ac15c4732ee68b8b3168289fbf08b1e16e8faa23b16e00ba2e5c0832572cdc1"
+  },
+  "PortCell6": {
+   "bytes": 604,
+   "checks": [
+    "table6",
+    "value6"
+   ],
+   "deps": [
+    "PortRow7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "a094b5a5165e4bc331f2f1b69ab998fe62f97f7845a86b4f40422bd04b9c648d"
+  },
+  "PortCell7": {
+   "bytes": 457,
+   "checks": [
+    "table7",
+    "value7"
+   ],
+   "deps": [
+    "MoreRows7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "a9b5338aca90700b7fdc267e0c6ce9bc52c3483f731e742679ba3695816fa55b"
+  },
+  "PortCell8": {
+   "bytes": 457,
+   "checks": [
+    "table8",
+    "value8"
+   ],
+   "deps": [
+    "MoreRows7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "2587a80f1465bc4257dba86d743c9067beda601a890774360e72a7c4bc65a161"
+  },
+  "PortCell9": {
+   "bytes": 457,
+   "checks": [
+    "table9",
+    "value9"
+   ],
+   "deps": [
+    "MoreRows7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "a70444d71880b599dd3f79bd97e17fb28aa66e1f9c6956084d5821df3a580e51"
+  },
+  "PortEval7": {
+   "bytes": 3436,
+   "checks": [
+    "tap_total",
+    "rim_total",
+    "compact_eq"
+   ],
+   "deps": [
+    "PortSide7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "f9648b621dce37fbccaadad0adc8a40ec51b252c98996dbb6f241c7a16516996"
+  },
+  "PortMass7": {
+   "bytes": 3076,
+   "checks": [
+    "mix_orig",
+    "mix_inc"
+   ],
+   "deps": [
+    "PortSide7",
+    "W7Projection"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "923b6d340023425b819b07e82f9cb71c6f1f0a0b9d081d0091432e208390997d"
+  },
+  "PortMix7": {
+   "bytes": 8088,
+   "checks": [
+    "weighted",
+    "scaled"
+   ],
+   "deps": [
+    "PortSide7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "8abce549bd2fa3fad26c0381901a116ff197f22842a6dba7e0d0e38fd55456c4"
+  },
+  "PortRow7": {
+   "bytes": 889,
+   "checks": [
+    "row_eq",
+    "response"
+   ],
+   "deps": [
+    "PortAffine7",
+    "Seven7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "1d2a68f1eb068d8ddc3e15d0d7cd900c5aad880542994d23e341795a8f8fe798"
+  },
+  "PortSide7": {
+   "bytes": 1930,
+   "checks": [
+    "original_side"
+   ],
+   "deps": [
+    "W7Operators"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "87f865a073681b563121053a0e15899eeb9635d9b07b53d0cc89f8d6aee93283"
+  },
+  "PortTest7": {
+   "bytes": 4316,
+   "checks": [
+    "selected",
+    "actual_number",
+    "actual_matrix",
+    "speed_value",
+    "pooled",
+    "compression",
+    "support",
+    "necessary"
+   ],
+   "deps": [
+    "PortRow7",
+    "PortMass7",
+    "PortMix7",
+    "SevenGeometry7",
+    "CurrentRadius7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "673911a10afa4265d8fdf0fa5aa962c877c62482f59739e6455f9cd641c39146"
+  },
+  "Radius7": {
+   "bytes": 3095,
+   "checks": [
+    "bounded_gain",
+    "attainable",
+    "impossible",
+    "radius"
+   ],
+   "deps": [
+    "Partition7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "017ccbe09d70c345651007fd07273a1cdcdd89d7dc17fb18c82e815c71a053cf"
+  },
+  "Series": {
+   "bytes": 3340,
+   "checks": [
+    "geometric",
+    "cumulative",
+    "rectangle",
+    "expansion"
+   ],
+   "deps": [
+    "Plane"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "dbf215576fb6214e75d800e45a2f559f124b674ba89a59f6eff0b8f559efd363"
+  },
+  "Seven7": {
+   "bytes": 84062,
+   "checks": [
+    "dual_receipt",
+    "center_receipt",
+    "simplify_receipt"
+   ],
+   "deps": [
+    "Branch7"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "c962ec075b70a8d2e4d33630d4f42b58fdc54156232e1bbb104fcd32348a2eeb"
+  },
+  "SevenGeometry7": {
+   "bytes": 17262,
+   "checks": [
+    "pass0",
+    "pass1",
+    "pass2",
+    "pass3",
+    "pass4",
+    "pass5",
+    "pass6",
+    "fail0",
+    "fail1",
+    "fail2",
+    "fail3",
+    "fail4",
+    "fail5",
+    "fail6",
+    "fail7",
+    "fail8",
+    "fail9",
+    "fail10",
+    "fail11",
+    "geometric_tests"
+   ],
+   "deps": [
+    "X7Allowed"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "738f7f25ce0a1bd96119d278116377e581dc6e28a0a904a64974767fe205c64e"
+  },
+  "StrictFamily7": {
+   "bytes": 26389,
+   "checks": [
+    "row15",
+    "row16",
+    "active_valid",
+    "certificate",
+    "active_bound",
+    "speed",
+    "floor",
+    "limit",
+    "difference",
+    "separation"
+   ],
+   "deps": [
+    "FamilyCeiling7",
+    "PortCell15",
+    "PortCell16"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "fd6e3f997a00460e647dfec74a2da04f171050626d9a8f57b0d668da25a35915"
+  },
+  "W7Address": {
+   "bytes": 4206,
+   "checks": [
+    "slide_dot"
+   ],
+   "deps": [
+    "W7Pairing"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "37ffa3bedb0d854f4bd20541450bb8dc6e2aa73f78f25841abe589230cc30eed"
+  },
+  "W7Adjoint": {
+   "bytes": 3721,
+   "checks": [
+    "cost_adj",
+    "arm_box",
+    "tail_box"
+   ],
+   "deps": [
+    "W7BondCast"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "ac35832990abcba720866f502098e9c25abd4b1e5ee80cdc1ccc888ca5292764"
+  },
+  "W7Atoms": {
+   "bytes": 2970,
+   "checks": [
+    "P_atom"
+   ],
+   "deps": [
+    "W7Matching"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "0652fde28ae14a6adb29a652c302084d4e224fd6c629f207c14fa4463d307f92"
+  },
+  "W7AxisRay": {
+   "bytes": 5263,
+   "checks": [
+    "poly_ray"
+   ],
+   "deps": [
+    "W7Seed"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "9e287e678736ccd39fecfd31d4a6f32d5ced7b4d384f14d097f2da67a74346f0"
+  },
+  "W7BaseSheet": {
+   "bytes": 5867,
+   "checks": [
+    "baseTest",
+    "packetBase_correct"
+   ],
+   "deps": [
+    "W7PackedArm"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "858e58af3b582e82700b8f9214631b60820e759048db73f57dacfc457d76ebb0"
+  },
+  "W7Bond": {
+   "bytes": 6214,
+   "checks": [
+    "cut_slide",
+    "cut_stable",
+    "blank_aux1",
+    "blank_aux2"
+   ],
+   "deps": [
+    "W7Paid"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "e51c050386ccf950ee66ce07bb91c6d8057ae1ddd29fd1c0d19c50b4330aa23f"
+  },
+  "W7BondCast": {
+   "bytes": 3973,
+   "checks": [
+    "bond_cast",
+    "c_cast",
+    "correction_cast"
+   ],
+   "deps": [
+    "W7SideCast"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "2bb7470deb5f7aec68031ba5cba87a825d24c7eb5096779233ae685d4536db7f"
+  },
+  "W7Bounds": {
+   "bytes": 5545,
+   "checks": [
+    "K_limit",
+    "ext_limit",
+    "Limit.kernel"
+   ],
+   "deps": [
+    "W7Parameters"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "1358e0c995803d26450a54f15e2684431dad0a984f0b5b43e3d1cebd9fbb1039"
+  },
+  "W7Calc": {
+   "bytes": 5925,
+   "checks": [
+    "Matches.norm",
+    "Matches.long",
+    "Matches.modified",
+    "Matches.rawAux"
+   ],
+   "deps": [
+    "W7Paid",
+    "W7Distribution"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "e08212ea3cf01fe6daeed117dd95a689b15ff49e869fc44486ec59ca5dbd1507"
+  },
+  "W7Codes": {
+   "bytes": 7880,
+   "checks": [
+    "legal_code",
+    "cover"
+   ],
+   "deps": [
+    "W7Trace"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "5ed9feff5b03c39408e1aebefaa64cd37d5f3efb66d51563c4a08826a36a2b6f"
+  },
+  "W7Commutation": {
+   "bytes": 5560,
+   "checks": [
+    "comm_symm",
+    "norm_window"
+   ],
+   "deps": [
+    "W7SiteLaws"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "d8757904bab33e31cc44e1e7e9a4d8427dadb53fd8e01b1f98ee8db398b37f7d"
+  },
+  "W7ConeTable": {
+   "bytes": 4096,
+   "checks": [
+    "tested_valid"
+   ],
+   "deps": [
+    "W7Reconstruction"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "a384bb45d6e414c21d967c0b6541b4afcee8eb81e6c9a6f10f4f0545adc19cc7"
+  },
+  "W7Contact": {
+   "bytes": 4142,
+   "checks": [
+    "contact_sides",
+    "contact_slide"
+   ],
+   "deps": [
+    "W7RowOps"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "4d37b346b7b43cf0e84cc8e60ccdb77a0c3cbc50f60e040801b32360ea7e38ac"
+  },
+  "W7Core": {
+   "bytes": 5364,
+   "checks": [],
+   "deps": [
+    "W7Gauge",
+    "X7Codes"
+   ],
+   "external": [
+    "Mathlib.Data.Int.Interval",
+    "Mathlib.Algebra.BigOperators.Ring.Finset"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "747f6b49e1fc0a4e4f1c881c09800c14d6eecc6186becc3f1b4d1e8b1b3e288b"
+  },
+  "W7Data": {
+   "bytes": 484990,
+   "checks": [],
+   "deps": [],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "753fceab3d41cd205d685e22b72f08288bf8a18f8f5f251db0d085bdfced1658"
+  },
+  "W7Distribution": {
+   "bytes": 7224,
+   "checks": [
+    "law_nonneg",
+    "atomMass_sum",
+    "synth78"
+   ],
+   "deps": [
+    "W7Preserve"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "3ca275153b3b213ce87a91e25e5aa2a8787b93814271c806f47bdb143a85bb0a"
+  },
+  "W7Endpoints": {
+   "bytes": 2450,
+   "checks": [
+    "P_blank"
+   ],
+   "deps": [
+    "W7Atoms"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "28f2a6866d9df82268ce93fb55b6f3c265955ebd77263c8bc65380937e4ff6a1"
+  },
+  "W7Finish": {
+   "bytes": 6877,
+   "checks": [
+    "enc_finish"
+   ],
+   "deps": [
+    "W7Strata"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "62efde22a80c2f09ac88ee07138879ad8fddb570cf4f3a9d20316d9cf43137e3"
+  },
+  "W7Gauge": {
+   "bytes": 1035,
+   "checks": [],
+   "deps": [
+    "W7Data"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "d794b87b3474459c683c9945784fe42f2ef95b40c94452e242de7b9cb610a1db"
+  },
+  "W7Labels": {
+   "bytes": 3150,
+   "checks": [
+    "synth_jump",
+    "synth_aux"
+   ],
+   "deps": [
+    "W7Mixtures"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "d96f9db7cbcefcec3c6216001d67a49599abbc66dd90a7373c6332f5215f89b2"
+  },
+  "W7Layer": {
+   "bytes": 50691,
+   "checks": [
+    "parameters",
+    "speed",
+    "cone"
+   ],
+   "deps": [
+    "W7Data"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "3141737fe20b76e8a0da50f523ba52efb9beaed23245f53f67b99e309a0543a2"
+  },
+  "W7Linear": {
+   "bytes": 4935,
+   "checks": [
+    "baseCost_smul",
+    "all_of_sorted"
+   ],
+   "deps": [
+    "W7Bond",
+    "W7Distribution"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "fd575e7f51d3ebcf2ef30ee7fc7fd31282b4de8335e3303aae57b4416a7828a5"
+  },
+  "W7Magnitude": {
+   "bytes": 4719,
+   "checks": [
+    "Limit.sideOp",
+    "Limit.auxAt"
+   ],
+   "deps": [
+    "W7Bounds"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "1edf4544faa49b7b0dd6e0bb41fba60f10eeddc6bf1e96b9a337bc74e4502d34"
+  },
+  "W7Matching": {
+   "bytes": 5982,
+   "checks": [
+    "Matches.Z",
+    "Matches.P",
+    "Matches.site"
+   ],
+   "deps": [
+    "W7Separated"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "1cedde39c4f47862fc9e174a0459b19e930e68ed978736bde27f46806b432350"
+  },
+  "W7Mixtures": {
+   "bytes": 1498,
+   "checks": [],
+   "deps": [
+    "W7Endpoints"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "c5b37faf47e995e73b4c614a9351105cb7a0311d28e777b66a3139da2e443e2d"
+  },
+  "W7Moments": {
+   "bytes": 4258,
+   "checks": [
+    "Mixture.move_bound"
+   ],
+   "deps": [
+    "W7Padding"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "e1818d1b782ecf2f63c76ed85851b79a8f2db5f5f1c706d4e16cadcbe89c66b4"
+  },
+  "W7Operators": {
+   "bytes": 9194,
+   "checks": [
+    "fixed_eq",
+    "local_step"
+   ],
+   "deps": [
+    "W7BaseSheet"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "37f0cbc37b0292285662b57a0e2ec722fb5d883c8c1b02dfd3c3d1b9863dfd5e"
+  },
+  "W7PP": {
+   "bytes": 6278,
+   "checks": [
+    "double_symm",
+    "pairTerm_congr",
+    "ppStable"
+   ],
+   "deps": [
+    "W7Endpoints"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "fb43c66a841d500cbfc3b53a68a14e08399fa9f1a536bc659fe079c01fb50e1b"
+  },
+  "W7PackTools": {
+   "bytes": 3271,
+   "checks": [],
+   "deps": [
+    "Series",
+    "W7Core",
+    "W7Layer"
+   ],
+   "external": [
+    "Mathlib.Data.Int.Interval",
+    "Mathlib.Tactic.Push",
+    "Mathlib.Tactic.FieldSimp"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "020e4fc826ecc4f6d5ca72b996aa90d7d77a315e2880f1707593de850555f7f0"
+  },
+  "W7PackedArm": {
+   "bytes": 5159,
+   "checks": [
+    "rev_ok",
+    "left_ok",
+    "arm_ok\u2081",
+    "arm_ok\u2082",
+    "tail_ok"
+   ],
+   "deps": [
+    "W7PackedInput"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "7dcd677ac7e419d03a9f180d9e488fe7f628730e78d26a6cdb3f327297c9aa01"
+  },
+  "W7PackedInput": {
+   "bytes": 4055,
+   "checks": [
+    "packed_incoming",
+    "raw_ok",
+    "upper_ok"
+   ],
+   "deps": [
+    "W7Sheet",
+    "W7Adjoint"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "e351b409b0f64e655332c8103771727746e3538f188dd0657dd7e339de784931"
+  },
+  "W7Padding": {
+   "bytes": 2953,
+   "checks": [
+    "F_padding"
+   ],
+   "deps": [
+    "W7Potential"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "b149ed0a10b5f84b4d7e804e7841beb44073c0e1f679ddd4b7a328b7d7342952"
+  },
+  "W7Paid": {
+   "bytes": 4947,
+   "checks": [
+    "paid_stable",
+    "paid_slide",
+    "pp_virtual",
+    "aux_virtual"
+   ],
+   "deps": [
+    "W7Raw",
+    "W7Profiles"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "2693e4eef0e9b06dd599dd39854dd5e3b20a4eb246df7a6c17f77d2874e9f5c7"
+  },
+  "W7Pairing": {
+   "bytes": 4462,
+   "checks": [
+    "dot_on",
+    "dot_add"
+   ],
+   "deps": [
+    "W7Parameters"
+   ],
+   "external": [
+    "Mathlib.Algebra.BigOperators.Finprod",
+    "Mathlib.LinearAlgebra.Basis.VectorSpace",
+    "Mathlib.Tactic.Abel",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Module"
+   ],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "d6e22cccbbc78e92aeb621ef7510f1c02466d2b4d8a1eb302d03d2517294bcee"
+  },
+  "W7Parameters": {
+   "bytes": 6087,
+   "checks": [
+    "arrays",
+    "walk",
+    "Data.entry"
+   ],
+   "deps": [
+    "W7PackTools"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "3e2df4d35ead4b2652b834187530de1d718f1dca4440d3a70295189327b85613"
+  },
+  "W7Potential": {
+   "bytes": 4290,
+   "checks": [
+    "U_total",
+    "Mixture.settled"
+   ],
+   "deps": [
+    "W7Preserve"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "142130206e95c46ba4172d889aa24dbf74f9c8200847157bc4cdd3a6b29fb4ce"
+  },
+  "W7Preserve": {
+   "bytes": 3967,
+   "checks": [
+    "Exterior.transfer"
+   ],
+   "deps": [
+    "W7ConeTable"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "5e2fcaf5c0702301e60acf787dc873ce9b64805bae348f61befe44b16ab75892"
+  },
+  "W7Profiles": {
+   "bytes": 4182,
+   "checks": [
+    "chain_price"
+   ],
+   "deps": [
+    "W7Moments"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "ca34b6b8dfa79d000e3e58581740c53a681ec30e975b1487ddaf7acd50480288"
+  },
+  "W7Projection": {
+   "bytes": 4460,
+   "checks": [
+    "mapped",
+    "proj_equiv",
+    "cost_projected",
+    "fee_projected"
+   ],
+   "deps": [
+    "W7Codes"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "2c07b3a55109745159ff0f8999217e25040313cc7a29a1c5e8320f898af0f4d3"
+  },
+  "W7Raw": {
+   "bytes": 5976,
+   "checks": [
+    "V_skew",
+    "VK_window",
+    "VK_congr",
+    "V_slide"
+   ],
+   "deps": [
+    "W7PP"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "22a2d8e80bbd056f737e4a9de72cd2aece4805bb259c30bd149af0962039acbf"
+  },
+  "W7Reconstruction": {
+   "bytes": 3114,
+   "checks": [
+    "Ends.mixture"
+   ],
+   "deps": [
+    "W7Labels"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "9641d99bce1e8545c6ee51f8e0713459b69e1807e854e1854a78889c6facf2c5"
+  },
+  "W7Records": {
+   "bytes": 4961,
+   "checks": [
+    "retained"
+   ],
+   "deps": [
+    "W7Commutation"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "3e7b579b1302dc1b2ded285ccac7a975856f7521d0736c49e56053c2eeff7aa9"
+  },
+  "W7RowOps": {
+   "bytes": 6098,
+   "checks": [
+    "Q_symm",
+    "Q_congr"
+   ],
+   "deps": [
+    "W7Records"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "b69e468202abedbc61d1eef3be7b9b85fe5acce0497adc8dfc439d2d2731d515"
+  },
+  "W7Seed": {
+   "bytes": 2807,
+   "checks": [
+    "stripe_sum"
+   ],
+   "deps": [
+    "W7WordSize"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "99656f428f859ce373a48b5415fd7f4e0d75e8f160709b844361c26ab0415b0d"
+  },
+  "W7Separated": {
+   "bytes": 4594,
+   "checks": [
+    "stable"
+   ],
+   "deps": [
+    "W7Contact"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "47014e1d2fcc08d8a47eb1e773db2d7615d29715b7b47adcaa89a7291171f6eb"
+  },
+  "W7Sheet": {
+   "bytes": 2052,
+   "checks": [],
+   "deps": [
+    "W7Finish"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "b83504fcc2791802131d934c901409716db1d3c8b5622c241ee660c3c60c80d3"
+  },
+  "W7SideCast": {
+   "bytes": 3748,
+   "checks": [
+    "Matches.contract",
+    "side_cast"
+   ],
+   "deps": [
+    "W7Calc",
+    "W7Projection"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "d79044321818fba1d6718c8ec8ff498012a13697155d038d630c9608eb43724c"
+  },
+  "W7SiteLaws": {
+   "bytes": 4227,
+   "checks": [
+    "K_change"
+   ],
+   "deps": [
+    "W7Sites"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "7291f377832015f447f49d5c62b67359c1dbbc30797577e76dfd765c007eaa22"
+  },
+  "W7Sites": {
+   "bytes": 6131,
+   "checks": [
+    "K_symm",
+    "Z_skew"
+   ],
+   "deps": [
+    "W7WalkMatrix"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "645f0f035aa17b423cc98909fde8d4657a3a97ac63ed077eac51fef4ea19d959"
+  },
+  "W7Strata": {
+   "bytes": 3520,
+   "checks": [
+    "pack_incoming",
+    "pack_original"
+   ],
+   "deps": [
+    "W7AxisRay"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "f2f10d9f0ddc40ea667a0a81137516957a66b643dafda86851335b87c7eabc8f"
+  },
+  "W7Trace": {
+   "bytes": 5814,
+   "checks": [
+    "Trace.cost",
+    "Trace.fee",
+    "Equivalent.left"
+   ],
+   "deps": [
+    "W7Linear"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "584aa26224c8e614090e3e8f3e2360491d3fd50818b0bfc9bfb6dce891cb6262"
+  },
+  "W7WalkMatrix": {
+   "bytes": 5105,
+   "checks": [
+    "P_transpose"
+   ],
+   "deps": [
+    "W7Address"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "4bfefefd0490e1fbce9f2a4ae84d13cc81b00a5c2cd8d57b69d561d9a111188d"
+  },
+  "W7WordSize": {
+   "bytes": 2901,
+   "checks": [
+    "abs_c"
+   ],
+   "deps": [
+    "W7Magnitude"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "02d75b6e9054883fbc45984d65b7ec0e72ea0bf73f3ec3e61474c2ebc1a878de"
+  },
+  "X7Allowed": {
+   "bytes": 1242,
+   "checks": [],
+   "deps": [
+    "W7Core"
+   ],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "b5c1ffbda4339876d7cda04be4db5c6c1419483c135a3ff3d02897d6ca8102d0"
+  },
+  "X7Codes": {
+   "bytes": 856,
+   "checks": [],
+   "deps": [],
+   "external": [],
+   "flags": [
+    "-j1",
+    "-DElab.async=false",
+    "-DwarningAsError=true"
+   ],
+   "outputs": [
+    ".olean"
+   ],
+   "sha": "2dfad699193389f18aa477b87c807074b5b571910799937571ca1295218ff3f8"
+  }
+ },
+ "order": [
+  "Carry",
+  "Plane",
+  "Series",
+  "W7Data",
+  "W7Gauge",
+  "X7Codes",
+  "W7Core",
+  "W7Layer",
+  "W7PackTools",
+  "W7Parameters",
+  "W7Bounds",
+  "W7Magnitude",
+  "W7WordSize",
+  "W7Seed",
+  "W7AxisRay",
+  "W7Strata",
+  "W7Finish",
+  "W7Sheet",
+  "W7Pairing",
+  "W7Address",
+  "W7WalkMatrix",
+  "W7Sites",
+  "W7SiteLaws",
+  "W7Commutation",
+  "W7Records",
+  "W7RowOps",
+  "W7Contact",
+  "W7Separated",
+  "W7Matching",
+  "W7Atoms",
+  "W7Endpoints",
+  "W7PP",
+  "W7Raw",
+  "W7Mixtures",
+  "W7Labels",
+  "W7Reconstruction",
+  "W7ConeTable",
+  "W7Preserve",
+  "W7Potential",
+  "W7Padding",
+  "W7Moments",
+  "W7Profiles",
+  "W7Paid",
+  "W7Distribution",
+  "W7Calc",
+  "W7Bond",
+  "W7Linear",
+  "W7Trace",
+  "W7Codes",
+  "W7Projection",
+  "W7SideCast",
+  "W7BondCast",
+  "W7Adjoint",
+  "W7PackedInput",
+  "W7PackedArm",
+  "W7BaseSheet",
+  "X7Allowed",
+  "W7Operators",
+  "Linear7",
+  "Branch7",
+  "Seven7",
+  "Partition7",
+  "Radius7",
+  "CurrentRadius7",
+  "GainData7",
+  "GainCuts7",
+  "FullGain7",
+  "SevenGeometry7",
+  "PortSide7",
+  "PortEval7",
+  "PortMass7",
+  "PortMix7",
+  "PortAffine7",
+  "PortRow7",
+  "PortTest7",
+  "PortCell0",
+  "PortCell1",
+  "PortCell2",
+  "PortCell3",
+  "PortCell4",
+  "PortCell5",
+  "PortCell6",
+  "PhysicalRadii7",
+  "BudgetLimit7",
+  "MoreRows7",
+  "PortCell7",
+  "PortCell8",
+  "PortCell9",
+  "PortCell10",
+  "PortCell11",
+  "PortCell12",
+  "PortCell13",
+  "PortCell14",
+  "DualFree7",
+  "FamilyCeiling7",
+  "BorderRows7",
+  "ClipSignals7",
+  "ClipBill7",
+  "PortCell15",
+  "PortCell16",
+  "StrictFamily7",
+  "FiveOptima7"
+ ],
+ "readers": {},
+ "root": "FiveOptima7",
+ "setup": {
+  "lake-manifest.json": "ca43c682eeb15dd6c3e5d932575a27198bf92d48fc602d5561a7388f12e5a59d",
+  "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+ },
+ "toolchain": {
+  "checker": "9b9a22ecb11e8e5962ddfa09ed547851e599495e7eeb5eba2ee82ccf5ec930a1",
+  "lean": "1b370cfcbf44e80d1b004ab1b1ab9a4c73951f9f7c242140bcff9bc577576554",
+  "version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+ },
+ "version": 7
+}

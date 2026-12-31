@@ -1,0 +1,28 @@
+{
+ "answers": [],
+ "cpu": 4.053241,
+ "elapsed_ns": 4852200041,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "GammaLaw",
+ "outputs": {
+  "GammaLaw.olean": "17b9fc281a8c1ef1b45d95cd39f9fb67a350be71c676379d3c57ddb5e176ff8f"
+ },
+ "rss_bytes": 2981265408,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 4.852200041,
+ "source": "9ec29d9d7d8ba67782f37dad5b2d84b279f327a7314c4df8e24d2ca4a77fa73a",
+ "start": "2026-12-28T08:17:36+00:00",
+ "stop": "2026-12-28T08:17:41+00:00",
+ "uses": {
+  "AxisBridge": "2f9de0a0d278ece17ef729c464a3ece49907d53ba46dc498e999b340f61ca6e5",
+  "GammaFinite": "f368c4a78e483467443f52f297034625e5fb02045f44665971ab69df46698597"
+ }
+}

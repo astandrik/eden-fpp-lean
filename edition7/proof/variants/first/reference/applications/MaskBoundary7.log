@@ -1,0 +1,6 @@
+'V7Mask.address' depends on axioms: [propext, Quot.sound]
+'V7Mask.missing' does not depend on any axioms
+'V7Mask.extra' depends on axioms: [propext]
+'V7Mask.active' does not depend on any axioms
+'V7Mask.included' depends on axioms: [propext]
+'V7Mask.forced_superset' depends on axioms: [propext, Classical.choice, Quot.sound]

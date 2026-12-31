@@ -1,0 +1,17 @@
+import Radius7
+open Box7
+
+example : ∀ x : Change, Valid seven x → within 1000000000000 x →
+    gain x ≤ 53359999571 := bounded_gain
+
+example : ∃ x : Change, Valid seven x ∧ within 1000000000000 x ∧
+    gain x = 53359999573 := attainable
+
+example : ∀ R : Int, (∃ x : Change, Valid seven x ∧ within R x ∧
+    (10 : Int)^24 < 4086485 * (244709030338783178 + gain x)) ↔ 1008067821832 ≤ R := radius
+
+example : ∀ R : Int, (∃ x : Change, Valid seven x ∧ within R x ∧
+    (10 : Int)^24 < 4086485 * (244709030338783178 + gain x)) ↔ 1008067821834 ≤ R := radius
+
+example : ∀ R : Int, (∃ x : Change, Valid seven x ∧ within R x ∧
+    (10 : Int)^24 > 4086485 * (244709030338783178 + gain x)) ↔ 1008067821833 ≤ R := radius

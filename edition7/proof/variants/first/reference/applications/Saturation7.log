@@ -1,0 +1,6 @@
+'Marked1329.WestGate.Saturation.decoded' depends on axioms: [propext]
+'Marked1329.WestGate.Saturation.present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked1329.WestGate.Saturation.missing_row' depends on axioms: [propext]
+'Marked1329.WestGate.Saturation.class218' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked1329.WestGate.Saturation.wrong_second_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked1329.WestGate.Saturation.wrong_blank' depends on axioms: [propext]

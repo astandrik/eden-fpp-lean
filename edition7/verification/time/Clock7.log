@@ -1,0 +1,7 @@
+V7Front.anytime {δ : ℝ} (hd : 0 < δ) : V7Front.Confidence (V7Formula.A (Real.log 2 / 20) δ) (V7Formula.B 1 δ) δ
+'V7Front.clock_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.from_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.anytime' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'EdenRect.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRect.shell_size' depends on axioms: [propext, Classical.choice, Quot.sound]

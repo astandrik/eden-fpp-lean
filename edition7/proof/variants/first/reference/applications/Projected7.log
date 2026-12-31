@@ -1,0 +1,4 @@
+'EdenSeven.Reprice.Boundary.identity' does not depend on any axioms
+'EdenSeven.Reprice.Boundary.blocked' depends on axioms: [propext, Quot.sound]
+'EdenSeven.Reprice.Boundary.refused' depends on axioms: [propext, Quot.sound]
+'EdenSeven.Reprice.Boundary.accepted' depends on axioms: [propext, Quot.sound]

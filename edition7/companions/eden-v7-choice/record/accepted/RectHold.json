@@ -1,0 +1,36 @@
+{
+ "answers": [
+  [
+   "EdenRect.hold_limit",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.797313,
+ "elapsed_ns": 7383447584,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "5d59004622000f8d980bc4d6b676c14788e80c0ca47fcb91cac2a7fa0ecb6b49",
+ "name": "RectHold",
+ "outputs": {
+  "RectHold.olean": "47d8f533883c33aa08f389adf1496b68d4de555f24cb24e7bedf61f2aee5c02c"
+ },
+ "rss_bytes": 2932850688,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 7.383447584,
+ "source": "5952248345e852a70a2652cf8bc5b9471b712f299028e1eaac5f48b22a381de7",
+ "start": "2026-12-27T23:34:11+00:00",
+ "stop": "2026-12-27T23:34:18+00:00",
+ "uses": {
+  "UpperHold": "5f16ef8df0deff4c3dcf138b6517a16f3610efdd098c258f57bc06af15df8591"
+ }
+}

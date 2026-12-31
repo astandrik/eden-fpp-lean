@@ -1,0 +1,31 @@
+{
+ "answers": [],
+ "cpu": 2.93931,
+ "elapsed_ns": 3452262709,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorizationAux",
+ "outputs": {
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.ir": "38e6a076ac048cc654a1f8f97c86c8613f84c580961085c57ca92877189224c5",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.ir.sig": "8bd8d02dfeb6cb4709fe0c55ed0d947305ba03222d814a81a10e7906910c39ad",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.olean": "af6992da2f413193de99baf6e136db29a357c49e2b4f7e5014a35be60d5bbd3f",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.olean.private": "50c38d835911fa95954dc9747a189d0b9d62cf5b16238fc17722196c72102551",
+  "AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.olean.server": "1b0808ed1cfe5c9b9be9598c248b6236f7f14a0941cea4385667389e491b6f15"
+ },
+ "rss_bytes": 1407582208,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 3.452262709,
+ "source": "c60296b2460b483e4f9289f23c7db58f1fdefa12b180c6eacfb6c9e56aad9cbb",
+ "start": "2026-12-27T19:54:27+00:00",
+ "stop": "2026-12-27T19:54:31+00:00",
+ "uses": {
+  "AhlbergHoffman.Strict.Improvement.Obligations.EntropyTensorizationAuxProduct": "844ea9fc0a7777ad44d1047052efb35291379db7803f1238797168c529a85590"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "cpu": 11.64921,
+ "data": "b0d1283f2844fe2adb18ed9dacccc2254eea0e6f364e423e2c0cc4b3937873aa",
+ "elapsed_ns": 14435444250,
+ "exit": 0,
+ "log": "382b83da7658c842ebb7bdeb25d853ac06b9421c3f25bb3ffad09f2836e287b2",
+ "rss_bytes": 3156328448,
+ "seconds": 14.43544425,
+ "source": "25da0ceb6a60464f2a0181202e6401a7cf09fbf50529d1535ca52f5a9a5f043d",
+ "start": "2026-12-28T08:42:12+00:00",
+ "stop": "2026-12-28T08:42:26+00:00"
+}

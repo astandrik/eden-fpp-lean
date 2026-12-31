@@ -1,0 +1,8 @@
+V7Front.speed_interval :
+  ∃! v,
+    244709069338783178 / 10 ^ 17 ≤ v ∧
+      v ≤ 10 ^ 14 / 40169171120966 ∧
+        ∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+          Filter.Tendsto (fun t => ↑(V7Front.extent (V7Front.axis w) t) / t) Filter.atTop (nhds v) ∧
+            Filter.Tendsto (fun t => ↑(V7Front.extent (V7Front.front w) t) / t) Filter.atTop (nhds v)
+'V7Front.speed_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

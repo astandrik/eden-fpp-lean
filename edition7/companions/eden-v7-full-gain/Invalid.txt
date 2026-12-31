@@ -1,0 +1,34 @@
+import FullGain7
+open Box7
+
+example : ∀ R : Int, (∃ x : Change,
+    Valid seven x ∧ within R x ∧ 244709083731903178 ≤ 244709030338783178 + gain x) ↔
+    1010792161687 ≤ R := Box7.Full.minimum
+
+example : ∀ R : Int, (∃ x : Change,
+    Valid seven x ∧ within R x ∧ 244709083731903178 ≤ 244709030338783178 + gain x) ↔
+    1010792161689 ≤ R := Box7.Full.minimum
+
+example : ∀ R : Int, (∃ x : Change,
+    Valid seven x ∧ within R x ∧ 244709083731903177 ≤ 244709030338783178 + gain x) ↔
+    1010792161688 ≤ R := Box7.Full.minimum
+
+example : ∀ R : Int, (∃ x : Change,
+    Valid seven x ∧ within R x ∧ 244709083731903179 ≤ 244709030338783178 + gain x) ↔
+    1010792161688 ≤ R := Box7.Full.minimum
+
+example : ∀ R : Int, (∃ x : Change,
+    Valid seven x ∧ within R x ∧ 244709083731903178 ≤ 244709030338783179 + gain x) ↔
+    1010792161688 ≤ R := Box7.Full.minimum
+
+example : ∀ R : Int, (∃ x : Change,
+    Valid seven x ∧ within R x ∧ 244709083731903178 ≥ 244709030338783178 + gain x) ↔
+    1010792161688 ≤ R := Box7.Full.minimum
+
+example : ∀ R : Int, (∃ x : Change,
+    Valid seven x ∧ within R x ∧ 244709083731903178 < 244709030338783178 + gain x) ↔
+    1010792161688 ≤ R := Box7.Full.minimum
+
+example : ∀ R : Int, (∃ x : Change,
+    Valid [] x ∧ within R x ∧ 244709083731903178 ≤ 244709030338783178 + gain x) ↔
+    1010792161688 ≤ R := Box7.Full.minimum

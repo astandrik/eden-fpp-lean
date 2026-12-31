@@ -1,0 +1,13 @@
+import Q7TriTree03020
+import Q7SRaw0302
+
+namespace EdenSeven.Reprice.Bill03020
+set_option autoImplicit false
+set_option maxRecDepth 70000
+set_option maxHeartbeats 32000000
+set_option exponentiation.threshold 40000000
+open EdenSeven.R03020 EdenSeven.Reprice.V0302
+theorem repaired : repairs 3 flagL payL payR c0302 fixes = true := by decide +kernel
+
+end EdenSeven.Reprice.Bill03020
+#print axioms EdenSeven.Reprice.Bill03020.repaired

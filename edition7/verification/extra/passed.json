@@ -1,0 +1,384 @@
+{
+ "added": 7,
+ "answers": {
+  "ContactSplit7": [
+   [
+    "Port7.Extend.small_ok",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.large_ok",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.split_optima",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.positive",
+    [
+     "propext"
+    ]
+   ],
+   [
+    "Port7.Extend.dual_eq",
+    [
+     "propext"
+    ]
+   ],
+   [
+    "Port7.Extend.mandatory",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.failure",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.unchanged_before",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "ExtraBound7": [
+   [
+    "Port7.Extend.Small.identity",
+    [
+     "propext"
+    ]
+   ],
+   [
+    "Port7.Extend.Small.ceiling",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.Small.derive",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.Large.identity",
+    [
+     "propext"
+    ]
+   ],
+   [
+    "Port7.Extend.Large.ceiling",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.Large.derive",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.lengths",
+    []
+   ],
+   [
+    "Port7.Extend.low_cardinality",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.full_list",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.physical",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.speed",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.threshold",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.strictly_optimistic",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.one_failure",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "ExtraCell17": [
+   [
+    "Port7.Extend.window17",
+    [
+     "propext"
+    ]
+   ],
+   [
+    "Port7.Extend.table17",
+    [
+     "propext"
+    ]
+   ],
+   [
+    "Port7.Extend.use17",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "ExtraCell18": [
+   [
+    "Port7.Extend.window18",
+    [
+     "propext"
+    ]
+   ],
+   [
+    "Port7.Extend.table18",
+    [
+     "propext"
+    ]
+   ],
+   [
+    "Port7.Extend.use18",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "ExtraCell19": [
+   [
+    "Port7.Extend.window19",
+    [
+     "propext"
+    ]
+   ],
+   [
+    "Port7.Extend.table19",
+    [
+     "propext"
+    ]
+   ],
+   [
+    "Port7.Extend.use19",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "ExtraGates7": [
+   [
+    "ExtraGates7.pass17",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "ExtraGates7.pass18",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "ExtraGates7.pass19",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "ExtraStatement7": [
+   [
+    "ContactAudit7.geometry_only",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "ContactAudit7.unavoidable",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "ContactAudit7.contrast",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.unchanged_before",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.threshold",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Extend.mandatory",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Port7.Finite.same_five",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ]
+ },
+ "checker": {
+  "binding": {
+   "command": [
+    "leanchecker",
+    "-v",
+    "--fresh",
+    "ExtraStatement7"
+   ],
+   "inputs": "883392f5cd87c173fce7f082057ed75ae60c74a2c09a7ad463e83b97fa8115bc",
+   "pin": "96516b3d50cece9ce33b169309aa77cdcd5cd429b327f5ce408c7c32ae756ba2"
+  },
+  "object": null,
+  "stats": {
+   "cpu": 556.1101209999999,
+   "elapsed_ns": 588239561125,
+   "exit": 0,
+   "log": "7476af20649e08fbe3eaf9e573f99a99b6441baf1ba912d7057ec93bd4475253",
+   "rss_bytes": 4928634880,
+   "seconds": 588.239561125,
+   "start": "2026-12-30T09:49:37+00:00",
+   "stop": "2026-12-30T09:59:26+00:00"
+  }
+ },
+ "closure": 109,
+ "expected": "2f337de548904b17bc3716434eb31ff1011f5b3938c63664edb207de7495470a",
+ "inputs": {
+  "ContactSplit7.lean": "ec69dbd6820dade1f7c92b43fcdfefaef60f6420302ae99a1183550898483d5b",
+  "ExtraBound7.lean": "9451ec32d3d93a6746024520d1dbe64f24adf2b7017f0f0d98eae6871ed0c414",
+  "ExtraCell17.lean": "edc8a1392d8538cefff30adeeac83b59495ebccc58da3533e2372680569d7d25",
+  "ExtraCell18.lean": "d84c510ded64adaf373898b04a0f20274e240d9933e8f6de4b2bd5d014e7be62",
+  "ExtraCell19.lean": "0a435f07c7de25392b5703589faf3610335541028fb08f61ad66d598e854da98",
+  "ExtraGates7.lean": "3387d2400146d59ce00676678ed6b3d5c8b7a38577ed7162b3a67208fb8a6f5e",
+  "ExtraStatement7.lean": "3945dcc59cc44bb2cf4a9a802783d3cdb89b032941b5461525082a8530efa9c3",
+  "Miss7.lean": "855991e63ee324d85d172bbda8eebb7956a1da90abef5cae702e010a76a8e6bf",
+  "Pairs7.lean": "e4732ff109d025098ee8d56295cf3d4e0cd6740cd00c82594153ab21330d6935"
+ },
+ "mutations": 17,
+ "objects": {
+  "ContactSplit7.olean": "bbcaac7217ed37ec5d53bef3e5562c8442eccf7e69c5fb1dadc645f833d10710",
+  "ExtraBound7.olean": "614d422f7956d68564184385fecb7aa3d012ec374e0c07027faa5cf9d1d0fbef",
+  "ExtraCell17.olean": "744c28e12c18ea5de7fe0f199ba27f9ac0ef0179ac2ca69e1d0dcbe315b5f693",
+  "ExtraCell18.olean": "3dd705763d1af9e0ef8b3042191e3112d24485e4492edcf3e6e02c98abad50cb",
+  "ExtraCell19.olean": "76a72b9a010e5fcc2fba7f39d1697c072361e95634cac2f4a124b5dea48b796f",
+  "ExtraGates7.olean": "f85df4df7a8acd1642e2871d34090ac2ee75fceaaa706fa9801598562f0042e0",
+  "ExtraStatement7.olean": "0127c684be2476eae731d51e932dc500d02aea1656402b56b4d52431c00348b5"
+ },
+ "pin": {
+  "base": {
+   "objects": "db1407cd3e0d703057ba08607a4491bc6eca15280130b097da7f471a70969f82",
+   "records": "9e078fc6b04af979922d4e15a7fba873374c6a785e52316a5d8640279718e199",
+   "replay": "70e78431794f2495de87ab05c264296e4ca977843ed1337f27bac88059e888c8",
+   "runtime": "418086bc6d16c0ccf4effd6c38b3b79fa07269c66f4a54311ade0e24e2ff4486",
+   "source": "82f3f90c10cb0c8650b9bbe745965de1a2ec6139740b15eec5821fe52a25bb16"
+  },
+  "flags": [
+   "-j1",
+   "-DElab.async=false",
+   "-DwarningAsError=true"
+  ],
+  "graph": "0c9200b817221bb5f72319673e62418b48965066f6e7fc3b7081eebdcc70f8ec",
+  "inputs": "2a9e4ef96d5b45cae81cfe1d0a470eaff71c0945d89e32377a80dbb2d56903e9"
+ },
+ "records": {
+  "ContactSplit7": "4b1f20632e73db9bd3d0de0d36f2f55539babd810494dec46aba70d2db057d69",
+  "ExtraBound7": "a9b0a6c30b6a349bf9e226b94fb70d4aed2425a1a5401529ce62bab059d3503b",
+  "ExtraCell17": "ac53d33e4a114bb5cf8182680eb901287acbbf9961f899556f36573228f57269",
+  "ExtraCell18": "3615689aa4bb543b9b9df6273f13b779116b849678acb16e751609660158a295",
+  "ExtraCell19": "f381fc3eea0c6801184a0b47bbfa839b5714f83d1614d5846f3723bfff2e00f9",
+  "ExtraGates7": "55e9c3e4000c490c6583a1c2c88c5280284c0e4569caf750aec9e25757d57622",
+  "ExtraStatement7": "59713fc761773ea06718dccd5bc8fd0b9c468a6b433462ff3e6304e7488ad300",
+  "Miss7": "7f025745178f964bd2dd064bfbe049fa2bea99d9ce17f15549cd6884d1d09e80",
+  "Pairs7": "d756563f87ab48d53c1e688e50a8b658f627a1ce449c98d7efc160673874d8e0",
+  "fresh": "60fa9f98193fa8b4dc8d35d4b7aaead8377ce6f4ee7ccfbdce5be22d5048f731"
+ },
+ "root": "ExtraStatement7",
+ "swaps": 136
+}

@@ -1,0 +1,33 @@
+EdenMarks7.common_with_table (s : Finset ℕ) (pos : ∀ n ∈ s, 0 < n) (hc : s.card ≤ 23) :
+  ∃ E,
+    MeasurableSet E ∧
+      1 - 1 / 10 ^ 5 ≤ law.real E ∧
+        ∀ w ∈ E,
+          table w ∧
+            V7Front.Grid w ∧
+              ∀ (m u : ℝ),
+                0 < m →
+                  m ≤ EdenAxis.mu →
+                    EdenAxis.mu ≤ u →
+                      V7Front.band (Scheduled7.A (s ∪ Scheduled7.schedule) m) (Scheduled7.B (s ∪ Scheduled7.schedule) u)
+                          w ∧
+                        V7Front.band (V7Formula.A m Scheduled7.budget) (V7Formula.B u Scheduled7.budget) w ∧
+                          ∀ (t : ℝ),
+                            0 ≤ t →
+                              endPoint (Scheduled7.B (s ∪ Scheduled7.schedule) u) t ≤ D w t ∧
+                                D w t ≤ R w t ∧ R w t ≤ endPoint (Scheduled7.A (s ∪ Scheduled7.schedule) m) t
+'EdenMarks7.common_with_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+EdenMarks7.forty_one (s : Finset ℕ) (pos : ∀ n ∈ s, 0 < n) (hc : s.card ≤ 41) :
+  conclusion s (40169171120966 / 10 ^ 14) (10 ^ 17 / 244709069338783178)
+EdenMarks7.additional (s : Finset ℕ) (pos : ∀ n ∈ s, 0 < n) (hc : s.card ≤ 23) : Scheduled7.extraEvent s
+EdenMarks7.twelve : 1 - 1 / 10 ^ 5 ≤ law.real {w | table w}
+EdenMarks7.example_million :
+  1 - 1 / 10 ^ 5 ≤
+    law.real
+      {w |
+        (396579 ≤ line 1000000 w ∧ line 1000000 w ≤ passage 1000000 w ∧ passage 1000000 w ≤ 417489) ∧
+          2413028 ≤ D w 1000000 ∧ D w 1000000 ≤ R w 1000000 ∧ R w 1000000 ≤ 2509916}
+'EdenMarks7.forty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenMarks7.additional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenMarks7.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenMarks7.example_million' depends on axioms: [propext, Classical.choice, Quot.sound]

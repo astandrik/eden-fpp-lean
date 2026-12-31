@@ -1,0 +1,28 @@
+{
+ "answers": [],
+ "cpu": 3.561711,
+ "elapsed_ns": 4161536458,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "RaceTail",
+ "outputs": {
+  "RaceTail.olean": "0349fa454deb20a3d1941f2446a46a0d44cd143749527dad18f3269b99ebd51c"
+ },
+ "rss_bytes": 3033300992,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 4.161536458,
+ "source": "a473d63a650fb6e39d2ddcc4283661617c65c85a2a2993e5c59109c098f0aba3",
+ "start": "2026-12-27T19:59:48+00:00",
+ "stop": "2026-12-27T19:59:52+00:00",
+ "uses": {
+  "Product": "81022de2ae04fe1c015047ab8a7669974d8cbc2c8ac326c63523253d93575868",
+  "WallBaseTableBridge": "8b88cc88762545e02d38edd252fb89068ca36c4a912b9decc0d66968d2d210ad"
+ }
+}

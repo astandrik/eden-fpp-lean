@@ -1,0 +1,2 @@
+'EdenRect.schedule_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRect.schedule_count' depends on axioms: [propext, Classical.choice, Quot.sound]

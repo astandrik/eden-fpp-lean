@@ -1,0 +1,42 @@
+PhysicalResult7.interval_and_limit :
+  (40169171120966 / 10 ^ 14 ≤ EdenAxis.mu ∧ EdenAxis.mu ≤ 10 ^ 17 / 244709083731903178) ∧
+    Port7.Tests revised ∧
+      within 1033631834952 revised ∧
+        Port7.speedNumber revised = 244709083731903178 ∧
+          (∀ (x : Change), Port7.Tests x → Port7.speedNumber x ≤ 244709110505787990) ∧
+            ∀ (x : Change),
+              Port7.Tests x →
+                0 < Port7.speedNumber x →
+                  have p := 10 ^ 17 / ↑(Port7.speedNumber x);
+                  40864845527536 / 10 ^ 14 < p ∧
+                    10 ^ 17 / 244709083731903178 - p < 44711 / 10 ^ 12 ∧
+                      (within 1035000000000 x → 10 ^ 17 / 244709083731903178 - p < 119 / 10 ^ 12)
+'PhysicalResult7.interval_and_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhysicalResult7.least_radius :
+  ∃! m,
+    (∀ (r : ℕ), Port7.Budget.feasible r ↔ m ≤ r) ∧
+      1010792161688 ≤ m ∧ m ≤ 1033631834952 ∧ 100000 * 1033631834952 < 102260 * m
+PhysicalResult7.price_comparison :
+  EdenAxis.mu ≤ 10 ^ 17 / 244709083731903178 ∧
+    Port7.Tests revised ∧
+      ∀ (x : Change),
+        Port7.Tests x →
+          within 1035000000000 x →
+            244709083731903178 ≤ Port7.speedNumber x →
+              have p := 10 ^ 17 / ↑(Port7.speedNumber x);
+              0 ≤ 10 ^ 17 / 244709083731903178 - p ∧ 10 ^ 17 / 244709083731903178 - p < 119 / 10 ^ 12
+PhysicalResult7.complete :
+  (40169171120966 / 10 ^ 14 ≤ EdenAxis.mu ∧ EdenAxis.mu ≤ 10 ^ 17 / 244709083731903178) ∧
+    Port7.Tests revised ∧
+      within 1033631834952 revised ∧
+        Port7.speedNumber revised = 244709083731903178 ∧
+          ∀ (x : Change) (r : ℤ),
+            Port7.Tests x →
+              within r x →
+                (10 ^ 24 < 4086485 * Port7.speedNumber x → 1008067821833 ≤ r) ∧
+                  (244709083731903178 ≤ Port7.speedNumber x → 1010792161688 ≤ r ∧ 100000 * 1033631834952 < 102260 * r)
+'PhysicalResult7.least_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalResult7.price_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalResult7.actual_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalResult7.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenArticle7.joint_rim' depends on axioms: [propext, Classical.choice, Quot.sound]

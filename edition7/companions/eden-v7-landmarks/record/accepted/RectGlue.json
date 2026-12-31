@@ -1,0 +1,36 @@
+{
+ "answers": [
+  [
+   "EdenRect.local_mean",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 11.829871,
+ "elapsed_ns": 36599569333,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "54054cf5c02b896703ede7eec407ed7532a6248bf12a5c95bd23dc6b36f3d556",
+ "name": "RectGlue",
+ "outputs": {
+  "RectGlue.olean": "56ab51a9609a5d141378beec22dbfc86148ea58ffdeb637b7de6755ed8a999ed"
+ },
+ "rss_bytes": 2238070784,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 36.599569333,
+ "source": "6bfa2dfbccdd4332b94d5ba8f4e7e193ec099cc85f431957eeef80cf572a1df4",
+ "start": "2026-12-28T08:21:54+00:00",
+ "stop": "2026-12-28T08:22:30+00:00",
+ "uses": {
+  "RectFrame": "280df442cd8bf0c1da5c7cb9fb6096609e2e26ce4b89da26edeb04f5648fffed"
+ }
+}

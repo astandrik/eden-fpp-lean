@@ -1,0 +1,53 @@
+{
+ "answers": [
+  [
+   "EdenBands.window",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.marginals",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.mean",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.044369,
+ "elapsed_ns": 8140871666,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "d4d4048e95c1b7ba78e14bc345fdbf747adfcc5fcda4468edbb5ee0875528c4d",
+ "name": "BandJoint",
+ "outputs": {
+  "BandJoint.olean": "9118d5eecdf9a0479ae915f5ffda4c17d004b7c6ab209ce7054421b043a7781b"
+ },
+ "rss_bytes": 3037544448,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 8.140871666,
+ "source": "465189f6bd215ee50f2f9b98934761fe015b2b2938d2d67a78270e8ff1a13fb6",
+ "start": "2026-12-27T23:39:08+00:00",
+ "stop": "2026-12-27T23:39:17+00:00",
+ "uses": {
+  "AxisBounds": "921e3b73a3e04665a82e653eca38a652ae8fcb186d231fe1e22e1336c2a43e96",
+  "BandSummary": "65cba9ab5d97fde31f5e4ff7f26d8353bf3adc25c8cc3a63cb23a2ed818f3e20"
+ }
+}

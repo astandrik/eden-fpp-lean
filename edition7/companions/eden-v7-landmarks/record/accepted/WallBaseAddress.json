@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 6.373196,
+ "elapsed_ns": 10929390959,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "WallBaseAddress",
+ "outputs": {
+  "WallBaseAddress.olean": "0ba29a8659ac96689b438eaa0b2ee189377ab6f1bf6578b57fbe41e65a802d7d"
+ },
+ "rss_bytes": 2799566848,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 10.929390959,
+ "source": "49a66488d66715e180e724fe6be83a9681b3683b19146a97ef406629ab4b8bc0",
+ "start": "2026-12-28T08:23:57+00:00",
+ "stop": "2026-12-28T08:24:08+00:00",
+ "uses": {
+  "RoundedScanner": "28a2492967c7ef850f9ce1b01112654e42de281b9c4055811a65da2270d8469c"
+ }
+}

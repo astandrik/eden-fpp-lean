@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 3.455244,
+ "elapsed_ns": 5056653291,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "WindowPotential",
+ "outputs": {
+  "WindowPotential.olean": "6b6a6fd024c4bdb1d95bff111bf46afa5b068139bc49c346d6ba017b952be352"
+ },
+ "rss_bytes": 1545338880,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 5.056653291,
+ "source": "9df4a1b408bb4feafdce10eb3eeae6cb01007eb282c43159257392dd56472adb",
+ "start": "2026-12-27T23:30:06+00:00",
+ "stop": "2026-12-27T23:30:11+00:00",
+ "uses": {
+  "LongWindows": "69cee2c45395c0d9b7a5d410493535499d62f7d9e677a49a131559719f5a4b9f"
+ }
+}

@@ -1,0 +1,6 @@
+V7Anytime.data_dependent (lo : V7Anytime.lowerRate ≤ EdenAxis.mu) (hi : EdenAxis.mu ≤ V7Anytime.upperRate)
+  (N : IndependentAxis.Field → ℕ) (hs : Measurable N) (hp : ∀ (w : IndependentAxis.Field), 0 < N w) (a b : ℕ → ℝ)
+  (rates : ∀ (n : ℕ), 0 < n → V7Anytime.Bounds n (a n) (b n)) :
+  MeasurableSet (V7Anytime.Selected N a b) ∧ 1 - V7Anytime.δ ≤ IndependentAxis.law.real (V7Anytime.Selected N a b)
+'V7Anytime.measurable_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Anytime.data_dependent' depends on axioms: [propext, Classical.choice, Quot.sound]

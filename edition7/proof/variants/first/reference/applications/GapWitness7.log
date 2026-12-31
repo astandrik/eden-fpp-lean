@@ -1,0 +1,2 @@
+'V7Gap.integer_control' depends on axioms: [propext]
+'V7Gap.not_equal' depends on axioms: [propext, Classical.choice, Quot.sound]

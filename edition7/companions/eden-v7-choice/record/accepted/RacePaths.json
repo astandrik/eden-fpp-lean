@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 4.463176,
+ "elapsed_ns": 6778766417,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "RacePaths",
+ "outputs": {
+  "RacePaths.olean": "f2c309ed26e96c2aa2f5c0af62e45508feddcf84490529670d2511604f6374db"
+ },
+ "rss_bytes": 2931818496,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 6.778766417,
+ "source": "75bacffc152b5bce26b929196fa1f68904839e555ae241badb2ef6c3576c764b",
+ "start": "2026-12-27T23:32:19+00:00",
+ "stop": "2026-12-27T23:32:26+00:00",
+ "uses": {
+  "RaceBridge": "c6c17f228f3b6a145d64d42499e04c60fb8eea7d604b04d3fa84a75752991b2b"
+ }
+}

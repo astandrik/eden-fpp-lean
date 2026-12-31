@@ -1,0 +1,43 @@
+V7Front.complete :
+  ∃! c,
+    0 < c ∧
+      c =
+          sInf
+            (Set.range fun n =>
+              (∫ (w : IndependentAxis.Field), IndependentAxis.passage (n + 1) w ∂IndependentAxis.law) / (↑n + 1)) ∧
+        (∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+            (StrictMono fun n => IndependentAxis.line n w) ∧
+              (∀ (t : ℝ), (V7Front.ball w t).Finite) ∧
+                Filter.Tendsto (fun n => IndependentAxis.line n w / ↑n) Filter.atTop (nhds c) ∧
+                  Filter.Tendsto (fun n => IndependentAxis.passage n w / ↑n) Filter.atTop (nhds c) ∧
+                    Filter.Tendsto (fun t => ↑(V7Front.extent (V7Front.axis w) t) / t) Filter.atTop (nhds (1 / c)) ∧
+                      Filter.Tendsto (fun t => ↑(V7Front.extent (V7Front.front w) t) / t) Filter.atTop (nhds (1 / c))) ∧
+          ∀ (δ : ℝ),
+            0 < δ →
+              δ ≤ 1 →
+                have A := V7Formula.A (Real.log 2 / 20) δ;
+                have B := V7Formula.B 1 δ;
+                Filter.Tendsto (fun n => A n / ↑n) Filter.atTop (nhds c) ∧
+                  Filter.Tendsto (fun n => B n / ↑n) Filter.atTop (nhds c) ∧
+                    Filter.Tendsto (fun t => ↑(V7Front.cutoff B t) / t) Filter.atTop (nhds (1 / c)) ∧
+                      Filter.Tendsto (fun t => ↑(V7Front.cutoff A t) / t) Filter.atTop (nhds (1 / c)) ∧
+                        ∃ E,
+                          MeasurableSet E ∧
+                            1 - δ ≤ IndependentAxis.law.real E ∧
+                              ∀ w ∈ E,
+                                (∀ (n : ℕ),
+                                    0 < n →
+                                      A n ≤ IndependentAxis.line n w ∧
+                                        IndependentAxis.line n w ≤ IndependentAxis.passage n w ∧
+                                          IndependentAxis.passage n w ≤ B n) ∧
+                                  ∀ (t : ℝ),
+                                    0 ≤ t →
+                                      V7Front.cutoff B t ≤ V7Front.extent (V7Front.axis w) t ∧
+                                        V7Front.extent (V7Front.axis w) t ≤ V7Front.extent (V7Front.front w) t ∧
+                                          V7Front.extent (V7Front.front w) t ≤ V7Front.cutoff A t ∧
+                                            ∀ (n : ℕ),
+                                              (n ∈ V7Front.axis w t ↔ IndependentAxis.passage n w ≤ t) ∧
+                                                (n ∈ V7Front.front w t ↔ IndependentAxis.line n w ≤ t) ∧
+                                                  (n ≤ V7Front.extent (V7Front.front w) t ↔
+                                                    IndependentAxis.line n w ≤ t)
+'V7Front.complete' depends on axioms: [propext, Classical.choice, Quot.sound]

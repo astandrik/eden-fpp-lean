@@ -1,0 +1,68 @@
+{
+ "answers": [
+  [
+   "EdenFinal.seed_address",
+   [
+    "propext",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFinal.index_inj",
+   [
+    "propext",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFinal.policy13",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFinal.checked_interval",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFinal.strict_interval",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.479132,
+ "elapsed_ns": 6677938583,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "6e8dc16dccd30732de3b2d3af9bbc3e513dc3c9351fd749dca89a5a9bd971c92",
+ "name": "Final13",
+ "outputs": {
+  "Final13.olean": "e8409fb1526c8ef44e34256bd721cd8bf11025aa3195d978e1669137d260e53e"
+ },
+ "rss_bytes": 2823389184,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 6.677938583,
+ "source": "8c4e52835f7ad66ed4db2e8c0c7fcac6f42954f1f8344f35f265900c5b060ad7",
+ "start": "2026-12-28T08:26:26+00:00",
+ "stop": "2026-12-28T08:26:33+00:00",
+ "uses": {
+  "Block": "b1a060eb0ab6ee90374d28864bc5af90da113ed517d3ea936acf6ba86a3e32a1",
+  "LowerResult": "17e208b13c3242e652fdccb2b6cbe6230a13b92b6581e48c27b99773a5f054e4",
+  "PriceLimit": "7c0c8edd902d5fda31aa4663ececba44070f90bc893b88a3dd3146e5ffc1de65"
+ }
+}

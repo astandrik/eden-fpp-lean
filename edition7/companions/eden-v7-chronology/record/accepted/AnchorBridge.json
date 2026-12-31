@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 5.207039,
+ "elapsed_ns": 8977434500,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "AnchorBridge",
+ "outputs": {
+  "AnchorBridge.olean": "504e34d83810d78ffcc8875186a48dfea75003cd9e3618941ca3e917613d73e9"
+ },
+ "rss_bytes": 2725740544,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 8.9774345,
+ "source": "67b385c26bb78ff36e9d1eab1554ccd2f61fa129b62363c68683572d71ad3112",
+ "start": "2026-12-28T00:01:13+00:00",
+ "stop": "2026-12-28T00:01:22+00:00",
+ "uses": {
+  "FiniteComparison": "dfbef033f2a45c928865fc8cf588ba179e0fb1e4a4bf37797cebe09710d41cab"
+ }
+}

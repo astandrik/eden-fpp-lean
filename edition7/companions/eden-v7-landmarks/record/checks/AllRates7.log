@@ -1,0 +1,2 @@
+Scheduled7.all_rates (s : Finset ℕ) (hs : ∀ n ∈ s, 0 < n) (hc : s.card ≤ 41) : common s
+'Scheduled7.all_rates' depends on axioms: [propext, Classical.choice, Quot.sound]

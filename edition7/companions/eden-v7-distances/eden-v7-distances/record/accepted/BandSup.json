@@ -1,0 +1,36 @@
+{
+ "answers": [
+  [
+   "EdenBands.domination",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.923279,
+ "elapsed_ns": 9128335792,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "d7eb65b0d5830673305815f8d2d9ddd4f2d8056d0b454643b96d27132cd0e2ab",
+ "name": "BandSup",
+ "outputs": {
+  "BandSup.olean": "4572fa9bb53278e5d5c8c5976b9a78499ac889dd2b652b8b3390c6057543bd1e"
+ },
+ "rss_bytes": 2803023872,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 9.128335792,
+ "source": "87e902faabdd18a2cbde6fac8341861598da6622a07d336eeb682a1ddffef322",
+ "start": "2026-12-27T20:03:15+00:00",
+ "stop": "2026-12-27T20:03:24+00:00",
+ "uses": {
+  "RectError": "04ceb6ccab8b472ae9c8bb1c715a289c8f44471fb8952e9007ae11854a10966b"
+ }
+}

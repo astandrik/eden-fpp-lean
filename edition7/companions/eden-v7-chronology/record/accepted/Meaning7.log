@@ -1,0 +1,8 @@
+'V7Meaning.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Meaning.not_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Meaning.unique_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Meaning.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+V7Meaning.mean_infimum :
+  EdenAxis.mu = sInf (Set.range fun n => (∫ (w : IndependentAxis.Field), passage (n + 1) w ∂law) / (↑n + 1))
+'V7Meaning.mean_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Meaning.mean_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]

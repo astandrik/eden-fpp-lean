@@ -1,0 +1,38 @@
+{
+ "binding": {
+  "compiler": {
+   "checker": "9b9a22ecb11e8e5962ddfa09ed547851e599495e7eeb5eba2ee82ccf5ec930a1",
+   "lean": "1b370cfcbf44e80d1b004ab1b1ab9a4c73951f9f7c242140bcff9bc577576554",
+   "version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+  },
+  "driver": "2bd6b0b89d557251693246675dbbc0fc3d7e9a707d5f5504f206c96ad4cc4c77",
+  "files": 5723,
+  "input_sha256": "a3ded9d309704739747829c5176bacee12b29622d36e44b19af32aa9f7453ac7",
+  "libs": "f7f15b3097cc1afcd4bdc9ccccb66c013529c7a24454b14e7e0b44ca5603e4f5",
+  "modules": 5707,
+  "objects": "3c385f411c41c7c230a17d232b186348ebf9a2c9d4ebb74225c6160300b4488d",
+  "plan": "7fa025e07c6fb8254dee9647fb960682129c820ada8bff95ee2c59cbb1a5db32",
+  "root": "ArticleRim7",
+  "runtime": {
+   "digest": "cf29cde0088498e99a7356d4dc9c8f3025c462c4a9b3fde1feb6631be95728fa",
+   "files": 70791
+  }
+ },
+ "command": [
+  "leanchecker",
+  "-v",
+  "--fresh",
+  "ArticleRim7"
+ ],
+ "started": "c47aab30a6cb0013af4f23cab11a387bdd79d3356cdf15250028736aa10d9013",
+ "stats": {
+  "cpu": 56033.061675000004,
+  "elapsed_ns": 62077246413833,
+  "exit": 0,
+  "log": "382078174ad9cf17bab868afeefb29fc4a1c470959b4e50d76fa5d1ded4665a6",
+  "rss_bytes": 7755382784,
+  "seconds": 62077.246413833,
+  "start": "2026-12-30T05:38:34+00:00",
+  "stop": "2026-12-30T22:53:11+00:00"
+ }
+}

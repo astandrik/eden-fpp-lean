@@ -1,0 +1,53 @@
+{
+ "answers": [
+  [
+   "EdenBands.ticket_bound",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.budget",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.any_point",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.091949,
+ "elapsed_ns": 8297896791,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "702e25acb9775ada4f9c3076d94dad2b192a73b6b97339287c9b77e936dc973d",
+ "name": "BandCharge",
+ "outputs": {
+  "BandCharge.olean": "c3943ec10c52b71c76bf71730a082731cca179724d161c121ab046ed85477325"
+ },
+ "rss_bytes": 2957148160,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 8.297896791,
+ "source": "f1a1f838021fe180a6bcabb4bd4d62377b4eef9e0f4fca81276d628882b8b5f4",
+ "start": "2026-12-27T23:35:36+00:00",
+ "stop": "2026-12-27T23:35:45+00:00",
+ "uses": {
+  "BandFade": "cd31d21d468592280e2e574a38744e2f72eadaf674310a67744c56f14c692890",
+  "BandSup": "d2b39b295939d5fca8e61189aaeb3a221aed13f06b1576f0bc48b4f981d64c09"
+ }
+}

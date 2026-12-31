@@ -1,0 +1,4 @@
+'V7Anytime.plain_at_fifty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Anytime.split_at_fifty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Anytime.odd_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Anytime.odd_at_one_more' depends on axioms: [propext, Classical.choice, Quot.sound]

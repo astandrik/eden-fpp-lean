@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 4.651982,
+ "elapsed_ns": 7434189166,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "WallBaseTableBridge",
+ "outputs": {
+  "WallBaseTableBridge.olean": "d70acfd89936ed90187abac9a8644921545abbf6647b225da55ee893db2a8df0"
+ },
+ "rss_bytes": 2959900672,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 7.434189166,
+ "source": "408c2a5fe19ab2ed30fb54e12208c0a8de595d6effc241c4c5289ca9f5c00042",
+ "start": "2026-12-28T08:24:08+00:00",
+ "stop": "2026-12-28T08:24:15+00:00",
+ "uses": {
+  "WallBaseAddress": "163ca5c40ba672a640a8c050ddf8c9bfb26f142379c7e39079ea7e6b225b16e3"
+ }
+}

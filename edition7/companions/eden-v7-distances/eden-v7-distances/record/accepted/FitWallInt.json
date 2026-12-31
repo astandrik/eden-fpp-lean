@@ -1,0 +1,25 @@
+{
+ "answers": [],
+ "cpu": 0.46502,
+ "elapsed_ns": 490013042,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "FitWallInt",
+ "outputs": {
+  "FitWallInt.olean": "abe665702966d50f904fb3b86a003b0708b0c7fd407d06cacbabcc611409c6bc"
+ },
+ "rss_bytes": 674332672,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 0.490013042,
+ "source": "2ba14f1fb494a97527792597f6be606eeba0a7af20a8a42491cdde4eb3fcbd74",
+ "start": "2026-12-27T20:04:15+00:00",
+ "stop": "2026-12-27T20:04:15+00:00",
+ "uses": {}
+}

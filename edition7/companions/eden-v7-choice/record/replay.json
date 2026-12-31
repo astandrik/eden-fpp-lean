@@ -1,0 +1,33 @@
+{
+ "attempt": "fresh-gmr3i_cg",
+ "binding": {
+  "audit": {
+   "kernel": true,
+   "root": "ChoiceTheorem7",
+   "source": "b5a111b5737dc5a6bffbc46737c77c7b5c9e9e3acc829d8703f2f31e21c1aee1"
+  },
+  "files": 125,
+  "modules": 109,
+  "objects": "ba08a3a39aa66e95df57593ad71dfb40023e5845557fab77db3054277ae925d2",
+  "plan": "b5a111b5737dc5a6bffbc46737c77c7b5c9e9e3acc829d8703f2f31e21c1aee1",
+  "records": "b719b94a96f8290d0ce151b053e16cc071ced387efdcbbd29b35a2015e0e6e48",
+  "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa"
+ },
+ "command": [
+  "leanchecker",
+  "-v",
+  "--fresh",
+  "ChoiceTheorem7"
+ ],
+ "started": "6f0222f3ce14a114d25ec99767af9e90199f49cccc5b4e0c808c925e53fe3a30",
+ "stats": {
+  "cpu": 479.346967,
+  "elapsed_ns": 655266285083,
+  "exit": 0,
+  "log": "94bcbc189da01051f35ce602a6e82719d1854bc0aaf7cdc81c0d19cd52c64c8f",
+  "rss_bytes": 2790031360,
+  "seconds": 655.266285083,
+  "start": "2026-12-27T23:42:36+00:00",
+  "stop": "2026-12-27T23:53:32+00:00"
+ }
+}

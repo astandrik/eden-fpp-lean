@@ -1,0 +1,53 @@
+{
+ "answers": [
+  [
+   "EdenRect.full_front",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenRect.expanded",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenRect.compute",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.613572,
+ "elapsed_ns": 9295640000,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "56d006870fe8b7ee0666e1973fa095277ee2578205420d0e132d105100ef339d",
+ "name": "RectGraph",
+ "outputs": {
+  "RectGraph.olean": "a800eb149abfe849dee474f45341ff0e506a9dfd4677b58fe99b2762813710a3"
+ },
+ "rss_bytes": 2735833088,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 9.29564,
+ "source": "1836e4e352a35f9cc33cd8dc2497d5fee4cac093291653662b447225a3026c06",
+ "start": "2026-12-27T20:01:36+00:00",
+ "stop": "2026-12-27T20:01:45+00:00",
+ "uses": {
+  "RectCore": "ba8a411a04e9d79794f8f1d729e5aac01ac95d3349e8f96d4c3a8b27ac2cbe84",
+  "RectFirst": "791f51d213267151879c40e0b901a04e5ce4d58f0f16f88d558389402a6d40a7"
+ }
+}

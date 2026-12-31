@@ -1,0 +1,11 @@
+EdenFitted.lower_of_drift
+  (drift :
+    ∀ (hs : List ℤ),
+      hs ≠ [] → 4 * EdenWall.drift EdenFitted.price hs ≤ 4 * EdenFitted.speed + (↑hs.length + 1) * EdenFitted.err) :
+  394763709667 / 1000000000000 < EdenAxis.mu
+'EdenFitted.Rate.small_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFitted.Rate.shell_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFitted.Rate.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFitted.Rate.wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFitted.Rate.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenFitted.lower_of_drift' depends on axioms: [propext, Classical.choice, Quot.sound]

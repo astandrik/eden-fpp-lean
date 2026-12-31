@@ -1,0 +1,28 @@
+{
+ "answers": [],
+ "cpu": 4.519596,
+ "elapsed_ns": 6800882292,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "UpperHold",
+ "outputs": {
+  "UpperHold.olean": "b14d8fcbcc479e8326b54e7d6d47f33ec050021a509952428b6de3785a90b340"
+ },
+ "rss_bytes": 2943991808,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 6.800882292,
+ "source": "3d24b2e21c6d9b623ba24f7766f435ffe8739786944c76a4869620670ebcad45",
+ "start": "2026-12-27T23:34:04+00:00",
+ "stop": "2026-12-27T23:34:11+00:00",
+ "uses": {
+  "Final13": "31d1f53169b87b5490e02632519ecf61cd7171ef49205bbd65d038a3966e21ba",
+  "RaceModel": "c74a7e56f06ef50d581e23db5d7c37ee8ef00bd22802926b3b80f9da9124ee1a"
+ }
+}

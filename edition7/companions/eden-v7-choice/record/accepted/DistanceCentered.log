@@ -1,0 +1,22 @@
+EdenDistance.centered {δ : ℝ} (hδ : 0 < δ) :
+  1 - δ ≤
+    IndependentAxis.law.real
+      {w |
+        ∀ (n : ℕ),
+          0 < n →
+            have x := EdenDistance.lineLog (min δ 1) n;
+            EdenAxis.mu * ↑n - 2 * √(↑n * x) ≤ IndependentAxis.line n w ∧
+              IndependentAxis.line n w ≤ IndependentAxis.passage n w ∧
+                IndependentAxis.passage n w ≤ EdenAxis.mu * ↑n + 4 * √(↑n * x) + 5 * x}
+'EdenDistance.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenDistance.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+EdenDistance.centered_ae :
+  ∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+    ∃ C,
+      0 < C ∧
+        ∀ (n : ℕ),
+          0 < n →
+            EdenAxis.mu * ↑n - C * EdenDistance.scale n ≤ IndependentAxis.line n w ∧
+              IndependentAxis.line n w ≤ IndependentAxis.passage n w ∧
+                IndependentAxis.passage n w ≤ EdenAxis.mu * ↑n + C * EdenDistance.scale n
+'EdenDistance.centered_ae' depends on axioms: [propext, Classical.choice, Quot.sound]

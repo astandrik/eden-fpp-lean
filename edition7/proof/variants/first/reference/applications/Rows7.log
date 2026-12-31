@@ -1,0 +1,16 @@
+V7Anytime.table (lo : V7Anytime.lowerRate ≤ EdenAxis.mu) (hi : EdenAxis.mu ≤ V7Anytime.upperRate) :
+  1 - 1 / 10 ^ 5 ≤
+    IndependentAxis.law.real
+      {w |
+        V7Anytime.Within 1000 242 733 w ∧
+          V7Anytime.Within 10000 3440 5085 w ∧
+            V7Anytime.Within 100000 38190 44133 w ∧
+              V7Anytime.Within 1000000 395000 419544 w ∧
+                V7Anytime.Within 10000000 3994484 4122894 w ∧ V7Anytime.Within 100000000 40094422 40986168 w}
+'V7Anytime.row0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Anytime.row1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Anytime.row2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Anytime.row3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Anytime.row4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Anytime.row5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Anytime.table' depends on axioms: [propext, Classical.choice, Quot.sound]

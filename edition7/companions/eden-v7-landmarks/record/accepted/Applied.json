@@ -1,0 +1,45 @@
+{
+ "answers": [
+  [
+   "EdenFinal.policy_limit",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFinal.different_limits",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.045231,
+ "elapsed_ns": 6961382291,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "7fca3a6b0846168811133fb61a93ea1985b736e58e11dfc3e5d8eceb498a4e34",
+ "name": "Applied",
+ "outputs": {
+  "Applied.olean": "64b800d75271c0949c040b4467001a9492f1df278e71537bce6a1f8fc9a92121"
+ },
+ "rss_bytes": 2369175552,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 6.961382291,
+ "source": "c169e2b1b795e2ba72367b005a94d6a368e703faa8864d43ddfc334dccb34ba4",
+ "start": "2026-12-28T08:26:05+00:00",
+ "stop": "2026-12-28T08:26:12+00:00",
+ "uses": {
+  "Internal": "62c8eecda35c6b5229569ea0b8ae42dbfe1e92b31b464a4fcfb06909b0969e16",
+  "Markov": "629aad3e8e664a0d27000d5169cf6ac3d5223c287cbddae3c4cd09e9a9f3082a"
+ }
+}

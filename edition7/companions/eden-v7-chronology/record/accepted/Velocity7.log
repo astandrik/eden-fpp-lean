@@ -1,0 +1,6 @@
+V7Front.unique : ∃! v, 0 < v ∧ V7Front.Limits v
+'V7Front.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.identifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.growing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.from_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,44 @@
+{
+ "answers": [
+  [
+   "EdenRect.charge_bound",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenRect.union_point",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 6.251481,
+ "elapsed_ns": 14804719334,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "6d49150b081fbbc78826395cbe556841bfb0552ab6ae1799b2e6dce98ee6d9c2",
+ "name": "RectCharge",
+ "outputs": {
+  "RectCharge.olean": "355e4c8e3a9d9d97a8953ebefa7c2e6dd89dd58c877465cdca297e9d65f9c3bc"
+ },
+ "rss_bytes": 2609463296,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 14.804719334,
+ "source": "a7691b0374436aa5c6e03c409736f287790da91a0128935d6f6f16ba44b4df31",
+ "start": "2026-12-27T23:59:54+00:00",
+ "stop": "2026-12-28T00:00:09+00:00",
+ "uses": {
+  "RectRoute": "bfa207ed93216114971d047202564de763ade1842f74c794eb53a8d65f84dbca"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 4.785764,
+ "elapsed_ns": 6169625750,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "RoundedScanner",
+ "outputs": {
+  "RoundedScanner.olean": "3ed6ae9edf391e45f3b97ff685cf114ffc5f5ca332dcb606c46be1fe7186f038"
+ },
+ "rss_bytes": 2933817344,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 6.16962575,
+ "source": "172e7c5f5a075f6f428ec439cbb2e2bb3c21ef09369bef590569a6f20cd6a6a1",
+ "start": "2026-12-28T08:23:51+00:00",
+ "stop": "2026-12-28T08:23:57+00:00",
+ "uses": {
+  "SignedGap": "9d7c547525716aeb458bb5a4506a9efc328c0da0fcbeaacb36e2f2af27948bb0"
+ }
+}

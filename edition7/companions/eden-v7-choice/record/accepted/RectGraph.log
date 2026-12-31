@@ -1,0 +1,3 @@
+'EdenRect.full_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRect.expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdenRect.compute' depends on axioms: [propext, Classical.choice, Quot.sound]

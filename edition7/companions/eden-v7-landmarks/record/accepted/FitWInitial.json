@@ -1,0 +1,68 @@
+{
+ "answers": [
+  [
+   "EdenFitted.Initial.second",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFitted.Initial.Law.mass",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFitted.Initial.flat_sq",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFitted.dominates",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenFitted.initial",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 7.292695999999999,
+ "elapsed_ns": 13465708042,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "5061aa3a98f075a7ce8668f1fc85d73aa656da6aab03895b21a1152ae8417863",
+ "name": "FitWInitial",
+ "outputs": {
+  "FitWInitial.olean": "e9ef5e646a9e0af24baa9e35b1bb88e997d1af65ce5c656270b115c5b619f718"
+ },
+ "rss_bytes": 2639822848,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 13.465708042,
+ "source": "b289e581efba21ffa8c8f88c4b015083a8fae0e7d713e197e19c0e0c55d160b5",
+ "start": "2026-12-28T08:28:50+00:00",
+ "stop": "2026-12-28T08:29:03+00:00",
+ "uses": {
+  "FitWSignal": "490c5b1bc51352d079b0eabb2500c4b85fe2a60a9a7d735651c43b5307751680"
+ }
+}

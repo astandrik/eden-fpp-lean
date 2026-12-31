@@ -1,0 +1,52 @@
+{
+ "answers": [
+  [
+   "EdenBands.Local.recursion",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.Local.cost_bound",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.Local.unit_price",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.391177,
+ "elapsed_ns": 5819102833,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "4a2842239e4b64bc7d3963338d53d848be79756305391914d39f2146c19cb067",
+ "name": "BandUnit",
+ "outputs": {
+  "BandUnit.olean": "fde436fe84879b45224096c7b1c6e68000cfbb72189f44bf19cfbe431c5821da"
+ },
+ "rss_bytes": 2925871104,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 5.819102833,
+ "source": "ad84fc9205c36349c611e512204ea551c8b4b580f961177eebfa5fb7a87f3acb",
+ "start": "2026-12-28T08:27:10+00:00",
+ "stop": "2026-12-28T08:27:16+00:00",
+ "uses": {
+  "BandDetour": "c228ec2e7f943de6d0250f8215779adc4745c63032d95e7d1cab506267972707"
+ }
+}

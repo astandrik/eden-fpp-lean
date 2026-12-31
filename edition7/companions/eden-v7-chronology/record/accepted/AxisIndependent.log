@@ -1,0 +1,5 @@
+'IndependentAxis.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAxis.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAxis.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAxis.passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentAxis.line' depends on axioms: [propext, Classical.choice, Quot.sound]

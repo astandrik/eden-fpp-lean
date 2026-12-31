@@ -1,0 +1,192 @@
+{
+ "applications": {
+  "additional_inputs": 7,
+  "applications": 6,
+  "extra_reports": 41,
+  "shared_objects": 58
+ },
+ "checks": {
+  "22165": {
+   "files": {
+    "README.md": "cf8d5fc575647cb68e703f3a3bfc8594f5e18b5f18073a70bdc3516e8ff9ec8e",
+    "claim.json": "d840169b59ffb6051b3aa78d3baa454c95f866170996ab53941ad6563212383e",
+    "run.py": "dd6d59335f3523f9ce95a0c9182e4e99518c512216adb84faf24d76d62541e37"
+   },
+   "result": {
+    "interval": [
+     "40169170901641/100000000000000",
+     "503/1000"
+    ]
+   }
+  },
+  "22239": {
+   "files": {
+    "README.md": "29afff423b2f8e50910cdba4843c1bae7cdfd44bce885b38fae52b28c0170780",
+    "claim.json": "b70236f3205f7ee296022d26784429db803d35aa96cddf4ddcf70a51428c8c52",
+    "run.py": "b868860c4dd5c61a56ca5b29d3d8f8a933f7a08d2f4125e58c3e300d8c15c582"
+   },
+   "result": {
+    "interval": [
+     "3/10",
+     "50000000000000000/122354541865951589"
+    ]
+   }
+  },
+  "244709069338783178": {
+   "name": "eden-upper-244709069338783178-integer.zip",
+   "output": "d5c42cf8448821d38fdf840d79c009f2c0c382b5082c0659f914320f7c2bb1ac",
+   "result": {
+    "checks": {
+     "classes": 483,
+     "columnDots": 522496489,
+     "columnEasy": 4106820947,
+     "columnFiltered": 1056443064,
+     "comparisons": 76753116,
+     "entries": 74969136,
+     "prices": 14657018,
+     "rayDots": 277762939,
+     "rayEasy": 764960875,
+     "rayFiltered": 166870936,
+     "rays": 17723,
+     "rectangles": 495,
+     "triples": 2486
+    },
+    "integer_sha256": "0534fe029b3f250f106a19275d2588674f5aef6dc2ef885449002db50ff58743",
+    "speed": "244709069338783178",
+    "upper": "50000000000000000/122354534669391589"
+   },
+   "sha256": "81444ddf44b780d28cdeb5c3e8165382601b40752286c4dbfbfce3c8dc47a0bf"
+  },
+  "244709083731903178": {
+   "name": "eden-upper-244709083731903178-integer.zip",
+   "output": "2950e928c3b755a33678964f1eff240e6d2e9785676214dd1a3b480bc89e57c0",
+   "result": {
+    "checks": {
+     "classes": 503,
+     "columnDots": 549449859,
+     "columnEasy": 4280628291,
+     "columnFiltered": 1098872850,
+     "comparisons": 76753116,
+     "entries": 74969136,
+     "prices": 15435315,
+     "rayDots": 285111203,
+     "rayEasy": 799333500,
+     "rayFiltered": 181046797,
+     "rays": 18542,
+     "rectangles": 515,
+     "triples": 2486
+    },
+    "integer_sha256": "38e72399b17c7020f70b52c50c8995185ca4001d93e7afeacd0b739ed606ff41",
+    "speed": "244709083731903178",
+    "upper": "50000000000000000/122354541865951589"
+   },
+   "sha256": "9fb747a13091917c0932527d00007488a2dfaa6302f1b3f3868a3df8a2b28511"
+  }
+ },
+ "core": {
+  "cpu": 56033.061675000004,
+  "exit": 0,
+  "log": "382078174ad9cf17bab868afeefb29fc4a1c470959b4e50d76fa5d1ded4665a6",
+  "rss_bytes": 7755382784,
+  "seconds": 62077.246413833
+ },
+ "extra": 588.239561125,
+ "packages": {
+  "eden-fpp-v7-supplement.zip": 155,
+  "eden-lower-40169170901641.zip": 3,
+  "eden-upper-244709069338783178-integer.zip": 16,
+  "eden-upper-244709083731903178-integer.zip": 17,
+  "eden-v7-choice.zip": 351,
+  "eden-v7-chronology.zip": 375,
+  "eden-v7-currents.zip": 38,
+  "eden-v7-distances.zip": 328,
+  "eden-v7-extra-contact.zip": 19,
+  "eden-v7-full-gain.zip": 30,
+  "eden-v7-landmarks.zip": 402,
+  "eden-v7-physical-radii.zip": 58,
+  "eden-v7-radius.zip": 25,
+  "eden-v7-sparse.zip": 24
+ },
+ "physical": {
+  "cpu": 562.446837,
+  "exit": 0,
+  "log": "8d27740d344e7c1b7dd5cd763fdfad9078cc7a3e12173aef8cd3785cb1d81b32",
+  "rss_bytes": 5133254656,
+  "seconds": 622.489899791
+ },
+ "physical_inputs": "a0662bcb4f3eea5c6346b658684c537a3db383e30bb278e0894f9c19c457b701",
+ "proof": "7fa025e07c6fb8254dee9647fb960682129c820ada8bff95ee2c59cbb1a5db32",
+ "proof_graph": "5a1e9d746cba481ba069078d9def74fa7126a5fd6daa104a3675911a1fc33ea5",
+ "proof_replay": "05bdddb5d5ca844aed1850e1d19bddd1e54f0bc8ee364ce1770399063100829d",
+ "readings": {
+  "interval": [
+   "20084585560483/50000000000000",
+   "50000000000000000/122354541865951589"
+  ],
+  "mean_lower": "401691.71120966",
+  "relative_width_gain": "897814044898949796213989262192632256032009647/11303941116248807714520133226850172752934146300"
+ },
+ "repeated_audit": {
+  "diagnostics": 12,
+  "inputs": "d715798859f0c88482c8c3750f251de5aa5a37210f4dc2d18a37c74bb58e2eb9",
+  "owners": "e25dec1cb5ca2e6f13708f337c13ff62f7c6bec3f938b92a6cbd7b2b4466d9f7",
+  "proof_tsv": "5a1e9d746cba481ba069078d9def74fa7126a5fd6daa104a3675911a1fc33ea5",
+  "reports": {
+   "adverse": 41,
+   "exact_types": 14,
+   "roots": 76,
+   "swaps": 820
+  }
+ },
+ "signature": "3544b0247bd95bb45d6b50e65ad3682865c9bc1a0165c59cc8a6cf410fb37991",
+ "time": {
+  "exchanges": 45,
+  "goals_sha256": "81d561bcf9a06424771810c001c58830772342bfde76533576cc31d751593320",
+  "rejected": 10
+ },
+ "timings": {
+  "ArticleRim7": {
+   "cpu_seconds": 56033.061675000004,
+   "finished_utc": "2026-12-30T22:53:11+00:00",
+   "monotonic_seconds": 62077.246413833,
+   "pauses": [
+    {
+     "attempt_start_sha256": "c47aab30a6cb0013af4f23cab11a387bdd79d3356cdf15250028736aa10d9013",
+     "continued_utc": "2026-12-30T12:08:55.657354+00:00",
+     "stopped_utc": "2026-12-30T11:08:19.657727+00:00",
+     "utc_seconds": 3635.999627
+    }
+   ],
+   "peak_rss_bytes": 7755382784,
+   "replay_sha256": "05bdddb5d5ca844aed1850e1d19bddd1e54f0bc8ee364ce1770399063100829d",
+   "started_utc": "2026-12-30T05:38:34+00:00",
+   "utc_paused_seconds": 3635.999627,
+   "utc_span_seconds": 62077.0
+  },
+  "UpperRim7": {
+   "cpu_seconds": 16257.580397,
+   "finished_utc": "2026-12-28T20:18:55+00:00",
+   "monotonic_seconds": 18752.952344666,
+   "pauses": [
+    {
+     "attempt_start_sha256": "bbe94659e1e0cf27aecee25de4b2005136911f729e0df6215bf5af1ea9bba0e7",
+     "continued_utc": "2026-12-28T17:14:16.812+00:00",
+     "stopped_utc": "2026-12-28T15:53:46.173+00:00",
+     "utc_seconds": 4830.639
+    }
+   ],
+   "peak_rss_bytes": 4365860864,
+   "replay_sha256": "1b9d00ec7cd62a100408281db07a59adb80a26ab5daa351e098fa418a0748cb4",
+   "started_utc": "2026-12-28T14:08:33+00:00",
+   "utc_paused_seconds": 4830.639,
+   "utc_span_seconds": 22222.0
+  }
+ },
+ "upper": {
+  "cpu": 16257.580397,
+  "exit": 0,
+  "log": "971c1da2da72511363d9a09c9119a606353c93f8286ad4c0ff8bd74cfb92b0a6",
+  "rss_bytes": 4365860864,
+  "seconds": 18752.952344666
+ }
+}

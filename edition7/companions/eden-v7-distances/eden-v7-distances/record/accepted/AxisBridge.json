@@ -1,0 +1,28 @@
+{
+ "answers": [],
+ "cpu": 5.478721,
+ "elapsed_ns": 9708933667,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "AxisBridge",
+ "outputs": {
+  "AxisBridge.olean": "df7a2dd3df2b0c5ac3912dc42d39e7a6941607bb38a757d0202f2d71ef34be0f"
+ },
+ "rss_bytes": 2920693760,
+ "runtime": "52e21e4960f320656b5dfda6d5254f4ae8d646373c27f1afcb6873027266beba",
+ "seconds": 9.708933667,
+ "source": "54aa81b4626721bf7ba0864dc163b7fa0e44829f019f504f8be96b20914630ee",
+ "start": "2026-12-27T19:56:15+00:00",
+ "stop": "2026-12-27T19:56:25+00:00",
+ "uses": {
+  "AxialSource": "1221933c07773fda2c03df96a4c0b7f60dc2754ea90c832283f3aca85d51854d",
+  "RationalLimit": "bf8b1b3c417f5966b212e6b7a6b82bad59fafaa3ee1dc7c79d6817f88fc32836"
+ }
+}

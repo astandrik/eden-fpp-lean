@@ -1,0 +1,8 @@
+V7Front.feasible :
+  ∀ᵐ (w : IndependentAxis.Field) ∂IndependentAxis.law,
+    ∀ (t : ℝ) (n : ℕ),
+      (n ∈ V7Front.axis w t ↔ IndependentAxis.passage n w ≤ t) ∧ (n ∈ V7Front.front w t ↔ IndependentAxis.line n w ≤ t)
+'V7Front.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.line_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Front.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]

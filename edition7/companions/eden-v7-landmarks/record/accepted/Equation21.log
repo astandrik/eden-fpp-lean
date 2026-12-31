@@ -1,0 +1,13 @@
+V7Formula.printed_event {δ : ℝ} (hδ : 0 < δ) :
+  1 - δ ≤
+    IndependentAxis.law.real
+      {w |
+        ∀ (n : ℕ),
+          0 < n →
+            V7Formula.A (Real.log 2 / 20) δ n ≤ IndependentAxis.line n w ∧
+              IndependentAxis.line n w ≤ IndependentAxis.passage n w ∧ IndependentAxis.passage n w ≤ V7Formula.B 1 δ n}
+'V7Formula.shapeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Formula.shapeM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Formula.shapeB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Formula.as_printed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Formula.printed_event' depends on axioms: [propext, Classical.choice, Quot.sound]

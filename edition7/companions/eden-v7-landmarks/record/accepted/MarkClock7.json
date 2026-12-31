@@ -1,0 +1,50 @@
+{
+ "answers": [
+  [
+   "Scheduled7.refines",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Scheduled7.forty_one",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Scheduled7.without_inputs",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.105577,
+ "elapsed_ns": 5039456583,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "2bd34a59fbd35015c8196d1ca1ecc39c70be6c03fa9daec3e1d009935a00f58d",
+ "name": "MarkClock7",
+ "outputs": {
+  "MarkClock7.olean": "12d21b26fdd519e163ef85d83f013520b0466b4889a1fa62171835a99909e43e"
+ },
+ "rss_bytes": 3121364992,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 5.039456583,
+ "source": "1876528501a2327dfc45b4ed885c6784acdeb815ca385943148d6631d0da6c0e",
+ "start": "2026-12-28T08:31:35+00:00",
+ "stop": "2026-12-28T08:31:40+00:00",
+ "uses": {
+  "MarkBudget7": "ded8a56103e21d7610b808cab14c34e85063003567c39bb30daaef00cf9d6177"
+ }
+}

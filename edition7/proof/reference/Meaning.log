@@ -1,0 +1,27 @@
+RoundReview.physical : (∀ (p q : ℤ × ℤ), graph.Adj p q ↔ |p.1 - q.1| + |p.2 - q.2| = 1) ∧
+  (law = Measure.infinitePi fun x => expMeasure 1) ∧
+    (∀ (w : IndependentAxis.Field) (p : Site), cost w SimpleGraph.Walk.nil = 0) ∧
+      (∀ (w : IndependentAxis.Field) (p q r : Site) (h : graph.Adj p q) (wl : graph.Walk q r),
+          cost w (SimpleGraph.Walk.cons h wl) = w ⟨s(p, q), h⟩ + cost w wl) ∧
+        (∀ (n : ℕ) (w : IndependentAxis.Field), passage n w = sInf (Set.range fun p => cost w p)) ∧
+          ∀ (n : ℕ) (w : IndependentAxis.Field), line n w = ⨅ j, sInf (Set.range fun p => cost w p)
+RoundReview.inf_means : EdenAxis.mu = sInf (RoundReview.rawRatio '' {n | 0 < n})
+@RoundReview.formula21 : ∀ {m u δ : ℝ},
+  0 < m →
+    m ≤ EdenAxis.mu →
+      EdenAxis.mu ≤ u →
+        0 < δ →
+          ∀ {n : ℕ},
+            0 < n →
+              have a := rectLower m n;
+              have b := rectUpper u n;
+              have y := log (2 * ↑n * (↑n + 1) / min δ 1);
+              have x := y + log (8 * ↑n);
+              rectA m δ n = ↑n * a * rexp (-√(2 * x / (↑n * a)) - x / (↑n * a)) ∧
+                rectB u δ n = RoundReview.paperMean b n + √(2 * RoundReview.paperMean b n * y) + y
+'RoundReview.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoundReview.inf_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoundReview.early_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoundReview.mean_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoundReview.late_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoundReview.formula21' depends on axioms: [propext, Classical.choice, Quot.sound]

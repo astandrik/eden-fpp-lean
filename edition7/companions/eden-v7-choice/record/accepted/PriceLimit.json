@@ -1,0 +1,37 @@
+{
+ "answers": [
+  [
+   "EdenFinal.integer_policy_mean",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 4.401152,
+ "elapsed_ns": 8783493750,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "f88d545491430472e36d7ba510cbf59f0bd209667c57c4e082b15ab44f390de8",
+ "name": "PriceLimit",
+ "outputs": {
+  "PriceLimit.olean": "7924c50ad864524e403a00d29adc902b3e251b2711bbe99bddb9a71d6c51bfac"
+ },
+ "rss_bytes": 2221146112,
+ "runtime": "2a1000e0cbe5ad32b466cbc84f4dffb1f6ecce59aee337610ca28f8fcfb4caaa",
+ "seconds": 8.78349375,
+ "source": "737f87f604a95d577b3d4bb4cb87a593a181cd4b4f32ce144bd498d3b34a273e",
+ "start": "2026-12-27T23:33:27+00:00",
+ "stop": "2026-12-27T23:33:35+00:00",
+ "uses": {
+  "IntegerTransfer": "2912d4db5f76cee763ecd3ad1bce013cee26cbc74b44a2e83560fd76604328ec",
+  "Markov": "e5419eb9bf1876d189b758409ba8789e07a59da2e8cecca08b043d4606f5d3b9"
+ }
+}

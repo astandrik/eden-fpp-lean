@@ -1,0 +1,27 @@
+{
+ "answers": [],
+ "cpu": 4.95316,
+ "elapsed_ns": 9496786458,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "name": "MirrorDefs",
+ "outputs": {
+  "MirrorDefs.olean": "7d9d80ade40ba059fad352522615e8ddac889848434c60a5e21b990fe396c998"
+ },
+ "rss_bytes": 2756116480,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 9.496786458,
+ "source": "32a756fd163e85e065d616c6518c9e611f66d2608aa2cbad05854e7e7b6e881e",
+ "start": "2026-12-27T23:58:21+00:00",
+ "stop": "2026-12-27T23:58:31+00:00",
+ "uses": {
+  "GammaRoutes": "2ef72f5a823b7c35b34711914b64a2a9a544f7bdd48f13add5c2346bd1bb35c2"
+ }
+}

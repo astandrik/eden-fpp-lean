@@ -1,0 +1,9 @@
+CurrentTests.required (k : Int) : 10 ^ 7 * 10 ^ 17 ≤ 4086485 * (244709030338783178 + k) ↔ 53384759182 ≤ k
+CurrentTests.shortfall (j : Nat) (x y z t : Int)
+  (h : j = 3 ∨ j = 5 ∨ j = 6 ∨ j = 7 ∨ j = 8 ∨ j = 9 ∨ j = 10 ∨ j = 11 ∨ j = 12) (q : TrialFour.feasible j x y z t) :
+  3161223368 ≤ 53384759182 - (x + 2 * y + 4 * z + TrialFour.bonus j * t)
+'CurrentTests.required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentTests.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentTests.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentTests.shortfall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentTests.other_integer_optimum' does not depend on any axioms

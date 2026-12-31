@@ -1,0 +1,2 @@
+V7Read.twelve : ∃ E, MeasurableSet E ∧ 99999 / 100000 ≤ IndependentAxis.law.real E ∧ ∀ w ∈ E, V7Read.rows w
+'V7Read.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,66 @@
+{
+ "answers": [
+  [
+   "IndependentAxis.graph",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.cost",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.law",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.passage",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "IndependentAxis.line",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 2.711819,
+ "elapsed_ns": 2807787458,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "ccdd351e222a9100c55d09f10d0faf78957f1ba43010ffd4630a077051151d97",
+ "name": "AxisIndependent",
+ "outputs": {
+  "AxisIndependent.olean": "46702fd6344952e70c8bd349c274df89f148b05ce509f11216b3d8227facf2aa"
+ },
+ "rss_bytes": 2972909568,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 2.807787458,
+ "source": "195a1f7b5a8347bfd87402c381733b092592c683f85993a5bb95ea42e3ad8335",
+ "start": "2026-12-28T08:29:56+00:00",
+ "stop": "2026-12-28T08:29:59+00:00",
+ "uses": {}
+}

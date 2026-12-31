@@ -1,0 +1,9 @@
+V7Choice.simultaneous_choices {δ : ℝ} (hd : 0 < δ) :
+  MeasurableSet {w | ∀ (N : IndependentAxis.Field → ℕ), Measurable N → 0 < N w → V7Choice.good δ (N w) w} ∧
+    1 - δ ≤
+      IndependentAxis.law.real {w | ∀ (N : IndependentAxis.Field → ℕ), Measurable N → 0 < N w → V7Choice.good δ (N w) w}
+V7Choice.observed {δ : ℝ} (hd : 0 < δ) (N : IndependentAxis.Field → ℕ) (hm : Measurable N)
+  (hp : ∀ (w : IndependentAxis.Field), 0 < N w) :
+  MeasurableSet {w | V7Choice.good δ (N w) w} ∧ 1 - δ ≤ IndependentAxis.law.real {w | V7Choice.good δ (N w) w}
+'V7Choice.simultaneous_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V7Choice.observed' depends on axioms: [propext, Classical.choice, Quot.sound]

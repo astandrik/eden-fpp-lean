@@ -1,0 +1,74 @@
+{
+ "answers": [
+  [
+   "V7Meaning.pair",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Meaning.not_unique",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Meaning.unique_value",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Meaning.impossible",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Meaning.mean_limit",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "V7Meaning.mean_infimum",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.3868659999999995,
+ "elapsed_ns": 10652423417,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "632245551ed33528dbb8e5926dd78005524f8570564dd088cf4ca02a0cd42154",
+ "name": "Meaning7",
+ "outputs": {
+  "Meaning7.olean": "998274a8a5972f2109face42216979985a55da4c5f447f31d8a42ab9c03c1784"
+ },
+ "rss_bytes": 2820931584,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 10.652423417,
+ "source": "f4fd5264a13a503c18c40378a45c5968936bbb12d21b737f09bb39c4ce86b5a1",
+ "start": "2026-12-28T00:12:13+00:00",
+ "stop": "2026-12-28T00:12:24+00:00",
+ "uses": {
+  "AxisBounds": "5125aa68cb6f66ca78fc67b6e19612b9e36dc21c44cab753d2d8f882c63b93bb"
+ }
+}

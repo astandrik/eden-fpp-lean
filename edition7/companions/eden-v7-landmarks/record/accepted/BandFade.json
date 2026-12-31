@@ -1,0 +1,52 @@
+{
+ "answers": [
+  [
+   "EdenBands.outside",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.fade_bound",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "EdenBands.all_bound",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 3.68687,
+ "elapsed_ns": 3998622667,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "a9f2a15350ea26d35c97d157d58a40b257a707b4e28da09f76b1cd035db57442",
+ "name": "BandFade",
+ "outputs": {
+  "BandFade.olean": "829b83c96ed4d82296d56338a811dba16b5c709d490ddc558d28bf466108f75f"
+ },
+ "rss_bytes": 2992963584,
+ "runtime": "c131e8014ad8649ebf8065367d284988448bd837c1a4d1ef63bdd8354340d29c",
+ "seconds": 3.998622667,
+ "source": "a25858766a60827e5e1090e6a90d8c42583051889b074bd56607cc4843cbb128",
+ "start": "2026-12-28T08:27:32+00:00",
+ "stop": "2026-12-28T08:27:36+00:00",
+ "uses": {
+  "BandRoute": "09a784d9f00f3c61125fe59a839811e6ad6394b208ada648bc1313f434415fcc"
+ }
+}

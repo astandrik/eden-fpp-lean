@@ -1,0 +1,36 @@
+{
+ "answers": [
+  [
+   "EdenRect.error_bound",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 5.591418,
+ "elapsed_ns": 10045460500,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DautoImplicit=false",
+  "-DrelaxedAutoImplicit=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "599d13b235e8566eb45349b29e19068bce56c5c5f5368e4c6c2973fa92180a57",
+ "name": "RectError",
+ "outputs": {
+  "RectError.olean": "b3c1f072be30f9a798c1a484b0c0d8cb1759f6851a9e927b3c7202d03b58c77c"
+ },
+ "rss_bytes": 2760376320,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 10.0454605,
+ "source": "6cbcae5fe5dd588c542d685f8e83b0142928a61146eaa0dcd82dc2b352438c46",
+ "start": "2026-12-28T00:00:19+00:00",
+ "stop": "2026-12-28T00:00:29+00:00",
+ "uses": {
+  "RectBound": "9288c27aa09d008605c98b12f23dffb5b1a33c5e7abefb45e55ee2b73c30edb9"
+ }
+}

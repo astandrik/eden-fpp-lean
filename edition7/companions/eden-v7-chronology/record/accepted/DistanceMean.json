@@ -1,0 +1,34 @@
+{
+ "answers": [
+  [
+   "EdenDistance.finite_mean",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "cpu": 6.340024,
+ "elapsed_ns": 12336219375,
+ "exit": 0,
+ "flags": [
+  "-j1",
+  "-DElab.async=false",
+  "-DwarningAsError=true"
+ ],
+ "log": "4efd09655c305d3ce0a8abf37a7bf40d0cf8853197ebb992f9a1ddb1b2718797",
+ "name": "DistanceMean",
+ "outputs": {
+  "DistanceMean.olean": "9aa660ec220cc07a38512adc63bfe63ad52072a9df9401a99735a720f720609c"
+ },
+ "rss_bytes": 3005710336,
+ "runtime": "e65c3dfa57ea7d4e440ff9a68da5895a67eeee1c34c0efb8d3cf67bc1fe03ac7",
+ "seconds": 12.336219375,
+ "source": "1bbcb26741af65677d8da5b7d73ab77f16557370ef970b61cf0dfadfb5375356",
+ "start": "2026-12-28T00:10:15+00:00",
+ "stop": "2026-12-28T00:10:27+00:00",
+ "uses": {
+  "BandJoint": "f9bb9b506a51c9000c4759d4484b237939692704834e8ba4a860f7a3fd75295e"
+ }
+}
