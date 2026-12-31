@@ -2,6 +2,12 @@
 
 Anton Standrik · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.eden-fpp-lean) · [Preprint DOI](https://doi.org/10.83249/7p4k-9p26)
 
+## Version 7
+
+[Version 7 preprint](https://www.alphaxiv.org/abs/2612.eden-fpp-leanv7) · [Release files](https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v7) · [Proof guide](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v7/edition7/README.md) · [Joint theorem](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v7/edition7/proof/src/ArticleRim7.lean) · [Sources and credit](https://github.com/astandrik/eden-fpp-lean/blob/eden-kernel-v7/edition7/proof/SOURCES.md)
+
+For the Lean proofs and numerical certificates, cite [the version 7 software archive](https://doi.org/10.5281/zenodo.25830782) (`10.5281/zenodo.25830782`). The [tagged tree](https://github.com/astandrik/eden-fpp-lean/tree/eden-kernel-v7/edition7) contains this edition. The source files on the default branch belong to the earlier development.
+
 ## Version 6
 
 [Software archive on Zenodo](https://doi.org/10.5281/zenodo.25464297) · DOI `10.5281/zenodo.25464297`

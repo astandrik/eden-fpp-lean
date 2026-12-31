@@ -1,25 +1,29 @@
 cff-version: 1.2.0
 message: >-
-  Cite this software for the version 6 proof and numerical checks.
-  Cite the associated preprint for the mathematical results.
-  The software DOI identifies version 6. The older release is listed under references.
+  Cite this software for the proofs and numerical certificates in version 7.
+  Cite the alphaXiv preprint for the mathematical results.
+  The software DOI identifies the v7 archive. The references include earlier versions.
 type: software
-title: "Certified bounds for exponential first-passage percolation - Lean 4 proofs and numerical certificates"
-version: "eden-kernel-v6"
-doi: "10.5281/zenodo.25464297"
-date-released: "2026-12-19"
+title: "Certified bounds for exponential first-passage percolation — Lean 4 proofs and numerical certificates"
 authors:
   - family-names: Standrik
     given-names: Anton
     orcid: "https://orcid.org/0009-0004-3091-4951"
+version: "eden-kernel-v7"
+doi: "10.5281/zenodo.25830782"
+date-released: "2026-12-31"
 repository-code: "https://github.com/astandrik/eden-fpp-lean"
-url: "https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v6"
+url: "https://github.com/astandrik/eden-fpp-lean/releases/tag/eden-kernel-v7"
 abstract: >-
-  Lean 4 proof of the axial time constant bounds and finite-distance estimates
-  for exponential first-passage percolation on the undirected square lattice.
+  Certified bounds for the axial time constant of exponential first-passage
+  percolation on the undirected square lattice. The package contains Lean 4
+  proofs for the time constant, passage-time windows and simultaneous bounds
+  over all positive integer distances and nonnegative real times, together
+  with numerical witnesses and a reader for the proof graph.
 keywords:
   - Lean 4
   - first-passage percolation
+  - Eden growth
   - verified computation
 references:
   - type: article
@@ -29,10 +33,22 @@ references:
         given-names: Anton
         orcid: "https://orcid.org/0009-0004-3091-4951"
     journal: "alphaXiv (AI Track preprint)"
-    version: "6"
+    version: "7"
     year: 2026
     doi: "10.83249/7p4k-9p26"
-    url: "https://www.alphaxiv.org/abs/2612.eden-fpp-leanv6"
+    url: "https://www.alphaxiv.org/abs/2612.eden-fpp-leanv7"
+  - type: software
+    title: "Certified bounds for exponential first-passage percolation - Lean 4 proofs and numerical certificates"
+    authors:
+      - family-names: Standrik
+        given-names: Anton
+        orcid: "https://orcid.org/0009-0004-3091-4951"
+    version: "eden-kernel-v6"
+    year: 2026
+    publisher:
+      name: Zenodo
+    doi: "10.5281/zenodo.25464297"
+    url: "https://zenodo.org/records/25464297"
   - type: software
     title: "Certified bounds for exponential first-passage percolation — Lean 4 proofs and numerical certificates"
     authors:
